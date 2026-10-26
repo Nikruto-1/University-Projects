@@ -1,0 +1,44 @@
+# .NET build output
+**/bin/
+**/obj/
+**/artifacts/
+**/publish/
+TestResults/
+*.trx
+*.coverage*
+
+# Editors and local settings
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.sln.docstates
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Frontend dependencies and output
+**/node_modules/
+**/dist/
+**/coverage/
+
+# Secrets and machine-specific configuration
+.env
+.env.*
+!.env.example
+**/appsettings.Local.json
+**/appsettings.*.Local.json
+**/appsettings.Development.json
+**/secrets.json
+*.pfx
+*.p12
+*.pem
+*.key
+*.pubxml.user
+
+# Temporary files and logs
+*.log
+*.tmp
+*.temp
+*~
