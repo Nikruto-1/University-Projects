@@ -225,5 +225,5 @@
   "agents": 50,
   "iterations": 80,
   "seed": 0,
-  "source": "report_example"
+  "source": "demo"
 }

@@ -2,8 +2,7 @@
 
 const appState = {
   view: 'overview', algorithm: 'cuckoo', group: 'all',
-  result: null, config: null, comparison: null, busy: false, compareBusy: false,
-  reportRows: []
+  result: null, config: null, comparison: null, busy: false, compareBusy: false
 };
 const $ = id => document.getElementById(id);
 const el = (selector, root = document) => root.querySelector(selector);
@@ -83,8 +82,8 @@ function setStatus(id, num) {
 function updateResult() {
   const result = appState.result;
   if (!result) return;
-  const sample = result.source==='report_example';
-  $('resultStatus').innerHTML=sample?'<span class="status-dot"></span> Приклад зі звіту':'<span class="status-dot"></span> Обчислено на C#';
+  const sample = result.source==='demo';
+  $('resultStatus').innerHTML=sample?'<span class="status-dot"></span> Демонстраційний приклад':'<span class="status-dot"></span> Обчислено на C#';
   $('statViolations').textContent=result.bestViolations;
   $('statViolationsHelp').textContent=result.bestViolations===0?'Коректний розклад':'Виявлено обмеження';
   $('statLessons').innerHTML=result.schedule.length+'<span class="stat-unit">/ 18</span>';
@@ -101,7 +100,7 @@ function updateResult() {
   (result.conflicts||[]).forEach(c => {if (counts[c.type]!==undefined) counts[c.type]++;});
   setStatus('roomStatus',counts.room); setStatus('teacherStatus',counts.teacher);
   setStatus('groupStatus',counts.group); setStatus('otherStatus',counts.capacity+counts.unavailable);
-  $('scheduleStatus').textContent=sample?'Збережений приклад':'Поточний запуск: '+names[result.algorithm];
+  $('scheduleStatus').textContent=sample?'Демонстраційний приклад':'Поточний запуск: '+names[result.algorithm];
   $('scheduleViolationCaption').textContent='Порушень: '+result.bestViolations;
   el('.summary-dot').classList.toggle('green',result.bestViolations===0);
   if (result.history&&result.history.length>1) drawChart('convergenceChart',[{key:'violations',name:'Порушення',values:result.history,color:colors[result.algorithm]||colors.cuckoo}]);
@@ -157,13 +156,6 @@ function drawChart(mountId,series){
   }
   $(mountId).innerHTML='<svg class="chart-svg" role="img" aria-label="Залежність кількості порушень від ітерацій" viewBox="0 0 '+width+' '+height+'" preserveAspectRatio="none">'+markup+'</svg>';
 }
-function renderReport(){
-  $('compareRows').innerHTML=appState.reportRows.map(row=>{
-    const algorithm = row['Алгоритм']==='Cuckoo'?'cuckoo':row['Алгоритм'].toLowerCase();
-    const success=Number(row['Успішні запуски, %']);
-    return '<tr><td><span class="method-pill '+safe(algorithm)+'">'+safe(row['Алгоритм'])+'</span></td><td>'+safe(row['Параметри'])+'</td><td><strong>'+safe(row['Середнє порушень'])+'</strong></td><td>'+safe(row['Найкраще'])+'</td><td>'+safe(row['Найгірше'])+'</td><td><span class="success-track"><span style="width:'+success+'%"></span></span><strong>'+success+'%</strong></td></tr>';
-  }).join('');
-}
 async function compareAlgorithms(){
   if(appState.compareBusy||appState.busy)return;
   let input;
@@ -209,7 +201,5 @@ async function init(){
   if (appState.result) updateResult();
   else notify('Не вдалося завантажити демонстраційний розклад.',true);
   try {appState.config=await requestJson('/api/config');} catch { /* Публічний статичний перегляд без C# API */ }
-  appState.reportRows=window.SWARM_REPORT_ROWS || [];
-  renderReport();
 }
 init();
