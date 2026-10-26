@@ -55,7 +55,7 @@ function readInput() {
 async function requestJson(url, init) {
   const response = await fetch(url, init);
   let data;
-  try { data = await response.json(); } catch { throw Error('Немає відповіді сервера C#. Перевірте, чи запущено dotnet run.'); }
+  try { data = await response.json(); } catch { throw Error('Сервер C# не повернув коректну відповідь. Оновіть сторінку та повторіть запит.'); }
   if (!response.ok) throw Error(data.error || 'Помилка виконання запиту.');
   return data;
 }
@@ -66,11 +66,11 @@ async function runOptimization() {
   try { params=readInput(); } catch (err) { notify(err.message,true); return; }
   const btn=$('runBtn'); appState.busy=true; btn.disabled=true; $('runBtnText').textContent='Обчислення на C#…';
   try {
-    const result=await apiPost('/api/run',params);
+    const result=await apiPost('api/run',params);
     if (!Array.isArray(result.schedule) || !Array.isArray(result.history)) throw Error('Некоректні дані сервера.');
     appState.result=result; updateResult(); notify('Оптимізацію завершено: '+result.bestViolations+' порушень.');
   } catch(err) {
-    notify(err.message+' Відкрийте проєкт через ASP.NET Core (.NET 8).',true);
+    notify(err.message,true);
   } finally { btn.disabled=false; appState.busy=false; $('runBtnText').textContent='Запустити оптимізацію'; }
 }
 function setStatus(id, num) {
@@ -162,14 +162,14 @@ async function compareAlgorithms(){
   try {input=readInput();input.repeats=Number($('repeats').value);} catch (err) {notify(err.message,true);return;}
   const btn=$('compareBtn');appState.compareBusy=true;btn.disabled=true;btn.querySelector('span').textContent='Виконується…';
   try {
-    const comparison=await apiPost('/api/compare',input);
+    const comparison=await apiPost('api/compare',input);
     appState.comparison=comparison;
     $('compareSubtitle').textContent='Реальний розрахунок на C#: '+comparison.repeats+' повторів кожного методу, '+comparison.iterations+' ітерацій, '+comparison.agents+' агентів';
     $('compareLabel').textContent='LIVE / C#';
     $('compareRows').innerHTML=comparison.algorithms.map(row=>'<tr><td><span class="method-pill '+row.algorithm+'">'+names[row.algorithm]+'</span></td><td>'+comparison.agents+' агентів / '+comparison.iterations+' ітерацій</td><td><strong>'+row.average.toFixed(2)+'</strong></td><td>'+row.best+'</td><td>'+row.worst+'</td><td><span class="success-track"><span style="width:'+row.successRate+'%"></span></span><strong>'+row.successRate+'%</strong></td></tr>').join('');
     drawChart('compareChart',comparison.algorithms.map(row=>({name:names[row.algorithm],values:row.history,color:colors[row.algorithm]})));
     notify('Порівняння завершено: '+comparison.algorithms.length+' методи × '+comparison.repeats+' запусків.');
-  } catch(err){notify(err.message+' Відкрийте сайт через ASP.NET Core (.NET 8).',true);}
+  } catch(err){notify(err.message,true);}
   finally{btn.disabled=false;appState.compareBusy=false;btn.querySelector('span').textContent='Порівняти методи';}
 }
 function exportCSV(){
@@ -200,6 +200,6 @@ async function init(){
   appState.result=window.SWARM_SAMPLE || null;
   if (appState.result) updateResult();
   else notify('Не вдалося завантажити демонстраційний розклад.',true);
-  try {appState.config=await requestJson('/api/config');} catch { /* Публічний статичний перегляд без C# API */ }
+  try {appState.config=await requestJson('api/config');} catch { /* A saved example remains available if the server is temporarily unreachable. */ }
 }
 init();

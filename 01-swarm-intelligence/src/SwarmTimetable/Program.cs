@@ -5,8 +5,14 @@ using SwarmTimetable.Web.Services;
 var builder = WebApplication.CreateBuilder(args);
 var app = builder.Build();
 
+// A hosted service can share a domain with the academic portal.
+// Leave this variable unset for the original local root URL.
+var pathBase = Environment.GetEnvironmentVariable("SWARM_PATH_BASE");
+if (!string.IsNullOrWhiteSpace(pathBase)) app.UsePathBase(pathBase);
+
 app.UseDefaultFiles();
 app.UseStaticFiles();
+app.UseRouting();
 
 app.MapGet("/api/config", () => Results.Ok(new
 {
