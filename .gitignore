@@ -42,3 +42,9 @@ Desktop.ini
 *.tmp
 *.temp
 *~
+
+# Academic reports and word-processing documents
+*.doc
+*.docx
+*.odt
+**/reports/
