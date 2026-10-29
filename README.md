@@ -7,6 +7,7 @@
 | № | Тема | Технології | Проєкт |
 | --- | --- | --- | --- |
 | 01 | Swarm Intelligence | C#, ASP.NET Core 8, HTML, CSS, JavaScript | [01-swarm-intelligence](01-swarm-intelligence/) |
+| 02 | Genetic Game Strategies | C#, ASP.NET Core 8, HTML, CSS, JavaScript | [02-genetic-game-strategies](02-genetic-game-strategies/) |
 
 ## Запуск роботи 01
 
@@ -17,6 +18,16 @@ dotnet run --project 01-swarm-intelligence/src/SwarmTimetable/SwarmTimetable.csp
 ```
 
 Відкрийте [http://localhost:5055](http://localhost:5055). Докладний опис міститься в [README роботи 01](01-swarm-intelligence/README.md).
+
+## Запуск роботи 02
+
+Потрібні ті самі .NET SDK 8 та ASP.NET Core Runtime 8:
+
+```bash
+dotnet run --project 02-genetic-game-strategies/src/GeneticArena/GeneticArena.csproj --urls http://localhost:5056
+```
+
+Відкрийте [http://localhost:5056](http://localhost:5056) або [застосунок у порталі](https://masters-hub-nikruto.vercel.app/#/apps/02-genetic-game-strategies). Умова варіанта 9, модель гри, параметри, алгоритми й тести описані в [README роботи 02](02-genetic-game-strategies/README.md).
 
 ## Додавання робіт
 

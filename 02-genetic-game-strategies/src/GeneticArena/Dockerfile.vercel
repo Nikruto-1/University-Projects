@@ -1,0 +1,15 @@
+FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build
+WORKDIR /src
+COPY GeneticArena.csproj ./
+RUN dotnet restore GeneticArena.csproj
+COPY . .
+RUN dotnet publish GeneticArena.csproj -c Release -o /app/publish --no-restore /p:UseAppHost=false
+
+FROM mcr.microsoft.com/dotnet/aspnet:8.0
+WORKDIR /app
+ENV ASPNETCORE_URLS=http://+:80
+ENV ASPNETCORE_ENVIRONMENT=Production
+ENV GENETIC_PATH_BASE=/apps/genetic-game-strategies
+EXPOSE 80
+COPY --from=build /app/publish .
+ENTRYPOINT ["dotnet", "GeneticArena.dll"]
