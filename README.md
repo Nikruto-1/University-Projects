@@ -1,61 +1,123 @@
 # University Projects
 
-Репозиторій виконаних університетських практичних завдань, програм і вебзастосунків. Кожен предмет має окрему незалежну Git-гілку, а кожна робота — власну папку з вихідним кодом та інструкцією запуску.
+Колекція навчальних проєктів магістратури: алгоритми оптимізації, обчислювальний інтелект, рекомендаційні системи та обробка великих даних. Для кожної дисципліни використовується окрема Git-гілка, а для кожної завершеної роботи — окрема папка з вихідним кодом та документацією.
 
-У репозиторії зберігаємо вихідний код, README, потрібні для запуску дані та скріншоти. Звіти та документи Word не додаємо.
+> **Навігація:** гілка `main` містить огляд репозиторію. Код робіт розміщено у предметних гілках, які не потрібно зливати з `main` або одна з одною.
 
 ## Навчальний портал
 
-[Master’s Hub · Магістратура](https://masters-hub-nikruto.vercel.app) — головна сторінка з дашбордом, сторінками предметів і каталогом виконаних робіт. Англійська мова використовується за замовчуванням; доступний перемикач EN / UK зі збереженням вибору.
+**[Master's Hub](https://masters-hub-nikruto.vercel.app)** — портал з переліком дисциплін і робіт, онлайн-демонстраціями та перемиканням мов EN / UK.
 
-## Предмети
+## Дисципліни та гілки
 
-| Предмет | Гілка | Додані роботи |
+| Дисципліна | Гілка | Стан |
 | --- | --- | --- |
-| Обчислювальні технології | [`computational-technologies`](https://github.com/Nikruto-1/University-Projects/tree/computational-technologies) | [01 — Swarm Intelligence](https://github.com/Nikruto-1/University-Projects/tree/computational-technologies/01-swarm-intelligence) |
-| Алгоритми та технології побудови рекомендаційних систем | [`recommendation-systems`](https://github.com/Nikruto-1/University-Projects/tree/recommendation-systems) | Матеріали ще не додано |
-| Методи та інформаційні технології обробки великих даних | [`big-data-processing`](https://github.com/Nikruto-1/University-Projects/tree/big-data-processing) | Матеріали ще не додано |
+| Обчислювальні технології | [`computational-technologies`](https://github.com/Nikruto-1/University-Projects/tree/computational-technologies) | 3 практичні роботи + 1 модульна |
+| Алгоритми та технології побудови рекомендаційних систем | [`recommendation-systems`](https://github.com/Nikruto-1/University-Projects/tree/recommendation-systems) | Окрема гілка, роботи ще не додані |
+| Методи та інформаційні технології обробки великих даних | [`big-data-processing`](https://github.com/Nikruto-1/University-Projects/tree/big-data-processing) | Окрема гілка, роботи ще не додані |
 
-Гілка `main` містить загальну інформацію й навігацію. Вихідний код робіт розміщується тільки у відповідних предметних гілках; об'єднувати ці гілки з `main` або між собою не потрібно.
+## Реалізовані проєкти
 
-## Технології
+Усі наведені роботи розміщено в гілці [`computational-technologies`](https://github.com/Nikruto-1/University-Projects/tree/computational-technologies).
 
-У першому проєкті використано C#, ASP.NET Core 8, HTML, CSS та JavaScript. Сервер реалізує дискретні алгоритми Particle Swarm Optimization (PSO), Artificial Bee Colony (ABC) і Cuckoo Search для оптимізації університетського розкладу. Клієнт і сервер зберігаються разом та запускаються локально одним застосунком ASP.NET Core. Node.js, npm і зовнішні NuGet-пакети для цього проєкту не потрібні.
+| № | Проєкт | Призначення | Перегляд |
+| --- | --- | --- | --- |
+| 01 | [Swarm Intelligence](https://github.com/Nikruto-1/University-Projects/tree/computational-technologies/01-swarm-intelligence) | Оптимізація університетського розкладу методами PSO, ABC та Cuckoo Search | [Онлайн](https://masters-hub-nikruto.vercel.app/#/apps/01-swarm-intelligence) |
+| 02 | [Genetic Game Strategies](https://github.com/Nikruto-1/University-Projects/tree/computational-technologies/02-genetic-game-strategies) | Дослідження генетичних алгоритмів та ігрових стратегій | [Онлайн](https://masters-hub-nikruto.vercel.app/#/apps/02-genetic-game-strategies) |
+| 03 | [Ant Colony Pavilion Planning](https://github.com/Nikruto-1/University-Projects/tree/computational-technologies/03-ant-colony-pavilion) | Оптимізація маршруту пересувного торгового обладнання за допомогою Ant System і Max–Min Ant System | [Онлайн](https://masters-hub-nikruto.vercel.app/#/apps/03-ant-colony-pavilion) |
+| М01 | [Bee Production Optimization](https://github.com/Nikruto-1/University-Projects/tree/computational-technologies/module-01-bee-production) | Консольна реалізація Artificial Bee Colony для навчальної задачі максимізації прибутку; модуль з обчислювального інтелекту | [README](https://github.com/Nikruto-1/University-Projects/blob/computational-technologies/module-01-bee-production/README.md) |
 
-Технології наступних робіт зазначатимуться в їхніх README після додавання готових реалізацій.
+У кожній папці є власний `README.md` з описом постановки задачі, реалізації, параметрів та доступних перевірок.
 
-## Клонування та перший запуск
+## Технології та методи
 
-Потрібні Git, .NET SDK 8 або новіший сумісний SDK і встановлений ASP.NET Core Runtime 8. Новіший SDK сам по собі не гарантує наявності середовища виконання версії 8.
+- **Мови:** C#, JavaScript, HTML, CSS.
+- **Платформа:** .NET 8, ASP.NET Core 8 (для вебзастосунків).
+- **Візуалізація й обмін даними:** SVG, JSON, CSV — залежно від проєкту.
+- **Алгоритми:** Particle Swarm Optimization (PSO), Artificial Bee Colony (ABC), Cuckoo Search, генетичні алгоритми, Ant System (AS), Max–Min Ant System (MMAS).
+- **Тестування:** перевірки й експерименти описані в README відповідних робіт.
+
+Вебпроєкти мають власні ASP.NET Core API та клієнтські інтерфейси. Модульна робота з бджолиним алгоритмом є окремою консольною програмою.
+
+## Локальний запуск
+
+Для клонування приватного репозиторію потрібен авторизований доступ до нього в GitHub. Встановіть Git і **.NET SDK 8**. Для вебзастосунків також потрібен **ASP.NET Core Runtime 8** (входить до SDK 8; тільки новіший SDK не гарантує наявність Runtime 8).
 
 ```bash
 git clone https://github.com/Nikruto-1/University-Projects.git
 cd University-Projects
 git switch computational-technologies
-cd 01-swarm-intelligence
-dotnet run --project src/SwarmTimetable/SwarmTimetable.csproj --urls http://localhost:5055
 ```
 
-Відкрийте [http://localhost:5055](http://localhost:5055). Детальна інструкція, параметри API, скріншоти та опис алгоритмів доступні в [README проєкту](https://github.com/Nikruto-1/University-Projects/blob/computational-technologies/01-swarm-intelligence/README.md).
+Запускайте потрібну роботу з кореня репозиторію:
 
-## Як додати наступну роботу
+**01 — Swarm Intelligence**
+```bash
+dotnet run --project 01-swarm-intelligence/src/SwarmTimetable/SwarmTimetable.csproj --urls http://localhost:5055
+```
+Вебінтерфейс: http://localhost:5055
 
-1. Завершіть поточні зміни або збережіть їх окремим комітом, потім перейдіть до гілки потрібного предмета.
-2. Створіть папку за шаблоном `NN-short-english-topic`, де `NN` — номер роботи, а решта назви стисло описує її тему англійською. Додавайте папку тільки для фактично наданої або виконаної роботи.
-3. Розмістіть повний вихідний код у `src/`, а скріншоти та необхідні демонстраційні дані — у `assets/`. Додайте окремий `README.md` із номером, темою, описом, технологіями, функціями, алгоритмами й командами запуску.
-4. Додайте один рядок до таблиці робіт у README предметної гілки. Перевірте `.gitignore`, щоб не включити збірки, тимчасові файли, паролі чи токени.
-5. Перевірте локальний запуск, перегляньте `git diff` і створіть коміт у тій самій предметній гілці.
+**02 — Genetic Game Strategies**
+```bash
+dotnet run --project 02-genetic-game-strategies/src/GeneticArena/GeneticArena.csproj --urls http://localhost:5056
+```
+Вебінтерфейс: http://localhost:5056
 
-Приклад послідовності для предмета «Обчислювальні технології»; `NN-short-english-topic` і текст коміту потрібно замінити даними фактичної роботи:
+**03 — Ant Colony Pavilion Planning**
+```bash
+dotnet run --project 03-ant-colony-pavilion/src/PavilionPlanner/PavilionPlanner.csproj --urls http://localhost:5057
+```
+Вебінтерфейс: http://localhost:5057
+
+**М01 — Bee Production Optimization**
+```bash
+dotnet run --project module-01-bee-production/src/BeeProduction -c Release -- run
+```
+
+Для довідки або самоперевірки модульної програми:
 
 ```bash
-git switch computational-technologies
-git pull --ff-only
-git status --short
-git add README.md NN-short-english-topic
-git diff --cached
-git commit -m "feat: add completed topic implementation"
-git push origin computational-technologies
+dotnet run --project module-01-bee-production/src/BeeProduction -c Release -- --help
+dotnet run --project module-01-bee-production/src/BeeProduction -c Release -- selftest
 ```
 
-Не використовуйте `Laboratory`, `Lab`, `Лабораторна` або `Лаба` у назвах папок, проєктів чи застосунків. Для нової роботи не потрібно змінювати загальну організацію репозиторію. README у `main` оновлюється окремим комітом лише тоді, коли змінюється загальна інформація або навігація.
+Деталі запуску, API, параметри алгоритмів і результати експериментів наведено у документації кожного проєкту.
+
+## Організація репозиторію
+
+```text
+main
+├── README.md
+├── .gitignore
+└── .gitattributes
+
+computational-technologies
+├── README.md
+├── 01-swarm-intelligence/
+├── 02-genetic-game-strategies/
+├── 03-ant-colony-pavilion/
+└── module-01-bee-production/
+
+recommendation-systems
+└── README.md
+
+big-data-processing
+└── README.md
+```
+
+Це **окремі гілки**, а не папки всередині `main`.
+
+## Додавання наступних робіт
+
+1. Перейдіть до гілки відповідної дисципліни та синхронізуйте її з віддаленою.
+2. Створіть окрему папку `NN-short-english-topic` для фактично виконаної роботи.
+3. Додайте вихідний код у `src/`, потрібні матеріали у `assets/` та власний `README.md` із завданням, технологіями, алгоритмами й командами запуску.
+4. Перевірте роботу застосунку, за потреби додайте тести та оновіть таблицю в README предметної гілки.
+5. Перегляньте зміни й створіть коміт у предметній гілці. `main` оновлюється окремо, коли змінюється загальна навігація.
+
+Не додавайте `bin/`, `obj/`, тимчасові файли, паролі, токени та оформлені Word-звіти. У назвах папок і проєктів використовуйте змістовні назви тем без слів `Lab`, `Laboratory`, `Лаба` або `Лабораторна`.
+
+---
+
+**Автор:** [Mykola Kosmachevskyi](https://github.com/Nikruto-1)  
+**Призначення:** навчальні й дослідницькі проєкти магістратури.
