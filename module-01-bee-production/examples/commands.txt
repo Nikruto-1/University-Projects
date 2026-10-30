@@ -1,0 +1,8 @@
+dotnet run --project src/BeeProduction/BeeProduction.csproj -c Release -- run --resource-max 40 --iterations 100 --seed 9
+dotnet run --project src/BeeProduction/BeeProduction.csproj -c Release -- run --json --output examples/result.json
+dotnet run --project src/BeeProduction/BeeProduction.csproj -c Release -- experiment --output examples/experiments.json
+dotnet run --project src/BeeProduction/BeeProduction.csproj -c Release -- selftest
+
+JSON і CSV створюються під час виконання; результати залежать від фактичного середовища.
+У JSON час містить тільки синхронне ядро ABC із ініціалізацією та збереженням історії.
+Довідка: dotnet run --project src/BeeProduction/BeeProduction.csproj -- --help
