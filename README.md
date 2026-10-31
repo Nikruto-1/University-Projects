@@ -7,8 +7,11 @@
 | № | Тема | Технології | Проєкт |
 | --- | --- | --- | --- |
 | 01 | Концепція персоналізованих навчальних маршрутів C# | C#, ASP.NET Core 8, HTML, CSS, JavaScript, UML | [01-programming-recommendations](01-programming-recommendations/) |
+| 02 | Колаборативна фільтрація та рекомендації книжок | Python, Flask, NumPy, pandas, scikit-learn, HTML, CSS, JavaScript | [02-book-collaborative-filtering](02-book-collaborative-filtering/) |
 
 [Відкрити реалізацію на платформі](https://masters-hub-nikruto.vercel.app/#/apps/01-programming-recommendations). Робота містить концепцію рекомендацій навчальних маршрутів C# для вебу, desktop, кібербезпеки, мобільної розробки, машинного навчання та DevOps. Доступні спільна база, залежності тем, прогрес, наступний крок, матриця інтересів P, окремий навчальний приклад оцінок користувач–матеріал R і чотири UML-діаграми. Звіти Word зберігаються окремо від репозиторію.
+
+[Відкрити рекомендації книжок](https://masters-hub-nikruto.vercel.app/#/apps/02-book-collaborative-filtering). Робота 02 містить систему на Book-Crossing, обидва методи колаборативної фільтрації, керування матрицями, порівняння RMSE та приклади MovieLens.
 
 ## Додавання робіт
 

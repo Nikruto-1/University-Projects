@@ -1,0 +1,701 @@
+{
+  "version": "ml-latest-small, generated 2018-09-26",
+  "sourceRows": 100836,
+  "sourceUsers": 610,
+  "sourceRatedItems": 9724,
+  "sourceCatalogItems": 9742,
+  "columns": [
+    "userId",
+    "movieId",
+    "rating",
+    "timestamp"
+  ],
+  "first100": [
+    {
+      "userId": 1,
+      "movieId": 1,
+      "rating": 4.0,
+      "timestamp": 964982703
+    },
+    {
+      "userId": 1,
+      "movieId": 3,
+      "rating": 4.0,
+      "timestamp": 964981247
+    },
+    {
+      "userId": 1,
+      "movieId": 6,
+      "rating": 4.0,
+      "timestamp": 964982224
+    },
+    {
+      "userId": 1,
+      "movieId": 47,
+      "rating": 5.0,
+      "timestamp": 964983815
+    },
+    {
+      "userId": 1,
+      "movieId": 50,
+      "rating": 5.0,
+      "timestamp": 964982931
+    },
+    {
+      "userId": 1,
+      "movieId": 70,
+      "rating": 3.0,
+      "timestamp": 964982400
+    },
+    {
+      "userId": 1,
+      "movieId": 101,
+      "rating": 5.0,
+      "timestamp": 964980868
+    },
+    {
+      "userId": 1,
+      "movieId": 110,
+      "rating": 4.0,
+      "timestamp": 964982176
+    },
+    {
+      "userId": 1,
+      "movieId": 151,
+      "rating": 5.0,
+      "timestamp": 964984041
+    },
+    {
+      "userId": 1,
+      "movieId": 157,
+      "rating": 5.0,
+      "timestamp": 964984100
+    },
+    {
+      "userId": 1,
+      "movieId": 163,
+      "rating": 5.0,
+      "timestamp": 964983650
+    },
+    {
+      "userId": 1,
+      "movieId": 216,
+      "rating": 5.0,
+      "timestamp": 964981208
+    },
+    {
+      "userId": 1,
+      "movieId": 223,
+      "rating": 3.0,
+      "timestamp": 964980985
+    },
+    {
+      "userId": 1,
+      "movieId": 231,
+      "rating": 5.0,
+      "timestamp": 964981179
+    },
+    {
+      "userId": 1,
+      "movieId": 235,
+      "rating": 4.0,
+      "timestamp": 964980908
+    },
+    {
+      "userId": 1,
+      "movieId": 260,
+      "rating": 5.0,
+      "timestamp": 964981680
+    },
+    {
+      "userId": 1,
+      "movieId": 296,
+      "rating": 3.0,
+      "timestamp": 964982967
+    },
+    {
+      "userId": 1,
+      "movieId": 316,
+      "rating": 3.0,
+      "timestamp": 964982310
+    },
+    {
+      "userId": 1,
+      "movieId": 333,
+      "rating": 5.0,
+      "timestamp": 964981179
+    },
+    {
+      "userId": 1,
+      "movieId": 349,
+      "rating": 4.0,
+      "timestamp": 964982563
+    },
+    {
+      "userId": 1,
+      "movieId": 356,
+      "rating": 4.0,
+      "timestamp": 964980962
+    },
+    {
+      "userId": 1,
+      "movieId": 362,
+      "rating": 5.0,
+      "timestamp": 964982588
+    },
+    {
+      "userId": 1,
+      "movieId": 367,
+      "rating": 4.0,
+      "timestamp": 964981710
+    },
+    {
+      "userId": 1,
+      "movieId": 423,
+      "rating": 3.0,
+      "timestamp": 964982363
+    },
+    {
+      "userId": 1,
+      "movieId": 441,
+      "rating": 4.0,
+      "timestamp": 964980868
+    },
+    {
+      "userId": 1,
+      "movieId": 457,
+      "rating": 5.0,
+      "timestamp": 964981909
+    },
+    {
+      "userId": 1,
+      "movieId": 480,
+      "rating": 4.0,
+      "timestamp": 964982346
+    },
+    {
+      "userId": 1,
+      "movieId": 500,
+      "rating": 3.0,
+      "timestamp": 964981208
+    },
+    {
+      "userId": 1,
+      "movieId": 527,
+      "rating": 5.0,
+      "timestamp": 964984002
+    },
+    {
+      "userId": 1,
+      "movieId": 543,
+      "rating": 4.0,
+      "timestamp": 964981179
+    },
+    {
+      "userId": 1,
+      "movieId": 552,
+      "rating": 4.0,
+      "timestamp": 964982653
+    },
+    {
+      "userId": 1,
+      "movieId": 553,
+      "rating": 5.0,
+      "timestamp": 964984153
+    },
+    {
+      "userId": 1,
+      "movieId": 590,
+      "rating": 4.0,
+      "timestamp": 964982546
+    },
+    {
+      "userId": 1,
+      "movieId": 592,
+      "rating": 4.0,
+      "timestamp": 964982271
+    },
+    {
+      "userId": 1,
+      "movieId": 593,
+      "rating": 4.0,
+      "timestamp": 964983793
+    },
+    {
+      "userId": 1,
+      "movieId": 596,
+      "rating": 5.0,
+      "timestamp": 964982838
+    },
+    {
+      "userId": 1,
+      "movieId": 608,
+      "rating": 5.0,
+      "timestamp": 964982931
+    },
+    {
+      "userId": 1,
+      "movieId": 648,
+      "rating": 3.0,
+      "timestamp": 964982563
+    },
+    {
+      "userId": 1,
+      "movieId": 661,
+      "rating": 5.0,
+      "timestamp": 964982838
+    },
+    {
+      "userId": 1,
+      "movieId": 673,
+      "rating": 3.0,
+      "timestamp": 964981775
+    },
+    {
+      "userId": 1,
+      "movieId": 733,
+      "rating": 4.0,
+      "timestamp": 964982400
+    },
+    {
+      "userId": 1,
+      "movieId": 736,
+      "rating": 3.0,
+      "timestamp": 964982653
+    },
+    {
+      "userId": 1,
+      "movieId": 780,
+      "rating": 3.0,
+      "timestamp": 964984086
+    },
+    {
+      "userId": 1,
+      "movieId": 804,
+      "rating": 4.0,
+      "timestamp": 964980499
+    },
+    {
+      "userId": 1,
+      "movieId": 919,
+      "rating": 5.0,
+      "timestamp": 964982475
+    },
+    {
+      "userId": 1,
+      "movieId": 923,
+      "rating": 5.0,
+      "timestamp": 964981529
+    },
+    {
+      "userId": 1,
+      "movieId": 940,
+      "rating": 5.0,
+      "timestamp": 964982176
+    },
+    {
+      "userId": 1,
+      "movieId": 943,
+      "rating": 4.0,
+      "timestamp": 964983614
+    },
+    {
+      "userId": 1,
+      "movieId": 954,
+      "rating": 5.0,
+      "timestamp": 964983219
+    },
+    {
+      "userId": 1,
+      "movieId": 1009,
+      "rating": 3.0,
+      "timestamp": 964981775
+    },
+    {
+      "userId": 1,
+      "movieId": 1023,
+      "rating": 5.0,
+      "timestamp": 964982681
+    },
+    {
+      "userId": 1,
+      "movieId": 1024,
+      "rating": 5.0,
+      "timestamp": 964982876
+    },
+    {
+      "userId": 1,
+      "movieId": 1025,
+      "rating": 5.0,
+      "timestamp": 964982791
+    },
+    {
+      "userId": 1,
+      "movieId": 1029,
+      "rating": 5.0,
+      "timestamp": 964982855
+    },
+    {
+      "userId": 1,
+      "movieId": 1030,
+      "rating": 3.0,
+      "timestamp": 964982903
+    },
+    {
+      "userId": 1,
+      "movieId": 1031,
+      "rating": 5.0,
+      "timestamp": 964982653
+    },
+    {
+      "userId": 1,
+      "movieId": 1032,
+      "rating": 5.0,
+      "timestamp": 964982791
+    },
+    {
+      "userId": 1,
+      "movieId": 1042,
+      "rating": 4.0,
+      "timestamp": 964981179
+    },
+    {
+      "userId": 1,
+      "movieId": 1049,
+      "rating": 5.0,
+      "timestamp": 964982400
+    },
+    {
+      "userId": 1,
+      "movieId": 1060,
+      "rating": 4.0,
+      "timestamp": 964980924
+    },
+    {
+      "userId": 1,
+      "movieId": 1073,
+      "rating": 5.0,
+      "timestamp": 964981680
+    },
+    {
+      "userId": 1,
+      "movieId": 1080,
+      "rating": 5.0,
+      "timestamp": 964981327
+    },
+    {
+      "userId": 1,
+      "movieId": 1089,
+      "rating": 5.0,
+      "timestamp": 964982951
+    },
+    {
+      "userId": 1,
+      "movieId": 1090,
+      "rating": 4.0,
+      "timestamp": 964984018
+    },
+    {
+      "userId": 1,
+      "movieId": 1092,
+      "rating": 5.0,
+      "timestamp": 964983484
+    },
+    {
+      "userId": 1,
+      "movieId": 1097,
+      "rating": 5.0,
+      "timestamp": 964981680
+    },
+    {
+      "userId": 1,
+      "movieId": 1127,
+      "rating": 4.0,
+      "timestamp": 964982513
+    },
+    {
+      "userId": 1,
+      "movieId": 1136,
+      "rating": 5.0,
+      "timestamp": 964981327
+    },
+    {
+      "userId": 1,
+      "movieId": 1196,
+      "rating": 5.0,
+      "timestamp": 964981827
+    },
+    {
+      "userId": 1,
+      "movieId": 1197,
+      "rating": 5.0,
+      "timestamp": 964981872
+    },
+    {
+      "userId": 1,
+      "movieId": 1198,
+      "rating": 5.0,
+      "timestamp": 964981827
+    },
+    {
+      "userId": 1,
+      "movieId": 1206,
+      "rating": 5.0,
+      "timestamp": 964983737
+    },
+    {
+      "userId": 1,
+      "movieId": 1208,
+      "rating": 4.0,
+      "timestamp": 964983250
+    },
+    {
+      "userId": 1,
+      "movieId": 1210,
+      "rating": 5.0,
+      "timestamp": 964980499
+    },
+    {
+      "userId": 1,
+      "movieId": 1213,
+      "rating": 5.0,
+      "timestamp": 964982951
+    },
+    {
+      "userId": 1,
+      "movieId": 1214,
+      "rating": 4.0,
+      "timestamp": 964981855
+    },
+    {
+      "userId": 1,
+      "movieId": 1219,
+      "rating": 2.0,
+      "timestamp": 964983393
+    },
+    {
+      "userId": 1,
+      "movieId": 1220,
+      "rating": 5.0,
+      "timestamp": 964981909
+    },
+    {
+      "userId": 1,
+      "movieId": 1222,
+      "rating": 5.0,
+      "timestamp": 964981909
+    },
+    {
+      "userId": 1,
+      "movieId": 1224,
+      "rating": 5.0,
+      "timestamp": 964984018
+    },
+    {
+      "userId": 1,
+      "movieId": 1226,
+      "rating": 5.0,
+      "timestamp": 964983618
+    },
+    {
+      "userId": 1,
+      "movieId": 1240,
+      "rating": 5.0,
+      "timestamp": 964983723
+    },
+    {
+      "userId": 1,
+      "movieId": 1256,
+      "rating": 5.0,
+      "timestamp": 964981442
+    },
+    {
+      "userId": 1,
+      "movieId": 1258,
+      "rating": 3.0,
+      "timestamp": 964983414
+    },
+    {
+      "userId": 1,
+      "movieId": 1265,
+      "rating": 4.0,
+      "timestamp": 964983599
+    },
+    {
+      "userId": 1,
+      "movieId": 1270,
+      "rating": 5.0,
+      "timestamp": 964983705
+    },
+    {
+      "userId": 1,
+      "movieId": 1275,
+      "rating": 5.0,
+      "timestamp": 964982290
+    },
+    {
+      "userId": 1,
+      "movieId": 1278,
+      "rating": 5.0,
+      "timestamp": 964983414
+    },
+    {
+      "userId": 1,
+      "movieId": 1282,
+      "rating": 5.0,
+      "timestamp": 964982703
+    },
+    {
+      "userId": 1,
+      "movieId": 1291,
+      "rating": 5.0,
+      "timestamp": 964981909
+    },
+    {
+      "userId": 1,
+      "movieId": 1298,
+      "rating": 5.0,
+      "timestamp": 964984086
+    },
+    {
+      "userId": 1,
+      "movieId": 1348,
+      "rating": 4.0,
+      "timestamp": 964983393
+    },
+    {
+      "userId": 1,
+      "movieId": 1377,
+      "rating": 3.0,
+      "timestamp": 964982653
+    },
+    {
+      "userId": 1,
+      "movieId": 1396,
+      "rating": 3.0,
+      "timestamp": 964983017
+    },
+    {
+      "userId": 1,
+      "movieId": 1408,
+      "rating": 3.0,
+      "timestamp": 964982310
+    },
+    {
+      "userId": 1,
+      "movieId": 1445,
+      "rating": 3.0,
+      "timestamp": 964984112
+    },
+    {
+      "userId": 1,
+      "movieId": 1473,
+      "rating": 4.0,
+      "timestamp": 964980875
+    },
+    {
+      "userId": 1,
+      "movieId": 1500,
+      "rating": 4.0,
+      "timestamp": 964980985
+    },
+    {
+      "userId": 1,
+      "movieId": 1517,
+      "rating": 5.0,
+      "timestamp": 964981107
+    },
+    {
+      "userId": 1,
+      "movieId": 1552,
+      "rating": 4.0,
+      "timestamp": 964982620
+    }
+  ],
+  "movieIdRemapFirst20": [
+    {
+      "movieId": 1,
+      "scaledMovieId": 1
+    },
+    {
+      "movieId": 3,
+      "scaledMovieId": 2
+    },
+    {
+      "movieId": 6,
+      "scaledMovieId": 3
+    },
+    {
+      "movieId": 47,
+      "scaledMovieId": 4
+    },
+    {
+      "movieId": 50,
+      "scaledMovieId": 5
+    },
+    {
+      "movieId": 70,
+      "scaledMovieId": 6
+    },
+    {
+      "movieId": 101,
+      "scaledMovieId": 7
+    },
+    {
+      "movieId": 110,
+      "scaledMovieId": 8
+    },
+    {
+      "movieId": 151,
+      "scaledMovieId": 9
+    },
+    {
+      "movieId": 157,
+      "scaledMovieId": 10
+    },
+    {
+      "movieId": 163,
+      "scaledMovieId": 11
+    },
+    {
+      "movieId": 216,
+      "scaledMovieId": 12
+    },
+    {
+      "movieId": 223,
+      "scaledMovieId": 13
+    },
+    {
+      "movieId": 231,
+      "scaledMovieId": 14
+    },
+    {
+      "movieId": 235,
+      "scaledMovieId": 15
+    },
+    {
+      "movieId": 260,
+      "scaledMovieId": 16
+    },
+    {
+      "movieId": 296,
+      "scaledMovieId": 17
+    },
+    {
+      "movieId": 316,
+      "scaledMovieId": 18
+    },
+    {
+      "movieId": 333,
+      "scaledMovieId": 19
+    },
+    {
+      "movieId": 349,
+      "scaledMovieId": 20
+    }
+  ],
+  "remappedRange": [
+    1,
+    9724
+  ]
+}
