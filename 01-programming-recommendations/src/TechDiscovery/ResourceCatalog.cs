@@ -43,6 +43,18 @@ public static class ResourceCatalog
         new("dotnet-containers", new(".NET containers", "Контейнери .NET"), new("Packaging, configuration and health checks.", "Пакування, конфігурація й перевірки стану."), [0.5,0,0,0,0,1],90,100,"devops"),
         new("delivery-observability", new("CI/CD and observability", "CI/CD та спостережуваність"), new("Build pipelines, logs, metrics and traces.", "Конвеєри збірки, журнали, метрики й трасування."), [0,0,0.5,0,0,1],32,40,"devops")
     ];
+    // Users x Items teaching example, separate from category interests P.
+    // Null is an unknown explicit rating; this synthetic data is not used by RecommendationEngine.
+    public static readonly int?[][] ExampleRatings =
+    [
+        [5, 4, null, 3, null, null, null, 2, null, 2, null, null, null],
+        [4, 5, 5, null, null, 4, null, null, null, null, null, 4, null],
+        [4, null, null, 5, 5, null, null, 3, null, null, null, null, null],
+        [4, 4, null, null, null, 5, 5, null, null, null, null, null, 4],
+        [4, null, null, 2, 3, null, null, 5, 5, null, null, null, null],
+        [4, null, null, null, null, null, null, null, null, 5, 5, 3, null],
+        [4, null, 4, null, null, 4, null, null, null, null, null, 5, 5]
+    ];
     public const double PriorWeight = 10;
     public static double GlobalPrior => (double)Resources.Sum(x => x.PositiveVotes) / Resources.Sum(x => x.TotalVotes);
     public static RecommendationRequest DefaultRequest() => new()

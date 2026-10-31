@@ -97,6 +97,28 @@ test('configuration has six C# directions, seven profile types and thirteen bili
   assert.equal(health.json.status, 'ok');
 });
 
+test('synthetic ratings R are a distinct read-only users-by-items concept example with unknown values', async () => {
+  const ratings = config.exampleRatings;
+  assert.deepEqual(ratings.users.map(user => user.id), ['U01','U02','U03','U04','U05','U06','U07']);
+  assert.deepEqual(ratings.users.map(user => user.profileId), config.profiles.map(profile => profile.id));
+  assert.deepEqual(ratings.resourceIds, config.resources.map(resource => resource.id));
+  assert.equal(ratings.values.length, 7);
+  assert.ok(ratings.assumptions.en.includes('Synthetic') && ratings.assumptions.uk.includes('не вхід алгоритму'));
+  for (const row of ratings.values) {
+    assert.equal(row.length, 13);
+    const known = row.filter(value => value !== null);
+    assert.ok(known.length >= 3 && known.length <= 5);
+    assert.ok(known.every(value => Number.isInteger(value) && value >= 1 && value <= 5));
+    assert.ok(row.some(value => value === null));
+  }
+  assert.equal(ratings.values.flat().filter(value => value !== null).length, 33);
+  assert.equal(ratings.values.flat().filter(value => value === null).length, 58);
+  assert.match(config.model.methodFamily.en, /Knowledge-based/);
+  // R is explanatory output. Clients cannot pass it as a hidden scoring input.
+  const override = await request('api/recommend', { ...defaults(), exampleRatings: ratings });
+  assert.equal(override.response.status, 400);
+});
+
 test('all twenty-one profile and algorithm combinations match independent scores, explanations and ranking', async () => {
   for (const profile of config.profiles) {
     for (const algorithm of ['content', 'popularity', 'hybrid']) {

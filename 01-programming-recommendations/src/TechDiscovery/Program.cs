@@ -26,10 +26,22 @@ app.MapGet("/api/config", () => Results.Ok(new
     profiles = ResourceCatalog.Profiles,
     preferenceMatrix = ResourceCatalog.PreferenceMatrix,
     resources = ResourceCatalog.Resources,
+    exampleRatings = new
+    {
+        users = ResourceCatalog.Profiles.Select((profile, index) => new { id = $"U{index + 1:00}", profileId = profile.Id }),
+        resourceIds = ResourceCatalog.Resources.Select(resource => resource.Id),
+        values = ResourceCatalog.ExampleRatings,
+        assumptions = new LocalizedText(
+            "Synthetic explicit ratings for seven illustrative users and thirteen learning blocks. Null means unknown, not zero. This read-only concept example is neither survey data nor input to the scoring engine; calculated scores are separate.",
+            "Модельні явні оцінки семи умовних користувачів для тринадцяти навчальних блоків. Null означає невідомо, а не нуль. Це приклад концепції лише для перегляду, не опитування й не вхід алгоритму; розраховані бали подано окремо.")
+    },
     defaultRequest = ResourceCatalog.DefaultRequest(),
     roadmap = new { nodes = RoadmapCatalog.Nodes, tracks = RoadmapCatalog.Tracks, foundationIds = RoadmapCatalog.FoundationIds },
     model = new
     {
+        methodFamily = new LocalizedText(
+            "Knowledge-based recommendations with explicit requirements and a feature-based utility score. Blending utility and popularity is not collaborative filtering.",
+            "Рекомендації на основі знань і явних вимог з ознаковою функцією корисності. Змішування корисності та популярності не є колаборативною фільтрацією."),
         priorWeight = ResourceCatalog.PriorWeight,
         globalPrior = ResourceCatalog.GlobalPrior,
         preferenceMin = 1, preferenceMax = 5,
