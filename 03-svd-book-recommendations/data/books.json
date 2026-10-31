@@ -1,0 +1,10830 @@
+{
+  "id": "books",
+  "name": "Book-Crossing",
+  "ratingMin": 1,
+  "ratingMax": 10,
+  "users": [
+    {
+      "id": "U001",
+      "label": "Reader 001",
+      "ratingsCount": 78
+    },
+    {
+      "id": "U002",
+      "label": "Reader 002",
+      "ratingsCount": 45
+    },
+    {
+      "id": "U003",
+      "label": "Reader 003",
+      "ratingsCount": 33
+    },
+    {
+      "id": "U004",
+      "label": "Reader 004",
+      "ratingsCount": 31
+    },
+    {
+      "id": "U005",
+      "label": "Reader 005",
+      "ratingsCount": 28
+    },
+    {
+      "id": "U006",
+      "label": "Reader 006",
+      "ratingsCount": 28
+    },
+    {
+      "id": "U007",
+      "label": "Reader 007",
+      "ratingsCount": 26
+    },
+    {
+      "id": "U008",
+      "label": "Reader 008",
+      "ratingsCount": 25
+    },
+    {
+      "id": "U009",
+      "label": "Reader 009",
+      "ratingsCount": 24
+    },
+    {
+      "id": "U010",
+      "label": "Reader 010",
+      "ratingsCount": 24
+    },
+    {
+      "id": "U011",
+      "label": "Reader 011",
+      "ratingsCount": 23
+    },
+    {
+      "id": "U012",
+      "label": "Reader 012",
+      "ratingsCount": 22
+    },
+    {
+      "id": "U013",
+      "label": "Reader 013",
+      "ratingsCount": 21
+    },
+    {
+      "id": "U014",
+      "label": "Reader 014",
+      "ratingsCount": 21
+    },
+    {
+      "id": "U015",
+      "label": "Reader 015",
+      "ratingsCount": 21
+    },
+    {
+      "id": "U016",
+      "label": "Reader 016",
+      "ratingsCount": 21
+    },
+    {
+      "id": "U017",
+      "label": "Reader 017",
+      "ratingsCount": 20
+    },
+    {
+      "id": "U018",
+      "label": "Reader 018",
+      "ratingsCount": 20
+    },
+    {
+      "id": "U019",
+      "label": "Reader 019",
+      "ratingsCount": 19
+    },
+    {
+      "id": "U020",
+      "label": "Reader 020",
+      "ratingsCount": 19
+    },
+    {
+      "id": "U021",
+      "label": "Reader 021",
+      "ratingsCount": 19
+    },
+    {
+      "id": "U022",
+      "label": "Reader 022",
+      "ratingsCount": 18
+    },
+    {
+      "id": "U023",
+      "label": "Reader 023",
+      "ratingsCount": 18
+    },
+    {
+      "id": "U024",
+      "label": "Reader 024",
+      "ratingsCount": 17
+    },
+    {
+      "id": "U025",
+      "label": "Reader 025",
+      "ratingsCount": 17
+    },
+    {
+      "id": "U026",
+      "label": "Reader 026",
+      "ratingsCount": 17
+    },
+    {
+      "id": "U027",
+      "label": "Reader 027",
+      "ratingsCount": 17
+    },
+    {
+      "id": "U028",
+      "label": "Reader 028",
+      "ratingsCount": 16
+    },
+    {
+      "id": "U029",
+      "label": "Reader 029",
+      "ratingsCount": 16
+    },
+    {
+      "id": "U030",
+      "label": "Reader 030",
+      "ratingsCount": 16
+    },
+    {
+      "id": "U031",
+      "label": "Reader 031",
+      "ratingsCount": 16
+    },
+    {
+      "id": "U032",
+      "label": "Reader 032",
+      "ratingsCount": 16
+    },
+    {
+      "id": "U033",
+      "label": "Reader 033",
+      "ratingsCount": 16
+    },
+    {
+      "id": "U034",
+      "label": "Reader 034",
+      "ratingsCount": 16
+    },
+    {
+      "id": "U035",
+      "label": "Reader 035",
+      "ratingsCount": 15
+    },
+    {
+      "id": "U036",
+      "label": "Reader 036",
+      "ratingsCount": 14
+    },
+    {
+      "id": "U037",
+      "label": "Reader 037",
+      "ratingsCount": 14
+    },
+    {
+      "id": "U038",
+      "label": "Reader 038",
+      "ratingsCount": 14
+    },
+    {
+      "id": "U039",
+      "label": "Reader 039",
+      "ratingsCount": 14
+    },
+    {
+      "id": "U040",
+      "label": "Reader 040",
+      "ratingsCount": 14
+    },
+    {
+      "id": "U041",
+      "label": "Reader 041",
+      "ratingsCount": 14
+    },
+    {
+      "id": "U042",
+      "label": "Reader 042",
+      "ratingsCount": 14
+    },
+    {
+      "id": "U043",
+      "label": "Reader 043",
+      "ratingsCount": 14
+    },
+    {
+      "id": "U044",
+      "label": "Reader 044",
+      "ratingsCount": 14
+    },
+    {
+      "id": "U045",
+      "label": "Reader 045",
+      "ratingsCount": 14
+    },
+    {
+      "id": "U046",
+      "label": "Reader 046",
+      "ratingsCount": 14
+    },
+    {
+      "id": "U047",
+      "label": "Reader 047",
+      "ratingsCount": 14
+    },
+    {
+      "id": "U048",
+      "label": "Reader 048",
+      "ratingsCount": 13
+    },
+    {
+      "id": "U049",
+      "label": "Reader 049",
+      "ratingsCount": 13
+    },
+    {
+      "id": "U050",
+      "label": "Reader 050",
+      "ratingsCount": 13
+    },
+    {
+      "id": "U051",
+      "label": "Reader 051",
+      "ratingsCount": 13
+    },
+    {
+      "id": "U052",
+      "label": "Reader 052",
+      "ratingsCount": 13
+    },
+    {
+      "id": "U053",
+      "label": "Reader 053",
+      "ratingsCount": 13
+    },
+    {
+      "id": "U054",
+      "label": "Reader 054",
+      "ratingsCount": 13
+    },
+    {
+      "id": "U055",
+      "label": "Reader 055",
+      "ratingsCount": 13
+    },
+    {
+      "id": "U056",
+      "label": "Reader 056",
+      "ratingsCount": 13
+    },
+    {
+      "id": "U057",
+      "label": "Reader 057",
+      "ratingsCount": 13
+    },
+    {
+      "id": "U058",
+      "label": "Reader 058",
+      "ratingsCount": 13
+    },
+    {
+      "id": "U059",
+      "label": "Reader 059",
+      "ratingsCount": 13
+    },
+    {
+      "id": "U060",
+      "label": "Reader 060",
+      "ratingsCount": 13
+    },
+    {
+      "id": "U061",
+      "label": "Reader 061",
+      "ratingsCount": 13
+    },
+    {
+      "id": "U062",
+      "label": "Reader 062",
+      "ratingsCount": 13
+    },
+    {
+      "id": "U063",
+      "label": "Reader 063",
+      "ratingsCount": 13
+    },
+    {
+      "id": "U064",
+      "label": "Reader 064",
+      "ratingsCount": 13
+    },
+    {
+      "id": "U065",
+      "label": "Reader 065",
+      "ratingsCount": 12
+    },
+    {
+      "id": "U066",
+      "label": "Reader 066",
+      "ratingsCount": 12
+    },
+    {
+      "id": "U067",
+      "label": "Reader 067",
+      "ratingsCount": 12
+    },
+    {
+      "id": "U068",
+      "label": "Reader 068",
+      "ratingsCount": 12
+    },
+    {
+      "id": "U069",
+      "label": "Reader 069",
+      "ratingsCount": 12
+    },
+    {
+      "id": "U070",
+      "label": "Reader 070",
+      "ratingsCount": 12
+    },
+    {
+      "id": "U071",
+      "label": "Reader 071",
+      "ratingsCount": 12
+    },
+    {
+      "id": "U072",
+      "label": "Reader 072",
+      "ratingsCount": 12
+    },
+    {
+      "id": "U073",
+      "label": "Reader 073",
+      "ratingsCount": 12
+    },
+    {
+      "id": "U074",
+      "label": "Reader 074",
+      "ratingsCount": 12
+    },
+    {
+      "id": "U075",
+      "label": "Reader 075",
+      "ratingsCount": 12
+    },
+    {
+      "id": "U076",
+      "label": "Reader 076",
+      "ratingsCount": 12
+    },
+    {
+      "id": "U077",
+      "label": "Reader 077",
+      "ratingsCount": 12
+    },
+    {
+      "id": "U078",
+      "label": "Reader 078",
+      "ratingsCount": 12
+    },
+    {
+      "id": "U079",
+      "label": "Reader 079",
+      "ratingsCount": 12
+    },
+    {
+      "id": "U080",
+      "label": "Reader 080",
+      "ratingsCount": 12
+    },
+    {
+      "id": "U081",
+      "label": "Reader 081",
+      "ratingsCount": 12
+    },
+    {
+      "id": "U082",
+      "label": "Reader 082",
+      "ratingsCount": 12
+    },
+    {
+      "id": "U083",
+      "label": "Reader 083",
+      "ratingsCount": 12
+    },
+    {
+      "id": "U084",
+      "label": "Reader 084",
+      "ratingsCount": 12
+    },
+    {
+      "id": "U085",
+      "label": "Reader 085",
+      "ratingsCount": 12
+    },
+    {
+      "id": "U086",
+      "label": "Reader 086",
+      "ratingsCount": 11
+    },
+    {
+      "id": "U087",
+      "label": "Reader 087",
+      "ratingsCount": 11
+    },
+    {
+      "id": "U088",
+      "label": "Reader 088",
+      "ratingsCount": 11
+    },
+    {
+      "id": "U089",
+      "label": "Reader 089",
+      "ratingsCount": 11
+    },
+    {
+      "id": "U090",
+      "label": "Reader 090",
+      "ratingsCount": 11
+    },
+    {
+      "id": "U091",
+      "label": "Reader 091",
+      "ratingsCount": 11
+    },
+    {
+      "id": "U092",
+      "label": "Reader 092",
+      "ratingsCount": 11
+    },
+    {
+      "id": "U093",
+      "label": "Reader 093",
+      "ratingsCount": 11
+    },
+    {
+      "id": "U094",
+      "label": "Reader 094",
+      "ratingsCount": 11
+    },
+    {
+      "id": "U095",
+      "label": "Reader 095",
+      "ratingsCount": 11
+    },
+    {
+      "id": "U096",
+      "label": "Reader 096",
+      "ratingsCount": 11
+    },
+    {
+      "id": "U097",
+      "label": "Reader 097",
+      "ratingsCount": 11
+    },
+    {
+      "id": "U098",
+      "label": "Reader 098",
+      "ratingsCount": 11
+    },
+    {
+      "id": "U099",
+      "label": "Reader 099",
+      "ratingsCount": 11
+    },
+    {
+      "id": "U100",
+      "label": "Reader 100",
+      "ratingsCount": 11
+    },
+    {
+      "id": "U101",
+      "label": "Reader 101",
+      "ratingsCount": 11
+    },
+    {
+      "id": "U102",
+      "label": "Reader 102",
+      "ratingsCount": 11
+    },
+    {
+      "id": "U103",
+      "label": "Reader 103",
+      "ratingsCount": 11
+    },
+    {
+      "id": "U104",
+      "label": "Reader 104",
+      "ratingsCount": 11
+    },
+    {
+      "id": "U105",
+      "label": "Reader 105",
+      "ratingsCount": 11
+    },
+    {
+      "id": "U106",
+      "label": "Reader 106",
+      "ratingsCount": 11
+    },
+    {
+      "id": "U107",
+      "label": "Reader 107",
+      "ratingsCount": 11
+    },
+    {
+      "id": "U108",
+      "label": "Reader 108",
+      "ratingsCount": 11
+    },
+    {
+      "id": "U109",
+      "label": "Reader 109",
+      "ratingsCount": 11
+    },
+    {
+      "id": "U110",
+      "label": "Reader 110",
+      "ratingsCount": 11
+    },
+    {
+      "id": "U111",
+      "label": "Reader 111",
+      "ratingsCount": 11
+    },
+    {
+      "id": "U112",
+      "label": "Reader 112",
+      "ratingsCount": 11
+    },
+    {
+      "id": "U113",
+      "label": "Reader 113",
+      "ratingsCount": 11
+    },
+    {
+      "id": "U114",
+      "label": "Reader 114",
+      "ratingsCount": 11
+    },
+    {
+      "id": "U115",
+      "label": "Reader 115",
+      "ratingsCount": 11
+    },
+    {
+      "id": "U116",
+      "label": "Reader 116",
+      "ratingsCount": 11
+    },
+    {
+      "id": "U117",
+      "label": "Reader 117",
+      "ratingsCount": 11
+    },
+    {
+      "id": "U118",
+      "label": "Reader 118",
+      "ratingsCount": 10
+    },
+    {
+      "id": "U119",
+      "label": "Reader 119",
+      "ratingsCount": 10
+    },
+    {
+      "id": "U120",
+      "label": "Reader 120",
+      "ratingsCount": 10
+    }
+  ],
+  "items": [
+    {
+      "id": "B001",
+      "title": "The Lovely Bones: A Novel",
+      "sourceId": "0316666343",
+      "ratingsCount": 36,
+      "author": "Alice Sebold",
+      "year": "2002",
+      "isbn": "0316666343"
+    },
+    {
+      "id": "B002",
+      "title": "The Red Tent (Bestselling Backlist)",
+      "sourceId": "0312195516",
+      "ratingsCount": 35,
+      "author": "Anita Diamant",
+      "year": "1998",
+      "isbn": "0312195516"
+    },
+    {
+      "id": "B003",
+      "title": "Divine Secrets of the Ya-Ya Sisterhood: A Novel",
+      "sourceId": "0060928336",
+      "ratingsCount": 28,
+      "author": "Rebecca Wells",
+      "year": "1997",
+      "isbn": "0060928336"
+    },
+    {
+      "id": "B004",
+      "title": "The Da Vinci Code",
+      "sourceId": "0385504209",
+      "ratingsCount": 28,
+      "author": "Dan Brown",
+      "year": "2003",
+      "isbn": "0385504209"
+    },
+    {
+      "id": "B005",
+      "title": "Snow Falling on Cedars",
+      "sourceId": "067976402X",
+      "ratingsCount": 28,
+      "author": "David Guterson",
+      "year": "1995",
+      "isbn": "067976402X"
+    },
+    {
+      "id": "B006",
+      "title": "House of Sand and Fog",
+      "sourceId": "0375727345",
+      "ratingsCount": 27,
+      "author": "Andre Dubus III",
+      "year": "2000",
+      "isbn": "0375727345"
+    },
+    {
+      "id": "B007",
+      "title": "Good in Bed",
+      "sourceId": "0743418174",
+      "ratingsCount": 27,
+      "author": "Jennifer Weiner",
+      "year": "2002",
+      "isbn": "0743418174"
+    },
+    {
+      "id": "B008",
+      "title": "Wicked: The Life and Times of the Wicked Witch of the West",
+      "sourceId": "0060987103",
+      "ratingsCount": 26,
+      "author": "Gregory Maguire",
+      "year": "1996",
+      "isbn": "0060987103"
+    },
+    {
+      "id": "B009",
+      "title": "A Time to Kill",
+      "sourceId": "0440211727",
+      "ratingsCount": 26,
+      "author": "JOHN GRISHAM",
+      "year": "1992",
+      "isbn": "0440211727"
+    },
+    {
+      "id": "B010",
+      "title": "To Kill a Mockingbird",
+      "sourceId": "0446310786",
+      "ratingsCount": 26,
+      "author": "Harper Lee",
+      "year": "1988",
+      "isbn": "0446310786"
+    },
+    {
+      "id": "B011",
+      "title": "The Firm",
+      "sourceId": "044021145X",
+      "ratingsCount": 25,
+      "author": "John Grisham",
+      "year": "1992",
+      "isbn": "044021145X"
+    },
+    {
+      "id": "B012",
+      "title": "The Pelican Brief",
+      "sourceId": "0440214041",
+      "ratingsCount": 25,
+      "author": "John Grisham",
+      "year": "1993",
+      "isbn": "0440214041"
+    },
+    {
+      "id": "B013",
+      "title": "Harry Potter and the Sorcerer's Stone (Harry Potter (Paperback))",
+      "sourceId": "059035342X",
+      "ratingsCount": 25,
+      "author": "J. K. Rowling",
+      "year": "1999",
+      "isbn": "059035342X"
+    },
+    {
+      "id": "B014",
+      "title": "Harry Potter and the Order of the Phoenix (Book 5)",
+      "sourceId": "043935806X",
+      "ratingsCount": 23,
+      "author": "J. K. Rowling",
+      "year": "2003",
+      "isbn": "043935806X"
+    },
+    {
+      "id": "B015",
+      "title": "Bridget Jones's Diary",
+      "sourceId": "014028009X",
+      "ratingsCount": 22,
+      "author": "Helen Fielding",
+      "year": "1999",
+      "isbn": "014028009X"
+    },
+    {
+      "id": "B016",
+      "title": "The Pilot's Wife : A Novel",
+      "sourceId": "0316601950",
+      "ratingsCount": 22,
+      "author": "Anita Shreve",
+      "year": "1999",
+      "isbn": "0316601950"
+    },
+    {
+      "id": "B017",
+      "title": "Tuesdays with Morrie: An Old Man, a Young Man, and Life's Greatest Lesson",
+      "sourceId": "0385484518",
+      "ratingsCount": 22,
+      "author": "MITCH ALBOM",
+      "year": "1997",
+      "isbn": "0385484518"
+    },
+    {
+      "id": "B018",
+      "title": "Where the Heart Is (Oprah's Book Club (Paperback))",
+      "sourceId": "0446672211",
+      "ratingsCount": 22,
+      "author": "Billie Letts",
+      "year": "1998",
+      "isbn": "0446672211"
+    },
+    {
+      "id": "B019",
+      "title": "STONES FROM THE RIVER",
+      "sourceId": "068484477X",
+      "ratingsCount": 22,
+      "author": "Ursula Hegi",
+      "year": "1997",
+      "isbn": "068484477X"
+    },
+    {
+      "id": "B020",
+      "title": "The Poisonwood Bible: A Novel",
+      "sourceId": "0060930535",
+      "ratingsCount": 21,
+      "author": "Barbara Kingsolver",
+      "year": "1999",
+      "isbn": "0060930535"
+    },
+    {
+      "id": "B021",
+      "title": "Midwives: A Novel",
+      "sourceId": "0375706771",
+      "ratingsCount": 21,
+      "author": "Chris Bohjalian",
+      "year": "1998",
+      "isbn": "0375706771"
+    },
+    {
+      "id": "B022",
+      "title": "The Secret Life of Bees",
+      "sourceId": "0142001740",
+      "ratingsCount": 20,
+      "author": "Sue Monk Kidd",
+      "year": "2003",
+      "isbn": "0142001740"
+    },
+    {
+      "id": "B023",
+      "title": "The Nanny Diaries: A Novel",
+      "sourceId": "0312278586",
+      "ratingsCount": 20,
+      "author": "Emma McLaughlin",
+      "year": "2002",
+      "isbn": "0312278586"
+    },
+    {
+      "id": "B024",
+      "title": "Jurassic Park",
+      "sourceId": "0345370775",
+      "ratingsCount": 20,
+      "author": "Michael Crichton",
+      "year": "1999",
+      "isbn": "0345370775"
+    },
+    {
+      "id": "B025",
+      "title": "The Client",
+      "sourceId": "0440213525",
+      "ratingsCount": 20,
+      "author": "John Grisham",
+      "year": "1994",
+      "isbn": "0440213525"
+    },
+    {
+      "id": "B026",
+      "title": "She's Come Undone (Oprah's Book Club (Paperback))",
+      "sourceId": "0671003755",
+      "ratingsCount": 20,
+      "author": "Wally Lamb",
+      "year": "1996",
+      "isbn": "0671003755"
+    },
+    {
+      "id": "B027",
+      "title": "The Five People You Meet in Heaven",
+      "sourceId": "0786868716",
+      "ratingsCount": 20,
+      "author": "Mitch Albom",
+      "year": "2003",
+      "isbn": "0786868716"
+    },
+    {
+      "id": "B028",
+      "title": "The Reader",
+      "sourceId": "0375707972",
+      "ratingsCount": 19,
+      "author": "Bernhard Schlink",
+      "year": "1999",
+      "isbn": "0375707972"
+    },
+    {
+      "id": "B029",
+      "title": "Empire Falls",
+      "sourceId": "0375726403",
+      "ratingsCount": 19,
+      "author": "Richard Russo",
+      "year": "2002",
+      "isbn": "0375726403"
+    },
+    {
+      "id": "B030",
+      "title": "Lucky : A Memoir",
+      "sourceId": "0316096199",
+      "ratingsCount": 18,
+      "author": "Alice Sebold",
+      "year": "2002",
+      "isbn": "0316096199"
+    },
+    {
+      "id": "B031",
+      "title": "The Catcher in the Rye",
+      "sourceId": "0316769487",
+      "ratingsCount": 18,
+      "author": "J.D. Salinger",
+      "year": "1991",
+      "isbn": "0316769487"
+    },
+    {
+      "id": "B032",
+      "title": "A Prayer for Owen Meany",
+      "sourceId": "0345361792",
+      "ratingsCount": 18,
+      "author": "John Irving",
+      "year": "1990",
+      "isbn": "0345361792"
+    },
+    {
+      "id": "B033",
+      "title": "Harry Potter and the Chamber of Secrets (Book 2)",
+      "sourceId": "0439064872",
+      "ratingsCount": 18,
+      "author": "J. K. Rowling",
+      "year": "2000",
+      "isbn": "0439064872"
+    },
+    {
+      "id": "B034",
+      "title": "Harry Potter and the Goblet of Fire (Book 4)",
+      "sourceId": "0439139600",
+      "ratingsCount": 18,
+      "author": "J. K. Rowling",
+      "year": "2002",
+      "isbn": "0439139600"
+    },
+    {
+      "id": "B035",
+      "title": "The Runaway Jury",
+      "sourceId": "0440221471",
+      "ratingsCount": 18,
+      "author": "JOHN GRISHAM",
+      "year": "1997",
+      "isbn": "0440221471"
+    },
+    {
+      "id": "B036",
+      "title": "The Chamber",
+      "sourceId": "0440220602",
+      "ratingsCount": 17,
+      "author": "John Grisham",
+      "year": "1995",
+      "isbn": "0440220602"
+    },
+    {
+      "id": "B037",
+      "title": "Girl with a Pearl Earring",
+      "sourceId": "0452282152",
+      "ratingsCount": 17,
+      "author": "Tracy Chevalier",
+      "year": "2001",
+      "isbn": "0452282152"
+    },
+    {
+      "id": "B038",
+      "title": "We Were the Mulvaneys",
+      "sourceId": "0452282829",
+      "ratingsCount": 17,
+      "author": "Joyce Carol Oates",
+      "year": "1996",
+      "isbn": "0452282829"
+    },
+    {
+      "id": "B039",
+      "title": "She's Come Undone (Oprah's Book Club)",
+      "sourceId": "0671021001",
+      "ratingsCount": 17,
+      "author": "Wally Lamb",
+      "year": "1998",
+      "isbn": "0671021001"
+    },
+    {
+      "id": "B040",
+      "title": "The Joy Luck Club",
+      "sourceId": "0804106304",
+      "ratingsCount": 17,
+      "author": "Amy Tan",
+      "year": "1994",
+      "isbn": "0804106304"
+    },
+    {
+      "id": "B041",
+      "title": "The Girls' Guide to Hunting and Fishing",
+      "sourceId": "0140293248",
+      "ratingsCount": 16,
+      "author": "Melissa Bank",
+      "year": "2000",
+      "isbn": "0140293248"
+    },
+    {
+      "id": "B042",
+      "title": "While I Was Gone",
+      "sourceId": "0345443284",
+      "ratingsCount": 16,
+      "author": "Sue Miller",
+      "year": "1999",
+      "isbn": "0345443284"
+    },
+    {
+      "id": "B043",
+      "title": "The Book of Ruth (Oprah's Book Club (Paperback))",
+      "sourceId": "0385265700",
+      "ratingsCount": 16,
+      "author": "Jane Hamilton",
+      "year": "1990",
+      "isbn": "0385265700"
+    },
+    {
+      "id": "B044",
+      "title": "Summer Sisters",
+      "sourceId": "0440226430",
+      "ratingsCount": 16,
+      "author": "Judy Blume",
+      "year": "1999",
+      "isbn": "0440226430"
+    },
+    {
+      "id": "B045",
+      "title": "Two for the Dough",
+      "sourceId": "0671001795",
+      "ratingsCount": 16,
+      "author": "Janet Evanovich",
+      "year": "1996",
+      "isbn": "0671001795"
+    },
+    {
+      "id": "B046",
+      "title": "The Bonesetter's Daughter",
+      "sourceId": "0804114986",
+      "ratingsCount": 16,
+      "author": "Amy Tan",
+      "year": "2002",
+      "isbn": "0804114986"
+    },
+    {
+      "id": "B047",
+      "title": "White Oleander : A Novel",
+      "sourceId": "0316569321",
+      "ratingsCount": 15,
+      "author": "Janet Fitch",
+      "year": "1999",
+      "isbn": "0316569321"
+    },
+    {
+      "id": "B048",
+      "title": "Cold Mountain : A Novel",
+      "sourceId": "0375700757",
+      "ratingsCount": 15,
+      "author": "CHARLES FRAZIER",
+      "year": "1998",
+      "isbn": "0375700757"
+    },
+    {
+      "id": "B049",
+      "title": "Balzac and the Little Chinese Seamstress : A Novel",
+      "sourceId": "0385722206",
+      "ratingsCount": 15,
+      "author": "DAI SIJIE",
+      "year": "2002",
+      "isbn": "0385722206"
+    },
+    {
+      "id": "B050",
+      "title": "Harry Potter and the Chamber of Secrets (Book 2)",
+      "sourceId": "0439064864",
+      "ratingsCount": 15,
+      "author": "J. K. Rowling",
+      "year": "1999",
+      "isbn": "0439064864"
+    },
+    {
+      "id": "B051",
+      "title": "Harry Potter and the Prisoner of Azkaban (Book 3)",
+      "sourceId": "0439136350",
+      "ratingsCount": 15,
+      "author": "J. K. Rowling",
+      "year": "1999",
+      "isbn": "0439136350"
+    },
+    {
+      "id": "B052",
+      "title": "Harry Potter and the Goblet of Fire (Book 4)",
+      "sourceId": "0439139597",
+      "ratingsCount": 15,
+      "author": "J. K. Rowling",
+      "year": "2000",
+      "isbn": "0439139597"
+    },
+    {
+      "id": "B053",
+      "title": "The Rainmaker",
+      "sourceId": "044022165X",
+      "ratingsCount": 15,
+      "author": "JOHN GRISHAM",
+      "year": "1996",
+      "isbn": "044022165X"
+    },
+    {
+      "id": "B054",
+      "title": "The Street Lawyer",
+      "sourceId": "0440225701",
+      "ratingsCount": 15,
+      "author": "JOHN GRISHAM",
+      "year": "1999",
+      "isbn": "0440225701"
+    },
+    {
+      "id": "B055",
+      "title": "The Brethren",
+      "sourceId": "0440236673",
+      "ratingsCount": 15,
+      "author": "John Grisham",
+      "year": "2000",
+      "isbn": "0440236673"
+    },
+    {
+      "id": "B056",
+      "title": "A Painted House",
+      "sourceId": "044023722X",
+      "ratingsCount": 15,
+      "author": "John Grisham",
+      "year": "2001",
+      "isbn": "044023722X"
+    },
+    {
+      "id": "B057",
+      "title": "Angels &amp; Demons",
+      "sourceId": "0671027360",
+      "ratingsCount": 15,
+      "author": "Dan Brown",
+      "year": "2001",
+      "isbn": "0671027360"
+    },
+    {
+      "id": "B058",
+      "title": "Fall On Your Knees (Oprah #45)",
+      "sourceId": "0743237188",
+      "ratingsCount": 15,
+      "author": "Ann-Marie MacDonald",
+      "year": "2002",
+      "isbn": "0743237188"
+    },
+    {
+      "id": "B059",
+      "title": "The Bean Trees",
+      "sourceId": "0060915544",
+      "ratingsCount": 14,
+      "author": "Barbara Kingsolver",
+      "year": "1989",
+      "isbn": "0060915544"
+    },
+    {
+      "id": "B060",
+      "title": "Bel Canto: A Novel",
+      "sourceId": "0060934417",
+      "ratingsCount": 14,
+      "author": "Ann Patchett",
+      "year": "2002",
+      "isbn": "0060934417"
+    },
+    {
+      "id": "B061",
+      "title": "White Oleander : A Novel (Oprah's Book Club)",
+      "sourceId": "0316284955",
+      "ratingsCount": 14,
+      "author": "Janet Fitch",
+      "year": "2000",
+      "isbn": "0316284955"
+    },
+    {
+      "id": "B062",
+      "title": "Me Talk Pretty One Day",
+      "sourceId": "0316776963",
+      "ratingsCount": 14,
+      "author": "David Sedaris",
+      "year": "2001",
+      "isbn": "0316776963"
+    },
+    {
+      "id": "B063",
+      "title": "Interview with the Vampire",
+      "sourceId": "0345337662",
+      "ratingsCount": 14,
+      "author": "Anne Rice",
+      "year": "1993",
+      "isbn": "0345337662"
+    },
+    {
+      "id": "B064",
+      "title": "Skipping Christmas",
+      "sourceId": "0385505833",
+      "ratingsCount": 14,
+      "author": "JOHN GRISHAM",
+      "year": "2001",
+      "isbn": "0385505833"
+    },
+    {
+      "id": "B065",
+      "title": "A Map of the World",
+      "sourceId": "0385720106",
+      "ratingsCount": 14,
+      "author": "Jane Hamilton",
+      "year": "1999",
+      "isbn": "0385720106"
+    },
+    {
+      "id": "B066",
+      "title": "The Testament",
+      "sourceId": "0440234743",
+      "ratingsCount": 14,
+      "author": "John Grisham",
+      "year": "1999",
+      "isbn": "0440234743"
+    },
+    {
+      "id": "B067",
+      "title": "A Walk to Remember",
+      "sourceId": "0446608955",
+      "ratingsCount": 14,
+      "author": "Nicholas Sparks",
+      "year": "2000",
+      "isbn": "0446608955"
+    },
+    {
+      "id": "B068",
+      "title": "Girl, Interrupted",
+      "sourceId": "0679746048",
+      "ratingsCount": 14,
+      "author": "SUSANNA KAYSEN",
+      "year": "1994",
+      "isbn": "0679746048"
+    },
+    {
+      "id": "B069",
+      "title": "One for the Money (Stephanie Plum Novels (Paperback))",
+      "sourceId": "0061009059",
+      "ratingsCount": 13,
+      "author": "Janet Evanovich",
+      "year": "1995",
+      "isbn": "0061009059"
+    },
+    {
+      "id": "B070",
+      "title": "The Bad Beginning (A Series of Unfortunate Events, Book 1)",
+      "sourceId": "0064407667",
+      "ratingsCount": 13,
+      "author": "Lemony Snicket",
+      "year": "1999",
+      "isbn": "0064407667"
+    },
+    {
+      "id": "B071",
+      "title": "The Vampire Lestat (Vampire Chronicles, Book II)",
+      "sourceId": "0345313860",
+      "ratingsCount": 13,
+      "author": "ANNE RICE",
+      "year": "1986",
+      "isbn": "0345313860"
+    },
+    {
+      "id": "B072",
+      "title": "Fahrenheit 451",
+      "sourceId": "0345342968",
+      "ratingsCount": 13,
+      "author": "RAY BRADBURY",
+      "year": "1987",
+      "isbn": "0345342968"
+    },
+    {
+      "id": "B073",
+      "title": "Harry Potter and the Prisoner of Azkaban (Book 3)",
+      "sourceId": "0439136369",
+      "ratingsCount": 13,
+      "author": "J. K. Rowling",
+      "year": "2001",
+      "isbn": "0439136369"
+    },
+    {
+      "id": "B074",
+      "title": "Red Dragon",
+      "sourceId": "0440206154",
+      "ratingsCount": 13,
+      "author": "Thomas Harris",
+      "year": "2000",
+      "isbn": "0440206154"
+    },
+    {
+      "id": "B075",
+      "title": "The Notebook",
+      "sourceId": "0446605239",
+      "ratingsCount": 13,
+      "author": "Nicholas Sparks",
+      "year": "1998",
+      "isbn": "0446605239"
+    },
+    {
+      "id": "B076",
+      "title": "ANGELA'S ASHES",
+      "sourceId": "0684874350",
+      "ratingsCount": 13,
+      "author": "Frank McCourt",
+      "year": "1996",
+      "isbn": "0684874350"
+    },
+    {
+      "id": "B077",
+      "title": "Left Behind: A Novel of the Earth's Last Days (Left Behind No. 1)",
+      "sourceId": "0842329129",
+      "ratingsCount": 13,
+      "author": "Tim Lahaye",
+      "year": "1996",
+      "isbn": "0842329129"
+    },
+    {
+      "id": "B078",
+      "title": "The No. 1 Ladies' Detective Agency (Today Show Book Club #8)",
+      "sourceId": "1400034779",
+      "ratingsCount": 13,
+      "author": "Alexander McCall Smith",
+      "year": "2003",
+      "isbn": "1400034779"
+    },
+    {
+      "id": "B079",
+      "title": "Bridget Jones: The Edge of Reason",
+      "sourceId": "0140298479",
+      "ratingsCount": 12,
+      "author": "Helen Fielding",
+      "year": "2001",
+      "isbn": "0140298479"
+    },
+    {
+      "id": "B080",
+      "title": "The Hours: A Novel",
+      "sourceId": "0312305060",
+      "ratingsCount": 12,
+      "author": "Michael Cunningham",
+      "year": "2002",
+      "isbn": "0312305060"
+    },
+    {
+      "id": "B081",
+      "title": "The Hobbit : The Enchanting Prelude to The Lord of the Rings",
+      "sourceId": "0345339681",
+      "ratingsCount": 12,
+      "author": "J.R.R. TOLKIEN",
+      "year": "1986",
+      "isbn": "0345339681"
+    },
+    {
+      "id": "B082",
+      "title": "A Heartbreaking Work of Staggering Genius",
+      "sourceId": "0375725784",
+      "ratingsCount": 12,
+      "author": "Dave Eggers",
+      "year": "2001",
+      "isbn": "0375725784"
+    },
+    {
+      "id": "B083",
+      "title": "The Partner",
+      "sourceId": "0440224764",
+      "ratingsCount": 12,
+      "author": "John Grisham",
+      "year": "1998",
+      "isbn": "0440224764"
+    },
+    {
+      "id": "B084",
+      "title": "Along Came a Spider (Alex Cross Novels)",
+      "sourceId": "0446364193",
+      "ratingsCount": 12,
+      "author": "James Patterson",
+      "year": "1993",
+      "isbn": "0446364193"
+    },
+    {
+      "id": "B085",
+      "title": "1st to Die: A Novel",
+      "sourceId": "0446610038",
+      "ratingsCount": 12,
+      "author": "James Patterson",
+      "year": "2002",
+      "isbn": "0446610038"
+    },
+    {
+      "id": "B086",
+      "title": "Stupid White Men ...and Other Sorry Excuses for the State of the Nation!",
+      "sourceId": "0060392452",
+      "ratingsCount": 11,
+      "author": "Michael Moore",
+      "year": "2002",
+      "isbn": "0060392452"
+    },
+    {
+      "id": "B087",
+      "title": "The Divine Secrets of the Ya-Ya Sisterhood: A Novel",
+      "sourceId": "0060502258",
+      "ratingsCount": 11,
+      "author": "Rebecca Wells",
+      "year": "2002",
+      "isbn": "0060502258"
+    },
+    {
+      "id": "B088",
+      "title": "Icy Sparks",
+      "sourceId": "0142000205",
+      "ratingsCount": 11,
+      "author": "Gwyn Hyman Rubio",
+      "year": "2001",
+      "isbn": "0142000205"
+    },
+    {
+      "id": "B089",
+      "title": "Silence of the Lambs",
+      "sourceId": "0312924585",
+      "ratingsCount": 11,
+      "author": "Thomas Harris",
+      "year": "1991",
+      "isbn": "0312924585"
+    },
+    {
+      "id": "B090",
+      "title": "Harry Potter and the Sorcerer's Stone (Book 1)",
+      "sourceId": "0590353403",
+      "ratingsCount": 11,
+      "author": "J. K. Rowling",
+      "year": "1998",
+      "isbn": "0590353403"
+    },
+    {
+      "id": "B091",
+      "title": "Little Altars Everywhere: A Novel",
+      "sourceId": "0060976845",
+      "ratingsCount": 10,
+      "author": "Rebecca Wells",
+      "year": "1996",
+      "isbn": "0060976845"
+    },
+    {
+      "id": "B092",
+      "title": "Life of Pi",
+      "sourceId": "0156027321",
+      "ratingsCount": 10,
+      "author": "Yann Martel",
+      "year": "2003",
+      "isbn": "0156027321"
+    },
+    {
+      "id": "B093",
+      "title": "Lord of the Flies",
+      "sourceId": "0399501487",
+      "ratingsCount": 10,
+      "author": "William Gerald Golding",
+      "year": "1959",
+      "isbn": "0399501487"
+    },
+    {
+      "id": "B094",
+      "title": "The Summons",
+      "sourceId": "0440241073",
+      "ratingsCount": 10,
+      "author": "John Grisham",
+      "year": "2002",
+      "isbn": "0440241073"
+    },
+    {
+      "id": "B095",
+      "title": "The Handmaid's Tale",
+      "sourceId": "0449212602",
+      "ratingsCount": 10,
+      "author": "Margaret Atwood",
+      "year": "1989",
+      "isbn": "0449212602"
+    },
+    {
+      "id": "B096",
+      "title": "Nickel and Dimed: On (Not) Getting By in America",
+      "sourceId": "0805063897",
+      "ratingsCount": 10,
+      "author": "Barbara Ehrenreich",
+      "year": "2002",
+      "isbn": "0805063897"
+    },
+    {
+      "id": "B097",
+      "title": "A Child Called \\It\\\": One Child's Courage to Survive\"",
+      "sourceId": "1558743669",
+      "ratingsCount": 10,
+      "author": "Dave Pelzer",
+      "year": "1995",
+      "isbn": "1558743669"
+    },
+    {
+      "id": "B098",
+      "title": "Prodigal Summer: A Novel",
+      "sourceId": "0060959037",
+      "ratingsCount": 9,
+      "author": "Barbara Kingsolver",
+      "year": "2001",
+      "isbn": "0060959037"
+    },
+    {
+      "id": "B099",
+      "title": "Into Thin Air : A Personal Account of the Mt. Everest Disaster",
+      "sourceId": "0385492081",
+      "ratingsCount": 9,
+      "author": "JON KRAKAUER",
+      "year": "1998",
+      "isbn": "0385492081"
+    },
+    {
+      "id": "B100",
+      "title": "The Horse Whisperer",
+      "sourceId": "0440222656",
+      "ratingsCount": 9,
+      "author": "Nicholas Evans",
+      "year": "1996",
+      "isbn": "0440222656"
+    },
+    {
+      "id": "B101",
+      "title": "The Bridges of Madison County",
+      "sourceId": "044651652X",
+      "ratingsCount": 9,
+      "author": "Robert James Waller",
+      "year": "1992",
+      "isbn": "044651652X"
+    },
+    {
+      "id": "B102",
+      "title": "Message in a Bottle",
+      "sourceId": "0446606812",
+      "ratingsCount": 9,
+      "author": "Nicholas Sparks",
+      "year": "1999",
+      "isbn": "0446606812"
+    },
+    {
+      "id": "B103",
+      "title": "Seabiscuit: An American Legend",
+      "sourceId": "0449005615",
+      "ratingsCount": 9,
+      "author": "LAURA HILLENBRAND",
+      "year": "2002",
+      "isbn": "0449005615"
+    },
+    {
+      "id": "B104",
+      "title": "The Alienist",
+      "sourceId": "0553572997",
+      "ratingsCount": 9,
+      "author": "Caleb Carr",
+      "year": "1995",
+      "isbn": "0553572997"
+    },
+    {
+      "id": "B105",
+      "title": "SHIPPING NEWS",
+      "sourceId": "0671510053",
+      "ratingsCount": 9,
+      "author": "Annie Proulx",
+      "year": "1994",
+      "isbn": "0671510053"
+    },
+    {
+      "id": "B106",
+      "title": "Ender's Game (Ender Wiggins Saga (Paperback))",
+      "sourceId": "0812550706",
+      "ratingsCount": 9,
+      "author": "Orson Scott Card",
+      "year": "1994",
+      "isbn": "0812550706"
+    },
+    {
+      "id": "B107",
+      "title": "Fast Food Nation: The Dark Side of the All-American Meal",
+      "sourceId": "0060938455",
+      "ratingsCount": 8,
+      "author": "Eric Schlosser",
+      "year": "2002",
+      "isbn": "0060938455"
+    },
+    {
+      "id": "B108",
+      "title": "The Perfect Storm : A True Story of Men Against the Sea",
+      "sourceId": "006101351X",
+      "ratingsCount": 8,
+      "author": "Sebastian Junger",
+      "year": "1998",
+      "isbn": "006101351X"
+    },
+    {
+      "id": "B109",
+      "title": "The Nanny Diaries: A Novel",
+      "sourceId": "0312291639",
+      "ratingsCount": 8,
+      "author": "Emma McLaughlin",
+      "year": "2003",
+      "isbn": "0312291639"
+    },
+    {
+      "id": "B110",
+      "title": "The Fellowship of the Ring (The Lord of the Rings, Part 1)",
+      "sourceId": "0345339703",
+      "ratingsCount": 8,
+      "author": "J.R.R. TOLKIEN",
+      "year": "1986",
+      "isbn": "0345339703"
+    },
+    {
+      "id": "B111",
+      "title": "Confessions of a Shopaholic (Summer Display Opportunity)",
+      "sourceId": "0385335482",
+      "ratingsCount": 8,
+      "author": "SOPHIE KINSELLA",
+      "year": "2001",
+      "isbn": "0385335482"
+    },
+    {
+      "id": "B112",
+      "title": "Angela's Ashes (MMP) : A Memoir",
+      "sourceId": "0684872153",
+      "ratingsCount": 8,
+      "author": "Frank McCourt",
+      "year": "1999",
+      "isbn": "0684872153"
+    },
+    {
+      "id": "B113",
+      "title": "Wild Animus",
+      "sourceId": "0971880107",
+      "ratingsCount": 8,
+      "author": "Rich Shapero",
+      "year": "2004",
+      "isbn": "0971880107"
+    },
+    {
+      "id": "B114",
+      "title": "Full House (Janet Evanovich's Full Series)",
+      "sourceId": "0312983271",
+      "ratingsCount": 7,
+      "author": "Janet Evanovich",
+      "year": "2002",
+      "isbn": "0312983271"
+    },
+    {
+      "id": "B115",
+      "title": "Sphere",
+      "sourceId": "0345353145",
+      "ratingsCount": 7,
+      "author": "MICHAEL CRICHTON",
+      "year": "1988",
+      "isbn": "0345353145"
+    },
+    {
+      "id": "B116",
+      "title": "American Gods",
+      "sourceId": "0380789035",
+      "ratingsCount": 7,
+      "author": "Neil Gaiman",
+      "year": "2002",
+      "isbn": "0380789035"
+    },
+    {
+      "id": "B117",
+      "title": "Timeline",
+      "sourceId": "0345417623",
+      "ratingsCount": 6,
+      "author": "MICHAEL CRICHTON",
+      "year": "2000",
+      "isbn": "0345417623"
+    },
+    {
+      "id": "B118",
+      "title": "Neverwhere",
+      "sourceId": "0380789019",
+      "ratingsCount": 5,
+      "author": "Neil Gaiman",
+      "year": "1998",
+      "isbn": "0380789019"
+    },
+    {
+      "id": "B119",
+      "title": "Into the Wild",
+      "sourceId": "0385486804",
+      "ratingsCount": 5,
+      "author": "Jon Krakauer",
+      "year": "1997",
+      "isbn": "0385486804"
+    },
+    {
+      "id": "B120",
+      "title": "A Bend in the Road",
+      "sourceId": "0446611867",
+      "ratingsCount": 5,
+      "author": "Nicholas Sparks",
+      "year": "2002",
+      "isbn": "0446611867"
+    }
+  ],
+  "ratings": [
+    {
+      "userId": "U001",
+      "itemId": "B001",
+      "rating": 5.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B002",
+      "rating": 10.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B004",
+      "rating": 9.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B005",
+      "rating": 10.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B006",
+      "rating": 7.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B007",
+      "rating": 8.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B008",
+      "rating": 9.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B011",
+      "rating": 1.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B013",
+      "rating": 10.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B015",
+      "rating": 8.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B017",
+      "rating": 9.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B018",
+      "rating": 10.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B019",
+      "rating": 4.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B021",
+      "rating": 6.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B023",
+      "rating": 6.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B024",
+      "rating": 8.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B025",
+      "rating": 5.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B026",
+      "rating": 1.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B027",
+      "rating": 9.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B028",
+      "rating": 9.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B029",
+      "rating": 7.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B030",
+      "rating": 10.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B032",
+      "rating": 10.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B033",
+      "rating": 8.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B034",
+      "rating": 10.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B035",
+      "rating": 9.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B038",
+      "rating": 10.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B041",
+      "rating": 5.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B043",
+      "rating": 7.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B044",
+      "rating": 7.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B045",
+      "rating": 10.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B046",
+      "rating": 8.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B047",
+      "rating": 10.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B049",
+      "rating": 9.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B050",
+      "rating": 10.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B052",
+      "rating": 8.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B054",
+      "rating": 8.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B055",
+      "rating": 8.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B056",
+      "rating": 8.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B058",
+      "rating": 6.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B062",
+      "rating": 8.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B063",
+      "rating": 6.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B064",
+      "rating": 8.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B065",
+      "rating": 8.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B066",
+      "rating": 9.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B067",
+      "rating": 7.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B069",
+      "rating": 8.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B070",
+      "rating": 3.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B071",
+      "rating": 8.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B073",
+      "rating": 9.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B075",
+      "rating": 6.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B076",
+      "rating": 7.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B077",
+      "rating": 9.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B079",
+      "rating": 3.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B080",
+      "rating": 9.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B084",
+      "rating": 8.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B085",
+      "rating": 10.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B087",
+      "rating": 8.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B088",
+      "rating": 8.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B090",
+      "rating": 8.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B092",
+      "rating": 6.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B094",
+      "rating": 8.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B095",
+      "rating": 10.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B100",
+      "rating": 1.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B101",
+      "rating": 8.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B103",
+      "rating": 10.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B104",
+      "rating": 7.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B105",
+      "rating": 9.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B106",
+      "rating": 9.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B107",
+      "rating": 10.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B108",
+      "rating": 8.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B109",
+      "rating": 9.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B111",
+      "rating": 10.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B112",
+      "rating": 9.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B113",
+      "rating": 6.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B117",
+      "rating": 10.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B118",
+      "rating": 7.0
+    },
+    {
+      "userId": "U001",
+      "itemId": "B120",
+      "rating": 8.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B001",
+      "rating": 10.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B002",
+      "rating": 9.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B004",
+      "rating": 10.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B006",
+      "rating": 9.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B007",
+      "rating": 9.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B012",
+      "rating": 6.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B018",
+      "rating": 8.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B019",
+      "rating": 7.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B020",
+      "rating": 4.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B021",
+      "rating": 7.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B022",
+      "rating": 10.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B025",
+      "rating": 5.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B027",
+      "rating": 8.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B028",
+      "rating": 5.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B029",
+      "rating": 4.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B031",
+      "rating": 8.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B039",
+      "rating": 10.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B044",
+      "rating": 9.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B045",
+      "rating": 7.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B047",
+      "rating": 9.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B053",
+      "rating": 5.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B058",
+      "rating": 9.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B064",
+      "rating": 10.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B065",
+      "rating": 9.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B067",
+      "rating": 8.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B068",
+      "rating": 9.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B069",
+      "rating": 9.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B070",
+      "rating": 8.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B072",
+      "rating": 8.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B075",
+      "rating": 10.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B076",
+      "rating": 7.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B077",
+      "rating": 9.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B080",
+      "rating": 8.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B084",
+      "rating": 8.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B085",
+      "rating": 9.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B088",
+      "rating": 9.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B091",
+      "rating": 7.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B097",
+      "rating": 10.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B099",
+      "rating": 5.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B100",
+      "rating": 9.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B101",
+      "rating": 9.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B105",
+      "rating": 5.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B109",
+      "rating": 9.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B110",
+      "rating": 8.0
+    },
+    {
+      "userId": "U002",
+      "itemId": "B117",
+      "rating": 5.0
+    },
+    {
+      "userId": "U003",
+      "itemId": "B001",
+      "rating": 9.0
+    },
+    {
+      "userId": "U003",
+      "itemId": "B002",
+      "rating": 7.0
+    },
+    {
+      "userId": "U003",
+      "itemId": "B006",
+      "rating": 7.0
+    },
+    {
+      "userId": "U003",
+      "itemId": "B010",
+      "rating": 10.0
+    },
+    {
+      "userId": "U003",
+      "itemId": "B014",
+      "rating": 10.0
+    },
+    {
+      "userId": "U003",
+      "itemId": "B016",
+      "rating": 10.0
+    },
+    {
+      "userId": "U003",
+      "itemId": "B023",
+      "rating": 9.0
+    },
+    {
+      "userId": "U003",
+      "itemId": "B024",
+      "rating": 9.0
+    },
+    {
+      "userId": "U003",
+      "itemId": "B026",
+      "rating": 8.0
+    },
+    {
+      "userId": "U003",
+      "itemId": "B028",
+      "rating": 6.0
+    },
+    {
+      "userId": "U003",
+      "itemId": "B029",
+      "rating": 9.0
+    },
+    {
+      "userId": "U003",
+      "itemId": "B030",
+      "rating": 9.0
+    },
+    {
+      "userId": "U003",
+      "itemId": "B031",
+      "rating": 8.0
+    },
+    {
+      "userId": "U003",
+      "itemId": "B032",
+      "rating": 10.0
+    },
+    {
+      "userId": "U003",
+      "itemId": "B041",
+      "rating": 8.0
+    },
+    {
+      "userId": "U003",
+      "itemId": "B043",
+      "rating": 8.0
+    },
+    {
+      "userId": "U003",
+      "itemId": "B044",
+      "rating": 6.0
+    },
+    {
+      "userId": "U003",
+      "itemId": "B055",
+      "rating": 7.0
+    },
+    {
+      "userId": "U003",
+      "itemId": "B057",
+      "rating": 9.0
+    },
+    {
+      "userId": "U003",
+      "itemId": "B059",
+      "rating": 9.0
+    },
+    {
+      "userId": "U003",
+      "itemId": "B060",
+      "rating": 9.0
+    },
+    {
+      "userId": "U003",
+      "itemId": "B061",
+      "rating": 6.0
+    },
+    {
+      "userId": "U003",
+      "itemId": "B069",
+      "rating": 8.0
+    },
+    {
+      "userId": "U003",
+      "itemId": "B080",
+      "rating": 10.0
+    },
+    {
+      "userId": "U003",
+      "itemId": "B082",
+      "rating": 9.0
+    },
+    {
+      "userId": "U003",
+      "itemId": "B085",
+      "rating": 8.0
+    },
+    {
+      "userId": "U003",
+      "itemId": "B086",
+      "rating": 10.0
+    },
+    {
+      "userId": "U003",
+      "itemId": "B091",
+      "rating": 7.0
+    },
+    {
+      "userId": "U003",
+      "itemId": "B093",
+      "rating": 10.0
+    },
+    {
+      "userId": "U003",
+      "itemId": "B095",
+      "rating": 10.0
+    },
+    {
+      "userId": "U003",
+      "itemId": "B099",
+      "rating": 10.0
+    },
+    {
+      "userId": "U003",
+      "itemId": "B104",
+      "rating": 9.0
+    },
+    {
+      "userId": "U003",
+      "itemId": "B119",
+      "rating": 10.0
+    },
+    {
+      "userId": "U004",
+      "itemId": "B002",
+      "rating": 8.0
+    },
+    {
+      "userId": "U004",
+      "itemId": "B004",
+      "rating": 10.0
+    },
+    {
+      "userId": "U004",
+      "itemId": "B006",
+      "rating": 8.0
+    },
+    {
+      "userId": "U004",
+      "itemId": "B010",
+      "rating": 8.0
+    },
+    {
+      "userId": "U004",
+      "itemId": "B011",
+      "rating": 5.0
+    },
+    {
+      "userId": "U004",
+      "itemId": "B012",
+      "rating": 5.0
+    },
+    {
+      "userId": "U004",
+      "itemId": "B018",
+      "rating": 9.0
+    },
+    {
+      "userId": "U004",
+      "itemId": "B019",
+      "rating": 7.0
+    },
+    {
+      "userId": "U004",
+      "itemId": "B022",
+      "rating": 10.0
+    },
+    {
+      "userId": "U004",
+      "itemId": "B024",
+      "rating": 7.0
+    },
+    {
+      "userId": "U004",
+      "itemId": "B025",
+      "rating": 8.0
+    },
+    {
+      "userId": "U004",
+      "itemId": "B031",
+      "rating": 9.0
+    },
+    {
+      "userId": "U004",
+      "itemId": "B036",
+      "rating": 5.0
+    },
+    {
+      "userId": "U004",
+      "itemId": "B037",
+      "rating": 4.0
+    },
+    {
+      "userId": "U004",
+      "itemId": "B038",
+      "rating": 8.0
+    },
+    {
+      "userId": "U004",
+      "itemId": "B039",
+      "rating": 7.0
+    },
+    {
+      "userId": "U004",
+      "itemId": "B040",
+      "rating": 8.0
+    },
+    {
+      "userId": "U004",
+      "itemId": "B045",
+      "rating": 9.0
+    },
+    {
+      "userId": "U004",
+      "itemId": "B047",
+      "rating": 8.0
+    },
+    {
+      "userId": "U004",
+      "itemId": "B053",
+      "rating": 6.0
+    },
+    {
+      "userId": "U004",
+      "itemId": "B055",
+      "rating": 6.0
+    },
+    {
+      "userId": "U004",
+      "itemId": "B056",
+      "rating": 8.0
+    },
+    {
+      "userId": "U004",
+      "itemId": "B057",
+      "rating": 7.0
+    },
+    {
+      "userId": "U004",
+      "itemId": "B066",
+      "rating": 5.0
+    },
+    {
+      "userId": "U004",
+      "itemId": "B084",
+      "rating": 6.0
+    },
+    {
+      "userId": "U004",
+      "itemId": "B088",
+      "rating": 8.0
+    },
+    {
+      "userId": "U004",
+      "itemId": "B093",
+      "rating": 8.0
+    },
+    {
+      "userId": "U004",
+      "itemId": "B094",
+      "rating": 5.0
+    },
+    {
+      "userId": "U004",
+      "itemId": "B098",
+      "rating": 8.0
+    },
+    {
+      "userId": "U004",
+      "itemId": "B100",
+      "rating": 9.0
+    },
+    {
+      "userId": "U004",
+      "itemId": "B104",
+      "rating": 7.0
+    },
+    {
+      "userId": "U005",
+      "itemId": "B001",
+      "rating": 8.0
+    },
+    {
+      "userId": "U005",
+      "itemId": "B004",
+      "rating": 5.0
+    },
+    {
+      "userId": "U005",
+      "itemId": "B007",
+      "rating": 9.0
+    },
+    {
+      "userId": "U005",
+      "itemId": "B010",
+      "rating": 10.0
+    },
+    {
+      "userId": "U005",
+      "itemId": "B011",
+      "rating": 8.0
+    },
+    {
+      "userId": "U005",
+      "itemId": "B012",
+      "rating": 5.0
+    },
+    {
+      "userId": "U005",
+      "itemId": "B016",
+      "rating": 8.0
+    },
+    {
+      "userId": "U005",
+      "itemId": "B017",
+      "rating": 10.0
+    },
+    {
+      "userId": "U005",
+      "itemId": "B018",
+      "rating": 4.0
+    },
+    {
+      "userId": "U005",
+      "itemId": "B019",
+      "rating": 10.0
+    },
+    {
+      "userId": "U005",
+      "itemId": "B020",
+      "rating": 9.0
+    },
+    {
+      "userId": "U005",
+      "itemId": "B023",
+      "rating": 8.0
+    },
+    {
+      "userId": "U005",
+      "itemId": "B025",
+      "rating": 6.0
+    },
+    {
+      "userId": "U005",
+      "itemId": "B026",
+      "rating": 6.0
+    },
+    {
+      "userId": "U005",
+      "itemId": "B027",
+      "rating": 7.0
+    },
+    {
+      "userId": "U005",
+      "itemId": "B030",
+      "rating": 10.0
+    },
+    {
+      "userId": "U005",
+      "itemId": "B032",
+      "rating": 8.0
+    },
+    {
+      "userId": "U005",
+      "itemId": "B035",
+      "rating": 5.0
+    },
+    {
+      "userId": "U005",
+      "itemId": "B041",
+      "rating": 7.0
+    },
+    {
+      "userId": "U005",
+      "itemId": "B043",
+      "rating": 9.0
+    },
+    {
+      "userId": "U005",
+      "itemId": "B049",
+      "rating": 8.0
+    },
+    {
+      "userId": "U005",
+      "itemId": "B053",
+      "rating": 5.0
+    },
+    {
+      "userId": "U005",
+      "itemId": "B059",
+      "rating": 7.0
+    },
+    {
+      "userId": "U005",
+      "itemId": "B066",
+      "rating": 5.0
+    },
+    {
+      "userId": "U005",
+      "itemId": "B091",
+      "rating": 8.0
+    },
+    {
+      "userId": "U005",
+      "itemId": "B094",
+      "rating": 5.0
+    },
+    {
+      "userId": "U005",
+      "itemId": "B099",
+      "rating": 8.0
+    },
+    {
+      "userId": "U005",
+      "itemId": "B102",
+      "rating": 1.0
+    },
+    {
+      "userId": "U006",
+      "itemId": "B002",
+      "rating": 7.0
+    },
+    {
+      "userId": "U006",
+      "itemId": "B003",
+      "rating": 8.0
+    },
+    {
+      "userId": "U006",
+      "itemId": "B006",
+      "rating": 7.0
+    },
+    {
+      "userId": "U006",
+      "itemId": "B007",
+      "rating": 8.0
+    },
+    {
+      "userId": "U006",
+      "itemId": "B008",
+      "rating": 7.0
+    },
+    {
+      "userId": "U006",
+      "itemId": "B022",
+      "rating": 8.0
+    },
+    {
+      "userId": "U006",
+      "itemId": "B023",
+      "rating": 8.0
+    },
+    {
+      "userId": "U006",
+      "itemId": "B031",
+      "rating": 7.0
+    },
+    {
+      "userId": "U006",
+      "itemId": "B040",
+      "rating": 8.0
+    },
+    {
+      "userId": "U006",
+      "itemId": "B041",
+      "rating": 8.0
+    },
+    {
+      "userId": "U006",
+      "itemId": "B045",
+      "rating": 9.0
+    },
+    {
+      "userId": "U006",
+      "itemId": "B046",
+      "rating": 8.0
+    },
+    {
+      "userId": "U006",
+      "itemId": "B048",
+      "rating": 6.0
+    },
+    {
+      "userId": "U006",
+      "itemId": "B058",
+      "rating": 8.0
+    },
+    {
+      "userId": "U006",
+      "itemId": "B061",
+      "rating": 8.0
+    },
+    {
+      "userId": "U006",
+      "itemId": "B064",
+      "rating": 8.0
+    },
+    {
+      "userId": "U006",
+      "itemId": "B065",
+      "rating": 8.0
+    },
+    {
+      "userId": "U006",
+      "itemId": "B068",
+      "rating": 7.0
+    },
+    {
+      "userId": "U006",
+      "itemId": "B072",
+      "rating": 9.0
+    },
+    {
+      "userId": "U006",
+      "itemId": "B077",
+      "rating": 5.0
+    },
+    {
+      "userId": "U006",
+      "itemId": "B078",
+      "rating": 9.0
+    },
+    {
+      "userId": "U006",
+      "itemId": "B079",
+      "rating": 8.0
+    },
+    {
+      "userId": "U006",
+      "itemId": "B081",
+      "rating": 10.0
+    },
+    {
+      "userId": "U006",
+      "itemId": "B086",
+      "rating": 8.0
+    },
+    {
+      "userId": "U006",
+      "itemId": "B087",
+      "rating": 8.0
+    },
+    {
+      "userId": "U006",
+      "itemId": "B103",
+      "rating": 9.0
+    },
+    {
+      "userId": "U006",
+      "itemId": "B106",
+      "rating": 9.0
+    },
+    {
+      "userId": "U006",
+      "itemId": "B114",
+      "rating": 7.0
+    },
+    {
+      "userId": "U007",
+      "itemId": "B009",
+      "rating": 10.0
+    },
+    {
+      "userId": "U007",
+      "itemId": "B011",
+      "rating": 10.0
+    },
+    {
+      "userId": "U007",
+      "itemId": "B012",
+      "rating": 9.0
+    },
+    {
+      "userId": "U007",
+      "itemId": "B013",
+      "rating": 10.0
+    },
+    {
+      "userId": "U007",
+      "itemId": "B015",
+      "rating": 6.0
+    },
+    {
+      "userId": "U007",
+      "itemId": "B016",
+      "rating": 9.0
+    },
+    {
+      "userId": "U007",
+      "itemId": "B018",
+      "rating": 10.0
+    },
+    {
+      "userId": "U007",
+      "itemId": "B025",
+      "rating": 9.0
+    },
+    {
+      "userId": "U007",
+      "itemId": "B026",
+      "rating": 8.0
+    },
+    {
+      "userId": "U007",
+      "itemId": "B033",
+      "rating": 10.0
+    },
+    {
+      "userId": "U007",
+      "itemId": "B034",
+      "rating": 10.0
+    },
+    {
+      "userId": "U007",
+      "itemId": "B036",
+      "rating": 9.0
+    },
+    {
+      "userId": "U007",
+      "itemId": "B044",
+      "rating": 10.0
+    },
+    {
+      "userId": "U007",
+      "itemId": "B045",
+      "rating": 9.0
+    },
+    {
+      "userId": "U007",
+      "itemId": "B053",
+      "rating": 8.0
+    },
+    {
+      "userId": "U007",
+      "itemId": "B054",
+      "rating": 6.0
+    },
+    {
+      "userId": "U007",
+      "itemId": "B061",
+      "rating": 8.0
+    },
+    {
+      "userId": "U007",
+      "itemId": "B064",
+      "rating": 8.0
+    },
+    {
+      "userId": "U007",
+      "itemId": "B069",
+      "rating": 9.0
+    },
+    {
+      "userId": "U007",
+      "itemId": "B073",
+      "rating": 10.0
+    },
+    {
+      "userId": "U007",
+      "itemId": "B083",
+      "rating": 8.0
+    },
+    {
+      "userId": "U007",
+      "itemId": "B084",
+      "rating": 9.0
+    },
+    {
+      "userId": "U007",
+      "itemId": "B085",
+      "rating": 10.0
+    },
+    {
+      "userId": "U007",
+      "itemId": "B097",
+      "rating": 9.0
+    },
+    {
+      "userId": "U007",
+      "itemId": "B104",
+      "rating": 9.0
+    },
+    {
+      "userId": "U007",
+      "itemId": "B114",
+      "rating": 7.0
+    },
+    {
+      "userId": "U008",
+      "itemId": "B009",
+      "rating": 8.0
+    },
+    {
+      "userId": "U008",
+      "itemId": "B012",
+      "rating": 8.0
+    },
+    {
+      "userId": "U008",
+      "itemId": "B014",
+      "rating": 9.0
+    },
+    {
+      "userId": "U008",
+      "itemId": "B019",
+      "rating": 8.0
+    },
+    {
+      "userId": "U008",
+      "itemId": "B020",
+      "rating": 6.0
+    },
+    {
+      "userId": "U008",
+      "itemId": "B025",
+      "rating": 8.0
+    },
+    {
+      "userId": "U008",
+      "itemId": "B036",
+      "rating": 7.0
+    },
+    {
+      "userId": "U008",
+      "itemId": "B037",
+      "rating": 9.0
+    },
+    {
+      "userId": "U008",
+      "itemId": "B040",
+      "rating": 7.0
+    },
+    {
+      "userId": "U008",
+      "itemId": "B041",
+      "rating": 8.0
+    },
+    {
+      "userId": "U008",
+      "itemId": "B043",
+      "rating": 9.0
+    },
+    {
+      "userId": "U008",
+      "itemId": "B044",
+      "rating": 9.0
+    },
+    {
+      "userId": "U008",
+      "itemId": "B046",
+      "rating": 8.0
+    },
+    {
+      "userId": "U008",
+      "itemId": "B055",
+      "rating": 8.0
+    },
+    {
+      "userId": "U008",
+      "itemId": "B056",
+      "rating": 8.0
+    },
+    {
+      "userId": "U008",
+      "itemId": "B067",
+      "rating": 9.0
+    },
+    {
+      "userId": "U008",
+      "itemId": "B069",
+      "rating": 7.0
+    },
+    {
+      "userId": "U008",
+      "itemId": "B070",
+      "rating": 8.0
+    },
+    {
+      "userId": "U008",
+      "itemId": "B073",
+      "rating": 8.0
+    },
+    {
+      "userId": "U008",
+      "itemId": "B083",
+      "rating": 8.0
+    },
+    {
+      "userId": "U008",
+      "itemId": "B093",
+      "rating": 8.0
+    },
+    {
+      "userId": "U008",
+      "itemId": "B100",
+      "rating": 7.0
+    },
+    {
+      "userId": "U008",
+      "itemId": "B103",
+      "rating": 9.0
+    },
+    {
+      "userId": "U008",
+      "itemId": "B114",
+      "rating": 9.0
+    },
+    {
+      "userId": "U008",
+      "itemId": "B117",
+      "rating": 8.0
+    },
+    {
+      "userId": "U009",
+      "itemId": "B001",
+      "rating": 10.0
+    },
+    {
+      "userId": "U009",
+      "itemId": "B002",
+      "rating": 9.0
+    },
+    {
+      "userId": "U009",
+      "itemId": "B003",
+      "rating": 10.0
+    },
+    {
+      "userId": "U009",
+      "itemId": "B008",
+      "rating": 9.0
+    },
+    {
+      "userId": "U009",
+      "itemId": "B014",
+      "rating": 10.0
+    },
+    {
+      "userId": "U009",
+      "itemId": "B018",
+      "rating": 10.0
+    },
+    {
+      "userId": "U009",
+      "itemId": "B019",
+      "rating": 7.0
+    },
+    {
+      "userId": "U009",
+      "itemId": "B025",
+      "rating": 7.0
+    },
+    {
+      "userId": "U009",
+      "itemId": "B028",
+      "rating": 6.0
+    },
+    {
+      "userId": "U009",
+      "itemId": "B031",
+      "rating": 7.0
+    },
+    {
+      "userId": "U009",
+      "itemId": "B034",
+      "rating": 10.0
+    },
+    {
+      "userId": "U009",
+      "itemId": "B038",
+      "rating": 10.0
+    },
+    {
+      "userId": "U009",
+      "itemId": "B042",
+      "rating": 9.0
+    },
+    {
+      "userId": "U009",
+      "itemId": "B046",
+      "rating": 9.0
+    },
+    {
+      "userId": "U009",
+      "itemId": "B047",
+      "rating": 9.0
+    },
+    {
+      "userId": "U009",
+      "itemId": "B048",
+      "rating": 7.0
+    },
+    {
+      "userId": "U009",
+      "itemId": "B056",
+      "rating": 10.0
+    },
+    {
+      "userId": "U009",
+      "itemId": "B058",
+      "rating": 10.0
+    },
+    {
+      "userId": "U009",
+      "itemId": "B064",
+      "rating": 9.0
+    },
+    {
+      "userId": "U009",
+      "itemId": "B070",
+      "rating": 8.0
+    },
+    {
+      "userId": "U009",
+      "itemId": "B075",
+      "rating": 4.0
+    },
+    {
+      "userId": "U009",
+      "itemId": "B080",
+      "rating": 7.0
+    },
+    {
+      "userId": "U009",
+      "itemId": "B109",
+      "rating": 10.0
+    },
+    {
+      "userId": "U009",
+      "itemId": "B113",
+      "rating": 2.0
+    },
+    {
+      "userId": "U010",
+      "itemId": "B002",
+      "rating": 8.0
+    },
+    {
+      "userId": "U010",
+      "itemId": "B003",
+      "rating": 8.0
+    },
+    {
+      "userId": "U010",
+      "itemId": "B005",
+      "rating": 7.0
+    },
+    {
+      "userId": "U010",
+      "itemId": "B008",
+      "rating": 9.0
+    },
+    {
+      "userId": "U010",
+      "itemId": "B015",
+      "rating": 4.0
+    },
+    {
+      "userId": "U010",
+      "itemId": "B017",
+      "rating": 6.0
+    },
+    {
+      "userId": "U010",
+      "itemId": "B018",
+      "rating": 8.0
+    },
+    {
+      "userId": "U010",
+      "itemId": "B021",
+      "rating": 7.0
+    },
+    {
+      "userId": "U010",
+      "itemId": "B022",
+      "rating": 8.0
+    },
+    {
+      "userId": "U010",
+      "itemId": "B037",
+      "rating": 6.0
+    },
+    {
+      "userId": "U010",
+      "itemId": "B040",
+      "rating": 9.0
+    },
+    {
+      "userId": "U010",
+      "itemId": "B041",
+      "rating": 8.0
+    },
+    {
+      "userId": "U010",
+      "itemId": "B045",
+      "rating": 9.0
+    },
+    {
+      "userId": "U010",
+      "itemId": "B049",
+      "rating": 9.0
+    },
+    {
+      "userId": "U010",
+      "itemId": "B060",
+      "rating": 9.0
+    },
+    {
+      "userId": "U010",
+      "itemId": "B062",
+      "rating": 8.0
+    },
+    {
+      "userId": "U010",
+      "itemId": "B065",
+      "rating": 7.0
+    },
+    {
+      "userId": "U010",
+      "itemId": "B068",
+      "rating": 9.0
+    },
+    {
+      "userId": "U010",
+      "itemId": "B078",
+      "rating": 9.0
+    },
+    {
+      "userId": "U010",
+      "itemId": "B079",
+      "rating": 6.0
+    },
+    {
+      "userId": "U010",
+      "itemId": "B082",
+      "rating": 7.0
+    },
+    {
+      "userId": "U010",
+      "itemId": "B087",
+      "rating": 8.0
+    },
+    {
+      "userId": "U010",
+      "itemId": "B102",
+      "rating": 2.0
+    },
+    {
+      "userId": "U010",
+      "itemId": "B111",
+      "rating": 5.0
+    },
+    {
+      "userId": "U011",
+      "itemId": "B004",
+      "rating": 10.0
+    },
+    {
+      "userId": "U011",
+      "itemId": "B005",
+      "rating": 8.0
+    },
+    {
+      "userId": "U011",
+      "itemId": "B013",
+      "rating": 8.0
+    },
+    {
+      "userId": "U011",
+      "itemId": "B015",
+      "rating": 7.0
+    },
+    {
+      "userId": "U011",
+      "itemId": "B016",
+      "rating": 7.0
+    },
+    {
+      "userId": "U011",
+      "itemId": "B018",
+      "rating": 9.0
+    },
+    {
+      "userId": "U011",
+      "itemId": "B026",
+      "rating": 10.0
+    },
+    {
+      "userId": "U011",
+      "itemId": "B032",
+      "rating": 9.0
+    },
+    {
+      "userId": "U011",
+      "itemId": "B040",
+      "rating": 8.0
+    },
+    {
+      "userId": "U011",
+      "itemId": "B050",
+      "rating": 9.0
+    },
+    {
+      "userId": "U011",
+      "itemId": "B051",
+      "rating": 9.0
+    },
+    {
+      "userId": "U011",
+      "itemId": "B054",
+      "rating": 7.0
+    },
+    {
+      "userId": "U011",
+      "itemId": "B057",
+      "rating": 7.0
+    },
+    {
+      "userId": "U011",
+      "itemId": "B059",
+      "rating": 10.0
+    },
+    {
+      "userId": "U011",
+      "itemId": "B060",
+      "rating": 9.0
+    },
+    {
+      "userId": "U011",
+      "itemId": "B066",
+      "rating": 7.0
+    },
+    {
+      "userId": "U011",
+      "itemId": "B085",
+      "rating": 8.0
+    },
+    {
+      "userId": "U011",
+      "itemId": "B101",
+      "rating": 5.0
+    },
+    {
+      "userId": "U011",
+      "itemId": "B103",
+      "rating": 8.0
+    },
+    {
+      "userId": "U011",
+      "itemId": "B108",
+      "rating": 7.0
+    },
+    {
+      "userId": "U011",
+      "itemId": "B110",
+      "rating": 8.0
+    },
+    {
+      "userId": "U011",
+      "itemId": "B114",
+      "rating": 6.0
+    },
+    {
+      "userId": "U011",
+      "itemId": "B116",
+      "rating": 8.0
+    },
+    {
+      "userId": "U012",
+      "itemId": "B005",
+      "rating": 10.0
+    },
+    {
+      "userId": "U012",
+      "itemId": "B006",
+      "rating": 5.0
+    },
+    {
+      "userId": "U012",
+      "itemId": "B009",
+      "rating": 10.0
+    },
+    {
+      "userId": "U012",
+      "itemId": "B012",
+      "rating": 9.0
+    },
+    {
+      "userId": "U012",
+      "itemId": "B013",
+      "rating": 10.0
+    },
+    {
+      "userId": "U012",
+      "itemId": "B014",
+      "rating": 10.0
+    },
+    {
+      "userId": "U012",
+      "itemId": "B015",
+      "rating": 9.0
+    },
+    {
+      "userId": "U012",
+      "itemId": "B021",
+      "rating": 9.0
+    },
+    {
+      "userId": "U012",
+      "itemId": "B025",
+      "rating": 10.0
+    },
+    {
+      "userId": "U012",
+      "itemId": "B033",
+      "rating": 10.0
+    },
+    {
+      "userId": "U012",
+      "itemId": "B034",
+      "rating": 10.0
+    },
+    {
+      "userId": "U012",
+      "itemId": "B040",
+      "rating": 9.0
+    },
+    {
+      "userId": "U012",
+      "itemId": "B052",
+      "rating": 10.0
+    },
+    {
+      "userId": "U012",
+      "itemId": "B061",
+      "rating": 9.0
+    },
+    {
+      "userId": "U012",
+      "itemId": "B069",
+      "rating": 9.0
+    },
+    {
+      "userId": "U012",
+      "itemId": "B072",
+      "rating": 10.0
+    },
+    {
+      "userId": "U012",
+      "itemId": "B073",
+      "rating": 10.0
+    },
+    {
+      "userId": "U012",
+      "itemId": "B077",
+      "rating": 9.0
+    },
+    {
+      "userId": "U012",
+      "itemId": "B087",
+      "rating": 10.0
+    },
+    {
+      "userId": "U012",
+      "itemId": "B104",
+      "rating": 10.0
+    },
+    {
+      "userId": "U012",
+      "itemId": "B108",
+      "rating": 10.0
+    },
+    {
+      "userId": "U012",
+      "itemId": "B110",
+      "rating": 10.0
+    },
+    {
+      "userId": "U013",
+      "itemId": "B002",
+      "rating": 9.0
+    },
+    {
+      "userId": "U013",
+      "itemId": "B003",
+      "rating": 8.0
+    },
+    {
+      "userId": "U013",
+      "itemId": "B015",
+      "rating": 10.0
+    },
+    {
+      "userId": "U013",
+      "itemId": "B016",
+      "rating": 9.0
+    },
+    {
+      "userId": "U013",
+      "itemId": "B017",
+      "rating": 10.0
+    },
+    {
+      "userId": "U013",
+      "itemId": "B019",
+      "rating": 10.0
+    },
+    {
+      "userId": "U013",
+      "itemId": "B027",
+      "rating": 10.0
+    },
+    {
+      "userId": "U013",
+      "itemId": "B032",
+      "rating": 10.0
+    },
+    {
+      "userId": "U013",
+      "itemId": "B044",
+      "rating": 10.0
+    },
+    {
+      "userId": "U013",
+      "itemId": "B046",
+      "rating": 10.0
+    },
+    {
+      "userId": "U013",
+      "itemId": "B049",
+      "rating": 10.0
+    },
+    {
+      "userId": "U013",
+      "itemId": "B050",
+      "rating": 10.0
+    },
+    {
+      "userId": "U013",
+      "itemId": "B052",
+      "rating": 10.0
+    },
+    {
+      "userId": "U013",
+      "itemId": "B057",
+      "rating": 9.0
+    },
+    {
+      "userId": "U013",
+      "itemId": "B076",
+      "rating": 9.0
+    },
+    {
+      "userId": "U013",
+      "itemId": "B078",
+      "rating": 10.0
+    },
+    {
+      "userId": "U013",
+      "itemId": "B085",
+      "rating": 9.0
+    },
+    {
+      "userId": "U013",
+      "itemId": "B086",
+      "rating": 10.0
+    },
+    {
+      "userId": "U013",
+      "itemId": "B091",
+      "rating": 8.0
+    },
+    {
+      "userId": "U013",
+      "itemId": "B095",
+      "rating": 8.0
+    },
+    {
+      "userId": "U013",
+      "itemId": "B098",
+      "rating": 8.0
+    },
+    {
+      "userId": "U014",
+      "itemId": "B003",
+      "rating": 4.0
+    },
+    {
+      "userId": "U014",
+      "itemId": "B006",
+      "rating": 8.0
+    },
+    {
+      "userId": "U014",
+      "itemId": "B015",
+      "rating": 7.0
+    },
+    {
+      "userId": "U014",
+      "itemId": "B016",
+      "rating": 6.0
+    },
+    {
+      "userId": "U014",
+      "itemId": "B018",
+      "rating": 6.0
+    },
+    {
+      "userId": "U014",
+      "itemId": "B020",
+      "rating": 5.0
+    },
+    {
+      "userId": "U014",
+      "itemId": "B021",
+      "rating": 7.0
+    },
+    {
+      "userId": "U014",
+      "itemId": "B028",
+      "rating": 7.0
+    },
+    {
+      "userId": "U014",
+      "itemId": "B029",
+      "rating": 8.0
+    },
+    {
+      "userId": "U014",
+      "itemId": "B030",
+      "rating": 5.0
+    },
+    {
+      "userId": "U014",
+      "itemId": "B038",
+      "rating": 7.0
+    },
+    {
+      "userId": "U014",
+      "itemId": "B039",
+      "rating": 10.0
+    },
+    {
+      "userId": "U014",
+      "itemId": "B043",
+      "rating": 7.0
+    },
+    {
+      "userId": "U014",
+      "itemId": "B044",
+      "rating": 8.0
+    },
+    {
+      "userId": "U014",
+      "itemId": "B046",
+      "rating": 9.0
+    },
+    {
+      "userId": "U014",
+      "itemId": "B048",
+      "rating": 6.0
+    },
+    {
+      "userId": "U014",
+      "itemId": "B056",
+      "rating": 7.0
+    },
+    {
+      "userId": "U014",
+      "itemId": "B061",
+      "rating": 8.0
+    },
+    {
+      "userId": "U014",
+      "itemId": "B065",
+      "rating": 6.0
+    },
+    {
+      "userId": "U014",
+      "itemId": "B088",
+      "rating": 7.0
+    },
+    {
+      "userId": "U014",
+      "itemId": "B097",
+      "rating": 7.0
+    },
+    {
+      "userId": "U015",
+      "itemId": "B001",
+      "rating": 8.0
+    },
+    {
+      "userId": "U015",
+      "itemId": "B002",
+      "rating": 8.0
+    },
+    {
+      "userId": "U015",
+      "itemId": "B004",
+      "rating": 9.0
+    },
+    {
+      "userId": "U015",
+      "itemId": "B008",
+      "rating": 5.0
+    },
+    {
+      "userId": "U015",
+      "itemId": "B010",
+      "rating": 10.0
+    },
+    {
+      "userId": "U015",
+      "itemId": "B019",
+      "rating": 9.0
+    },
+    {
+      "userId": "U015",
+      "itemId": "B021",
+      "rating": 9.0
+    },
+    {
+      "userId": "U015",
+      "itemId": "B026",
+      "rating": 8.0
+    },
+    {
+      "userId": "U015",
+      "itemId": "B029",
+      "rating": 7.0
+    },
+    {
+      "userId": "U015",
+      "itemId": "B038",
+      "rating": 6.0
+    },
+    {
+      "userId": "U015",
+      "itemId": "B039",
+      "rating": 8.0
+    },
+    {
+      "userId": "U015",
+      "itemId": "B043",
+      "rating": 8.0
+    },
+    {
+      "userId": "U015",
+      "itemId": "B045",
+      "rating": 7.0
+    },
+    {
+      "userId": "U015",
+      "itemId": "B047",
+      "rating": 8.0
+    },
+    {
+      "userId": "U015",
+      "itemId": "B048",
+      "rating": 8.0
+    },
+    {
+      "userId": "U015",
+      "itemId": "B049",
+      "rating": 8.0
+    },
+    {
+      "userId": "U015",
+      "itemId": "B058",
+      "rating": 6.0
+    },
+    {
+      "userId": "U015",
+      "itemId": "B059",
+      "rating": 8.0
+    },
+    {
+      "userId": "U015",
+      "itemId": "B069",
+      "rating": 7.0
+    },
+    {
+      "userId": "U015",
+      "itemId": "B092",
+      "rating": 10.0
+    },
+    {
+      "userId": "U015",
+      "itemId": "B096",
+      "rating": 7.0
+    },
+    {
+      "userId": "U016",
+      "itemId": "B001",
+      "rating": 9.0
+    },
+    {
+      "userId": "U016",
+      "itemId": "B002",
+      "rating": 10.0
+    },
+    {
+      "userId": "U016",
+      "itemId": "B003",
+      "rating": 9.0
+    },
+    {
+      "userId": "U016",
+      "itemId": "B005",
+      "rating": 10.0
+    },
+    {
+      "userId": "U016",
+      "itemId": "B006",
+      "rating": 7.0
+    },
+    {
+      "userId": "U016",
+      "itemId": "B020",
+      "rating": 9.0
+    },
+    {
+      "userId": "U016",
+      "itemId": "B029",
+      "rating": 9.0
+    },
+    {
+      "userId": "U016",
+      "itemId": "B031",
+      "rating": 10.0
+    },
+    {
+      "userId": "U016",
+      "itemId": "B032",
+      "rating": 9.0
+    },
+    {
+      "userId": "U016",
+      "itemId": "B048",
+      "rating": 10.0
+    },
+    {
+      "userId": "U016",
+      "itemId": "B049",
+      "rating": 9.0
+    },
+    {
+      "userId": "U016",
+      "itemId": "B068",
+      "rating": 9.0
+    },
+    {
+      "userId": "U016",
+      "itemId": "B074",
+      "rating": 10.0
+    },
+    {
+      "userId": "U016",
+      "itemId": "B076",
+      "rating": 10.0
+    },
+    {
+      "userId": "U016",
+      "itemId": "B077",
+      "rating": 6.0
+    },
+    {
+      "userId": "U016",
+      "itemId": "B091",
+      "rating": 6.0
+    },
+    {
+      "userId": "U016",
+      "itemId": "B092",
+      "rating": 10.0
+    },
+    {
+      "userId": "U016",
+      "itemId": "B095",
+      "rating": 10.0
+    },
+    {
+      "userId": "U016",
+      "itemId": "B103",
+      "rating": 9.0
+    },
+    {
+      "userId": "U016",
+      "itemId": "B106",
+      "rating": 10.0
+    },
+    {
+      "userId": "U016",
+      "itemId": "B116",
+      "rating": 10.0
+    },
+    {
+      "userId": "U017",
+      "itemId": "B002",
+      "rating": 9.0
+    },
+    {
+      "userId": "U017",
+      "itemId": "B003",
+      "rating": 8.0
+    },
+    {
+      "userId": "U017",
+      "itemId": "B005",
+      "rating": 7.0
+    },
+    {
+      "userId": "U017",
+      "itemId": "B023",
+      "rating": 7.0
+    },
+    {
+      "userId": "U017",
+      "itemId": "B024",
+      "rating": 5.0
+    },
+    {
+      "userId": "U017",
+      "itemId": "B028",
+      "rating": 4.0
+    },
+    {
+      "userId": "U017",
+      "itemId": "B029",
+      "rating": 8.0
+    },
+    {
+      "userId": "U017",
+      "itemId": "B033",
+      "rating": 9.0
+    },
+    {
+      "userId": "U017",
+      "itemId": "B037",
+      "rating": 8.0
+    },
+    {
+      "userId": "U017",
+      "itemId": "B041",
+      "rating": 8.0
+    },
+    {
+      "userId": "U017",
+      "itemId": "B047",
+      "rating": 8.0
+    },
+    {
+      "userId": "U017",
+      "itemId": "B048",
+      "rating": 8.0
+    },
+    {
+      "userId": "U017",
+      "itemId": "B049",
+      "rating": 8.0
+    },
+    {
+      "userId": "U017",
+      "itemId": "B059",
+      "rating": 8.0
+    },
+    {
+      "userId": "U017",
+      "itemId": "B061",
+      "rating": 7.0
+    },
+    {
+      "userId": "U017",
+      "itemId": "B068",
+      "rating": 7.0
+    },
+    {
+      "userId": "U017",
+      "itemId": "B070",
+      "rating": 8.0
+    },
+    {
+      "userId": "U017",
+      "itemId": "B080",
+      "rating": 8.0
+    },
+    {
+      "userId": "U017",
+      "itemId": "B098",
+      "rating": 8.0
+    },
+    {
+      "userId": "U017",
+      "itemId": "B105",
+      "rating": 8.0
+    },
+    {
+      "userId": "U018",
+      "itemId": "B001",
+      "rating": 8.0
+    },
+    {
+      "userId": "U018",
+      "itemId": "B004",
+      "rating": 8.0
+    },
+    {
+      "userId": "U018",
+      "itemId": "B006",
+      "rating": 5.0
+    },
+    {
+      "userId": "U018",
+      "itemId": "B007",
+      "rating": 7.0
+    },
+    {
+      "userId": "U018",
+      "itemId": "B008",
+      "rating": 6.0
+    },
+    {
+      "userId": "U018",
+      "itemId": "B010",
+      "rating": 9.0
+    },
+    {
+      "userId": "U018",
+      "itemId": "B015",
+      "rating": 5.0
+    },
+    {
+      "userId": "U018",
+      "itemId": "B022",
+      "rating": 9.0
+    },
+    {
+      "userId": "U018",
+      "itemId": "B027",
+      "rating": 6.0
+    },
+    {
+      "userId": "U018",
+      "itemId": "B029",
+      "rating": 6.0
+    },
+    {
+      "userId": "U018",
+      "itemId": "B032",
+      "rating": 8.0
+    },
+    {
+      "userId": "U018",
+      "itemId": "B038",
+      "rating": 5.0
+    },
+    {
+      "userId": "U018",
+      "itemId": "B057",
+      "rating": 7.0
+    },
+    {
+      "userId": "U018",
+      "itemId": "B060",
+      "rating": 7.0
+    },
+    {
+      "userId": "U018",
+      "itemId": "B062",
+      "rating": 8.0
+    },
+    {
+      "userId": "U018",
+      "itemId": "B068",
+      "rating": 5.0
+    },
+    {
+      "userId": "U018",
+      "itemId": "B078",
+      "rating": 8.0
+    },
+    {
+      "userId": "U018",
+      "itemId": "B098",
+      "rating": 7.0
+    },
+    {
+      "userId": "U018",
+      "itemId": "B116",
+      "rating": 5.0
+    },
+    {
+      "userId": "U018",
+      "itemId": "B118",
+      "rating": 8.0
+    },
+    {
+      "userId": "U019",
+      "itemId": "B005",
+      "rating": 8.0
+    },
+    {
+      "userId": "U019",
+      "itemId": "B008",
+      "rating": 5.0
+    },
+    {
+      "userId": "U019",
+      "itemId": "B009",
+      "rating": 9.0
+    },
+    {
+      "userId": "U019",
+      "itemId": "B013",
+      "rating": 9.0
+    },
+    {
+      "userId": "U019",
+      "itemId": "B015",
+      "rating": 8.0
+    },
+    {
+      "userId": "U019",
+      "itemId": "B024",
+      "rating": 9.0
+    },
+    {
+      "userId": "U019",
+      "itemId": "B044",
+      "rating": 8.0
+    },
+    {
+      "userId": "U019",
+      "itemId": "B050",
+      "rating": 9.0
+    },
+    {
+      "userId": "U019",
+      "itemId": "B051",
+      "rating": 9.0
+    },
+    {
+      "userId": "U019",
+      "itemId": "B052",
+      "rating": 9.0
+    },
+    {
+      "userId": "U019",
+      "itemId": "B064",
+      "rating": 8.0
+    },
+    {
+      "userId": "U019",
+      "itemId": "B065",
+      "rating": 7.0
+    },
+    {
+      "userId": "U019",
+      "itemId": "B067",
+      "rating": 8.0
+    },
+    {
+      "userId": "U019",
+      "itemId": "B077",
+      "rating": 10.0
+    },
+    {
+      "userId": "U019",
+      "itemId": "B089",
+      "rating": 9.0
+    },
+    {
+      "userId": "U019",
+      "itemId": "B090",
+      "rating": 10.0
+    },
+    {
+      "userId": "U019",
+      "itemId": "B091",
+      "rating": 9.0
+    },
+    {
+      "userId": "U019",
+      "itemId": "B105",
+      "rating": 6.0
+    },
+    {
+      "userId": "U019",
+      "itemId": "B115",
+      "rating": 6.0
+    },
+    {
+      "userId": "U020",
+      "itemId": "B004",
+      "rating": 8.0
+    },
+    {
+      "userId": "U020",
+      "itemId": "B005",
+      "rating": 4.0
+    },
+    {
+      "userId": "U020",
+      "itemId": "B009",
+      "rating": 10.0
+    },
+    {
+      "userId": "U020",
+      "itemId": "B011",
+      "rating": 8.0
+    },
+    {
+      "userId": "U020",
+      "itemId": "B012",
+      "rating": 9.0
+    },
+    {
+      "userId": "U020",
+      "itemId": "B013",
+      "rating": 10.0
+    },
+    {
+      "userId": "U020",
+      "itemId": "B014",
+      "rating": 7.0
+    },
+    {
+      "userId": "U020",
+      "itemId": "B033",
+      "rating": 9.0
+    },
+    {
+      "userId": "U020",
+      "itemId": "B034",
+      "rating": 9.0
+    },
+    {
+      "userId": "U020",
+      "itemId": "B035",
+      "rating": 9.0
+    },
+    {
+      "userId": "U020",
+      "itemId": "B036",
+      "rating": 7.0
+    },
+    {
+      "userId": "U020",
+      "itemId": "B053",
+      "rating": 7.0
+    },
+    {
+      "userId": "U020",
+      "itemId": "B055",
+      "rating": 5.0
+    },
+    {
+      "userId": "U020",
+      "itemId": "B062",
+      "rating": 7.0
+    },
+    {
+      "userId": "U020",
+      "itemId": "B063",
+      "rating": 7.0
+    },
+    {
+      "userId": "U020",
+      "itemId": "B071",
+      "rating": 5.0
+    },
+    {
+      "userId": "U020",
+      "itemId": "B073",
+      "rating": 8.0
+    },
+    {
+      "userId": "U020",
+      "itemId": "B083",
+      "rating": 5.0
+    },
+    {
+      "userId": "U020",
+      "itemId": "B118",
+      "rating": 7.0
+    },
+    {
+      "userId": "U021",
+      "itemId": "B001",
+      "rating": 6.0
+    },
+    {
+      "userId": "U021",
+      "itemId": "B002",
+      "rating": 10.0
+    },
+    {
+      "userId": "U021",
+      "itemId": "B007",
+      "rating": 7.0
+    },
+    {
+      "userId": "U021",
+      "itemId": "B011",
+      "rating": 10.0
+    },
+    {
+      "userId": "U021",
+      "itemId": "B013",
+      "rating": 10.0
+    },
+    {
+      "userId": "U021",
+      "itemId": "B019",
+      "rating": 10.0
+    },
+    {
+      "userId": "U021",
+      "itemId": "B022",
+      "rating": 9.0
+    },
+    {
+      "userId": "U021",
+      "itemId": "B023",
+      "rating": 8.0
+    },
+    {
+      "userId": "U021",
+      "itemId": "B028",
+      "rating": 6.0
+    },
+    {
+      "userId": "U021",
+      "itemId": "B040",
+      "rating": 8.0
+    },
+    {
+      "userId": "U021",
+      "itemId": "B045",
+      "rating": 8.0
+    },
+    {
+      "userId": "U021",
+      "itemId": "B048",
+      "rating": 7.0
+    },
+    {
+      "userId": "U021",
+      "itemId": "B049",
+      "rating": 8.0
+    },
+    {
+      "userId": "U021",
+      "itemId": "B060",
+      "rating": 9.0
+    },
+    {
+      "userId": "U021",
+      "itemId": "B069",
+      "rating": 10.0
+    },
+    {
+      "userId": "U021",
+      "itemId": "B072",
+      "rating": 10.0
+    },
+    {
+      "userId": "U021",
+      "itemId": "B077",
+      "rating": 9.0
+    },
+    {
+      "userId": "U021",
+      "itemId": "B085",
+      "rating": 7.0
+    },
+    {
+      "userId": "U021",
+      "itemId": "B087",
+      "rating": 7.0
+    },
+    {
+      "userId": "U022",
+      "itemId": "B004",
+      "rating": 10.0
+    },
+    {
+      "userId": "U022",
+      "itemId": "B008",
+      "rating": 10.0
+    },
+    {
+      "userId": "U022",
+      "itemId": "B013",
+      "rating": 10.0
+    },
+    {
+      "userId": "U022",
+      "itemId": "B014",
+      "rating": 10.0
+    },
+    {
+      "userId": "U022",
+      "itemId": "B015",
+      "rating": 9.0
+    },
+    {
+      "userId": "U022",
+      "itemId": "B023",
+      "rating": 10.0
+    },
+    {
+      "userId": "U022",
+      "itemId": "B033",
+      "rating": 10.0
+    },
+    {
+      "userId": "U022",
+      "itemId": "B034",
+      "rating": 10.0
+    },
+    {
+      "userId": "U022",
+      "itemId": "B037",
+      "rating": 10.0
+    },
+    {
+      "userId": "U022",
+      "itemId": "B039",
+      "rating": 10.0
+    },
+    {
+      "userId": "U022",
+      "itemId": "B062",
+      "rating": 10.0
+    },
+    {
+      "userId": "U022",
+      "itemId": "B067",
+      "rating": 9.0
+    },
+    {
+      "userId": "U022",
+      "itemId": "B073",
+      "rating": 10.0
+    },
+    {
+      "userId": "U022",
+      "itemId": "B074",
+      "rating": 10.0
+    },
+    {
+      "userId": "U022",
+      "itemId": "B079",
+      "rating": 9.0
+    },
+    {
+      "userId": "U022",
+      "itemId": "B082",
+      "rating": 10.0
+    },
+    {
+      "userId": "U022",
+      "itemId": "B107",
+      "rating": 10.0
+    },
+    {
+      "userId": "U022",
+      "itemId": "B113",
+      "rating": 3.0
+    },
+    {
+      "userId": "U023",
+      "itemId": "B001",
+      "rating": 10.0
+    },
+    {
+      "userId": "U023",
+      "itemId": "B005",
+      "rating": 10.0
+    },
+    {
+      "userId": "U023",
+      "itemId": "B006",
+      "rating": 9.0
+    },
+    {
+      "userId": "U023",
+      "itemId": "B013",
+      "rating": 10.0
+    },
+    {
+      "userId": "U023",
+      "itemId": "B014",
+      "rating": 10.0
+    },
+    {
+      "userId": "U023",
+      "itemId": "B016",
+      "rating": 10.0
+    },
+    {
+      "userId": "U023",
+      "itemId": "B017",
+      "rating": 10.0
+    },
+    {
+      "userId": "U023",
+      "itemId": "B020",
+      "rating": 9.0
+    },
+    {
+      "userId": "U023",
+      "itemId": "B021",
+      "rating": 10.0
+    },
+    {
+      "userId": "U023",
+      "itemId": "B022",
+      "rating": 9.0
+    },
+    {
+      "userId": "U023",
+      "itemId": "B027",
+      "rating": 9.0
+    },
+    {
+      "userId": "U023",
+      "itemId": "B031",
+      "rating": 10.0
+    },
+    {
+      "userId": "U023",
+      "itemId": "B038",
+      "rating": 8.0
+    },
+    {
+      "userId": "U023",
+      "itemId": "B042",
+      "rating": 10.0
+    },
+    {
+      "userId": "U023",
+      "itemId": "B049",
+      "rating": 9.0
+    },
+    {
+      "userId": "U023",
+      "itemId": "B050",
+      "rating": 10.0
+    },
+    {
+      "userId": "U023",
+      "itemId": "B058",
+      "rating": 9.0
+    },
+    {
+      "userId": "U023",
+      "itemId": "B081",
+      "rating": 10.0
+    },
+    {
+      "userId": "U024",
+      "itemId": "B003",
+      "rating": 9.0
+    },
+    {
+      "userId": "U024",
+      "itemId": "B005",
+      "rating": 8.0
+    },
+    {
+      "userId": "U024",
+      "itemId": "B011",
+      "rating": 8.0
+    },
+    {
+      "userId": "U024",
+      "itemId": "B012",
+      "rating": 7.0
+    },
+    {
+      "userId": "U024",
+      "itemId": "B017",
+      "rating": 8.0
+    },
+    {
+      "userId": "U024",
+      "itemId": "B020",
+      "rating": 9.0
+    },
+    {
+      "userId": "U024",
+      "itemId": "B021",
+      "rating": 8.0
+    },
+    {
+      "userId": "U024",
+      "itemId": "B025",
+      "rating": 7.0
+    },
+    {
+      "userId": "U024",
+      "itemId": "B033",
+      "rating": 8.0
+    },
+    {
+      "userId": "U024",
+      "itemId": "B034",
+      "rating": 8.0
+    },
+    {
+      "userId": "U024",
+      "itemId": "B036",
+      "rating": 6.0
+    },
+    {
+      "userId": "U024",
+      "itemId": "B040",
+      "rating": 8.0
+    },
+    {
+      "userId": "U024",
+      "itemId": "B042",
+      "rating": 7.0
+    },
+    {
+      "userId": "U024",
+      "itemId": "B054",
+      "rating": 7.0
+    },
+    {
+      "userId": "U024",
+      "itemId": "B055",
+      "rating": 7.0
+    },
+    {
+      "userId": "U024",
+      "itemId": "B072",
+      "rating": 8.0
+    },
+    {
+      "userId": "U024",
+      "itemId": "B087",
+      "rating": 8.0
+    },
+    {
+      "userId": "U025",
+      "itemId": "B005",
+      "rating": 5.0
+    },
+    {
+      "userId": "U025",
+      "itemId": "B006",
+      "rating": 5.0
+    },
+    {
+      "userId": "U025",
+      "itemId": "B009",
+      "rating": 5.0
+    },
+    {
+      "userId": "U025",
+      "itemId": "B011",
+      "rating": 5.0
+    },
+    {
+      "userId": "U025",
+      "itemId": "B012",
+      "rating": 5.0
+    },
+    {
+      "userId": "U025",
+      "itemId": "B036",
+      "rating": 5.0
+    },
+    {
+      "userId": "U025",
+      "itemId": "B038",
+      "rating": 5.0
+    },
+    {
+      "userId": "U025",
+      "itemId": "B051",
+      "rating": 5.0
+    },
+    {
+      "userId": "U025",
+      "itemId": "B053",
+      "rating": 5.0
+    },
+    {
+      "userId": "U025",
+      "itemId": "B058",
+      "rating": 5.0
+    },
+    {
+      "userId": "U025",
+      "itemId": "B061",
+      "rating": 5.0
+    },
+    {
+      "userId": "U025",
+      "itemId": "B063",
+      "rating": 5.0
+    },
+    {
+      "userId": "U025",
+      "itemId": "B064",
+      "rating": 5.0
+    },
+    {
+      "userId": "U025",
+      "itemId": "B071",
+      "rating": 5.0
+    },
+    {
+      "userId": "U025",
+      "itemId": "B081",
+      "rating": 5.0
+    },
+    {
+      "userId": "U025",
+      "itemId": "B083",
+      "rating": 5.0
+    },
+    {
+      "userId": "U025",
+      "itemId": "B088",
+      "rating": 5.0
+    },
+    {
+      "userId": "U026",
+      "itemId": "B003",
+      "rating": 8.0
+    },
+    {
+      "userId": "U026",
+      "itemId": "B004",
+      "rating": 6.0
+    },
+    {
+      "userId": "U026",
+      "itemId": "B008",
+      "rating": 8.0
+    },
+    {
+      "userId": "U026",
+      "itemId": "B010",
+      "rating": 9.0
+    },
+    {
+      "userId": "U026",
+      "itemId": "B012",
+      "rating": 7.0
+    },
+    {
+      "userId": "U026",
+      "itemId": "B014",
+      "rating": 8.0
+    },
+    {
+      "userId": "U026",
+      "itemId": "B015",
+      "rating": 7.0
+    },
+    {
+      "userId": "U026",
+      "itemId": "B023",
+      "rating": 8.0
+    },
+    {
+      "userId": "U026",
+      "itemId": "B024",
+      "rating": 7.0
+    },
+    {
+      "userId": "U026",
+      "itemId": "B031",
+      "rating": 8.0
+    },
+    {
+      "userId": "U026",
+      "itemId": "B034",
+      "rating": 7.0
+    },
+    {
+      "userId": "U026",
+      "itemId": "B050",
+      "rating": 7.0
+    },
+    {
+      "userId": "U026",
+      "itemId": "B051",
+      "rating": 8.0
+    },
+    {
+      "userId": "U026",
+      "itemId": "B062",
+      "rating": 9.0
+    },
+    {
+      "userId": "U026",
+      "itemId": "B063",
+      "rating": 7.0
+    },
+    {
+      "userId": "U026",
+      "itemId": "B070",
+      "rating": 7.0
+    },
+    {
+      "userId": "U026",
+      "itemId": "B090",
+      "rating": 7.0
+    },
+    {
+      "userId": "U027",
+      "itemId": "B004",
+      "rating": 6.0
+    },
+    {
+      "userId": "U027",
+      "itemId": "B005",
+      "rating": 9.0
+    },
+    {
+      "userId": "U027",
+      "itemId": "B006",
+      "rating": 4.0
+    },
+    {
+      "userId": "U027",
+      "itemId": "B008",
+      "rating": 9.0
+    },
+    {
+      "userId": "U027",
+      "itemId": "B010",
+      "rating": 10.0
+    },
+    {
+      "userId": "U027",
+      "itemId": "B015",
+      "rating": 10.0
+    },
+    {
+      "userId": "U027",
+      "itemId": "B019",
+      "rating": 7.0
+    },
+    {
+      "userId": "U027",
+      "itemId": "B022",
+      "rating": 9.0
+    },
+    {
+      "userId": "U027",
+      "itemId": "B024",
+      "rating": 8.0
+    },
+    {
+      "userId": "U027",
+      "itemId": "B037",
+      "rating": 8.0
+    },
+    {
+      "userId": "U027",
+      "itemId": "B057",
+      "rating": 7.0
+    },
+    {
+      "userId": "U027",
+      "itemId": "B060",
+      "rating": 10.0
+    },
+    {
+      "userId": "U027",
+      "itemId": "B065",
+      "rating": 7.0
+    },
+    {
+      "userId": "U027",
+      "itemId": "B098",
+      "rating": 10.0
+    },
+    {
+      "userId": "U027",
+      "itemId": "B100",
+      "rating": 8.0
+    },
+    {
+      "userId": "U027",
+      "itemId": "B105",
+      "rating": 9.0
+    },
+    {
+      "userId": "U027",
+      "itemId": "B112",
+      "rating": 7.0
+    },
+    {
+      "userId": "U028",
+      "itemId": "B009",
+      "rating": 10.0
+    },
+    {
+      "userId": "U028",
+      "itemId": "B010",
+      "rating": 4.0
+    },
+    {
+      "userId": "U028",
+      "itemId": "B011",
+      "rating": 10.0
+    },
+    {
+      "userId": "U028",
+      "itemId": "B012",
+      "rating": 8.0
+    },
+    {
+      "userId": "U028",
+      "itemId": "B014",
+      "rating": 9.0
+    },
+    {
+      "userId": "U028",
+      "itemId": "B025",
+      "rating": 8.0
+    },
+    {
+      "userId": "U028",
+      "itemId": "B032",
+      "rating": 7.0
+    },
+    {
+      "userId": "U028",
+      "itemId": "B035",
+      "rating": 9.0
+    },
+    {
+      "userId": "U028",
+      "itemId": "B036",
+      "rating": 9.0
+    },
+    {
+      "userId": "U028",
+      "itemId": "B045",
+      "rating": 8.0
+    },
+    {
+      "userId": "U028",
+      "itemId": "B050",
+      "rating": 7.0
+    },
+    {
+      "userId": "U028",
+      "itemId": "B051",
+      "rating": 7.0
+    },
+    {
+      "userId": "U028",
+      "itemId": "B053",
+      "rating": 10.0
+    },
+    {
+      "userId": "U028",
+      "itemId": "B054",
+      "rating": 8.0
+    },
+    {
+      "userId": "U028",
+      "itemId": "B064",
+      "rating": 8.0
+    },
+    {
+      "userId": "U028",
+      "itemId": "B084",
+      "rating": 10.0
+    },
+    {
+      "userId": "U029",
+      "itemId": "B008",
+      "rating": 9.0
+    },
+    {
+      "userId": "U029",
+      "itemId": "B009",
+      "rating": 8.0
+    },
+    {
+      "userId": "U029",
+      "itemId": "B010",
+      "rating": 10.0
+    },
+    {
+      "userId": "U029",
+      "itemId": "B019",
+      "rating": 8.0
+    },
+    {
+      "userId": "U029",
+      "itemId": "B032",
+      "rating": 10.0
+    },
+    {
+      "userId": "U029",
+      "itemId": "B045",
+      "rating": 9.0
+    },
+    {
+      "userId": "U029",
+      "itemId": "B048",
+      "rating": 7.0
+    },
+    {
+      "userId": "U029",
+      "itemId": "B050",
+      "rating": 9.0
+    },
+    {
+      "userId": "U029",
+      "itemId": "B051",
+      "rating": 9.0
+    },
+    {
+      "userId": "U029",
+      "itemId": "B052",
+      "rating": 10.0
+    },
+    {
+      "userId": "U029",
+      "itemId": "B063",
+      "rating": 9.0
+    },
+    {
+      "userId": "U029",
+      "itemId": "B070",
+      "rating": 8.0
+    },
+    {
+      "userId": "U029",
+      "itemId": "B078",
+      "rating": 9.0
+    },
+    {
+      "userId": "U029",
+      "itemId": "B081",
+      "rating": 10.0
+    },
+    {
+      "userId": "U029",
+      "itemId": "B087",
+      "rating": 9.0
+    },
+    {
+      "userId": "U029",
+      "itemId": "B105",
+      "rating": 8.0
+    },
+    {
+      "userId": "U030",
+      "itemId": "B002",
+      "rating": 10.0
+    },
+    {
+      "userId": "U030",
+      "itemId": "B004",
+      "rating": 8.0
+    },
+    {
+      "userId": "U030",
+      "itemId": "B013",
+      "rating": 10.0
+    },
+    {
+      "userId": "U030",
+      "itemId": "B015",
+      "rating": 10.0
+    },
+    {
+      "userId": "U030",
+      "itemId": "B016",
+      "rating": 8.0
+    },
+    {
+      "userId": "U030",
+      "itemId": "B017",
+      "rating": 8.0
+    },
+    {
+      "userId": "U030",
+      "itemId": "B018",
+      "rating": 8.0
+    },
+    {
+      "userId": "U030",
+      "itemId": "B026",
+      "rating": 10.0
+    },
+    {
+      "userId": "U030",
+      "itemId": "B037",
+      "rating": 7.0
+    },
+    {
+      "userId": "U030",
+      "itemId": "B040",
+      "rating": 9.0
+    },
+    {
+      "userId": "U030",
+      "itemId": "B043",
+      "rating": 10.0
+    },
+    {
+      "userId": "U030",
+      "itemId": "B046",
+      "rating": 10.0
+    },
+    {
+      "userId": "U030",
+      "itemId": "B055",
+      "rating": 8.0
+    },
+    {
+      "userId": "U030",
+      "itemId": "B063",
+      "rating": 10.0
+    },
+    {
+      "userId": "U030",
+      "itemId": "B071",
+      "rating": 8.0
+    },
+    {
+      "userId": "U030",
+      "itemId": "B101",
+      "rating": 9.0
+    },
+    {
+      "userId": "U031",
+      "itemId": "B001",
+      "rating": 9.0
+    },
+    {
+      "userId": "U031",
+      "itemId": "B003",
+      "rating": 8.0
+    },
+    {
+      "userId": "U031",
+      "itemId": "B007",
+      "rating": 7.0
+    },
+    {
+      "userId": "U031",
+      "itemId": "B010",
+      "rating": 8.0
+    },
+    {
+      "userId": "U031",
+      "itemId": "B014",
+      "rating": 9.0
+    },
+    {
+      "userId": "U031",
+      "itemId": "B023",
+      "rating": 8.0
+    },
+    {
+      "userId": "U031",
+      "itemId": "B029",
+      "rating": 9.0
+    },
+    {
+      "userId": "U031",
+      "itemId": "B034",
+      "rating": 9.0
+    },
+    {
+      "userId": "U031",
+      "itemId": "B042",
+      "rating": 5.0
+    },
+    {
+      "userId": "U031",
+      "itemId": "B044",
+      "rating": 6.0
+    },
+    {
+      "userId": "U031",
+      "itemId": "B061",
+      "rating": 6.0
+    },
+    {
+      "userId": "U031",
+      "itemId": "B072",
+      "rating": 8.0
+    },
+    {
+      "userId": "U031",
+      "itemId": "B082",
+      "rating": 10.0
+    },
+    {
+      "userId": "U031",
+      "itemId": "B096",
+      "rating": 8.0
+    },
+    {
+      "userId": "U031",
+      "itemId": "B101",
+      "rating": 4.0
+    },
+    {
+      "userId": "U031",
+      "itemId": "B113",
+      "rating": 2.0
+    },
+    {
+      "userId": "U032",
+      "itemId": "B001",
+      "rating": 9.0
+    },
+    {
+      "userId": "U032",
+      "itemId": "B002",
+      "rating": 9.0
+    },
+    {
+      "userId": "U032",
+      "itemId": "B005",
+      "rating": 8.0
+    },
+    {
+      "userId": "U032",
+      "itemId": "B009",
+      "rating": 7.0
+    },
+    {
+      "userId": "U032",
+      "itemId": "B030",
+      "rating": 8.0
+    },
+    {
+      "userId": "U032",
+      "itemId": "B045",
+      "rating": 8.0
+    },
+    {
+      "userId": "U032",
+      "itemId": "B046",
+      "rating": 7.0
+    },
+    {
+      "userId": "U032",
+      "itemId": "B057",
+      "rating": 9.0
+    },
+    {
+      "userId": "U032",
+      "itemId": "B062",
+      "rating": 1.0
+    },
+    {
+      "userId": "U032",
+      "itemId": "B074",
+      "rating": 9.0
+    },
+    {
+      "userId": "U032",
+      "itemId": "B085",
+      "rating": 8.0
+    },
+    {
+      "userId": "U032",
+      "itemId": "B092",
+      "rating": 8.0
+    },
+    {
+      "userId": "U032",
+      "itemId": "B094",
+      "rating": 7.0
+    },
+    {
+      "userId": "U032",
+      "itemId": "B095",
+      "rating": 8.0
+    },
+    {
+      "userId": "U032",
+      "itemId": "B099",
+      "rating": 10.0
+    },
+    {
+      "userId": "U032",
+      "itemId": "B114",
+      "rating": 7.0
+    },
+    {
+      "userId": "U033",
+      "itemId": "B001",
+      "rating": 8.0
+    },
+    {
+      "userId": "U033",
+      "itemId": "B010",
+      "rating": 10.0
+    },
+    {
+      "userId": "U033",
+      "itemId": "B013",
+      "rating": 9.0
+    },
+    {
+      "userId": "U033",
+      "itemId": "B014",
+      "rating": 7.0
+    },
+    {
+      "userId": "U033",
+      "itemId": "B022",
+      "rating": 7.0
+    },
+    {
+      "userId": "U033",
+      "itemId": "B024",
+      "rating": 9.0
+    },
+    {
+      "userId": "U033",
+      "itemId": "B033",
+      "rating": 9.0
+    },
+    {
+      "userId": "U033",
+      "itemId": "B039",
+      "rating": 8.0
+    },
+    {
+      "userId": "U033",
+      "itemId": "B040",
+      "rating": 10.0
+    },
+    {
+      "userId": "U033",
+      "itemId": "B043",
+      "rating": 6.0
+    },
+    {
+      "userId": "U033",
+      "itemId": "B046",
+      "rating": 2.0
+    },
+    {
+      "userId": "U033",
+      "itemId": "B051",
+      "rating": 9.0
+    },
+    {
+      "userId": "U033",
+      "itemId": "B052",
+      "rating": 9.0
+    },
+    {
+      "userId": "U033",
+      "itemId": "B089",
+      "rating": 7.0
+    },
+    {
+      "userId": "U033",
+      "itemId": "B097",
+      "rating": 8.0
+    },
+    {
+      "userId": "U033",
+      "itemId": "B118",
+      "rating": 10.0
+    },
+    {
+      "userId": "U034",
+      "itemId": "B008",
+      "rating": 7.0
+    },
+    {
+      "userId": "U034",
+      "itemId": "B024",
+      "rating": 8.0
+    },
+    {
+      "userId": "U034",
+      "itemId": "B027",
+      "rating": 7.0
+    },
+    {
+      "userId": "U034",
+      "itemId": "B029",
+      "rating": 8.0
+    },
+    {
+      "userId": "U034",
+      "itemId": "B030",
+      "rating": 8.0
+    },
+    {
+      "userId": "U034",
+      "itemId": "B032",
+      "rating": 9.0
+    },
+    {
+      "userId": "U034",
+      "itemId": "B035",
+      "rating": 9.0
+    },
+    {
+      "userId": "U034",
+      "itemId": "B040",
+      "rating": 9.0
+    },
+    {
+      "userId": "U034",
+      "itemId": "B045",
+      "rating": 8.0
+    },
+    {
+      "userId": "U034",
+      "itemId": "B054",
+      "rating": 10.0
+    },
+    {
+      "userId": "U034",
+      "itemId": "B055",
+      "rating": 8.0
+    },
+    {
+      "userId": "U034",
+      "itemId": "B066",
+      "rating": 9.0
+    },
+    {
+      "userId": "U034",
+      "itemId": "B089",
+      "rating": 9.0
+    },
+    {
+      "userId": "U034",
+      "itemId": "B090",
+      "rating": 10.0
+    },
+    {
+      "userId": "U034",
+      "itemId": "B094",
+      "rating": 8.0
+    },
+    {
+      "userId": "U034",
+      "itemId": "B112",
+      "rating": 7.0
+    },
+    {
+      "userId": "U035",
+      "itemId": "B008",
+      "rating": 6.0
+    },
+    {
+      "userId": "U035",
+      "itemId": "B009",
+      "rating": 8.0
+    },
+    {
+      "userId": "U035",
+      "itemId": "B030",
+      "rating": 9.0
+    },
+    {
+      "userId": "U035",
+      "itemId": "B031",
+      "rating": 7.0
+    },
+    {
+      "userId": "U035",
+      "itemId": "B035",
+      "rating": 9.0
+    },
+    {
+      "userId": "U035",
+      "itemId": "B037",
+      "rating": 9.0
+    },
+    {
+      "userId": "U035",
+      "itemId": "B043",
+      "rating": 5.0
+    },
+    {
+      "userId": "U035",
+      "itemId": "B053",
+      "rating": 7.0
+    },
+    {
+      "userId": "U035",
+      "itemId": "B060",
+      "rating": 9.0
+    },
+    {
+      "userId": "U035",
+      "itemId": "B068",
+      "rating": 8.0
+    },
+    {
+      "userId": "U035",
+      "itemId": "B070",
+      "rating": 8.0
+    },
+    {
+      "userId": "U035",
+      "itemId": "B076",
+      "rating": 7.0
+    },
+    {
+      "userId": "U035",
+      "itemId": "B082",
+      "rating": 7.0
+    },
+    {
+      "userId": "U035",
+      "itemId": "B084",
+      "rating": 9.0
+    },
+    {
+      "userId": "U035",
+      "itemId": "B097",
+      "rating": 8.0
+    },
+    {
+      "userId": "U036",
+      "itemId": "B003",
+      "rating": 6.0
+    },
+    {
+      "userId": "U036",
+      "itemId": "B009",
+      "rating": 7.0
+    },
+    {
+      "userId": "U036",
+      "itemId": "B011",
+      "rating": 8.0
+    },
+    {
+      "userId": "U036",
+      "itemId": "B012",
+      "rating": 8.0
+    },
+    {
+      "userId": "U036",
+      "itemId": "B025",
+      "rating": 6.0
+    },
+    {
+      "userId": "U036",
+      "itemId": "B035",
+      "rating": 8.0
+    },
+    {
+      "userId": "U036",
+      "itemId": "B039",
+      "rating": 8.0
+    },
+    {
+      "userId": "U036",
+      "itemId": "B055",
+      "rating": 7.0
+    },
+    {
+      "userId": "U036",
+      "itemId": "B063",
+      "rating": 10.0
+    },
+    {
+      "userId": "U036",
+      "itemId": "B070",
+      "rating": 10.0
+    },
+    {
+      "userId": "U036",
+      "itemId": "B071",
+      "rating": 9.0
+    },
+    {
+      "userId": "U036",
+      "itemId": "B074",
+      "rating": 7.0
+    },
+    {
+      "userId": "U036",
+      "itemId": "B089",
+      "rating": 10.0
+    },
+    {
+      "userId": "U036",
+      "itemId": "B093",
+      "rating": 9.0
+    },
+    {
+      "userId": "U037",
+      "itemId": "B004",
+      "rating": 10.0
+    },
+    {
+      "userId": "U037",
+      "itemId": "B009",
+      "rating": 10.0
+    },
+    {
+      "userId": "U037",
+      "itemId": "B010",
+      "rating": 8.0
+    },
+    {
+      "userId": "U037",
+      "itemId": "B014",
+      "rating": 9.0
+    },
+    {
+      "userId": "U037",
+      "itemId": "B022",
+      "rating": 10.0
+    },
+    {
+      "userId": "U037",
+      "itemId": "B031",
+      "rating": 10.0
+    },
+    {
+      "userId": "U037",
+      "itemId": "B037",
+      "rating": 10.0
+    },
+    {
+      "userId": "U037",
+      "itemId": "B048",
+      "rating": 8.0
+    },
+    {
+      "userId": "U037",
+      "itemId": "B050",
+      "rating": 8.0
+    },
+    {
+      "userId": "U037",
+      "itemId": "B051",
+      "rating": 9.0
+    },
+    {
+      "userId": "U037",
+      "itemId": "B052",
+      "rating": 8.0
+    },
+    {
+      "userId": "U037",
+      "itemId": "B063",
+      "rating": 9.0
+    },
+    {
+      "userId": "U037",
+      "itemId": "B071",
+      "rating": 9.0
+    },
+    {
+      "userId": "U037",
+      "itemId": "B090",
+      "rating": 8.0
+    },
+    {
+      "userId": "U038",
+      "itemId": "B006",
+      "rating": 10.0
+    },
+    {
+      "userId": "U038",
+      "itemId": "B008",
+      "rating": 9.0
+    },
+    {
+      "userId": "U038",
+      "itemId": "B016",
+      "rating": 9.0
+    },
+    {
+      "userId": "U038",
+      "itemId": "B020",
+      "rating": 9.0
+    },
+    {
+      "userId": "U038",
+      "itemId": "B021",
+      "rating": 10.0
+    },
+    {
+      "userId": "U038",
+      "itemId": "B026",
+      "rating": 7.0
+    },
+    {
+      "userId": "U038",
+      "itemId": "B028",
+      "rating": 9.0
+    },
+    {
+      "userId": "U038",
+      "itemId": "B038",
+      "rating": 8.0
+    },
+    {
+      "userId": "U038",
+      "itemId": "B047",
+      "rating": 7.0
+    },
+    {
+      "userId": "U038",
+      "itemId": "B058",
+      "rating": 10.0
+    },
+    {
+      "userId": "U038",
+      "itemId": "B065",
+      "rating": 8.0
+    },
+    {
+      "userId": "U038",
+      "itemId": "B070",
+      "rating": 9.0
+    },
+    {
+      "userId": "U038",
+      "itemId": "B078",
+      "rating": 9.0
+    },
+    {
+      "userId": "U038",
+      "itemId": "B113",
+      "rating": 6.0
+    },
+    {
+      "userId": "U039",
+      "itemId": "B001",
+      "rating": 5.0
+    },
+    {
+      "userId": "U039",
+      "itemId": "B006",
+      "rating": 9.0
+    },
+    {
+      "userId": "U039",
+      "itemId": "B007",
+      "rating": 8.0
+    },
+    {
+      "userId": "U039",
+      "itemId": "B009",
+      "rating": 5.0
+    },
+    {
+      "userId": "U039",
+      "itemId": "B018",
+      "rating": 7.0
+    },
+    {
+      "userId": "U039",
+      "itemId": "B019",
+      "rating": 8.0
+    },
+    {
+      "userId": "U039",
+      "itemId": "B025",
+      "rating": 5.0
+    },
+    {
+      "userId": "U039",
+      "itemId": "B035",
+      "rating": 5.0
+    },
+    {
+      "userId": "U039",
+      "itemId": "B046",
+      "rating": 8.0
+    },
+    {
+      "userId": "U039",
+      "itemId": "B061",
+      "rating": 8.0
+    },
+    {
+      "userId": "U039",
+      "itemId": "B074",
+      "rating": 6.0
+    },
+    {
+      "userId": "U039",
+      "itemId": "B081",
+      "rating": 8.0
+    },
+    {
+      "userId": "U039",
+      "itemId": "B088",
+      "rating": 9.0
+    },
+    {
+      "userId": "U039",
+      "itemId": "B102",
+      "rating": 5.0
+    },
+    {
+      "userId": "U040",
+      "itemId": "B002",
+      "rating": 7.0
+    },
+    {
+      "userId": "U040",
+      "itemId": "B003",
+      "rating": 8.0
+    },
+    {
+      "userId": "U040",
+      "itemId": "B006",
+      "rating": 8.0
+    },
+    {
+      "userId": "U040",
+      "itemId": "B008",
+      "rating": 9.0
+    },
+    {
+      "userId": "U040",
+      "itemId": "B015",
+      "rating": 10.0
+    },
+    {
+      "userId": "U040",
+      "itemId": "B021",
+      "rating": 7.0
+    },
+    {
+      "userId": "U040",
+      "itemId": "B033",
+      "rating": 10.0
+    },
+    {
+      "userId": "U040",
+      "itemId": "B034",
+      "rating": 10.0
+    },
+    {
+      "userId": "U040",
+      "itemId": "B056",
+      "rating": 8.0
+    },
+    {
+      "userId": "U040",
+      "itemId": "B061",
+      "rating": 8.0
+    },
+    {
+      "userId": "U040",
+      "itemId": "B064",
+      "rating": 8.0
+    },
+    {
+      "userId": "U040",
+      "itemId": "B069",
+      "rating": 10.0
+    },
+    {
+      "userId": "U040",
+      "itemId": "B070",
+      "rating": 9.0
+    },
+    {
+      "userId": "U040",
+      "itemId": "B098",
+      "rating": 9.0
+    },
+    {
+      "userId": "U041",
+      "itemId": "B001",
+      "rating": 8.0
+    },
+    {
+      "userId": "U041",
+      "itemId": "B004",
+      "rating": 8.0
+    },
+    {
+      "userId": "U041",
+      "itemId": "B006",
+      "rating": 6.0
+    },
+    {
+      "userId": "U041",
+      "itemId": "B011",
+      "rating": 8.0
+    },
+    {
+      "userId": "U041",
+      "itemId": "B021",
+      "rating": 9.0
+    },
+    {
+      "userId": "U041",
+      "itemId": "B022",
+      "rating": 9.0
+    },
+    {
+      "userId": "U041",
+      "itemId": "B024",
+      "rating": 8.0
+    },
+    {
+      "userId": "U041",
+      "itemId": "B026",
+      "rating": 8.0
+    },
+    {
+      "userId": "U041",
+      "itemId": "B030",
+      "rating": 9.0
+    },
+    {
+      "userId": "U041",
+      "itemId": "B041",
+      "rating": 6.0
+    },
+    {
+      "userId": "U041",
+      "itemId": "B044",
+      "rating": 6.0
+    },
+    {
+      "userId": "U041",
+      "itemId": "B078",
+      "rating": 10.0
+    },
+    {
+      "userId": "U041",
+      "itemId": "B081",
+      "rating": 9.0
+    },
+    {
+      "userId": "U041",
+      "itemId": "B107",
+      "rating": 9.0
+    },
+    {
+      "userId": "U042",
+      "itemId": "B006",
+      "rating": 10.0
+    },
+    {
+      "userId": "U042",
+      "itemId": "B008",
+      "rating": 8.0
+    },
+    {
+      "userId": "U042",
+      "itemId": "B017",
+      "rating": 9.0
+    },
+    {
+      "userId": "U042",
+      "itemId": "B020",
+      "rating": 10.0
+    },
+    {
+      "userId": "U042",
+      "itemId": "B028",
+      "rating": 6.0
+    },
+    {
+      "userId": "U042",
+      "itemId": "B048",
+      "rating": 7.0
+    },
+    {
+      "userId": "U042",
+      "itemId": "B068",
+      "rating": 7.0
+    },
+    {
+      "userId": "U042",
+      "itemId": "B084",
+      "rating": 7.0
+    },
+    {
+      "userId": "U042",
+      "itemId": "B091",
+      "rating": 5.0
+    },
+    {
+      "userId": "U042",
+      "itemId": "B092",
+      "rating": 9.0
+    },
+    {
+      "userId": "U042",
+      "itemId": "B097",
+      "rating": 9.0
+    },
+    {
+      "userId": "U042",
+      "itemId": "B106",
+      "rating": 10.0
+    },
+    {
+      "userId": "U042",
+      "itemId": "B108",
+      "rating": 9.0
+    },
+    {
+      "userId": "U042",
+      "itemId": "B109",
+      "rating": 8.0
+    },
+    {
+      "userId": "U043",
+      "itemId": "B001",
+      "rating": 10.0
+    },
+    {
+      "userId": "U043",
+      "itemId": "B009",
+      "rating": 10.0
+    },
+    {
+      "userId": "U043",
+      "itemId": "B011",
+      "rating": 10.0
+    },
+    {
+      "userId": "U043",
+      "itemId": "B012",
+      "rating": 10.0
+    },
+    {
+      "userId": "U043",
+      "itemId": "B015",
+      "rating": 7.0
+    },
+    {
+      "userId": "U043",
+      "itemId": "B024",
+      "rating": 9.0
+    },
+    {
+      "userId": "U043",
+      "itemId": "B035",
+      "rating": 10.0
+    },
+    {
+      "userId": "U043",
+      "itemId": "B036",
+      "rating": 10.0
+    },
+    {
+      "userId": "U043",
+      "itemId": "B056",
+      "rating": 9.0
+    },
+    {
+      "userId": "U043",
+      "itemId": "B067",
+      "rating": 10.0
+    },
+    {
+      "userId": "U043",
+      "itemId": "B074",
+      "rating": 10.0
+    },
+    {
+      "userId": "U043",
+      "itemId": "B089",
+      "rating": 10.0
+    },
+    {
+      "userId": "U043",
+      "itemId": "B101",
+      "rating": 10.0
+    },
+    {
+      "userId": "U043",
+      "itemId": "B112",
+      "rating": 10.0
+    },
+    {
+      "userId": "U044",
+      "itemId": "B013",
+      "rating": 10.0
+    },
+    {
+      "userId": "U044",
+      "itemId": "B020",
+      "rating": 8.0
+    },
+    {
+      "userId": "U044",
+      "itemId": "B021",
+      "rating": 8.0
+    },
+    {
+      "userId": "U044",
+      "itemId": "B022",
+      "rating": 8.0
+    },
+    {
+      "userId": "U044",
+      "itemId": "B032",
+      "rating": 10.0
+    },
+    {
+      "userId": "U044",
+      "itemId": "B033",
+      "rating": 10.0
+    },
+    {
+      "userId": "U044",
+      "itemId": "B038",
+      "rating": 8.0
+    },
+    {
+      "userId": "U044",
+      "itemId": "B041",
+      "rating": 6.0
+    },
+    {
+      "userId": "U044",
+      "itemId": "B046",
+      "rating": 8.0
+    },
+    {
+      "userId": "U044",
+      "itemId": "B065",
+      "rating": 5.0
+    },
+    {
+      "userId": "U044",
+      "itemId": "B073",
+      "rating": 5.0
+    },
+    {
+      "userId": "U044",
+      "itemId": "B081",
+      "rating": 5.0
+    },
+    {
+      "userId": "U044",
+      "itemId": "B108",
+      "rating": 8.0
+    },
+    {
+      "userId": "U044",
+      "itemId": "B112",
+      "rating": 5.0
+    },
+    {
+      "userId": "U045",
+      "itemId": "B005",
+      "rating": 10.0
+    },
+    {
+      "userId": "U045",
+      "itemId": "B006",
+      "rating": 8.0
+    },
+    {
+      "userId": "U045",
+      "itemId": "B015",
+      "rating": 8.0
+    },
+    {
+      "userId": "U045",
+      "itemId": "B017",
+      "rating": 10.0
+    },
+    {
+      "userId": "U045",
+      "itemId": "B030",
+      "rating": 9.0
+    },
+    {
+      "userId": "U045",
+      "itemId": "B042",
+      "rating": 9.0
+    },
+    {
+      "userId": "U045",
+      "itemId": "B045",
+      "rating": 9.0
+    },
+    {
+      "userId": "U045",
+      "itemId": "B049",
+      "rating": 8.0
+    },
+    {
+      "userId": "U045",
+      "itemId": "B067",
+      "rating": 9.0
+    },
+    {
+      "userId": "U045",
+      "itemId": "B075",
+      "rating": 9.0
+    },
+    {
+      "userId": "U045",
+      "itemId": "B080",
+      "rating": 7.0
+    },
+    {
+      "userId": "U045",
+      "itemId": "B085",
+      "rating": 9.0
+    },
+    {
+      "userId": "U045",
+      "itemId": "B098",
+      "rating": 9.0
+    },
+    {
+      "userId": "U045",
+      "itemId": "B102",
+      "rating": 9.0
+    },
+    {
+      "userId": "U046",
+      "itemId": "B001",
+      "rating": 6.0
+    },
+    {
+      "userId": "U046",
+      "itemId": "B017",
+      "rating": 3.0
+    },
+    {
+      "userId": "U046",
+      "itemId": "B021",
+      "rating": 9.0
+    },
+    {
+      "userId": "U046",
+      "itemId": "B024",
+      "rating": 8.0
+    },
+    {
+      "userId": "U046",
+      "itemId": "B028",
+      "rating": 8.0
+    },
+    {
+      "userId": "U046",
+      "itemId": "B032",
+      "rating": 10.0
+    },
+    {
+      "userId": "U046",
+      "itemId": "B037",
+      "rating": 6.0
+    },
+    {
+      "userId": "U046",
+      "itemId": "B047",
+      "rating": 8.0
+    },
+    {
+      "userId": "U046",
+      "itemId": "B075",
+      "rating": 4.0
+    },
+    {
+      "userId": "U046",
+      "itemId": "B088",
+      "rating": 7.0
+    },
+    {
+      "userId": "U046",
+      "itemId": "B092",
+      "rating": 9.0
+    },
+    {
+      "userId": "U046",
+      "itemId": "B097",
+      "rating": 5.0
+    },
+    {
+      "userId": "U046",
+      "itemId": "B113",
+      "rating": 4.0
+    },
+    {
+      "userId": "U046",
+      "itemId": "B119",
+      "rating": 7.0
+    },
+    {
+      "userId": "U047",
+      "itemId": "B007",
+      "rating": 9.0
+    },
+    {
+      "userId": "U047",
+      "itemId": "B008",
+      "rating": 8.0
+    },
+    {
+      "userId": "U047",
+      "itemId": "B009",
+      "rating": 10.0
+    },
+    {
+      "userId": "U047",
+      "itemId": "B013",
+      "rating": 8.0
+    },
+    {
+      "userId": "U047",
+      "itemId": "B014",
+      "rating": 10.0
+    },
+    {
+      "userId": "U047",
+      "itemId": "B017",
+      "rating": 10.0
+    },
+    {
+      "userId": "U047",
+      "itemId": "B023",
+      "rating": 7.0
+    },
+    {
+      "userId": "U047",
+      "itemId": "B025",
+      "rating": 9.0
+    },
+    {
+      "userId": "U047",
+      "itemId": "B027",
+      "rating": 10.0
+    },
+    {
+      "userId": "U047",
+      "itemId": "B034",
+      "rating": 9.0
+    },
+    {
+      "userId": "U047",
+      "itemId": "B039",
+      "rating": 2.0
+    },
+    {
+      "userId": "U047",
+      "itemId": "B044",
+      "rating": 9.0
+    },
+    {
+      "userId": "U047",
+      "itemId": "B059",
+      "rating": 9.0
+    },
+    {
+      "userId": "U047",
+      "itemId": "B112",
+      "rating": 1.0
+    },
+    {
+      "userId": "U048",
+      "itemId": "B009",
+      "rating": 8.0
+    },
+    {
+      "userId": "U048",
+      "itemId": "B011",
+      "rating": 7.0
+    },
+    {
+      "userId": "U048",
+      "itemId": "B012",
+      "rating": 7.0
+    },
+    {
+      "userId": "U048",
+      "itemId": "B013",
+      "rating": 9.0
+    },
+    {
+      "userId": "U048",
+      "itemId": "B024",
+      "rating": 5.0
+    },
+    {
+      "userId": "U048",
+      "itemId": "B026",
+      "rating": 10.0
+    },
+    {
+      "userId": "U048",
+      "itemId": "B030",
+      "rating": 9.0
+    },
+    {
+      "userId": "U048",
+      "itemId": "B042",
+      "rating": 8.0
+    },
+    {
+      "userId": "U048",
+      "itemId": "B053",
+      "rating": 7.0
+    },
+    {
+      "userId": "U048",
+      "itemId": "B056",
+      "rating": 8.0
+    },
+    {
+      "userId": "U048",
+      "itemId": "B069",
+      "rating": 6.0
+    },
+    {
+      "userId": "U048",
+      "itemId": "B101",
+      "rating": 8.0
+    },
+    {
+      "userId": "U048",
+      "itemId": "B115",
+      "rating": 5.0
+    },
+    {
+      "userId": "U049",
+      "itemId": "B007",
+      "rating": 7.0
+    },
+    {
+      "userId": "U049",
+      "itemId": "B008",
+      "rating": 9.0
+    },
+    {
+      "userId": "U049",
+      "itemId": "B022",
+      "rating": 5.0
+    },
+    {
+      "userId": "U049",
+      "itemId": "B031",
+      "rating": 8.0
+    },
+    {
+      "userId": "U049",
+      "itemId": "B037",
+      "rating": 8.0
+    },
+    {
+      "userId": "U049",
+      "itemId": "B048",
+      "rating": 6.0
+    },
+    {
+      "userId": "U049",
+      "itemId": "B049",
+      "rating": 8.0
+    },
+    {
+      "userId": "U049",
+      "itemId": "B058",
+      "rating": 7.0
+    },
+    {
+      "userId": "U049",
+      "itemId": "B062",
+      "rating": 8.0
+    },
+    {
+      "userId": "U049",
+      "itemId": "B080",
+      "rating": 9.0
+    },
+    {
+      "userId": "U049",
+      "itemId": "B082",
+      "rating": 8.0
+    },
+    {
+      "userId": "U049",
+      "itemId": "B096",
+      "rating": 9.0
+    },
+    {
+      "userId": "U049",
+      "itemId": "B099",
+      "rating": 10.0
+    },
+    {
+      "userId": "U050",
+      "itemId": "B004",
+      "rating": 10.0
+    },
+    {
+      "userId": "U050",
+      "itemId": "B007",
+      "rating": 10.0
+    },
+    {
+      "userId": "U050",
+      "itemId": "B009",
+      "rating": 9.0
+    },
+    {
+      "userId": "U050",
+      "itemId": "B012",
+      "rating": 9.0
+    },
+    {
+      "userId": "U050",
+      "itemId": "B017",
+      "rating": 10.0
+    },
+    {
+      "userId": "U050",
+      "itemId": "B027",
+      "rating": 9.0
+    },
+    {
+      "userId": "U050",
+      "itemId": "B035",
+      "rating": 8.0
+    },
+    {
+      "userId": "U050",
+      "itemId": "B036",
+      "rating": 7.0
+    },
+    {
+      "userId": "U050",
+      "itemId": "B053",
+      "rating": 8.0
+    },
+    {
+      "userId": "U050",
+      "itemId": "B066",
+      "rating": 8.0
+    },
+    {
+      "userId": "U050",
+      "itemId": "B079",
+      "rating": 9.0
+    },
+    {
+      "userId": "U050",
+      "itemId": "B083",
+      "rating": 9.0
+    },
+    {
+      "userId": "U050",
+      "itemId": "B101",
+      "rating": 8.0
+    },
+    {
+      "userId": "U051",
+      "itemId": "B002",
+      "rating": 9.0
+    },
+    {
+      "userId": "U051",
+      "itemId": "B011",
+      "rating": 8.0
+    },
+    {
+      "userId": "U051",
+      "itemId": "B020",
+      "rating": 6.0
+    },
+    {
+      "userId": "U051",
+      "itemId": "B023",
+      "rating": 8.0
+    },
+    {
+      "userId": "U051",
+      "itemId": "B026",
+      "rating": 7.0
+    },
+    {
+      "userId": "U051",
+      "itemId": "B027",
+      "rating": 7.0
+    },
+    {
+      "userId": "U051",
+      "itemId": "B035",
+      "rating": 8.0
+    },
+    {
+      "userId": "U051",
+      "itemId": "B041",
+      "rating": 6.0
+    },
+    {
+      "userId": "U051",
+      "itemId": "B075",
+      "rating": 10.0
+    },
+    {
+      "userId": "U051",
+      "itemId": "B077",
+      "rating": 10.0
+    },
+    {
+      "userId": "U051",
+      "itemId": "B078",
+      "rating": 9.0
+    },
+    {
+      "userId": "U051",
+      "itemId": "B083",
+      "rating": 8.0
+    },
+    {
+      "userId": "U051",
+      "itemId": "B097",
+      "rating": 10.0
+    },
+    {
+      "userId": "U052",
+      "itemId": "B001",
+      "rating": 9.0
+    },
+    {
+      "userId": "U052",
+      "itemId": "B009",
+      "rating": 9.0
+    },
+    {
+      "userId": "U052",
+      "itemId": "B011",
+      "rating": 9.0
+    },
+    {
+      "userId": "U052",
+      "itemId": "B012",
+      "rating": 8.0
+    },
+    {
+      "userId": "U052",
+      "itemId": "B018",
+      "rating": 8.0
+    },
+    {
+      "userId": "U052",
+      "itemId": "B024",
+      "rating": 7.0
+    },
+    {
+      "userId": "U052",
+      "itemId": "B039",
+      "rating": 8.0
+    },
+    {
+      "userId": "U052",
+      "itemId": "B056",
+      "rating": 8.0
+    },
+    {
+      "userId": "U052",
+      "itemId": "B057",
+      "rating": 9.0
+    },
+    {
+      "userId": "U052",
+      "itemId": "B078",
+      "rating": 8.0
+    },
+    {
+      "userId": "U052",
+      "itemId": "B086",
+      "rating": 8.0
+    },
+    {
+      "userId": "U052",
+      "itemId": "B109",
+      "rating": 5.0
+    },
+    {
+      "userId": "U052",
+      "itemId": "B111",
+      "rating": 6.0
+    },
+    {
+      "userId": "U053",
+      "itemId": "B001",
+      "rating": 9.0
+    },
+    {
+      "userId": "U053",
+      "itemId": "B002",
+      "rating": 5.0
+    },
+    {
+      "userId": "U053",
+      "itemId": "B003",
+      "rating": 9.0
+    },
+    {
+      "userId": "U053",
+      "itemId": "B004",
+      "rating": 9.0
+    },
+    {
+      "userId": "U053",
+      "itemId": "B016",
+      "rating": 9.0
+    },
+    {
+      "userId": "U053",
+      "itemId": "B022",
+      "rating": 10.0
+    },
+    {
+      "userId": "U053",
+      "itemId": "B046",
+      "rating": 9.0
+    },
+    {
+      "userId": "U053",
+      "itemId": "B061",
+      "rating": 9.0
+    },
+    {
+      "userId": "U053",
+      "itemId": "B075",
+      "rating": 9.0
+    },
+    {
+      "userId": "U053",
+      "itemId": "B096",
+      "rating": 8.0
+    },
+    {
+      "userId": "U053",
+      "itemId": "B106",
+      "rating": 10.0
+    },
+    {
+      "userId": "U053",
+      "itemId": "B113",
+      "rating": 7.0
+    },
+    {
+      "userId": "U053",
+      "itemId": "B115",
+      "rating": 9.0
+    },
+    {
+      "userId": "U054",
+      "itemId": "B002",
+      "rating": 10.0
+    },
+    {
+      "userId": "U054",
+      "itemId": "B005",
+      "rating": 9.0
+    },
+    {
+      "userId": "U054",
+      "itemId": "B006",
+      "rating": 7.0
+    },
+    {
+      "userId": "U054",
+      "itemId": "B016",
+      "rating": 8.0
+    },
+    {
+      "userId": "U054",
+      "itemId": "B019",
+      "rating": 8.0
+    },
+    {
+      "userId": "U054",
+      "itemId": "B020",
+      "rating": 9.0
+    },
+    {
+      "userId": "U054",
+      "itemId": "B037",
+      "rating": 10.0
+    },
+    {
+      "userId": "U054",
+      "itemId": "B038",
+      "rating": 7.0
+    },
+    {
+      "userId": "U054",
+      "itemId": "B043",
+      "rating": 5.0
+    },
+    {
+      "userId": "U054",
+      "itemId": "B057",
+      "rating": 10.0
+    },
+    {
+      "userId": "U054",
+      "itemId": "B058",
+      "rating": 8.0
+    },
+    {
+      "userId": "U054",
+      "itemId": "B078",
+      "rating": 9.0
+    },
+    {
+      "userId": "U054",
+      "itemId": "B080",
+      "rating": 10.0
+    },
+    {
+      "userId": "U055",
+      "itemId": "B003",
+      "rating": 5.0
+    },
+    {
+      "userId": "U055",
+      "itemId": "B004",
+      "rating": 8.0
+    },
+    {
+      "userId": "U055",
+      "itemId": "B009",
+      "rating": 6.0
+    },
+    {
+      "userId": "U055",
+      "itemId": "B025",
+      "rating": 8.0
+    },
+    {
+      "userId": "U055",
+      "itemId": "B039",
+      "rating": 5.0
+    },
+    {
+      "userId": "U055",
+      "itemId": "B045",
+      "rating": 8.0
+    },
+    {
+      "userId": "U055",
+      "itemId": "B047",
+      "rating": 5.0
+    },
+    {
+      "userId": "U055",
+      "itemId": "B057",
+      "rating": 8.0
+    },
+    {
+      "userId": "U055",
+      "itemId": "B068",
+      "rating": 4.0
+    },
+    {
+      "userId": "U055",
+      "itemId": "B076",
+      "rating": 5.0
+    },
+    {
+      "userId": "U055",
+      "itemId": "B102",
+      "rating": 3.0
+    },
+    {
+      "userId": "U055",
+      "itemId": "B107",
+      "rating": 7.0
+    },
+    {
+      "userId": "U055",
+      "itemId": "B110",
+      "rating": 5.0
+    },
+    {
+      "userId": "U056",
+      "itemId": "B001",
+      "rating": 8.0
+    },
+    {
+      "userId": "U056",
+      "itemId": "B009",
+      "rating": 8.0
+    },
+    {
+      "userId": "U056",
+      "itemId": "B011",
+      "rating": 8.0
+    },
+    {
+      "userId": "U056",
+      "itemId": "B012",
+      "rating": 8.0
+    },
+    {
+      "userId": "U056",
+      "itemId": "B022",
+      "rating": 10.0
+    },
+    {
+      "userId": "U056",
+      "itemId": "B024",
+      "rating": 6.0
+    },
+    {
+      "userId": "U056",
+      "itemId": "B036",
+      "rating": 8.0
+    },
+    {
+      "userId": "U056",
+      "itemId": "B040",
+      "rating": 9.0
+    },
+    {
+      "userId": "U056",
+      "itemId": "B045",
+      "rating": 9.0
+    },
+    {
+      "userId": "U056",
+      "itemId": "B062",
+      "rating": 9.0
+    },
+    {
+      "userId": "U056",
+      "itemId": "B069",
+      "rating": 9.0
+    },
+    {
+      "userId": "U056",
+      "itemId": "B086",
+      "rating": 6.0
+    },
+    {
+      "userId": "U056",
+      "itemId": "B095",
+      "rating": 10.0
+    },
+    {
+      "userId": "U057",
+      "itemId": "B001",
+      "rating": 8.0
+    },
+    {
+      "userId": "U057",
+      "itemId": "B007",
+      "rating": 8.0
+    },
+    {
+      "userId": "U057",
+      "itemId": "B008",
+      "rating": 9.0
+    },
+    {
+      "userId": "U057",
+      "itemId": "B015",
+      "rating": 9.0
+    },
+    {
+      "userId": "U057",
+      "itemId": "B017",
+      "rating": 9.0
+    },
+    {
+      "userId": "U057",
+      "itemId": "B019",
+      "rating": 10.0
+    },
+    {
+      "userId": "U057",
+      "itemId": "B021",
+      "rating": 9.0
+    },
+    {
+      "userId": "U057",
+      "itemId": "B023",
+      "rating": 5.0
+    },
+    {
+      "userId": "U057",
+      "itemId": "B029",
+      "rating": 8.0
+    },
+    {
+      "userId": "U057",
+      "itemId": "B041",
+      "rating": 7.0
+    },
+    {
+      "userId": "U057",
+      "itemId": "B043",
+      "rating": 7.0
+    },
+    {
+      "userId": "U057",
+      "itemId": "B067",
+      "rating": 5.0
+    },
+    {
+      "userId": "U057",
+      "itemId": "B079",
+      "rating": 8.0
+    },
+    {
+      "userId": "U058",
+      "itemId": "B009",
+      "rating": 9.0
+    },
+    {
+      "userId": "U058",
+      "itemId": "B019",
+      "rating": 8.0
+    },
+    {
+      "userId": "U058",
+      "itemId": "B032",
+      "rating": 6.0
+    },
+    {
+      "userId": "U058",
+      "itemId": "B050",
+      "rating": 10.0
+    },
+    {
+      "userId": "U058",
+      "itemId": "B051",
+      "rating": 10.0
+    },
+    {
+      "userId": "U058",
+      "itemId": "B052",
+      "rating": 10.0
+    },
+    {
+      "userId": "U058",
+      "itemId": "B063",
+      "rating": 9.0
+    },
+    {
+      "userId": "U058",
+      "itemId": "B071",
+      "rating": 10.0
+    },
+    {
+      "userId": "U058",
+      "itemId": "B072",
+      "rating": 9.0
+    },
+    {
+      "userId": "U058",
+      "itemId": "B089",
+      "rating": 10.0
+    },
+    {
+      "userId": "U058",
+      "itemId": "B097",
+      "rating": 8.0
+    },
+    {
+      "userId": "U058",
+      "itemId": "B102",
+      "rating": 7.0
+    },
+    {
+      "userId": "U058",
+      "itemId": "B110",
+      "rating": 10.0
+    },
+    {
+      "userId": "U059",
+      "itemId": "B002",
+      "rating": 6.0
+    },
+    {
+      "userId": "U059",
+      "itemId": "B005",
+      "rating": 7.0
+    },
+    {
+      "userId": "U059",
+      "itemId": "B008",
+      "rating": 7.0
+    },
+    {
+      "userId": "U059",
+      "itemId": "B011",
+      "rating": 8.0
+    },
+    {
+      "userId": "U059",
+      "itemId": "B012",
+      "rating": 7.0
+    },
+    {
+      "userId": "U059",
+      "itemId": "B016",
+      "rating": 8.0
+    },
+    {
+      "userId": "U059",
+      "itemId": "B022",
+      "rating": 8.0
+    },
+    {
+      "userId": "U059",
+      "itemId": "B023",
+      "rating": 7.0
+    },
+    {
+      "userId": "U059",
+      "itemId": "B032",
+      "rating": 8.0
+    },
+    {
+      "userId": "U059",
+      "itemId": "B057",
+      "rating": 9.0
+    },
+    {
+      "userId": "U059",
+      "itemId": "B060",
+      "rating": 9.0
+    },
+    {
+      "userId": "U059",
+      "itemId": "B063",
+      "rating": 10.0
+    },
+    {
+      "userId": "U059",
+      "itemId": "B071",
+      "rating": 8.0
+    },
+    {
+      "userId": "U060",
+      "itemId": "B001",
+      "rating": 10.0
+    },
+    {
+      "userId": "U060",
+      "itemId": "B005",
+      "rating": 10.0
+    },
+    {
+      "userId": "U060",
+      "itemId": "B010",
+      "rating": 10.0
+    },
+    {
+      "userId": "U060",
+      "itemId": "B015",
+      "rating": 9.0
+    },
+    {
+      "userId": "U060",
+      "itemId": "B019",
+      "rating": 5.0
+    },
+    {
+      "userId": "U060",
+      "itemId": "B028",
+      "rating": 10.0
+    },
+    {
+      "userId": "U060",
+      "itemId": "B030",
+      "rating": 10.0
+    },
+    {
+      "userId": "U060",
+      "itemId": "B038",
+      "rating": 10.0
+    },
+    {
+      "userId": "U060",
+      "itemId": "B042",
+      "rating": 10.0
+    },
+    {
+      "userId": "U060",
+      "itemId": "B043",
+      "rating": 9.0
+    },
+    {
+      "userId": "U060",
+      "itemId": "B059",
+      "rating": 8.0
+    },
+    {
+      "userId": "U060",
+      "itemId": "B105",
+      "rating": 10.0
+    },
+    {
+      "userId": "U060",
+      "itemId": "B119",
+      "rating": 10.0
+    },
+    {
+      "userId": "U061",
+      "itemId": "B005",
+      "rating": 8.0
+    },
+    {
+      "userId": "U061",
+      "itemId": "B006",
+      "rating": 6.0
+    },
+    {
+      "userId": "U061",
+      "itemId": "B014",
+      "rating": 9.0
+    },
+    {
+      "userId": "U061",
+      "itemId": "B017",
+      "rating": 7.0
+    },
+    {
+      "userId": "U061",
+      "itemId": "B047",
+      "rating": 8.0
+    },
+    {
+      "userId": "U061",
+      "itemId": "B051",
+      "rating": 10.0
+    },
+    {
+      "userId": "U061",
+      "itemId": "B052",
+      "rating": 10.0
+    },
+    {
+      "userId": "U061",
+      "itemId": "B069",
+      "rating": 7.0
+    },
+    {
+      "userId": "U061",
+      "itemId": "B074",
+      "rating": 7.0
+    },
+    {
+      "userId": "U061",
+      "itemId": "B082",
+      "rating": 4.0
+    },
+    {
+      "userId": "U061",
+      "itemId": "B086",
+      "rating": 10.0
+    },
+    {
+      "userId": "U061",
+      "itemId": "B100",
+      "rating": 7.0
+    },
+    {
+      "userId": "U061",
+      "itemId": "B116",
+      "rating": 7.0
+    },
+    {
+      "userId": "U062",
+      "itemId": "B009",
+      "rating": 9.0
+    },
+    {
+      "userId": "U062",
+      "itemId": "B017",
+      "rating": 10.0
+    },
+    {
+      "userId": "U062",
+      "itemId": "B024",
+      "rating": 7.0
+    },
+    {
+      "userId": "U062",
+      "itemId": "B025",
+      "rating": 9.0
+    },
+    {
+      "userId": "U062",
+      "itemId": "B031",
+      "rating": 9.0
+    },
+    {
+      "userId": "U062",
+      "itemId": "B035",
+      "rating": 10.0
+    },
+    {
+      "userId": "U062",
+      "itemId": "B053",
+      "rating": 6.0
+    },
+    {
+      "userId": "U062",
+      "itemId": "B054",
+      "rating": 9.0
+    },
+    {
+      "userId": "U062",
+      "itemId": "B055",
+      "rating": 7.0
+    },
+    {
+      "userId": "U062",
+      "itemId": "B066",
+      "rating": 7.0
+    },
+    {
+      "userId": "U062",
+      "itemId": "B075",
+      "rating": 5.0
+    },
+    {
+      "userId": "U062",
+      "itemId": "B108",
+      "rating": 5.0
+    },
+    {
+      "userId": "U062",
+      "itemId": "B115",
+      "rating": 8.0
+    },
+    {
+      "userId": "U063",
+      "itemId": "B001",
+      "rating": 10.0
+    },
+    {
+      "userId": "U063",
+      "itemId": "B003",
+      "rating": 10.0
+    },
+    {
+      "userId": "U063",
+      "itemId": "B005",
+      "rating": 10.0
+    },
+    {
+      "userId": "U063",
+      "itemId": "B010",
+      "rating": 10.0
+    },
+    {
+      "userId": "U063",
+      "itemId": "B011",
+      "rating": 9.0
+    },
+    {
+      "userId": "U063",
+      "itemId": "B016",
+      "rating": 9.0
+    },
+    {
+      "userId": "U063",
+      "itemId": "B020",
+      "rating": 10.0
+    },
+    {
+      "userId": "U063",
+      "itemId": "B029",
+      "rating": 7.0
+    },
+    {
+      "userId": "U063",
+      "itemId": "B039",
+      "rating": 10.0
+    },
+    {
+      "userId": "U063",
+      "itemId": "B047",
+      "rating": 10.0
+    },
+    {
+      "userId": "U063",
+      "itemId": "B059",
+      "rating": 9.0
+    },
+    {
+      "userId": "U063",
+      "itemId": "B090",
+      "rating": 8.0
+    },
+    {
+      "userId": "U063",
+      "itemId": "B095",
+      "rating": 10.0
+    },
+    {
+      "userId": "U064",
+      "itemId": "B003",
+      "rating": 8.0
+    },
+    {
+      "userId": "U064",
+      "itemId": "B011",
+      "rating": 7.0
+    },
+    {
+      "userId": "U064",
+      "itemId": "B013",
+      "rating": 10.0
+    },
+    {
+      "userId": "U064",
+      "itemId": "B014",
+      "rating": 8.0
+    },
+    {
+      "userId": "U064",
+      "itemId": "B018",
+      "rating": 8.0
+    },
+    {
+      "userId": "U064",
+      "itemId": "B033",
+      "rating": 10.0
+    },
+    {
+      "userId": "U064",
+      "itemId": "B034",
+      "rating": 10.0
+    },
+    {
+      "userId": "U064",
+      "itemId": "B052",
+      "rating": 9.0
+    },
+    {
+      "userId": "U064",
+      "itemId": "B059",
+      "rating": 8.0
+    },
+    {
+      "userId": "U064",
+      "itemId": "B073",
+      "rating": 10.0
+    },
+    {
+      "userId": "U064",
+      "itemId": "B081",
+      "rating": 9.0
+    },
+    {
+      "userId": "U064",
+      "itemId": "B098",
+      "rating": 10.0
+    },
+    {
+      "userId": "U064",
+      "itemId": "B114",
+      "rating": 8.0
+    },
+    {
+      "userId": "U065",
+      "itemId": "B006",
+      "rating": 8.0
+    },
+    {
+      "userId": "U065",
+      "itemId": "B009",
+      "rating": 10.0
+    },
+    {
+      "userId": "U065",
+      "itemId": "B010",
+      "rating": 9.0
+    },
+    {
+      "userId": "U065",
+      "itemId": "B038",
+      "rating": 8.0
+    },
+    {
+      "userId": "U065",
+      "itemId": "B039",
+      "rating": 8.0
+    },
+    {
+      "userId": "U065",
+      "itemId": "B046",
+      "rating": 10.0
+    },
+    {
+      "userId": "U065",
+      "itemId": "B065",
+      "rating": 8.0
+    },
+    {
+      "userId": "U065",
+      "itemId": "B081",
+      "rating": 8.0
+    },
+    {
+      "userId": "U065",
+      "itemId": "B084",
+      "rating": 8.0
+    },
+    {
+      "userId": "U065",
+      "itemId": "B086",
+      "rating": 9.0
+    },
+    {
+      "userId": "U065",
+      "itemId": "B088",
+      "rating": 7.0
+    },
+    {
+      "userId": "U065",
+      "itemId": "B116",
+      "rating": 9.0
+    },
+    {
+      "userId": "U066",
+      "itemId": "B001",
+      "rating": 9.0
+    },
+    {
+      "userId": "U066",
+      "itemId": "B009",
+      "rating": 10.0
+    },
+    {
+      "userId": "U066",
+      "itemId": "B020",
+      "rating": 10.0
+    },
+    {
+      "userId": "U066",
+      "itemId": "B026",
+      "rating": 9.0
+    },
+    {
+      "userId": "U066",
+      "itemId": "B027",
+      "rating": 10.0
+    },
+    {
+      "userId": "U066",
+      "itemId": "B029",
+      "rating": 9.0
+    },
+    {
+      "userId": "U066",
+      "itemId": "B048",
+      "rating": 10.0
+    },
+    {
+      "userId": "U066",
+      "itemId": "B054",
+      "rating": 9.0
+    },
+    {
+      "userId": "U066",
+      "itemId": "B056",
+      "rating": 9.0
+    },
+    {
+      "userId": "U066",
+      "itemId": "B071",
+      "rating": 10.0
+    },
+    {
+      "userId": "U066",
+      "itemId": "B094",
+      "rating": 8.0
+    },
+    {
+      "userId": "U066",
+      "itemId": "B112",
+      "rating": 10.0
+    },
+    {
+      "userId": "U067",
+      "itemId": "B001",
+      "rating": 9.0
+    },
+    {
+      "userId": "U067",
+      "itemId": "B005",
+      "rating": 10.0
+    },
+    {
+      "userId": "U067",
+      "itemId": "B007",
+      "rating": 8.0
+    },
+    {
+      "userId": "U067",
+      "itemId": "B018",
+      "rating": 8.0
+    },
+    {
+      "userId": "U067",
+      "itemId": "B020",
+      "rating": 8.0
+    },
+    {
+      "userId": "U067",
+      "itemId": "B059",
+      "rating": 10.0
+    },
+    {
+      "userId": "U067",
+      "itemId": "B060",
+      "rating": 10.0
+    },
+    {
+      "userId": "U067",
+      "itemId": "B065",
+      "rating": 10.0
+    },
+    {
+      "userId": "U067",
+      "itemId": "B067",
+      "rating": 10.0
+    },
+    {
+      "userId": "U067",
+      "itemId": "B078",
+      "rating": 8.0
+    },
+    {
+      "userId": "U067",
+      "itemId": "B096",
+      "rating": 6.0
+    },
+    {
+      "userId": "U067",
+      "itemId": "B099",
+      "rating": 9.0
+    },
+    {
+      "userId": "U068",
+      "itemId": "B011",
+      "rating": 8.0
+    },
+    {
+      "userId": "U068",
+      "itemId": "B013",
+      "rating": 7.0
+    },
+    {
+      "userId": "U068",
+      "itemId": "B014",
+      "rating": 8.0
+    },
+    {
+      "userId": "U068",
+      "itemId": "B025",
+      "rating": 8.0
+    },
+    {
+      "userId": "U068",
+      "itemId": "B033",
+      "rating": 8.0
+    },
+    {
+      "userId": "U068",
+      "itemId": "B034",
+      "rating": 9.0
+    },
+    {
+      "userId": "U068",
+      "itemId": "B036",
+      "rating": 7.0
+    },
+    {
+      "userId": "U068",
+      "itemId": "B054",
+      "rating": 8.0
+    },
+    {
+      "userId": "U068",
+      "itemId": "B066",
+      "rating": 8.0
+    },
+    {
+      "userId": "U068",
+      "itemId": "B072",
+      "rating": 5.0
+    },
+    {
+      "userId": "U068",
+      "itemId": "B081",
+      "rating": 9.0
+    },
+    {
+      "userId": "U068",
+      "itemId": "B110",
+      "rating": 10.0
+    },
+    {
+      "userId": "U069",
+      "itemId": "B009",
+      "rating": 5.0
+    },
+    {
+      "userId": "U069",
+      "itemId": "B010",
+      "rating": 8.0
+    },
+    {
+      "userId": "U069",
+      "itemId": "B017",
+      "rating": 8.0
+    },
+    {
+      "userId": "U069",
+      "itemId": "B025",
+      "rating": 5.0
+    },
+    {
+      "userId": "U069",
+      "itemId": "B031",
+      "rating": 9.0
+    },
+    {
+      "userId": "U069",
+      "itemId": "B038",
+      "rating": 5.0
+    },
+    {
+      "userId": "U069",
+      "itemId": "B042",
+      "rating": 4.0
+    },
+    {
+      "userId": "U069",
+      "itemId": "B067",
+      "rating": 10.0
+    },
+    {
+      "userId": "U069",
+      "itemId": "B070",
+      "rating": 10.0
+    },
+    {
+      "userId": "U069",
+      "itemId": "B075",
+      "rating": 6.0
+    },
+    {
+      "userId": "U069",
+      "itemId": "B076",
+      "rating": 8.0
+    },
+    {
+      "userId": "U069",
+      "itemId": "B101",
+      "rating": 9.0
+    },
+    {
+      "userId": "U070",
+      "itemId": "B003",
+      "rating": 10.0
+    },
+    {
+      "userId": "U070",
+      "itemId": "B010",
+      "rating": 10.0
+    },
+    {
+      "userId": "U070",
+      "itemId": "B013",
+      "rating": 10.0
+    },
+    {
+      "userId": "U070",
+      "itemId": "B018",
+      "rating": 10.0
+    },
+    {
+      "userId": "U070",
+      "itemId": "B026",
+      "rating": 10.0
+    },
+    {
+      "userId": "U070",
+      "itemId": "B034",
+      "rating": 10.0
+    },
+    {
+      "userId": "U070",
+      "itemId": "B044",
+      "rating": 5.0
+    },
+    {
+      "userId": "U070",
+      "itemId": "B050",
+      "rating": 10.0
+    },
+    {
+      "userId": "U070",
+      "itemId": "B064",
+      "rating": 7.0
+    },
+    {
+      "userId": "U070",
+      "itemId": "B073",
+      "rating": 10.0
+    },
+    {
+      "userId": "U070",
+      "itemId": "B091",
+      "rating": 10.0
+    },
+    {
+      "userId": "U070",
+      "itemId": "B097",
+      "rating": 7.0
+    },
+    {
+      "userId": "U071",
+      "itemId": "B003",
+      "rating": 7.0
+    },
+    {
+      "userId": "U071",
+      "itemId": "B006",
+      "rating": 8.0
+    },
+    {
+      "userId": "U071",
+      "itemId": "B010",
+      "rating": 8.0
+    },
+    {
+      "userId": "U071",
+      "itemId": "B014",
+      "rating": 9.0
+    },
+    {
+      "userId": "U071",
+      "itemId": "B017",
+      "rating": 8.0
+    },
+    {
+      "userId": "U071",
+      "itemId": "B026",
+      "rating": 8.0
+    },
+    {
+      "userId": "U071",
+      "itemId": "B027",
+      "rating": 7.0
+    },
+    {
+      "userId": "U071",
+      "itemId": "B034",
+      "rating": 9.0
+    },
+    {
+      "userId": "U071",
+      "itemId": "B042",
+      "rating": 7.0
+    },
+    {
+      "userId": "U071",
+      "itemId": "B072",
+      "rating": 8.0
+    },
+    {
+      "userId": "U071",
+      "itemId": "B073",
+      "rating": 8.0
+    },
+    {
+      "userId": "U071",
+      "itemId": "B087",
+      "rating": 8.0
+    },
+    {
+      "userId": "U072",
+      "itemId": "B007",
+      "rating": 8.0
+    },
+    {
+      "userId": "U072",
+      "itemId": "B008",
+      "rating": 5.0
+    },
+    {
+      "userId": "U072",
+      "itemId": "B015",
+      "rating": 5.0
+    },
+    {
+      "userId": "U072",
+      "itemId": "B029",
+      "rating": 7.0
+    },
+    {
+      "userId": "U072",
+      "itemId": "B030",
+      "rating": 6.0
+    },
+    {
+      "userId": "U072",
+      "itemId": "B047",
+      "rating": 5.0
+    },
+    {
+      "userId": "U072",
+      "itemId": "B057",
+      "rating": 5.0
+    },
+    {
+      "userId": "U072",
+      "itemId": "B061",
+      "rating": 5.0
+    },
+    {
+      "userId": "U072",
+      "itemId": "B085",
+      "rating": 8.0
+    },
+    {
+      "userId": "U072",
+      "itemId": "B086",
+      "rating": 5.0
+    },
+    {
+      "userId": "U072",
+      "itemId": "B093",
+      "rating": 4.0
+    },
+    {
+      "userId": "U072",
+      "itemId": "B111",
+      "rating": 5.0
+    },
+    {
+      "userId": "U073",
+      "itemId": "B007",
+      "rating": 7.0
+    },
+    {
+      "userId": "U073",
+      "itemId": "B010",
+      "rating": 10.0
+    },
+    {
+      "userId": "U073",
+      "itemId": "B018",
+      "rating": 7.0
+    },
+    {
+      "userId": "U073",
+      "itemId": "B021",
+      "rating": 8.0
+    },
+    {
+      "userId": "U073",
+      "itemId": "B026",
+      "rating": 8.0
+    },
+    {
+      "userId": "U073",
+      "itemId": "B044",
+      "rating": 7.0
+    },
+    {
+      "userId": "U073",
+      "itemId": "B049",
+      "rating": 5.0
+    },
+    {
+      "userId": "U073",
+      "itemId": "B076",
+      "rating": 8.0
+    },
+    {
+      "userId": "U073",
+      "itemId": "B082",
+      "rating": 8.0
+    },
+    {
+      "userId": "U073",
+      "itemId": "B093",
+      "rating": 10.0
+    },
+    {
+      "userId": "U073",
+      "itemId": "B095",
+      "rating": 8.0
+    },
+    {
+      "userId": "U073",
+      "itemId": "B099",
+      "rating": 10.0
+    },
+    {
+      "userId": "U074",
+      "itemId": "B002",
+      "rating": 9.0
+    },
+    {
+      "userId": "U074",
+      "itemId": "B003",
+      "rating": 8.0
+    },
+    {
+      "userId": "U074",
+      "itemId": "B005",
+      "rating": 9.0
+    },
+    {
+      "userId": "U074",
+      "itemId": "B020",
+      "rating": 8.0
+    },
+    {
+      "userId": "U074",
+      "itemId": "B037",
+      "rating": 9.0
+    },
+    {
+      "userId": "U074",
+      "itemId": "B043",
+      "rating": 3.0
+    },
+    {
+      "userId": "U074",
+      "itemId": "B059",
+      "rating": 8.0
+    },
+    {
+      "userId": "U074",
+      "itemId": "B060",
+      "rating": 9.0
+    },
+    {
+      "userId": "U074",
+      "itemId": "B069",
+      "rating": 5.0
+    },
+    {
+      "userId": "U074",
+      "itemId": "B071",
+      "rating": 9.0
+    },
+    {
+      "userId": "U074",
+      "itemId": "B100",
+      "rating": 10.0
+    },
+    {
+      "userId": "U074",
+      "itemId": "B103",
+      "rating": 9.0
+    },
+    {
+      "userId": "U075",
+      "itemId": "B013",
+      "rating": 10.0
+    },
+    {
+      "userId": "U075",
+      "itemId": "B015",
+      "rating": 1.0
+    },
+    {
+      "userId": "U075",
+      "itemId": "B025",
+      "rating": 8.0
+    },
+    {
+      "userId": "U075",
+      "itemId": "B033",
+      "rating": 10.0
+    },
+    {
+      "userId": "U075",
+      "itemId": "B034",
+      "rating": 10.0
+    },
+    {
+      "userId": "U075",
+      "itemId": "B035",
+      "rating": 8.0
+    },
+    {
+      "userId": "U075",
+      "itemId": "B053",
+      "rating": 8.0
+    },
+    {
+      "userId": "U075",
+      "itemId": "B054",
+      "rating": 8.0
+    },
+    {
+      "userId": "U075",
+      "itemId": "B073",
+      "rating": 10.0
+    },
+    {
+      "userId": "U075",
+      "itemId": "B083",
+      "rating": 7.0
+    },
+    {
+      "userId": "U075",
+      "itemId": "B104",
+      "rating": 5.0
+    },
+    {
+      "userId": "U075",
+      "itemId": "B106",
+      "rating": 10.0
+    },
+    {
+      "userId": "U076",
+      "itemId": "B012",
+      "rating": 8.0
+    },
+    {
+      "userId": "U076",
+      "itemId": "B025",
+      "rating": 9.0
+    },
+    {
+      "userId": "U076",
+      "itemId": "B034",
+      "rating": 10.0
+    },
+    {
+      "userId": "U076",
+      "itemId": "B045",
+      "rating": 10.0
+    },
+    {
+      "userId": "U076",
+      "itemId": "B056",
+      "rating": 10.0
+    },
+    {
+      "userId": "U076",
+      "itemId": "B066",
+      "rating": 8.0
+    },
+    {
+      "userId": "U076",
+      "itemId": "B082",
+      "rating": 9.0
+    },
+    {
+      "userId": "U076",
+      "itemId": "B085",
+      "rating": 6.0
+    },
+    {
+      "userId": "U076",
+      "itemId": "B089",
+      "rating": 10.0
+    },
+    {
+      "userId": "U076",
+      "itemId": "B094",
+      "rating": 9.0
+    },
+    {
+      "userId": "U076",
+      "itemId": "B096",
+      "rating": 7.0
+    },
+    {
+      "userId": "U076",
+      "itemId": "B107",
+      "rating": 8.0
+    },
+    {
+      "userId": "U077",
+      "itemId": "B002",
+      "rating": 10.0
+    },
+    {
+      "userId": "U077",
+      "itemId": "B005",
+      "rating": 8.0
+    },
+    {
+      "userId": "U077",
+      "itemId": "B026",
+      "rating": 8.0
+    },
+    {
+      "userId": "U077",
+      "itemId": "B028",
+      "rating": 7.0
+    },
+    {
+      "userId": "U077",
+      "itemId": "B030",
+      "rating": 9.0
+    },
+    {
+      "userId": "U077",
+      "itemId": "B032",
+      "rating": 7.0
+    },
+    {
+      "userId": "U077",
+      "itemId": "B038",
+      "rating": 7.0
+    },
+    {
+      "userId": "U077",
+      "itemId": "B046",
+      "rating": 8.0
+    },
+    {
+      "userId": "U077",
+      "itemId": "B047",
+      "rating": 9.0
+    },
+    {
+      "userId": "U077",
+      "itemId": "B049",
+      "rating": 6.0
+    },
+    {
+      "userId": "U077",
+      "itemId": "B067",
+      "rating": 6.0
+    },
+    {
+      "userId": "U077",
+      "itemId": "B080",
+      "rating": 10.0
+    },
+    {
+      "userId": "U078",
+      "itemId": "B010",
+      "rating": 10.0
+    },
+    {
+      "userId": "U078",
+      "itemId": "B014",
+      "rating": 10.0
+    },
+    {
+      "userId": "U078",
+      "itemId": "B017",
+      "rating": 7.0
+    },
+    {
+      "userId": "U078",
+      "itemId": "B027",
+      "rating": 6.0
+    },
+    {
+      "userId": "U078",
+      "itemId": "B031",
+      "rating": 10.0
+    },
+    {
+      "userId": "U078",
+      "itemId": "B050",
+      "rating": 10.0
+    },
+    {
+      "userId": "U078",
+      "itemId": "B051",
+      "rating": 10.0
+    },
+    {
+      "userId": "U078",
+      "itemId": "B052",
+      "rating": 10.0
+    },
+    {
+      "userId": "U078",
+      "itemId": "B081",
+      "rating": 10.0
+    },
+    {
+      "userId": "U078",
+      "itemId": "B090",
+      "rating": 10.0
+    },
+    {
+      "userId": "U078",
+      "itemId": "B106",
+      "rating": 10.0
+    },
+    {
+      "userId": "U078",
+      "itemId": "B110",
+      "rating": 10.0
+    },
+    {
+      "userId": "U079",
+      "itemId": "B005",
+      "rating": 8.0
+    },
+    {
+      "userId": "U079",
+      "itemId": "B010",
+      "rating": 10.0
+    },
+    {
+      "userId": "U079",
+      "itemId": "B014",
+      "rating": 10.0
+    },
+    {
+      "userId": "U079",
+      "itemId": "B031",
+      "rating": 10.0
+    },
+    {
+      "userId": "U079",
+      "itemId": "B041",
+      "rating": 5.0
+    },
+    {
+      "userId": "U079",
+      "itemId": "B044",
+      "rating": 7.0
+    },
+    {
+      "userId": "U079",
+      "itemId": "B050",
+      "rating": 10.0
+    },
+    {
+      "userId": "U079",
+      "itemId": "B051",
+      "rating": 10.0
+    },
+    {
+      "userId": "U079",
+      "itemId": "B052",
+      "rating": 10.0
+    },
+    {
+      "userId": "U079",
+      "itemId": "B078",
+      "rating": 7.0
+    },
+    {
+      "userId": "U079",
+      "itemId": "B079",
+      "rating": 10.0
+    },
+    {
+      "userId": "U079",
+      "itemId": "B090",
+      "rating": 10.0
+    },
+    {
+      "userId": "U080",
+      "itemId": "B005",
+      "rating": 6.0
+    },
+    {
+      "userId": "U080",
+      "itemId": "B006",
+      "rating": 8.0
+    },
+    {
+      "userId": "U080",
+      "itemId": "B023",
+      "rating": 6.0
+    },
+    {
+      "userId": "U080",
+      "itemId": "B028",
+      "rating": 3.0
+    },
+    {
+      "userId": "U080",
+      "itemId": "B042",
+      "rating": 6.0
+    },
+    {
+      "userId": "U080",
+      "itemId": "B054",
+      "rating": 9.0
+    },
+    {
+      "userId": "U080",
+      "itemId": "B064",
+      "rating": 7.0
+    },
+    {
+      "userId": "U080",
+      "itemId": "B075",
+      "rating": 3.0
+    },
+    {
+      "userId": "U080",
+      "itemId": "B087",
+      "rating": 7.0
+    },
+    {
+      "userId": "U080",
+      "itemId": "B088",
+      "rating": 7.0
+    },
+    {
+      "userId": "U080",
+      "itemId": "B094",
+      "rating": 9.0
+    },
+    {
+      "userId": "U080",
+      "itemId": "B118",
+      "rating": 7.0
+    },
+    {
+      "userId": "U081",
+      "itemId": "B006",
+      "rating": 5.0
+    },
+    {
+      "userId": "U081",
+      "itemId": "B023",
+      "rating": 5.0
+    },
+    {
+      "userId": "U081",
+      "itemId": "B029",
+      "rating": 3.0
+    },
+    {
+      "userId": "U081",
+      "itemId": "B030",
+      "rating": 10.0
+    },
+    {
+      "userId": "U081",
+      "itemId": "B032",
+      "rating": 10.0
+    },
+    {
+      "userId": "U081",
+      "itemId": "B060",
+      "rating": 5.0
+    },
+    {
+      "userId": "U081",
+      "itemId": "B074",
+      "rating": 10.0
+    },
+    {
+      "userId": "U081",
+      "itemId": "B077",
+      "rating": 8.0
+    },
+    {
+      "userId": "U081",
+      "itemId": "B089",
+      "rating": 10.0
+    },
+    {
+      "userId": "U081",
+      "itemId": "B102",
+      "rating": 10.0
+    },
+    {
+      "userId": "U081",
+      "itemId": "B112",
+      "rating": 10.0
+    },
+    {
+      "userId": "U081",
+      "itemId": "B120",
+      "rating": 8.0
+    },
+    {
+      "userId": "U082",
+      "itemId": "B002",
+      "rating": 10.0
+    },
+    {
+      "userId": "U082",
+      "itemId": "B003",
+      "rating": 10.0
+    },
+    {
+      "userId": "U082",
+      "itemId": "B004",
+      "rating": 10.0
+    },
+    {
+      "userId": "U082",
+      "itemId": "B012",
+      "rating": 8.0
+    },
+    {
+      "userId": "U082",
+      "itemId": "B015",
+      "rating": 4.0
+    },
+    {
+      "userId": "U082",
+      "itemId": "B035",
+      "rating": 7.0
+    },
+    {
+      "userId": "U082",
+      "itemId": "B036",
+      "rating": 7.0
+    },
+    {
+      "userId": "U082",
+      "itemId": "B054",
+      "rating": 7.0
+    },
+    {
+      "userId": "U082",
+      "itemId": "B055",
+      "rating": 7.0
+    },
+    {
+      "userId": "U082",
+      "itemId": "B056",
+      "rating": 4.0
+    },
+    {
+      "userId": "U082",
+      "itemId": "B075",
+      "rating": 8.0
+    },
+    {
+      "userId": "U082",
+      "itemId": "B083",
+      "rating": 7.0
+    },
+    {
+      "userId": "U083",
+      "itemId": "B001",
+      "rating": 9.0
+    },
+    {
+      "userId": "U083",
+      "itemId": "B007",
+      "rating": 10.0
+    },
+    {
+      "userId": "U083",
+      "itemId": "B013",
+      "rating": 9.0
+    },
+    {
+      "userId": "U083",
+      "itemId": "B023",
+      "rating": 8.0
+    },
+    {
+      "userId": "U083",
+      "itemId": "B030",
+      "rating": 9.0
+    },
+    {
+      "userId": "U083",
+      "itemId": "B033",
+      "rating": 8.0
+    },
+    {
+      "userId": "U083",
+      "itemId": "B064",
+      "rating": 10.0
+    },
+    {
+      "userId": "U083",
+      "itemId": "B068",
+      "rating": 9.0
+    },
+    {
+      "userId": "U083",
+      "itemId": "B072",
+      "rating": 9.0
+    },
+    {
+      "userId": "U083",
+      "itemId": "B110",
+      "rating": 9.0
+    },
+    {
+      "userId": "U083",
+      "itemId": "B116",
+      "rating": 8.0
+    },
+    {
+      "userId": "U083",
+      "itemId": "B117",
+      "rating": 10.0
+    },
+    {
+      "userId": "U084",
+      "itemId": "B002",
+      "rating": 8.0
+    },
+    {
+      "userId": "U084",
+      "itemId": "B008",
+      "rating": 9.0
+    },
+    {
+      "userId": "U084",
+      "itemId": "B029",
+      "rating": 9.0
+    },
+    {
+      "userId": "U084",
+      "itemId": "B030",
+      "rating": 9.0
+    },
+    {
+      "userId": "U084",
+      "itemId": "B032",
+      "rating": 10.0
+    },
+    {
+      "userId": "U084",
+      "itemId": "B035",
+      "rating": 8.0
+    },
+    {
+      "userId": "U084",
+      "itemId": "B058",
+      "rating": 8.0
+    },
+    {
+      "userId": "U084",
+      "itemId": "B079",
+      "rating": 8.0
+    },
+    {
+      "userId": "U084",
+      "itemId": "B092",
+      "rating": 8.0
+    },
+    {
+      "userId": "U084",
+      "itemId": "B096",
+      "rating": 10.0
+    },
+    {
+      "userId": "U084",
+      "itemId": "B098",
+      "rating": 10.0
+    },
+    {
+      "userId": "U084",
+      "itemId": "B106",
+      "rating": 9.0
+    },
+    {
+      "userId": "U085",
+      "itemId": "B003",
+      "rating": 8.0
+    },
+    {
+      "userId": "U085",
+      "itemId": "B016",
+      "rating": 9.0
+    },
+    {
+      "userId": "U085",
+      "itemId": "B024",
+      "rating": 7.0
+    },
+    {
+      "userId": "U085",
+      "itemId": "B031",
+      "rating": 9.0
+    },
+    {
+      "userId": "U085",
+      "itemId": "B040",
+      "rating": 9.0
+    },
+    {
+      "userId": "U085",
+      "itemId": "B065",
+      "rating": 9.0
+    },
+    {
+      "userId": "U085",
+      "itemId": "B077",
+      "rating": 9.0
+    },
+    {
+      "userId": "U085",
+      "itemId": "B084",
+      "rating": 8.0
+    },
+    {
+      "userId": "U085",
+      "itemId": "B093",
+      "rating": 8.0
+    },
+    {
+      "userId": "U085",
+      "itemId": "B100",
+      "rating": 9.0
+    },
+    {
+      "userId": "U085",
+      "itemId": "B102",
+      "rating": 8.0
+    },
+    {
+      "userId": "U085",
+      "itemId": "B104",
+      "rating": 8.0
+    },
+    {
+      "userId": "U086",
+      "itemId": "B002",
+      "rating": 9.0
+    },
+    {
+      "userId": "U086",
+      "itemId": "B007",
+      "rating": 9.0
+    },
+    {
+      "userId": "U086",
+      "itemId": "B010",
+      "rating": 9.0
+    },
+    {
+      "userId": "U086",
+      "itemId": "B016",
+      "rating": 8.0
+    },
+    {
+      "userId": "U086",
+      "itemId": "B019",
+      "rating": 7.0
+    },
+    {
+      "userId": "U086",
+      "itemId": "B043",
+      "rating": 6.0
+    },
+    {
+      "userId": "U086",
+      "itemId": "B048",
+      "rating": 6.0
+    },
+    {
+      "userId": "U086",
+      "itemId": "B062",
+      "rating": 7.0
+    },
+    {
+      "userId": "U086",
+      "itemId": "B088",
+      "rating": 6.0
+    },
+    {
+      "userId": "U086",
+      "itemId": "B091",
+      "rating": 9.0
+    },
+    {
+      "userId": "U086",
+      "itemId": "B104",
+      "rating": 8.0
+    },
+    {
+      "userId": "U087",
+      "itemId": "B004",
+      "rating": 10.0
+    },
+    {
+      "userId": "U087",
+      "itemId": "B011",
+      "rating": 8.0
+    },
+    {
+      "userId": "U087",
+      "itemId": "B013",
+      "rating": 5.0
+    },
+    {
+      "userId": "U087",
+      "itemId": "B020",
+      "rating": 9.0
+    },
+    {
+      "userId": "U087",
+      "itemId": "B021",
+      "rating": 5.0
+    },
+    {
+      "userId": "U087",
+      "itemId": "B030",
+      "rating": 4.0
+    },
+    {
+      "userId": "U087",
+      "itemId": "B036",
+      "rating": 8.0
+    },
+    {
+      "userId": "U087",
+      "itemId": "B053",
+      "rating": 8.0
+    },
+    {
+      "userId": "U087",
+      "itemId": "B066",
+      "rating": 9.0
+    },
+    {
+      "userId": "U087",
+      "itemId": "B067",
+      "rating": 5.0
+    },
+    {
+      "userId": "U087",
+      "itemId": "B100",
+      "rating": 4.0
+    },
+    {
+      "userId": "U088",
+      "itemId": "B001",
+      "rating": 9.0
+    },
+    {
+      "userId": "U088",
+      "itemId": "B002",
+      "rating": 9.0
+    },
+    {
+      "userId": "U088",
+      "itemId": "B005",
+      "rating": 9.0
+    },
+    {
+      "userId": "U088",
+      "itemId": "B010",
+      "rating": 10.0
+    },
+    {
+      "userId": "U088",
+      "itemId": "B018",
+      "rating": 9.0
+    },
+    {
+      "userId": "U088",
+      "itemId": "B021",
+      "rating": 8.0
+    },
+    {
+      "userId": "U088",
+      "itemId": "B028",
+      "rating": 8.0
+    },
+    {
+      "userId": "U088",
+      "itemId": "B037",
+      "rating": 10.0
+    },
+    {
+      "userId": "U088",
+      "itemId": "B040",
+      "rating": 9.0
+    },
+    {
+      "userId": "U088",
+      "itemId": "B042",
+      "rating": 8.0
+    },
+    {
+      "userId": "U088",
+      "itemId": "B076",
+      "rating": 10.0
+    },
+    {
+      "userId": "U089",
+      "itemId": "B001",
+      "rating": 10.0
+    },
+    {
+      "userId": "U089",
+      "itemId": "B007",
+      "rating": 6.0
+    },
+    {
+      "userId": "U089",
+      "itemId": "B016",
+      "rating": 8.0
+    },
+    {
+      "userId": "U089",
+      "itemId": "B018",
+      "rating": 10.0
+    },
+    {
+      "userId": "U089",
+      "itemId": "B028",
+      "rating": 7.0
+    },
+    {
+      "userId": "U089",
+      "itemId": "B036",
+      "rating": 8.0
+    },
+    {
+      "userId": "U089",
+      "itemId": "B043",
+      "rating": 7.0
+    },
+    {
+      "userId": "U089",
+      "itemId": "B057",
+      "rating": 6.0
+    },
+    {
+      "userId": "U089",
+      "itemId": "B060",
+      "rating": 9.0
+    },
+    {
+      "userId": "U089",
+      "itemId": "B077",
+      "rating": 8.0
+    },
+    {
+      "userId": "U089",
+      "itemId": "B082",
+      "rating": 8.0
+    },
+    {
+      "userId": "U090",
+      "itemId": "B010",
+      "rating": 10.0
+    },
+    {
+      "userId": "U090",
+      "itemId": "B021",
+      "rating": 10.0
+    },
+    {
+      "userId": "U090",
+      "itemId": "B039",
+      "rating": 5.0
+    },
+    {
+      "userId": "U090",
+      "itemId": "B041",
+      "rating": 4.0
+    },
+    {
+      "userId": "U090",
+      "itemId": "B067",
+      "rating": 10.0
+    },
+    {
+      "userId": "U090",
+      "itemId": "B068",
+      "rating": 8.0
+    },
+    {
+      "userId": "U090",
+      "itemId": "B075",
+      "rating": 10.0
+    },
+    {
+      "userId": "U090",
+      "itemId": "B084",
+      "rating": 10.0
+    },
+    {
+      "userId": "U090",
+      "itemId": "B087",
+      "rating": 4.0
+    },
+    {
+      "userId": "U090",
+      "itemId": "B102",
+      "rating": 10.0
+    },
+    {
+      "userId": "U090",
+      "itemId": "B120",
+      "rating": 10.0
+    },
+    {
+      "userId": "U091",
+      "itemId": "B001",
+      "rating": 6.0
+    },
+    {
+      "userId": "U091",
+      "itemId": "B003",
+      "rating": 7.0
+    },
+    {
+      "userId": "U091",
+      "itemId": "B008",
+      "rating": 8.0
+    },
+    {
+      "userId": "U091",
+      "itemId": "B013",
+      "rating": 6.0
+    },
+    {
+      "userId": "U091",
+      "itemId": "B014",
+      "rating": 10.0
+    },
+    {
+      "userId": "U091",
+      "itemId": "B033",
+      "rating": 5.0
+    },
+    {
+      "userId": "U091",
+      "itemId": "B063",
+      "rating": 10.0
+    },
+    {
+      "userId": "U091",
+      "itemId": "B070",
+      "rating": 6.0
+    },
+    {
+      "userId": "U091",
+      "itemId": "B071",
+      "rating": 9.0
+    },
+    {
+      "userId": "U091",
+      "itemId": "B073",
+      "rating": 10.0
+    },
+    {
+      "userId": "U091",
+      "itemId": "B107",
+      "rating": 5.0
+    },
+    {
+      "userId": "U092",
+      "itemId": "B001",
+      "rating": 9.0
+    },
+    {
+      "userId": "U092",
+      "itemId": "B004",
+      "rating": 9.0
+    },
+    {
+      "userId": "U092",
+      "itemId": "B007",
+      "rating": 10.0
+    },
+    {
+      "userId": "U092",
+      "itemId": "B022",
+      "rating": 10.0
+    },
+    {
+      "userId": "U092",
+      "itemId": "B061",
+      "rating": 8.0
+    },
+    {
+      "userId": "U092",
+      "itemId": "B062",
+      "rating": 10.0
+    },
+    {
+      "userId": "U092",
+      "itemId": "B079",
+      "rating": 10.0
+    },
+    {
+      "userId": "U092",
+      "itemId": "B080",
+      "rating": 10.0
+    },
+    {
+      "userId": "U092",
+      "itemId": "B082",
+      "rating": 8.0
+    },
+    {
+      "userId": "U092",
+      "itemId": "B109",
+      "rating": 7.0
+    },
+    {
+      "userId": "U092",
+      "itemId": "B111",
+      "rating": 9.0
+    },
+    {
+      "userId": "U093",
+      "itemId": "B004",
+      "rating": 10.0
+    },
+    {
+      "userId": "U093",
+      "itemId": "B008",
+      "rating": 7.0
+    },
+    {
+      "userId": "U093",
+      "itemId": "B013",
+      "rating": 10.0
+    },
+    {
+      "userId": "U093",
+      "itemId": "B033",
+      "rating": 10.0
+    },
+    {
+      "userId": "U093",
+      "itemId": "B051",
+      "rating": 10.0
+    },
+    {
+      "userId": "U093",
+      "itemId": "B052",
+      "rating": 10.0
+    },
+    {
+      "userId": "U093",
+      "itemId": "B056",
+      "rating": 9.0
+    },
+    {
+      "userId": "U093",
+      "itemId": "B077",
+      "rating": 7.0
+    },
+    {
+      "userId": "U093",
+      "itemId": "B081",
+      "rating": 10.0
+    },
+    {
+      "userId": "U093",
+      "itemId": "B099",
+      "rating": 10.0
+    },
+    {
+      "userId": "U093",
+      "itemId": "B115",
+      "rating": 7.0
+    },
+    {
+      "userId": "U094",
+      "itemId": "B002",
+      "rating": 9.0
+    },
+    {
+      "userId": "U094",
+      "itemId": "B017",
+      "rating": 8.0
+    },
+    {
+      "userId": "U094",
+      "itemId": "B023",
+      "rating": 9.0
+    },
+    {
+      "userId": "U094",
+      "itemId": "B027",
+      "rating": 8.0
+    },
+    {
+      "userId": "U094",
+      "itemId": "B030",
+      "rating": 10.0
+    },
+    {
+      "userId": "U094",
+      "itemId": "B055",
+      "rating": 8.0
+    },
+    {
+      "userId": "U094",
+      "itemId": "B056",
+      "rating": 4.0
+    },
+    {
+      "userId": "U094",
+      "itemId": "B058",
+      "rating": 7.0
+    },
+    {
+      "userId": "U094",
+      "itemId": "B060",
+      "rating": 7.0
+    },
+    {
+      "userId": "U094",
+      "itemId": "B062",
+      "rating": 5.0
+    },
+    {
+      "userId": "U094",
+      "itemId": "B111",
+      "rating": 9.0
+    },
+    {
+      "userId": "U095",
+      "itemId": "B010",
+      "rating": 9.0
+    },
+    {
+      "userId": "U095",
+      "itemId": "B011",
+      "rating": 8.0
+    },
+    {
+      "userId": "U095",
+      "itemId": "B019",
+      "rating": 8.0
+    },
+    {
+      "userId": "U095",
+      "itemId": "B021",
+      "rating": 8.0
+    },
+    {
+      "userId": "U095",
+      "itemId": "B028",
+      "rating": 9.0
+    },
+    {
+      "userId": "U095",
+      "itemId": "B068",
+      "rating": 9.0
+    },
+    {
+      "userId": "U095",
+      "itemId": "B072",
+      "rating": 9.0
+    },
+    {
+      "userId": "U095",
+      "itemId": "B076",
+      "rating": 9.0
+    },
+    {
+      "userId": "U095",
+      "itemId": "B089",
+      "rating": 8.0
+    },
+    {
+      "userId": "U095",
+      "itemId": "B093",
+      "rating": 9.0
+    },
+    {
+      "userId": "U095",
+      "itemId": "B113",
+      "rating": 6.0
+    },
+    {
+      "userId": "U096",
+      "itemId": "B003",
+      "rating": 9.0
+    },
+    {
+      "userId": "U096",
+      "itemId": "B006",
+      "rating": 10.0
+    },
+    {
+      "userId": "U096",
+      "itemId": "B012",
+      "rating": 10.0
+    },
+    {
+      "userId": "U096",
+      "itemId": "B021",
+      "rating": 10.0
+    },
+    {
+      "userId": "U096",
+      "itemId": "B025",
+      "rating": 10.0
+    },
+    {
+      "userId": "U096",
+      "itemId": "B049",
+      "rating": 6.0
+    },
+    {
+      "userId": "U096",
+      "itemId": "B064",
+      "rating": 5.0
+    },
+    {
+      "userId": "U096",
+      "itemId": "B077",
+      "rating": 7.0
+    },
+    {
+      "userId": "U096",
+      "itemId": "B080",
+      "rating": 8.0
+    },
+    {
+      "userId": "U096",
+      "itemId": "B090",
+      "rating": 10.0
+    },
+    {
+      "userId": "U096",
+      "itemId": "B120",
+      "rating": 7.0
+    },
+    {
+      "userId": "U097",
+      "itemId": "B004",
+      "rating": 10.0
+    },
+    {
+      "userId": "U097",
+      "itemId": "B024",
+      "rating": 10.0
+    },
+    {
+      "userId": "U097",
+      "itemId": "B035",
+      "rating": 10.0
+    },
+    {
+      "userId": "U097",
+      "itemId": "B063",
+      "rating": 8.0
+    },
+    {
+      "userId": "U097",
+      "itemId": "B066",
+      "rating": 9.0
+    },
+    {
+      "userId": "U097",
+      "itemId": "B083",
+      "rating": 8.0
+    },
+    {
+      "userId": "U097",
+      "itemId": "B089",
+      "rating": 10.0
+    },
+    {
+      "userId": "U097",
+      "itemId": "B108",
+      "rating": 10.0
+    },
+    {
+      "userId": "U097",
+      "itemId": "B115",
+      "rating": 7.0
+    },
+    {
+      "userId": "U097",
+      "itemId": "B117",
+      "rating": 10.0
+    },
+    {
+      "userId": "U097",
+      "itemId": "B119",
+      "rating": 10.0
+    },
+    {
+      "userId": "U098",
+      "itemId": "B001",
+      "rating": 9.0
+    },
+    {
+      "userId": "U098",
+      "itemId": "B003",
+      "rating": 9.0
+    },
+    {
+      "userId": "U098",
+      "itemId": "B007",
+      "rating": 8.0
+    },
+    {
+      "userId": "U098",
+      "itemId": "B009",
+      "rating": 5.0
+    },
+    {
+      "userId": "U098",
+      "itemId": "B012",
+      "rating": 8.0
+    },
+    {
+      "userId": "U098",
+      "itemId": "B027",
+      "rating": 7.0
+    },
+    {
+      "userId": "U098",
+      "itemId": "B039",
+      "rating": 7.0
+    },
+    {
+      "userId": "U098",
+      "itemId": "B055",
+      "rating": 7.0
+    },
+    {
+      "userId": "U098",
+      "itemId": "B059",
+      "rating": 9.0
+    },
+    {
+      "userId": "U098",
+      "itemId": "B078",
+      "rating": 9.0
+    },
+    {
+      "userId": "U098",
+      "itemId": "B114",
+      "rating": 6.0
+    },
+    {
+      "userId": "U099",
+      "itemId": "B001",
+      "rating": 8.0
+    },
+    {
+      "userId": "U099",
+      "itemId": "B018",
+      "rating": 4.0
+    },
+    {
+      "userId": "U099",
+      "itemId": "B026",
+      "rating": 6.0
+    },
+    {
+      "userId": "U099",
+      "itemId": "B029",
+      "rating": 7.0
+    },
+    {
+      "userId": "U099",
+      "itemId": "B038",
+      "rating": 6.0
+    },
+    {
+      "userId": "U099",
+      "itemId": "B042",
+      "rating": 6.0
+    },
+    {
+      "userId": "U099",
+      "itemId": "B058",
+      "rating": 7.0
+    },
+    {
+      "userId": "U099",
+      "itemId": "B086",
+      "rating": 7.0
+    },
+    {
+      "userId": "U099",
+      "itemId": "B092",
+      "rating": 7.0
+    },
+    {
+      "userId": "U099",
+      "itemId": "B104",
+      "rating": 6.0
+    },
+    {
+      "userId": "U099",
+      "itemId": "B119",
+      "rating": 7.0
+    },
+    {
+      "userId": "U100",
+      "itemId": "B004",
+      "rating": 10.0
+    },
+    {
+      "userId": "U100",
+      "itemId": "B005",
+      "rating": 8.0
+    },
+    {
+      "userId": "U100",
+      "itemId": "B007",
+      "rating": 7.0
+    },
+    {
+      "userId": "U100",
+      "itemId": "B011",
+      "rating": 10.0
+    },
+    {
+      "userId": "U100",
+      "itemId": "B036",
+      "rating": 8.0
+    },
+    {
+      "userId": "U100",
+      "itemId": "B054",
+      "rating": 7.0
+    },
+    {
+      "userId": "U100",
+      "itemId": "B061",
+      "rating": 8.0
+    },
+    {
+      "userId": "U100",
+      "itemId": "B063",
+      "rating": 7.0
+    },
+    {
+      "userId": "U100",
+      "itemId": "B074",
+      "rating": 8.0
+    },
+    {
+      "userId": "U100",
+      "itemId": "B083",
+      "rating": 9.0
+    },
+    {
+      "userId": "U100",
+      "itemId": "B115",
+      "rating": 8.0
+    },
+    {
+      "userId": "U101",
+      "itemId": "B012",
+      "rating": 9.0
+    },
+    {
+      "userId": "U101",
+      "itemId": "B024",
+      "rating": 8.0
+    },
+    {
+      "userId": "U101",
+      "itemId": "B035",
+      "rating": 8.0
+    },
+    {
+      "userId": "U101",
+      "itemId": "B054",
+      "rating": 8.0
+    },
+    {
+      "userId": "U101",
+      "itemId": "B055",
+      "rating": 9.0
+    },
+    {
+      "userId": "U101",
+      "itemId": "B066",
+      "rating": 9.0
+    },
+    {
+      "userId": "U101",
+      "itemId": "B074",
+      "rating": 8.0
+    },
+    {
+      "userId": "U101",
+      "itemId": "B083",
+      "rating": 9.0
+    },
+    {
+      "userId": "U101",
+      "itemId": "B084",
+      "rating": 9.0
+    },
+    {
+      "userId": "U101",
+      "itemId": "B085",
+      "rating": 8.0
+    },
+    {
+      "userId": "U101",
+      "itemId": "B094",
+      "rating": 8.0
+    },
+    {
+      "userId": "U102",
+      "itemId": "B002",
+      "rating": 8.0
+    },
+    {
+      "userId": "U102",
+      "itemId": "B003",
+      "rating": 8.0
+    },
+    {
+      "userId": "U102",
+      "itemId": "B004",
+      "rating": 4.0
+    },
+    {
+      "userId": "U102",
+      "itemId": "B015",
+      "rating": 9.0
+    },
+    {
+      "userId": "U102",
+      "itemId": "B016",
+      "rating": 7.0
+    },
+    {
+      "userId": "U102",
+      "itemId": "B020",
+      "rating": 3.0
+    },
+    {
+      "userId": "U102",
+      "itemId": "B037",
+      "rating": 6.0
+    },
+    {
+      "userId": "U102",
+      "itemId": "B038",
+      "rating": 5.0
+    },
+    {
+      "userId": "U102",
+      "itemId": "B039",
+      "rating": 8.0
+    },
+    {
+      "userId": "U102",
+      "itemId": "B041",
+      "rating": 9.0
+    },
+    {
+      "userId": "U102",
+      "itemId": "B082",
+      "rating": 7.0
+    },
+    {
+      "userId": "U103",
+      "itemId": "B004",
+      "rating": 8.0
+    },
+    {
+      "userId": "U103",
+      "itemId": "B005",
+      "rating": 8.0
+    },
+    {
+      "userId": "U103",
+      "itemId": "B010",
+      "rating": 10.0
+    },
+    {
+      "userId": "U103",
+      "itemId": "B022",
+      "rating": 9.0
+    },
+    {
+      "userId": "U103",
+      "itemId": "B026",
+      "rating": 8.0
+    },
+    {
+      "userId": "U103",
+      "itemId": "B027",
+      "rating": 8.0
+    },
+    {
+      "userId": "U103",
+      "itemId": "B049",
+      "rating": 8.0
+    },
+    {
+      "userId": "U103",
+      "itemId": "B065",
+      "rating": 7.0
+    },
+    {
+      "userId": "U103",
+      "itemId": "B074",
+      "rating": 8.0
+    },
+    {
+      "userId": "U103",
+      "itemId": "B076",
+      "rating": 10.0
+    },
+    {
+      "userId": "U103",
+      "itemId": "B111",
+      "rating": 7.0
+    },
+    {
+      "userId": "U104",
+      "itemId": "B002",
+      "rating": 10.0
+    },
+    {
+      "userId": "U104",
+      "itemId": "B018",
+      "rating": 5.0
+    },
+    {
+      "userId": "U104",
+      "itemId": "B027",
+      "rating": 10.0
+    },
+    {
+      "userId": "U104",
+      "itemId": "B028",
+      "rating": 6.0
+    },
+    {
+      "userId": "U104",
+      "itemId": "B037",
+      "rating": 8.0
+    },
+    {
+      "userId": "U104",
+      "itemId": "B040",
+      "rating": 8.0
+    },
+    {
+      "userId": "U104",
+      "itemId": "B042",
+      "rating": 7.0
+    },
+    {
+      "userId": "U104",
+      "itemId": "B062",
+      "rating": 7.0
+    },
+    {
+      "userId": "U104",
+      "itemId": "B063",
+      "rating": 6.0
+    },
+    {
+      "userId": "U104",
+      "itemId": "B096",
+      "rating": 8.0
+    },
+    {
+      "userId": "U104",
+      "itemId": "B106",
+      "rating": 10.0
+    },
+    {
+      "userId": "U105",
+      "itemId": "B002",
+      "rating": 8.0
+    },
+    {
+      "userId": "U105",
+      "itemId": "B007",
+      "rating": 8.0
+    },
+    {
+      "userId": "U105",
+      "itemId": "B036",
+      "rating": 7.0
+    },
+    {
+      "userId": "U105",
+      "itemId": "B043",
+      "rating": 6.0
+    },
+    {
+      "userId": "U105",
+      "itemId": "B047",
+      "rating": 7.0
+    },
+    {
+      "userId": "U105",
+      "itemId": "B054",
+      "rating": 6.0
+    },
+    {
+      "userId": "U105",
+      "itemId": "B056",
+      "rating": 8.0
+    },
+    {
+      "userId": "U105",
+      "itemId": "B096",
+      "rating": 8.0
+    },
+    {
+      "userId": "U105",
+      "itemId": "B103",
+      "rating": 9.0
+    },
+    {
+      "userId": "U105",
+      "itemId": "B105",
+      "rating": 6.0
+    },
+    {
+      "userId": "U105",
+      "itemId": "B107",
+      "rating": 7.0
+    },
+    {
+      "userId": "U106",
+      "itemId": "B013",
+      "rating": 9.0
+    },
+    {
+      "userId": "U106",
+      "itemId": "B019",
+      "rating": 8.0
+    },
+    {
+      "userId": "U106",
+      "itemId": "B020",
+      "rating": 8.0
+    },
+    {
+      "userId": "U106",
+      "itemId": "B026",
+      "rating": 7.0
+    },
+    {
+      "userId": "U106",
+      "itemId": "B029",
+      "rating": 9.0
+    },
+    {
+      "userId": "U106",
+      "itemId": "B040",
+      "rating": 8.0
+    },
+    {
+      "userId": "U106",
+      "itemId": "B044",
+      "rating": 7.0
+    },
+    {
+      "userId": "U106",
+      "itemId": "B046",
+      "rating": 8.0
+    },
+    {
+      "userId": "U106",
+      "itemId": "B066",
+      "rating": 6.0
+    },
+    {
+      "userId": "U106",
+      "itemId": "B072",
+      "rating": 10.0
+    },
+    {
+      "userId": "U106",
+      "itemId": "B099",
+      "rating": 8.0
+    },
+    {
+      "userId": "U107",
+      "itemId": "B002",
+      "rating": 10.0
+    },
+    {
+      "userId": "U107",
+      "itemId": "B013",
+      "rating": 10.0
+    },
+    {
+      "userId": "U107",
+      "itemId": "B014",
+      "rating": 10.0
+    },
+    {
+      "userId": "U107",
+      "itemId": "B017",
+      "rating": 10.0
+    },
+    {
+      "userId": "U107",
+      "itemId": "B033",
+      "rating": 9.0
+    },
+    {
+      "userId": "U107",
+      "itemId": "B039",
+      "rating": 8.0
+    },
+    {
+      "userId": "U107",
+      "itemId": "B050",
+      "rating": 9.0
+    },
+    {
+      "userId": "U107",
+      "itemId": "B051",
+      "rating": 9.0
+    },
+    {
+      "userId": "U107",
+      "itemId": "B052",
+      "rating": 10.0
+    },
+    {
+      "userId": "U107",
+      "itemId": "B087",
+      "rating": 8.0
+    },
+    {
+      "userId": "U107",
+      "itemId": "B090",
+      "rating": 10.0
+    },
+    {
+      "userId": "U108",
+      "itemId": "B006",
+      "rating": 5.0
+    },
+    {
+      "userId": "U108",
+      "itemId": "B007",
+      "rating": 6.0
+    },
+    {
+      "userId": "U108",
+      "itemId": "B016",
+      "rating": 9.0
+    },
+    {
+      "userId": "U108",
+      "itemId": "B021",
+      "rating": 8.0
+    },
+    {
+      "userId": "U108",
+      "itemId": "B023",
+      "rating": 5.0
+    },
+    {
+      "userId": "U108",
+      "itemId": "B024",
+      "rating": 9.0
+    },
+    {
+      "userId": "U108",
+      "itemId": "B042",
+      "rating": 8.0
+    },
+    {
+      "userId": "U108",
+      "itemId": "B044",
+      "rating": 3.0
+    },
+    {
+      "userId": "U108",
+      "itemId": "B053",
+      "rating": 5.0
+    },
+    {
+      "userId": "U108",
+      "itemId": "B093",
+      "rating": 9.0
+    },
+    {
+      "userId": "U108",
+      "itemId": "B120",
+      "rating": 6.0
+    },
+    {
+      "userId": "U109",
+      "itemId": "B016",
+      "rating": 4.0
+    },
+    {
+      "userId": "U109",
+      "itemId": "B017",
+      "rating": 10.0
+    },
+    {
+      "userId": "U109",
+      "itemId": "B027",
+      "rating": 7.0
+    },
+    {
+      "userId": "U109",
+      "itemId": "B039",
+      "rating": 10.0
+    },
+    {
+      "userId": "U109",
+      "itemId": "B040",
+      "rating": 8.0
+    },
+    {
+      "userId": "U109",
+      "itemId": "B046",
+      "rating": 9.0
+    },
+    {
+      "userId": "U109",
+      "itemId": "B051",
+      "rating": 10.0
+    },
+    {
+      "userId": "U109",
+      "itemId": "B058",
+      "rating": 10.0
+    },
+    {
+      "userId": "U109",
+      "itemId": "B079",
+      "rating": 10.0
+    },
+    {
+      "userId": "U109",
+      "itemId": "B086",
+      "rating": 10.0
+    },
+    {
+      "userId": "U109",
+      "itemId": "B092",
+      "rating": 10.0
+    },
+    {
+      "userId": "U110",
+      "itemId": "B002",
+      "rating": 10.0
+    },
+    {
+      "userId": "U110",
+      "itemId": "B004",
+      "rating": 10.0
+    },
+    {
+      "userId": "U110",
+      "itemId": "B016",
+      "rating": 10.0
+    },
+    {
+      "userId": "U110",
+      "itemId": "B028",
+      "rating": 10.0
+    },
+    {
+      "userId": "U110",
+      "itemId": "B068",
+      "rating": 9.0
+    },
+    {
+      "userId": "U110",
+      "itemId": "B071",
+      "rating": 9.0
+    },
+    {
+      "userId": "U110",
+      "itemId": "B074",
+      "rating": 10.0
+    },
+    {
+      "userId": "U110",
+      "itemId": "B075",
+      "rating": 10.0
+    },
+    {
+      "userId": "U110",
+      "itemId": "B084",
+      "rating": 7.0
+    },
+    {
+      "userId": "U110",
+      "itemId": "B089",
+      "rating": 10.0
+    },
+    {
+      "userId": "U110",
+      "itemId": "B117",
+      "rating": 10.0
+    },
+    {
+      "userId": "U111",
+      "itemId": "B011",
+      "rating": 7.0
+    },
+    {
+      "userId": "U111",
+      "itemId": "B012",
+      "rating": 7.0
+    },
+    {
+      "userId": "U111",
+      "itemId": "B018",
+      "rating": 8.0
+    },
+    {
+      "userId": "U111",
+      "itemId": "B031",
+      "rating": 9.0
+    },
+    {
+      "userId": "U111",
+      "itemId": "B035",
+      "rating": 8.0
+    },
+    {
+      "userId": "U111",
+      "itemId": "B036",
+      "rating": 9.0
+    },
+    {
+      "userId": "U111",
+      "itemId": "B053",
+      "rating": 10.0
+    },
+    {
+      "userId": "U111",
+      "itemId": "B076",
+      "rating": 10.0
+    },
+    {
+      "userId": "U111",
+      "itemId": "B083",
+      "rating": 7.0
+    },
+    {
+      "userId": "U111",
+      "itemId": "B086",
+      "rating": 8.0
+    },
+    {
+      "userId": "U111",
+      "itemId": "B093",
+      "rating": 5.0
+    },
+    {
+      "userId": "U112",
+      "itemId": "B001",
+      "rating": 6.0
+    },
+    {
+      "userId": "U112",
+      "itemId": "B002",
+      "rating": 10.0
+    },
+    {
+      "userId": "U112",
+      "itemId": "B003",
+      "rating": 6.0
+    },
+    {
+      "userId": "U112",
+      "itemId": "B006",
+      "rating": 8.0
+    },
+    {
+      "userId": "U112",
+      "itemId": "B018",
+      "rating": 10.0
+    },
+    {
+      "userId": "U112",
+      "itemId": "B020",
+      "rating": 10.0
+    },
+    {
+      "userId": "U112",
+      "itemId": "B023",
+      "rating": 8.0
+    },
+    {
+      "userId": "U112",
+      "itemId": "B042",
+      "rating": 8.0
+    },
+    {
+      "userId": "U112",
+      "itemId": "B057",
+      "rating": 8.0
+    },
+    {
+      "userId": "U112",
+      "itemId": "B094",
+      "rating": 7.0
+    },
+    {
+      "userId": "U112",
+      "itemId": "B111",
+      "rating": 8.0
+    },
+    {
+      "userId": "U113",
+      "itemId": "B001",
+      "rating": 7.0
+    },
+    {
+      "userId": "U113",
+      "itemId": "B007",
+      "rating": 6.0
+    },
+    {
+      "userId": "U113",
+      "itemId": "B019",
+      "rating": 8.0
+    },
+    {
+      "userId": "U113",
+      "itemId": "B023",
+      "rating": 5.0
+    },
+    {
+      "userId": "U113",
+      "itemId": "B026",
+      "rating": 7.0
+    },
+    {
+      "userId": "U113",
+      "itemId": "B048",
+      "rating": 9.0
+    },
+    {
+      "userId": "U113",
+      "itemId": "B059",
+      "rating": 8.0
+    },
+    {
+      "userId": "U113",
+      "itemId": "B072",
+      "rating": 9.0
+    },
+    {
+      "userId": "U113",
+      "itemId": "B076",
+      "rating": 9.0
+    },
+    {
+      "userId": "U113",
+      "itemId": "B103",
+      "rating": 8.0
+    },
+    {
+      "userId": "U113",
+      "itemId": "B107",
+      "rating": 8.0
+    },
+    {
+      "userId": "U114",
+      "itemId": "B002",
+      "rating": 10.0
+    },
+    {
+      "userId": "U114",
+      "itemId": "B016",
+      "rating": 7.0
+    },
+    {
+      "userId": "U114",
+      "itemId": "B017",
+      "rating": 5.0
+    },
+    {
+      "userId": "U114",
+      "itemId": "B020",
+      "rating": 9.0
+    },
+    {
+      "userId": "U114",
+      "itemId": "B022",
+      "rating": 9.0
+    },
+    {
+      "userId": "U114",
+      "itemId": "B032",
+      "rating": 8.0
+    },
+    {
+      "userId": "U114",
+      "itemId": "B042",
+      "rating": 7.0
+    },
+    {
+      "userId": "U114",
+      "itemId": "B067",
+      "rating": 8.0
+    },
+    {
+      "userId": "U114",
+      "itemId": "B079",
+      "rating": 8.0
+    },
+    {
+      "userId": "U114",
+      "itemId": "B080",
+      "rating": 8.0
+    },
+    {
+      "userId": "U114",
+      "itemId": "B109",
+      "rating": 8.0
+    },
+    {
+      "userId": "U115",
+      "itemId": "B001",
+      "rating": 9.0
+    },
+    {
+      "userId": "U115",
+      "itemId": "B004",
+      "rating": 10.0
+    },
+    {
+      "userId": "U115",
+      "itemId": "B014",
+      "rating": 10.0
+    },
+    {
+      "userId": "U115",
+      "itemId": "B027",
+      "rating": 6.0
+    },
+    {
+      "userId": "U115",
+      "itemId": "B031",
+      "rating": 2.0
+    },
+    {
+      "userId": "U115",
+      "itemId": "B050",
+      "rating": 7.0
+    },
+    {
+      "userId": "U115",
+      "itemId": "B052",
+      "rating": 7.0
+    },
+    {
+      "userId": "U115",
+      "itemId": "B055",
+      "rating": 9.0
+    },
+    {
+      "userId": "U115",
+      "itemId": "B066",
+      "rating": 7.0
+    },
+    {
+      "userId": "U115",
+      "itemId": "B074",
+      "rating": 9.0
+    },
+    {
+      "userId": "U115",
+      "itemId": "B090",
+      "rating": 9.0
+    },
+    {
+      "userId": "U116",
+      "itemId": "B007",
+      "rating": 8.0
+    },
+    {
+      "userId": "U116",
+      "itemId": "B008",
+      "rating": 10.0
+    },
+    {
+      "userId": "U116",
+      "itemId": "B016",
+      "rating": 9.0
+    },
+    {
+      "userId": "U116",
+      "itemId": "B022",
+      "rating": 9.0
+    },
+    {
+      "userId": "U116",
+      "itemId": "B041",
+      "rating": 7.0
+    },
+    {
+      "userId": "U116",
+      "itemId": "B047",
+      "rating": 6.0
+    },
+    {
+      "userId": "U116",
+      "itemId": "B065",
+      "rating": 6.0
+    },
+    {
+      "userId": "U116",
+      "itemId": "B079",
+      "rating": 8.0
+    },
+    {
+      "userId": "U116",
+      "itemId": "B088",
+      "rating": 7.0
+    },
+    {
+      "userId": "U116",
+      "itemId": "B092",
+      "rating": 9.0
+    },
+    {
+      "userId": "U116",
+      "itemId": "B096",
+      "rating": 9.0
+    },
+    {
+      "userId": "U117",
+      "itemId": "B003",
+      "rating": 8.0
+    },
+    {
+      "userId": "U117",
+      "itemId": "B007",
+      "rating": 7.0
+    },
+    {
+      "userId": "U117",
+      "itemId": "B011",
+      "rating": 7.0
+    },
+    {
+      "userId": "U117",
+      "itemId": "B012",
+      "rating": 7.0
+    },
+    {
+      "userId": "U117",
+      "itemId": "B062",
+      "rating": 8.0
+    },
+    {
+      "userId": "U117",
+      "itemId": "B071",
+      "rating": 8.0
+    },
+    {
+      "userId": "U117",
+      "itemId": "B095",
+      "rating": 10.0
+    },
+    {
+      "userId": "U117",
+      "itemId": "B103",
+      "rating": 10.0
+    },
+    {
+      "userId": "U117",
+      "itemId": "B105",
+      "rating": 9.0
+    },
+    {
+      "userId": "U117",
+      "itemId": "B108",
+      "rating": 9.0
+    },
+    {
+      "userId": "U117",
+      "itemId": "B116",
+      "rating": 7.0
+    },
+    {
+      "userId": "U118",
+      "itemId": "B003",
+      "rating": 9.0
+    },
+    {
+      "userId": "U118",
+      "itemId": "B019",
+      "rating": 9.0
+    },
+    {
+      "userId": "U118",
+      "itemId": "B027",
+      "rating": 7.0
+    },
+    {
+      "userId": "U118",
+      "itemId": "B037",
+      "rating": 7.0
+    },
+    {
+      "userId": "U118",
+      "itemId": "B048",
+      "rating": 9.0
+    },
+    {
+      "userId": "U118",
+      "itemId": "B058",
+      "rating": 3.0
+    },
+    {
+      "userId": "U118",
+      "itemId": "B059",
+      "rating": 9.0
+    },
+    {
+      "userId": "U118",
+      "itemId": "B064",
+      "rating": 7.0
+    },
+    {
+      "userId": "U118",
+      "itemId": "B091",
+      "rating": 8.0
+    },
+    {
+      "userId": "U118",
+      "itemId": "B095",
+      "rating": 9.0
+    },
+    {
+      "userId": "U119",
+      "itemId": "B001",
+      "rating": 8.0
+    },
+    {
+      "userId": "U119",
+      "itemId": "B002",
+      "rating": 9.0
+    },
+    {
+      "userId": "U119",
+      "itemId": "B004",
+      "rating": 10.0
+    },
+    {
+      "userId": "U119",
+      "itemId": "B007",
+      "rating": 8.0
+    },
+    {
+      "userId": "U119",
+      "itemId": "B013",
+      "rating": 10.0
+    },
+    {
+      "userId": "U119",
+      "itemId": "B014",
+      "rating": 10.0
+    },
+    {
+      "userId": "U119",
+      "itemId": "B033",
+      "rating": 10.0
+    },
+    {
+      "userId": "U119",
+      "itemId": "B034",
+      "rating": 9.0
+    },
+    {
+      "userId": "U119",
+      "itemId": "B057",
+      "rating": 8.0
+    },
+    {
+      "userId": "U119",
+      "itemId": "B073",
+      "rating": 10.0
+    },
+    {
+      "userId": "U120",
+      "itemId": "B002",
+      "rating": 7.0
+    },
+    {
+      "userId": "U120",
+      "itemId": "B005",
+      "rating": 8.0
+    },
+    {
+      "userId": "U120",
+      "itemId": "B008",
+      "rating": 7.0
+    },
+    {
+      "userId": "U120",
+      "itemId": "B019",
+      "rating": 8.0
+    },
+    {
+      "userId": "U120",
+      "itemId": "B028",
+      "rating": 8.0
+    },
+    {
+      "userId": "U120",
+      "itemId": "B029",
+      "rating": 7.0
+    },
+    {
+      "userId": "U120",
+      "itemId": "B041",
+      "rating": 5.0
+    },
+    {
+      "userId": "U120",
+      "itemId": "B060",
+      "rating": 7.0
+    },
+    {
+      "userId": "U120",
+      "itemId": "B068",
+      "rating": 5.0
+    },
+    {
+      "userId": "U120",
+      "itemId": "B109",
+      "rating": 5.0
+    }
+  ],
+  "provenance": {
+    "sourceUrl": "https://www.kaggle.com/datasets/arashnic/book-recommendation-dataset",
+    "downloadUrl": "https://www.kaggle.com/api/v1/datasets/download/arashnic/book-recommendation-dataset",
+    "sourceVersion": 3,
+    "accessedOn": "2026-10-31",
+    "archiveSha256": "dd13836c315474463e2b6ff2d1f7173835dfc38a52fb29f313ac0ea36c888e87",
+    "license": "CC0: Public Domain (Kaggle dataset card, version 3)",
+    "attribution": "Cai-Nicolas Ziegler, Book-Crossing community; Kaggle mirror by arashnic.",
+    "sourceRecordCounts": {
+      "ratings": 1149780,
+      "usersInRatings": 105283,
+      "itemsInRatings": 340556,
+      "catalogItems": 271360,
+      "explicitRatings": 433671,
+      "implicitInteractionsExcluded": 716109,
+      "explicitWithCatalog": 383842,
+      "deduplicatedExplicitWithCatalog": 383842
+    },
+    "cleaning": "Retain explicit ratings 1–10; exclude 0 implicit interactions; inner join ISBN to Books.csv; retain last duplicate pair. Users.csv, demographics and image URLs are not imported.",
+    "selection": "Keep 120 most-rated items (count descending, source ID ascending tie); then 120 users with most ratings within these items; retain every observed pair in this intersection. Remap by retained count descending and source ID string ascending.",
+    "usersRemapped": true,
+    "demographicsIncluded": false,
+    "syntheticRatings": false,
+    "sampleUsers": 120,
+    "sampleItems": 120,
+    "sampleRatings": 1822,
+    "sampleDensity": 0.12652777777777777
+  }
+}
