@@ -1,0 +1,11 @@
+bin/
+obj/
+data/
+results/
+evidence/
+verification.json
+*.duckdb
+*.wal
+*.parquet
+.env*
+!.env.example
