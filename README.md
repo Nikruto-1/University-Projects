@@ -9,6 +9,7 @@
 | № | Тема | Технології | Проєкт |
 | --- | --- | --- | --- |
 | 01 | Робота з Big Data у HDFS — варіант 9 | C#, ASP.NET Core 8, WebHDFS, Hadoop Streaming | [01-hdfs-batch-processing](01-hdfs-batch-processing/) |
+| 02 | Спільні інтереси користувачів MovieLens — варіант 9 | C#, .NET 10, MapReduce, PLINQ | [02-movie-interest-neighbors](02-movie-interest-neighbors/) |
 
 [Відкрити першу роботу на платформі](https://masters-hub-nikruto.vercel.app/#/apps/01-hdfs-batch-processing). Реалізація на C# виконує пакетну обробку файлів у справжній HDFS через Hadoop Streaming. Звіт зберігається окремо від Git.
 
