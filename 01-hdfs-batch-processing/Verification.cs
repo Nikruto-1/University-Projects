@@ -118,6 +118,49 @@ public static class Verification
                     var result = await service.RunAsync(new([new("crlf.txt", "перший\r\n\r\nостанній"), new("lf.txt", "\n")]));
                     Require(result.TotalLines == 4 && result.Files.Single(x => x.Name == "crlf.txt").LineCount == 3, "Newline handling differs.");
                 });
+                await Check("published_path_serves_json_api_and_executes_batch", async () =>
+                {
+                    var listener = new System.Net.Sockets.TcpListener(System.Net.IPAddress.Loopback, 0);
+                    listener.Start();
+                    var port = ((System.Net.IPEndPoint)listener.LocalEndpoint).Port;
+                    listener.Stop();
+                    var process = new System.Diagnostics.ProcessStartInfo("dotnet")
+                    {
+                        WorkingDirectory = AppContext.BaseDirectory,
+                        RedirectStandardOutput = true, RedirectStandardError = true, UseShellExecute = false
+                    };
+                    process.ArgumentList.Add(typeof(Program).Assembly.Location);
+                    process.ArgumentList.Add("serve");
+                    process.Environment["ASPNETCORE_URLS"] = $"http://127.0.0.1:{port}";
+                    process.Environment["HDFS_PATH_BASE"] = "/apps/hdfs-batch-processing";
+                    await using var server = LoggedProcess.Start(process, Path.Combine(runtime.Workspace, "http-verification"));
+                    using var client = new HttpClient { BaseAddress = new Uri($"http://127.0.0.1:{port}/apps/hdfs-batch-processing/"), Timeout = TimeSpan.FromSeconds(60) };
+                    var ready = false;
+                    var deadline = DateTime.UtcNow.AddSeconds(90);
+                    while (DateTime.UtcNow < deadline)
+                    {
+                        if (server.HasExited) throw new IOException("HTTP verification server exited: " + await server.TailAsync());
+                        try
+                        {
+                            using var response = await client.GetAsync("api/config");
+                            Require(response.Content.Headers.ContentType?.MediaType == "application/json", "Prefixed API returned HTML instead of JSON.");
+                            response.EnsureSuccessStatusCode();
+                            using var config = JsonDocument.Parse(await response.Content.ReadAsByteArrayAsync());
+                            Require(config.RootElement.GetProperty("ready").GetBoolean(), "HTTP runtime not ready.");
+                            ready = true;
+                            break;
+                        }
+                        catch (HttpRequestException) { await Task.Delay(250); }
+                    }
+                    Require(ready, "HTTP server did not become ready.");
+                    using var input = new StringContent(JsonSerializer.Serialize(new RunRequest([new("http.txt", "one\n\nthree")]), Program.Json), System.Text.Encoding.UTF8, "application/json");
+                    using var runResponse = await client.PostAsync("api/run", input);
+                    runResponse.EnsureSuccessStatusCode();
+                    using var run = JsonDocument.Parse(await runResponse.Content.ReadAsByteArrayAsync());
+                    Require(run.RootElement.GetProperty("totalLines").GetInt64() == 3 && run.RootElement.GetProperty("job").GetProperty("state").GetString() == "SUCCEEDED", "HTTP batch result differs.");
+                    using var page = await client.GetAsync("");
+                    Require(page.IsSuccessStatusCode && page.Content.Headers.ContentType?.MediaType == "text/html", "Application page did not load.");
+                });
             }
             var report = new { passed = true, successful = true, testsRun = checks.Count, failures = 0, errors = 0, skipped = 0,
                 mode = unitOnly ? "pure-csharp-fixtures" : Program.Mode, checks, cases = checks };

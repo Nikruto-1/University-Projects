@@ -66,6 +66,7 @@ public static class Program
             });
             app.UseDefaultFiles();
             app.UseStaticFiles();
+            app.UseRouting();
             app.MapGet("/api/config", () => new
             {
                 ready = runtime.Ready, mode = Mode, hadoopVersion = HadoopRuntime.Version,
