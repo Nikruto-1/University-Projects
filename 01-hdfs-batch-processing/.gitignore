@@ -1,0 +1,8 @@
+bin/
+obj/
+target/
+vendor/
+cache*/
+runtime/
+result.json
+test-results.json

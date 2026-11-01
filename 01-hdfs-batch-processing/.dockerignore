@@ -1,0 +1,9 @@
+bin
+obj
+target
+vendor
+runtime
+cache*
+*.log
+result.json
+test-results.json

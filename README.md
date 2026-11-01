@@ -6,8 +6,9 @@
 
 | № | Тема | Технології | Проєкт |
 | --- | --- | --- | --- |
+| 01 | Робота з Big Data у HDFS — варіант 9 | C#, ASP.NET Core 8, WebHDFS, Hadoop Streaming | [01-hdfs-batch-processing](01-hdfs-batch-processing/) |
 
-Матеріали робіт ще не надано. Проєкти, теми й технології будуть додані після отримання відповідних матеріалів або готової реалізації.
+[Відкрити першу роботу на платформі](https://masters-hub-nikruto.vercel.app/#/apps/01-hdfs-batch-processing). Реалізація на C# виконує пакетну обробку файлів у справжній HDFS через Hadoop Streaming. Звіт зберігається окремо від Git.
 
 ## Додавання робіт
 
