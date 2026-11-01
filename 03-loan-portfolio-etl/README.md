@@ -121,4 +121,3 @@ risk = 50 × min(debt / income, 1)
 ![Аудит очищення JSON-даних](assets/quality.jpg)
 
 ![Parquet ZSTD та SQL-фільтр регіону](assets/olap.jpg)
-
