@@ -197,5 +197,11 @@
         "service": "portal"
       }
     }
-  ]
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "academic-portal": true,
+      "*": false
+    }
+  }
 }
