@@ -44,12 +44,13 @@ test('seed repeats solutions and histories through a fresh API request',async()=
  const a=await result(),again=await post(payload);assert.equal(again.status,200);
  for(let i=0;i<a.algorithms.length;i++)for(let j=0;j<2;j++){const x=a.algorithms[i].runs[j],y=again.data.algorithms[i].runs[j];assert.deepEqual(x.history,y.history);assert.deepEqual(tsp?x.tour:x.solution,tsp?y.tour:y.solution);assert.equal(x.evaluations,y.evaluations);}
 });
+// Linux and Windows libm may differ in the last floating-point bit; seed repeatability above stays exact.
 test('standalone C# console and HTTP API share the same real implementation',async()=>{
  const a=await result(),assembly=tsp?'TspSwarmExample':'RastriginEvolutionExample';
  const dll=join(root,'examples',tsp?'tsp-swarm':'rastrigin-evolution','bin','Release','net8.0',assembly+'.dll');
  const args=Object.entries(payload).flatMap(([k,v])=>['--'+k,String(v)]);
  const cli=JSON.parse(execFileSync('dotnet',[dll,...args],{encoding:'utf8',timeout:30000}));
- for(let i=0;i<a.algorithms.length;i++)for(let j=0;j<2;j++){const x=a.algorithms[i].runs[j],y=cli.algorithms[i].runs[j];assert.deepEqual(x.history,y.history);close(x.best,y.best);assert.equal(x.evaluations,y.evaluations);}
+ for(let i=0;i<a.algorithms.length;i++)for(let j=0;j<2;j++){const x=a.algorithms[i].runs[j],y=cli.algorithms[i].runs[j];assert.equal(x.history.length,y.history.length);x.history.forEach((value,k)=>close(value,y.history[k]));close(x.best,y.best);assert.equal(x.evaluations,y.evaluations);}
 });
 test('invalid budgets are rejected and one repeat uses undefined sample SD',async()=>{
  for(const change of tsp?[{iterations:0},{iterations:501},{repeats:0},{repeats:6},{seed:-1},{seed:1000000,repeats:2}]:[{population:1},{generations:0},{generations:401},{repeats:0},{repeats:11},{seed:1000000,repeats:2}])assert.equal((await post({...payload,...change})).status,400);
