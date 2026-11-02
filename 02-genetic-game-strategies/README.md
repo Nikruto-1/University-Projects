@@ -134,3 +134,27 @@ node --test 02-genetic-game-strategies/tests/api.test.mjs
 `GameService.cs` містить правила гри, алгоритми, підрахунок показників і перевірку параметрів; `Models.cs` — моделі запитів і відповідей; `Program.cs` — API й роздачу клієнтських файлів. У проєкті зберігаються код, тести й документація запуску. Звіти, Word-документи, секрети та файли збірки не додаються.
 
 [До переліку робіт предмета](../README.md)
+
+## Повторення практичного прикладу з методички
+
+Додано [повторення прикладу Растрігіна](examples/rastrigin-evolution/README.md): повну версію **GenerationalGA / MemeticGA** з класами наприкінці методички, десять змінних у межах −5.12…5.12, турнірний відбір, арифметичне схрещування, гаусівську мутацію, елітизм і локальний пошук. [Відкрити приклад на цьому самому сайті](https://masters-hub-nikruto.vercel.app/apps/genetic-game-strategies/examples.html).
+
+Інтерфейс EN / UK показує розподіл кінцевих значень, середній час, ефективність, криві збіжності, знайдені вектори та кожний повтор. Парні seed починають методи з однакової популяції; відомий нульовий оптимум не підставляється в пошук. Менше значення краще; перевага меметичного методу не гарантується.
+
+Із кореня репозиторію:
+
+```powershell
+dotnet run --project 02-genetic-game-strategies/examples/rastrigin-evolution/RastriginEvolutionExample.csproj -c Release -- --verify
+dotnet run --project 02-genetic-game-strategies/examples/rastrigin-evolution/RastriginEvolutionExample.csproj -c Release -- --seed 9 --repeats 10 --output results/rastrigin-example.json
+```
+
+Після збирання консольного прикладу та запуску вебсервера:
+
+```powershell
+$env:HANDOUT_BASE_URL="http://127.0.0.1:5172"
+node --test 02-genetic-game-strategies/tests/examples.test.mjs
+```
+
+Адреса в `HANDOUT_BASE_URL` має відповідати фактично запущеному локальному серверу; типовий порт основного застосунку наведено вище. Перевірки незалежно обчислюють цільову функцію, статистику й еталон, перевіряють seed, обмеження та рівність CLI / HTTP. Docker виконує `--verify-handout` і зупиняє збірку за помилки.
+
+Виміряний локальний підсумок: [CSV](assets/results/handout-example-summary.csv), [походження й параметри](assets/results/handout-example-provenance.json). Значення часу залежать від середовища. У папці прикладу є окремий README; це доповнення роботи, без нового номера завдання.

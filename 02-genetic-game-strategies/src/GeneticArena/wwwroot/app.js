@@ -44,3 +44,5 @@ $('adaptationScenario').addEventListener('change',event=>{state.adaptationId=eve
 $('comparisonDetails').addEventListener('click',event=>{const button=event.target.closest('[data-load-run]');if(!button)return;const [algorithmIndex,runIndex]=button.dataset.loadRun.split(':').map(Number);const run=state.comparison?.algorithms[algorithmIndex]?.runs[runIndex];if(run){state.lastSettings={...state.comparisonSettings,algorithm:run.algorithm,seed:run.seed};selectResult(run);setView('experiments');notify(t('scenarioLoaded'));}});
 window.addEventListener('pagehide',stopReplay);
 translate();loadConfig();
+
+document.getElementById("handoutExampleLink").addEventListener("click",event=>{event.currentTarget.href="examples.html?lang="+language;});

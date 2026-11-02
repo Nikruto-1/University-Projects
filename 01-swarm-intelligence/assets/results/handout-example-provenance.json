@@ -1,0 +1,15 @@
+{
+  "purpose": "Repeated handout example; separate from individual variant 9",
+  "source": "лаб 01.docx",
+  "sourceSha256": "33f938a631442ed08adb1e9cfe2a43913ad847c6b36edbd9f15aa99a0ddb0ec2",
+  "language": "C#",
+  "parameters": {
+    "iterations": 300,
+    "repeats": 3,
+    "seed": 0
+  },
+  "capturedAtUtc": "2026-11-02T00:01:44.512728+00:00",
+  "environment": "Windows x64, .NET 8.0.31, Release; timing is machine-dependent",
+  "resultSha256": "49c58ef434d4d493bffe9cc0255671098a3ed185b38cae037bf9cb25d1a3ecee",
+  "notes": "Exact / known optimum is outside optimization and not injected into heuristic solutions."
+}

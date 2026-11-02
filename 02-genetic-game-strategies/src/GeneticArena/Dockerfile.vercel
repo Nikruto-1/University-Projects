@@ -5,6 +5,8 @@ RUN dotnet restore GeneticArena.csproj
 COPY . .
 RUN dotnet publish GeneticArena.csproj -c Release -o /app/publish --no-restore /p:UseAppHost=false
 
+RUN dotnet /app/publish/GeneticArena.dll --verify-handout
+
 FROM mcr.microsoft.com/dotnet/aspnet:8.0
 WORKDIR /app
 ENV ASPNETCORE_URLS=http://+:80

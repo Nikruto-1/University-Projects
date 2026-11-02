@@ -1,6 +1,9 @@
+using SwarmTimetable.Examples;
 using SwarmTimetable;
 using SwarmTimetable.Web;
 using SwarmTimetable.Web.Services;
+
+if(args is ["--verify-handout"]) {Console.WriteLine(System.Text.Json.JsonSerializer.Serialize(TspExample.Verify()));return;}
 
 var builder = WebApplication.CreateBuilder(args);
 var app = builder.Build();
@@ -44,6 +47,15 @@ app.MapPost("/api/compare", (CompareRequest request) =>
     if (request.Repeats < 1 || request.Repeats > 12) return Results.BadRequest(new { error = "Кількість повторів має бути від 1 до 12." });
     if (request.Seed + request.Repeats > 1_000_000) return Results.BadRequest(new { error = "Некоректна комбінація seed і повторів." });
     return Results.Ok(TimetableService.Compare(request));
+});
+
+
+var workedExampleGate=new SemaphoreSlim(1,1);
+app.MapGet("/api/examples/tsp/config",()=>TspExample.Config());
+app.MapPost("/api/examples/tsp/run",async Task<IResult> (TspRequest request)=>{
+    try {TspExample.Validate(request);}catch(ArgumentException ex){return Results.BadRequest(new{error=ex.Message});}
+    if(!await workedExampleGate.WaitAsync(0))return Results.Json(new{error="An example is running. Please retry."},statusCode:429);
+    try {return Results.Ok(await Task.Run(()=>TspExample.Compare(request)));}finally{workedExampleGate.Release();}
 });
 
 app.Run();

@@ -1,8 +1,7 @@
-bin/
-obj/
-.git/
-.vercel/
+**/bin
+**/obj
+.git
 .env*
 *.log
-*.user
-*.suo
+*.doc
+*.docx

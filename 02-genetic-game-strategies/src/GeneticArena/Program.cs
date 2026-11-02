@@ -1,4 +1,7 @@
+using GeneticArena.Examples;
 using GeneticArena;
+
+if(args is ["--verify-handout"]) {Console.WriteLine(System.Text.Json.JsonSerializer.Serialize(RastriginExample.Verify()));return;}
 
 var builder = WebApplication.CreateBuilder(args);
 builder.Services.ConfigureHttpJsonOptions(options => options.SerializerOptions.MaxDepth = 32);
@@ -22,4 +25,13 @@ app.MapPost("/api/compare", (RunRequest request) =>
     if (error is null && (long)request.Seed + request.Repeats - 1 > 1_000_000) error = "Seed разом із повторами виходить за допустиму межу.";
     return error is null ? Results.Ok(GameService.Compare(request)) : Results.BadRequest(new { error });
 });
+
+var workedExampleGate=new SemaphoreSlim(1,1);
+app.MapGet("/api/examples/rastrigin/config",()=>RastriginExample.Config());
+app.MapPost("/api/examples/rastrigin/run",async Task<IResult> (RastriginRequest request)=>{
+    try {RastriginExample.Validate(request);}catch(ArgumentException ex){return Results.BadRequest(new{error=ex.Message});}
+    if(!await workedExampleGate.WaitAsync(0))return Results.Json(new{error="An example is running. Please retry."},statusCode:429);
+    try {return Results.Ok(await Task.Run(()=>RastriginExample.Compare(request)));}finally{workedExampleGate.Release();}
+});
+
 app.Run();

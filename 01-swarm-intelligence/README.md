@@ -192,3 +192,27 @@ dotnet --list-runtimes
 ![Розклад занять](assets/screenshots/schedule.png)
 
 [До переліку робіт предмета](../README.md) · [Загальна навігація](https://github.com/Nikruto-1/University-Projects/tree/main)
+
+## Повторення практичного прикладу з методички
+
+Додано [повторення TSP-прикладу](examples/tsp-swarm/README.md): саме десять точок із методички, **ACO, перестановочний PSO і ABC**, порівняння повторів, замкнені маршрути й криві збіжності. Точний еталон Гелда–Карпа обчислюється окремо від евристик. [Відкрити приклад на цьому самому сайті](https://masters-hub-nikruto.vercel.app/apps/swarm-intelligence/examples.html).
+
+SwarmTimetable підтримує **EN / UK** з англійською за замовчуванням; параметр `?lang=uk` узгоджує його з мовою порталу. Перемикання перекладає меню, параметри, таблиці, діагностику й експорт без повторного запуску алгоритму.
+
+Із кореня репозиторію:
+
+```powershell
+dotnet run --project 01-swarm-intelligence/examples/tsp-swarm/TspSwarmExample.csproj -c Release -- --verify
+dotnet run --project 01-swarm-intelligence/examples/tsp-swarm/TspSwarmExample.csproj -c Release -- --seed 0 --repeats 3 --output results/tsp-example.json
+```
+
+Після збирання консольного прикладу та запуску вебсервера:
+
+```powershell
+$env:HANDOUT_BASE_URL="http://127.0.0.1:5171"
+node --test 01-swarm-intelligence/tests/examples.test.mjs
+```
+
+Адреса в `HANDOUT_BASE_URL` має відповідати фактично запущеному локальному серверу; типовий порт основного застосунку наведено вище. Перевірки незалежно обчислюють цільову функцію, статистику й еталон, перевіряють seed, обмеження та рівність CLI / HTTP. Docker виконує `--verify-handout` і зупиняє збірку за помилки.
+
+Виміряний локальний підсумок: [CSV](assets/results/handout-example-summary.csv), [походження й параметри](assets/results/handout-example-provenance.json). Значення часу залежать від середовища. У папці прикладу є окремий README; це доповнення роботи, без нового номера завдання.
