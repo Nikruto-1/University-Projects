@@ -23,7 +23,7 @@
 | 03 | [Маршрути пересувного обладнання в павільйоні](https://github.com/Nikruto-1/University-Projects/tree/computational-technologies/03-ant-colony-pavilion) | C#, ASP.NET Core 8, AS, MMAS | [Відкрити](https://masters-hub-nikruto.vercel.app/#/apps/03-ant-colony-pavilion) |
 | M01 | [Оптимізація прибутку виробництва](https://github.com/Nikruto-1/University-Projects/tree/computational-technologies/module-01-bee-production) | C#, .NET 8, консоль, ASP.NET Core, ABC | [Відкрити](https://masters-hub-nikruto.vercel.app/#/apps/module-01-bee-production) |
 
-Роботи 01 і 02 також містять відтворення практичних прикладів із методичок: [TSP — ACO / PSO / ABC](https://masters-hub-nikruto.vercel.app/apps/swarm-intelligence/examples.html) та [функція Растрігіна — Generational GA / Memetic GA](https://masters-hub-nikruto.vercel.app/apps/genetic-game-strategies/examples.html). Вони мають окремі консольні команди, перевірки та вебсторінки всередині відповідних робіт.
+Роботи 01 і 02 також містять відтворення практичних прикладів із методичок: [TSP — ACO / PSO / ABC](https://masters-hub-nikruto.vercel.app/apps/swarm-intelligence/examples.html) та [функція Растрігіна — Generational GA / Memetic GA](https://masters-hub-nikruto.vercel.app/apps/genetic-game-strategies/examples.html). Приклади доступні у вебінтерфейсі та як окремі консольні програми.
 
 ### Рекомендаційні системи
 
@@ -43,30 +43,12 @@
 | 03 | [ETL аналіз споживчих кредитів](https://github.com/Nikruto-1/University-Projects/tree/big-data-processing/03-loan-portfolio-etl) | C#, .NET 10, DuckDB SQL, Parquet/ZSTD | [Відкрити](https://masters-hub-nikruto.vercel.app/#/apps/03-loan-portfolio-etl) |
 | M01 | [Аналіз IoT-сенсорів і MapReduce](https://github.com/Nikruto-1/University-Projects/tree/big-data-processing/module-01-iot-sensor-analytics) | C#, .NET 10, DuckDB SQL, Parquet, Parallel.For | [Відкрити](https://masters-hub-nikruto.vercel.app/#/apps/module-01-iot-sensor-analytics) |
 
-За дозволом викладача роботи з обробки великих даних виконані на C# із технологіями, що забезпечують потрібні функції. Режим виконання, модельні припущення, походження даних і обмеження описано в README кожної роботи. HDFS використовує стандартні компоненти Hadoop; локальні DuckDB / PLINQ реалізації мають власні пояснення відповідності умові.
+За дозволом викладача роботи з обробки великих даних виконані на C# із технологіями, що забезпечують потрібні функції. Режим виконання, модельні припущення, походження даних і обмеження описано в документації реалізації кожної роботи. HDFS використовує стандартні компоненти Hadoop; локальні DuckDB / PLINQ реалізації мають власні пояснення відповідності умові.
 
-## Код і публікація порталу
+## Платформа
 
-[Гілка academic-portal](https://github.com/Nikruto-1/University-Projects/tree/academic-portal) містить повний код Master’s Hub, конфігурацію `vercel.json`, Dockerfile сервісів, дані, необхідні для запуску рекомендаційних прикладів, та інструкцію відтворення публікації. Це інфраструктурна гілка сайту; вихідні роботи залишаються у своїх предметних гілках. Маніфест фіксує коміти джерел, а перевірка зіставляє серверний і клієнтський код із ними.
+[Master’s Hub](https://masters-hub-nikruto.vercel.app/) об’єднує умови завдань, сторінки дисциплін і 12 працюючих навчальних застосунків на одному домені. Повний код порталу та конфігурація публікації розміщені в [academic-portal](https://github.com/Nikruto-1/University-Projects/tree/academic-portal). Предметні гілки містять самостійні реалізації відповідних робіт.
 
-`main` містить загальну інформацію та навігацію. Word-звіти, сирі архіви датасетів, збірки й секрети зберігаються поза репозиторієм.
+## Основні технології
 
-## Додавання наступної роботи
-
-1. Перейдіть у відповідну предметну гілку та отримайте її актуальні зміни.
-2. Додайте лише надану роботу до папки `04-short-topic` або іншого належного номера. Назва папки та проєкту має бути англійською, без слів `Lab` чи `Laboratory`.
-3. Збережіть повний код, конфігурацію, український README із запуском, походженням даних та реалізованими алгоритмами. Додайте наявні скріншоти чи результати й оновіть таблицю предмета.
-4. Виконайте належні перевірки, створіть змістовний коміт і завантажте його до цієї гілки.
-5. Якщо потрібна вебверсія, додайте її до `academic-portal` за інструкцією цієї гілки, оновіть маніфест джерел і перевірте публікацію.
-
-Приклад Git-команд після підготовки наступної наданої роботи:
-
-```bash
-git switch computational-technologies
-git pull --ff-only
-git add 04-short-topic README.md
-git commit -m "feat: add next completed assignment"
-git push origin computational-technologies
-```
-
-Інструкції запуску кожного застосунку містяться в його README: використовуються .NET SDK / Runtime 8, .NET SDK / Runtime 10 або Python 3.12 з відповідним `requirements.txt`. HDFS рекомендовано запускати через Linux-контейнер Docker. Загальну публікацію всіх сервісів описано в `academic-portal`.
+C#, .NET 8 і 10, ASP.NET Core, Python, Flask, NumPy, SciPy, pandas, scikit-learn, HTML, CSS та JavaScript. Для обробки даних використано Apache Hadoop / WebHDFS, PLINQ, DuckDB SQL і Parquet; сервіси платформи упаковано в Docker-контейнери.
