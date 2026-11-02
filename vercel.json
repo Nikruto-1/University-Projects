@@ -1,0 +1,201 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "services": {
+    "portal": {
+      "root": "dist",
+      "outputDirectory": "."
+    },
+    "interests": {
+      "root": "apps",
+      "runtime": "container",
+      "entrypoint": "Dockerfile.big-data"
+    },
+    "swarm": {
+      "root": "apps/swarm-intelligence",
+      "runtime": "container",
+      "entrypoint": "Dockerfile.vercel"
+    },
+    "genetic": {
+      "root": "apps/genetic-game-strategies",
+      "runtime": "container",
+      "entrypoint": "Dockerfile.vercel"
+    },
+    "ant": {
+      "root": "apps/ant-colony-pavilion",
+      "runtime": "container",
+      "entrypoint": "Dockerfile.vercel"
+    },
+    "tech": {
+      "root": "apps/programming-recommendations",
+      "runtime": "container",
+      "entrypoint": "Dockerfile.vercel"
+    },
+    "bee": {
+      "root": "apps/bee-production",
+      "runtime": "container",
+      "entrypoint": "Dockerfile.vercel"
+    },
+    "books": {
+      "root": "apps/book-collaborative-filtering",
+      "runtime": "container",
+      "entrypoint": "Dockerfile.vercel"
+    },
+    "svd": {
+      "root": "apps/svd-book-recommendations",
+      "runtime": "container",
+      "entrypoint": "Dockerfile.vercel"
+    },
+    "ebooks": {
+      "root": "apps/ebook-recommendations",
+      "runtime": "container",
+      "entrypoint": "Dockerfile.vercel"
+    },
+    "hdfs": {
+      "root": "apps/hdfs-batch-processing",
+      "runtime": "container",
+      "entrypoint": "Dockerfile"
+    }
+  },
+  "redirects": [
+    {
+      "source": "/apps/iot-sensor-analytics",
+      "destination": "/apps/iot-sensor-analytics/",
+      "permanent": true
+    },
+    {
+      "source": "/apps/loan-portfolio-etl",
+      "destination": "/apps/loan-portfolio-etl/",
+      "permanent": true
+    },
+    {
+      "source": "/apps/movie-interest-neighbors",
+      "destination": "/apps/movie-interest-neighbors/",
+      "permanent": true
+    },
+    {
+      "source": "/apps/hdfs-batch-processing",
+      "destination": "/apps/hdfs-batch-processing/",
+      "permanent": true
+    },
+    {
+      "source": "/apps/ebook-recommendations",
+      "destination": "/apps/ebook-recommendations/",
+      "permanent": true
+    },
+    {
+      "source": "/apps/svd-book-recommendations",
+      "destination": "/apps/svd-book-recommendations/",
+      "permanent": true
+    },
+    {
+      "source": "/apps/book-collaborative-filtering",
+      "destination": "/apps/book-collaborative-filtering/",
+      "permanent": true
+    },
+    {
+      "source": "/apps/programming-recommendations",
+      "destination": "/apps/programming-recommendations/",
+      "permanent": true
+    },
+    {
+      "source": "/apps/bee-production",
+      "destination": "/apps/bee-production/",
+      "permanent": true
+    },
+    {
+      "source": "/apps/ant-colony-pavilion",
+      "destination": "/apps/ant-colony-pavilion/",
+      "permanent": true
+    },
+    {
+      "source": "/apps/genetic-game-strategies",
+      "destination": "/apps/genetic-game-strategies/",
+      "permanent": true
+    },
+    {
+      "source": "/apps/swarm-intelligence",
+      "destination": "/apps/swarm-intelligence/",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/apps/iot-sensor-analytics/(.*)",
+      "destination": {
+        "service": "interests"
+      }
+    },
+    {
+      "source": "/apps/loan-portfolio-etl/(.*)",
+      "destination": {
+        "service": "interests"
+      }
+    },
+    {
+      "source": "/apps/movie-interest-neighbors/(.*)",
+      "destination": {
+        "service": "interests"
+      }
+    },
+    {
+      "source": "/apps/hdfs-batch-processing/(.*)",
+      "destination": {
+        "service": "hdfs"
+      }
+    },
+    {
+      "source": "/apps/ebook-recommendations/(.*)",
+      "destination": {
+        "service": "ebooks"
+      }
+    },
+    {
+      "source": "/apps/svd-book-recommendations/(.*)",
+      "destination": {
+        "service": "svd"
+      }
+    },
+    {
+      "source": "/apps/book-collaborative-filtering/(.*)",
+      "destination": {
+        "service": "books"
+      }
+    },
+    {
+      "source": "/apps/programming-recommendations/(.*)",
+      "destination": {
+        "service": "tech"
+      }
+    },
+    {
+      "source": "/apps/bee-production/(.*)",
+      "destination": {
+        "service": "bee"
+      }
+    },
+    {
+      "source": "/apps/ant-colony-pavilion/(.*)",
+      "destination": {
+        "service": "ant"
+      }
+    },
+    {
+      "source": "/apps/genetic-game-strategies/(.*)",
+      "destination": {
+        "service": "genetic"
+      }
+    },
+    {
+      "source": "/apps/swarm-intelligence/(.*)",
+      "destination": {
+        "service": "swarm"
+      }
+    },
+    {
+      "source": "/(.*)",
+      "destination": {
+        "service": "portal"
+      }
+    }
+  ]
+}

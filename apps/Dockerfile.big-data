@@ -1,0 +1,33 @@
+FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
+WORKDIR /src
+COPY movie-interest-neighbors/InterestNeighbors.csproj movie-interest-neighbors/
+COPY loan-portfolio-etl/LoanPortfolioEtl.csproj loan-portfolio-etl/
+COPY iot-sensor-analytics/SensorAnalytics.csproj iot-sensor-analytics/
+RUN dotnet restore movie-interest-neighbors/InterestNeighbors.csproj
+COPY movie-interest-neighbors/*.cs movie-interest-neighbors/
+COPY movie-interest-neighbors/wwwroot movie-interest-neighbors/wwwroot
+COPY loan-portfolio-etl/*.cs loan-portfolio-etl/
+COPY loan-portfolio-etl/wwwroot loan-portfolio-etl/wwwroot
+COPY iot-sensor-analytics/*.cs iot-sensor-analytics/
+COPY iot-sensor-analytics/wwwroot iot-sensor-analytics/wwwroot
+RUN dotnet run --project iot-sensor-analytics -c Release -- verify --output /sensor-evidence/verification.json
+RUN dotnet run --project loan-portfolio-etl -c Release -- verify --output /portfolio-evidence/verification.json
+RUN dotnet publish movie-interest-neighbors/InterestNeighbors.csproj -c Release --no-restore -p:PortfolioEmbedded=true -p:HubEmbedded=true -o /publish
+WORKDIR /src/movie-interest-neighbors
+RUN dotnet /publish/InterestNeighbors.dll prepare --data /dataset
+RUN dotnet /publish/InterestNeighbors.dll --verify --data /dataset --output /evidence/verification.json
+FROM mcr.microsoft.com/dotnet/aspnet:10.0
+WORKDIR /app
+COPY --from=build /publish ./
+COPY --from=build /dataset ./data
+COPY --from=build /evidence ./evidence
+COPY --from=build /portfolio-evidence ./portfolio-evidence
+COPY --from=build /src/loan-portfolio-etl/wwwroot ./portfolio-wwwroot
+COPY --from=build /sensor-evidence ./sensor-evidence
+COPY --from=build /src/iot-sensor-analytics/wwwroot ./sensor-wwwroot
+ENV ASPNETCORE_URLS=http://0.0.0.0:80
+ENV INTEREST_DATA_DIR=/app/data
+ENV INTEREST_PATH_BASE=/apps/movie-interest-neighbors
+EXPOSE 80
+ENTRYPOINT ["dotnet", "InterestNeighbors.dll"]
+CMD ["serve"]

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f5ef">
+  <title>Genre Atlas · Ebook recommendations</title>
+  <link rel="stylesheet" href="static/styles.css">
+  <script src="static/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-t="skip">Skip to content</a>
+  <div class="app-shell">
+    <header class="masthead">
+      <a class="brand" href="./" aria-label="Genre Atlas home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>Genre Atlas<small data-t="brandSub">A READING DISCOVERY ATLAS</small></span></a>
+      <div class="masthead-meta"><span class="edition" data-t="edition">MODULE 01 · VARIANT 09</span><span class="author" id="author">Mykola Kosmachevskyi</span></div>
+      <div class="language" aria-label="Language"><button id="lang-en" type="button" aria-pressed="true">EN</button><button id="lang-uk" type="button" aria-pressed="false">УК</button></div>
+    </header>
+
+    <section class="intro" aria-labelledby="page-title">
+      <div><p class="eyebrow"><span class="tiny-dot"></span><span data-t="eyebrow">READERS. GENRES. UNEXPECTED CONNECTIONS.</span></p><h1 id="page-title" data-t="pageTitle">Your next read, mapped.</h1><p class="intro-copy" data-t="intro">Explore how shared reading tastes and genre clusters come together to recommend ebooks.</p></div>
+      <div class="method-stamp"><span class="stamp-icon" aria-hidden="true">↗</span><div><strong data-t="stampTitle">Two perspectives. One shelf.</strong><span data-t="stampText">User-based collaborative filtering + genre clustering</span></div></div>
+    </section>
+
+    <div class="dataset-strip"><span class="source-pill"><span aria-hidden="true">◉</span><span data-t="synthetic">Synthetic teaching data · seed 2026</span></span><span id="dataset-stats" class="dataset-stats" data-t="loadingData">Loading the collection…</span><span class="scale-note" data-t="scale">Rating scale 1–5</span></div>
+
+    <nav class="tabs" aria-label="Views">
+      <button type="button" class="tab active" data-tab="recommendations" aria-current="page"><span data-t="tabRecommendations">Recommendations</span><span class="tab-number">01</span></button>
+      <button type="button" class="tab" data-tab="data"><span data-t="tabData">Data</span><span class="tab-number">02</span></button>
+      <button type="button" class="tab" data-tab="clusters"><span data-t="tabClusters">Genre clusters</span><span class="tab-number">03</span></button>
+      <button type="button" class="tab" data-tab="evaluation"><span data-t="tabEvaluation">Evaluation</span><span class="tab-number">04</span></button>
+      <button type="button" class="tab" data-tab="theory"><span data-t="tabTheory">Theory</span><span class="tab-number">05</span></button>
+    </nav>
+
+    <div class="workspace">
+      <aside class="control-panel" aria-labelledby="controls-title">
+        <div class="panel-heading"><span class="eyebrow" data-t="experiment">YOUR EXPERIMENT</span><span class="settings-icon" aria-hidden="true">⚙</span></div>
+        <h2 id="controls-title" data-t="controlsTitle">Tune the discovery.</h2>
+        <form id="experiment-form">
+          <label class="field" for="user-id"><span data-t="reader">Reader</span><select id="user-id" required><option data-t="loading">Loading…</option></select></label>
+          <div class="field-pair"><label class="field" for="neighbors"><span data-t="neighbors">Neighbours</span><input id="neighbors" type="number" value="8" min="1" max="30" step="1" required></label><label class="field" for="n-clusters"><span data-t="clusters">Clusters</span><input id="n-clusters" type="number" value="6" min="1" max="12" step="1" required></label></div>
+          <div class="field range-field"><label for="alpha"><span data-t="blend">CF weight · α</span><output id="alpha-output" for="alpha">70%</output></label><input id="alpha" type="range" value="0.7" min="0" max="1" step="0.05"><div class="range-caption"><span data-t="genreSide">Genre affinity</span><span data-t="cfSide">Reader similarity</span></div><p class="field-help" data-t="blendHelp">Score = α × normalized CF + (1 − α) × genre-cluster preference.</p></div>
+          <label class="field" for="top-n"><span data-t="topN">Recommendations</span><select id="top-n"><option value="3">3</option><option value="5" selected>5</option><option value="8">8</option><option value="10">10</option><option value="15">15</option></select></label>
+          <details class="advanced"><summary data-t="advanced">Evaluation & reproducibility</summary><div class="field-pair"><label class="field" for="seed"><span data-t="seed">Split seed</span><input id="seed" type="number" value="42" min="0" max="2147483647" step="1" required></label><label class="field" for="test-fraction"><span data-t="testFraction">Test fraction</span><input id="test-fraction" type="number" value="0.2" min="0.1" max="0.4" step="0.05" required></label></div><p class="field-help" data-t="splitHelp">Evaluation trains on the training split only. Your final shelf uses every supplied rating.</p></details>
+          <button type="submit" id="run" class="primary-button"><span data-t="run">Map recommendations</span><span aria-hidden="true">↗</span></button>
+        </form>
+        <div class="control-footnote"><span class="footnote-line"></span><p data-t="controlNote">A small, transparent experiment. Change a rating, follow a neighbour, or explore a new genre.</p></div>
+      </aside>
+
+      <main id="main" tabindex="-1">
+        <div id="status" class="status" role="status" aria-live="polite"><span class="status-dot" aria-hidden="true"></span><span id="status-text" data-t="loadingData">Loading the collection…</span></div>
+
+        <section id="view-recommendations" class="view active" aria-labelledby="recommendations-title">
+          <div class="view-heading"><div><p class="eyebrow" data-t="personalShelf">A SHELF WITH YOUR NAME ON IT</p><h2 id="recommendations-title" data-t="recommendationsTitle">A few promising connections.</h2></div><button id="export-results" type="button" class="text-button" disabled><span data-t="exportResults">Export results</span> <span aria-hidden="true">↓</span></button></div>
+          <div id="reader-summary"></div>
+          <div class="result-key"><span><i class="key-dot cf"></i><span data-t="cfKey">CF prediction: 1–5</span></span><span><i class="key-dot hybrid"></i><span data-t="hybridKey">Hybrid score: 0–1</span></span><span class="result-key-note" data-t="unratedOnly">Only books this reader has not rated</span></div>
+          <div id="recommendation-list" class="recommendation-grid"><div class="empty" data-t="runHint">Your recommendations will appear here.</div></div>
+          <div class="below-grid"><section class="surface" aria-labelledby="neighbors-title"><div class="surface-heading"><div><p class="eyebrow" data-t="sharedTaste">SHARED TASTE</p><h3 id="neighbors-title" data-t="neighborsTitle">Meet the neighbours.</h3></div><span class="round-symbol" aria-hidden="true">↔</span></div><p class="small-copy" data-t="neighborsHelp">Mean-centered cosine similarity, with at least two shared ratings. Only positive similarities contribute.</p><div id="neighbor-list"></div></section><section class="surface history-surface" aria-labelledby="history-title"><div class="surface-heading"><div><p class="eyebrow" data-t="theStartingPoint">THE STARTING POINT</p><h3 id="history-title" data-t="historyTitle">Already on the shelf.</h3></div><span class="round-symbol" aria-hidden="true">≡</span></div><div id="history-list"></div></section></div>
+        </section>
+
+        <section id="view-data" class="view" aria-labelledby="data-title">
+          <div class="view-heading"><div><p class="eyebrow" data-t="openCollection">AN OPEN COLLECTION</p><h2 id="data-title" data-t="dataTitle">Every rating has a story.</h2></div><button id="reset-data" type="button" class="text-button"><span data-t="resetData">Reset data</span> ↺</button></div>
+          <p class="view-description" data-t="editHelp">Edit a rating to explore a different reading taste. An empty cell means unobserved, never a zero rating. Changes apply on the next run.</p>
+          <div class="data-toolbar"><span id="matrix-caption"></span><span class="edited-label" id="edited-label" hidden data-t="editedData">EDITED DATA</span><button type="button" class="text-button" id="export-data"><span data-t="exportData">Export data JSON</span> ↓</button></div>
+          <div id="ratings-table" class="table-scroll"></div>
+          <div class="pagination"><div><button id="prev-users" type="button" class="icon-button" aria-label="Previous readers">←</button><span id="user-page"></span><button id="next-users" type="button" class="icon-button" aria-label="Next readers">→</button></div><div><button id="prev-books" type="button" class="icon-button" aria-label="Previous books">←</button><span id="book-page"></span><button id="next-books" type="button" class="icon-button" aria-label="Next books">→</button></div></div>
+          <details class="import-panel"><summary><span data-t="importTitle">Bring your own collection</span><span aria-hidden="true">+</span></summary><p class="small-copy" data-t="importHelp">Import a JSON object containing users, books, and ratings. Each book needs at least one genre. Download the teaching data above for a ready-to-edit example.</p><label class="field file-field" for="import-file"><span data-t="chooseFile">Choose JSON file</span><input id="import-file" type="file" accept="application/json,.json"></label><label class="field" for="import-json"><span data-t="pasteJson">Or paste JSON</span><textarea id="import-json" rows="5" spellcheck="false" placeholder='{"users": [...], "books": [...], "ratings": [...]}'></textarea></label><button type="button" id="import-data" class="secondary-button" data-t="importButton">Use this collection</button><p id="import-status" class="small-copy" aria-live="polite"></p></details>
+          <div class="source-note"><strong data-t="provenanceTitle">A teaching dataset, clearly labelled.</strong><p data-t="provenanceText">The default collection is generated from reproducible genre preferences and fictional readers and books, with generator seed 2026. It is synthetic data, not a sample from a public ebook platform.</p></div>
+        </section>
+
+        <section id="view-clusters" class="view" aria-labelledby="clusters-title">
+          <div class="view-heading"><div><p class="eyebrow" data-t="genreLandscape">THE GENRE LANDSCAPE</p><h2 id="clusters-title" data-t="clustersTitle">Similar shelves, nearby.</h2></div><span class="outline-label">K-MEANS</span></div>
+          <p class="view-description" data-t="clustersHelp">K-means groups books using multi-hot genre features only. Ratings shape a reader’s preference for these groups; they do not determine the clusters.</p>
+          <div id="cluster-overview"></div><div id="cluster-list" class="cluster-grid"></div>
+        </section>
+
+        <section id="view-evaluation" class="view" aria-labelledby="evaluation-title">
+          <div class="view-heading"><div><p class="eyebrow" data-t="beyondTheShelf">BEYOND THE RECOMMENDED SHELF</p><h2 id="evaluation-title" data-t="evaluationTitle">Does the blend help?</h2></div><span class="outline-label" data-t="heldOut">HELD-OUT EVALUATION</span></div>
+          <p class="view-description" data-t="evaluationHelp">Compare all three rankers on the same held-out interactions and unseen candidate books. A useful genre signal is something to measure, not assume.</p>
+          <div id="evaluation-summary"></div><div id="evaluation-table" class="table-scroll"></div><div id="evaluation-delta"></div><div id="evaluation-protocol" class="protocol-grid"></div>
+        </section>
+
+        <section id="view-theory" class="view" aria-labelledby="theory-title">
+          <div class="view-heading"><div><p class="eyebrow" data-t="underTheSurface">UNDER THE SURFACE</p><h2 id="theory-title" data-t="theoryTitle">Three ideas behind discovery.</h2></div><span class="outline-label">09 · 19 · 29</span></div>
+          <div class="theory-intro"><span class="theory-icon" aria-hidden="true">∑</span><p data-t="theoryIntro">The practical model here combines user-based collaborative filtering with genre-only K-means. SVD and graphs below answer the assigned theory questions; they are alternative modelling ideas, not hidden steps in this implementation.</p></div>
+          <div id="theory-answers"></div>
+          <section class="formula-panel"><p class="eyebrow" data-t="practicalRecipe">THE PRACTICAL RECIPE · VARIANT 09</p><div class="recipe"><span data-t="recipe1">Observed ratings</span><i>→</i><span data-t="recipe2">Reader similarity</span><i>+</i><span data-t="recipe3">Genre clusters</span><i>→</i><strong data-t="recipe4">Hybrid ranking</strong></div><p class="small-copy" data-t="recipeHelp">Predictions are model estimates. An unrated book is an unknown preference; it is not a negative example.</p></section>
+        </section>
+      </main>
+    </div>
+    <footer><span class="footer-brand">Genre Atlas <i>↗</i></span><span data-t="footerMethod">User-based CF · Genre K-means · Module 01 / Variant 09</span><span id="footer-author">Mykola Kosmachevskyi</span></footer>
+  </div>
+</body>
+</html>

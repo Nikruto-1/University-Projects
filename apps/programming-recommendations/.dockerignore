@@ -1,0 +1,8 @@
+**/bin
+**/obj
+.git
+**/*.doc
+**/*.docx
+**/*.zip
+**/.env
+**/.env.*

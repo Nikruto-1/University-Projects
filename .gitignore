@@ -1,0 +1,21 @@
+# Hosting metadata and credentials
+.openai/
+.vercel/
+.env*
+!.env.example
+# Build outputs and caches
+**/bin/
+**/obj/
+**/node_modules/
+**/__pycache__/
+**/.venv/
+**/target/
+*.pyc
+*.log
+*.tar.gz
+# Reports and source archives stay outside this code repository
+*.doc
+*.docx
+*.zip
+*.rar
+# dist contains the editable portal source and is intentionally tracked

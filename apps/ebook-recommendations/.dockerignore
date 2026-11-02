@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+tests/
+screenshots/
+*.docx
+*.pdf

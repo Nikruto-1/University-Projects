@@ -1,0 +1,15 @@
+FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build
+WORKDIR /src
+COPY PavilionPlanner.csproj ./
+RUN dotnet restore PavilionPlanner.csproj
+COPY . .
+RUN dotnet publish PavilionPlanner.csproj -c Release -o /app/publish --no-restore /p:UseAppHost=false
+
+FROM mcr.microsoft.com/dotnet/aspnet:8.0
+WORKDIR /app
+ENV ASPNETCORE_URLS=http://+:80
+ENV ASPNETCORE_ENVIRONMENT=Production
+ENV PAVILION_PATH_BASE=/apps/ant-colony-pavilion
+EXPOSE 80
+COPY --from=build /app/publish .
+ENTRYPOINT ["dotnet", "PavilionPlanner.dll"]

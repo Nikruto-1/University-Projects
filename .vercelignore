@@ -1,0 +1,16 @@
+.git
+**/bin/
+**/obj/
+**/.vercel/
+.openai
+.sites-runtime
+.sites-checkout*
+README.md
+*.tar.gz
+*.log
+.env*
+
+**/__pycache__/
+**/.venv/
+**/*.pyc
+**/tests/

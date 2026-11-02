@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>InterestNeighbors</AssemblyName>
+  </PropertyGroup>
+  <PropertyGroup Condition="Exists('../loan-portfolio-etl/LoanPortfolioEtl.csproj')"><DefineConstants>$(DefineConstants);PORTFOLIO_HOST</DefineConstants></PropertyGroup>
+  <ItemGroup Condition="Exists('../loan-portfolio-etl/LoanPortfolioEtl.csproj')"><ProjectReference Include="../loan-portfolio-etl/LoanPortfolioEtl.csproj" /></ItemGroup>
+  <PropertyGroup Condition="Exists('../iot-sensor-analytics/SensorAnalytics.csproj')"><DefineConstants>$(DefineConstants);SENSOR_HOST</DefineConstants></PropertyGroup>
+  <ItemGroup Condition="Exists('../iot-sensor-analytics/SensorAnalytics.csproj')"><ProjectReference Include="../iot-sensor-analytics/SensorAnalytics.csproj" /></ItemGroup>
+</Project>

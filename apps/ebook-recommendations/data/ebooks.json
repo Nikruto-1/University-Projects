@@ -1,0 +1,4244 @@
+{
+  "users": [
+    {
+      "id": "u001",
+      "name": "Читач 01"
+    },
+    {
+      "id": "u002",
+      "name": "Читач 02"
+    },
+    {
+      "id": "u003",
+      "name": "Читач 03"
+    },
+    {
+      "id": "u004",
+      "name": "Читач 04"
+    },
+    {
+      "id": "u005",
+      "name": "Читач 05"
+    },
+    {
+      "id": "u006",
+      "name": "Читач 06"
+    },
+    {
+      "id": "u007",
+      "name": "Читач 07"
+    },
+    {
+      "id": "u008",
+      "name": "Читач 08"
+    },
+    {
+      "id": "u009",
+      "name": "Читач 09"
+    },
+    {
+      "id": "u010",
+      "name": "Читач 10"
+    },
+    {
+      "id": "u011",
+      "name": "Читач 11"
+    },
+    {
+      "id": "u012",
+      "name": "Читач 12"
+    },
+    {
+      "id": "u013",
+      "name": "Читач 13"
+    },
+    {
+      "id": "u014",
+      "name": "Читач 14"
+    },
+    {
+      "id": "u015",
+      "name": "Читач 15"
+    },
+    {
+      "id": "u016",
+      "name": "Читач 16"
+    },
+    {
+      "id": "u017",
+      "name": "Читач 17"
+    },
+    {
+      "id": "u018",
+      "name": "Читач 18"
+    },
+    {
+      "id": "u019",
+      "name": "Читач 19"
+    },
+    {
+      "id": "u020",
+      "name": "Читач 20"
+    },
+    {
+      "id": "u021",
+      "name": "Читач 21"
+    },
+    {
+      "id": "u022",
+      "name": "Читач 22"
+    },
+    {
+      "id": "u023",
+      "name": "Читач 23"
+    },
+    {
+      "id": "u024",
+      "name": "Читач 24"
+    },
+    {
+      "id": "u025",
+      "name": "Читач 25"
+    },
+    {
+      "id": "u026",
+      "name": "Читач 26"
+    },
+    {
+      "id": "u027",
+      "name": "Читач 27"
+    },
+    {
+      "id": "u028",
+      "name": "Читач 28"
+    },
+    {
+      "id": "u029",
+      "name": "Читач 29"
+    },
+    {
+      "id": "u030",
+      "name": "Читач 30"
+    },
+    {
+      "id": "u031",
+      "name": "Читач 31"
+    },
+    {
+      "id": "u032",
+      "name": "Читач 32"
+    },
+    {
+      "id": "u033",
+      "name": "Читач 33"
+    },
+    {
+      "id": "u034",
+      "name": "Читач 34"
+    },
+    {
+      "id": "u035",
+      "name": "Читач 35"
+    },
+    {
+      "id": "u036",
+      "name": "Читач 36"
+    }
+  ],
+  "books": [
+    {
+      "id": "b001",
+      "title": "Код зоряного архіву",
+      "author": "Умовний автор 1.1",
+      "genres": [
+        "Фантастика"
+      ]
+    },
+    {
+      "id": "b002",
+      "title": "Остання станція Оріона",
+      "author": "Умовний автор 1.2",
+      "genres": [
+        "Фантастика"
+      ]
+    },
+    {
+      "id": "b003",
+      "title": "Місто двох супутників",
+      "author": "Умовний автор 1.3",
+      "genres": [
+        "Фантастика",
+        "Детектив"
+      ]
+    },
+    {
+      "id": "b004",
+      "title": "Сигнал із туманності",
+      "author": "Умовний автор 1.4",
+      "genres": [
+        "Фантастика"
+      ]
+    },
+    {
+      "id": "b005",
+      "title": "Орбіта забутих снів",
+      "author": "Умовний автор 1.5",
+      "genres": [
+        "Фантастика"
+      ]
+    },
+    {
+      "id": "b006",
+      "title": "Корабель тихого світанку",
+      "author": "Умовний автор 1.6",
+      "genres": [
+        "Фантастика"
+      ]
+    },
+    {
+      "id": "b007",
+      "title": "Листи з далекої планети",
+      "author": "Умовний автор 1.7",
+      "genres": [
+        "Фантастика"
+      ]
+    },
+    {
+      "id": "b008",
+      "title": "Експедиція за обрій",
+      "author": "Умовний автор 1.8",
+      "genres": [
+        "Фантастика",
+        "Детектив"
+      ]
+    },
+    {
+      "id": "b009",
+      "title": "Пам'ять квантового моря",
+      "author": "Умовний автор 1.9",
+      "genres": [
+        "Фантастика"
+      ]
+    },
+    {
+      "id": "b010",
+      "title": "Дім на краю галактики",
+      "author": "Умовний автор 1.10",
+      "genres": [
+        "Фантастика"
+      ]
+    },
+    {
+      "id": "b011",
+      "title": "Таємниця порожньої кімнати",
+      "author": "Умовний автор 2.1",
+      "genres": [
+        "Детектив"
+      ]
+    },
+    {
+      "id": "b012",
+      "title": "Слід на мокрому склі",
+      "author": "Умовний автор 2.2",
+      "genres": [
+        "Детектив"
+      ]
+    },
+    {
+      "id": "b013",
+      "title": "Справа нічного потяга",
+      "author": "Умовний автор 2.3",
+      "genres": [
+        "Детектив",
+        "Фентезі"
+      ]
+    },
+    {
+      "id": "b014",
+      "title": "Годинник без стрілок",
+      "author": "Умовний автор 2.4",
+      "genres": [
+        "Детектив"
+      ]
+    },
+    {
+      "id": "b015",
+      "title": "Свідок із бібліотеки",
+      "author": "Умовний автор 2.5",
+      "genres": [
+        "Детектив"
+      ]
+    },
+    {
+      "id": "b016",
+      "title": "Останній ключ",
+      "author": "Умовний автор 2.6",
+      "genres": [
+        "Детектив"
+      ]
+    },
+    {
+      "id": "b017",
+      "title": "Тінь у старому парку",
+      "author": "Умовний автор 2.7",
+      "genres": [
+        "Детектив"
+      ]
+    },
+    {
+      "id": "b018",
+      "title": "Загадка сьомого листа",
+      "author": "Умовний автор 2.8",
+      "genres": [
+        "Детектив",
+        "Фентезі"
+      ]
+    },
+    {
+      "id": "b019",
+      "title": "Мовчання архіваріуса",
+      "author": "Умовний автор 2.9",
+      "genres": [
+        "Детектив"
+      ]
+    },
+    {
+      "id": "b020",
+      "title": "Вечір, якого не було",
+      "author": "Умовний автор 2.10",
+      "genres": [
+        "Детектив"
+      ]
+    },
+    {
+      "id": "b021",
+      "title": "Хранителі місячного лісу",
+      "author": "Умовний автор 3.1",
+      "genres": [
+        "Фентезі"
+      ]
+    },
+    {
+      "id": "b022",
+      "title": "Карта сплячих островів",
+      "author": "Умовний автор 3.2",
+      "genres": [
+        "Фентезі"
+      ]
+    },
+    {
+      "id": "b023",
+      "title": "Вежа срібного вітру",
+      "author": "Умовний автор 3.3",
+      "genres": [
+        "Фентезі",
+        "Історичний роман"
+      ]
+    },
+    {
+      "id": "b024",
+      "title": "Пісня кам'яного дракона",
+      "author": "Умовний автор 3.4",
+      "genres": [
+        "Фентезі"
+      ]
+    },
+    {
+      "id": "b025",
+      "title": "Ключі від осені",
+      "author": "Умовний автор 3.5",
+      "genres": [
+        "Фентезі"
+      ]
+    },
+    {
+      "id": "b026",
+      "title": "Мандрівник між світами",
+      "author": "Умовний автор 3.6",
+      "genres": [
+        "Фентезі"
+      ]
+    },
+    {
+      "id": "b027",
+      "title": "Сад забутих імен",
+      "author": "Умовний автор 3.7",
+      "genres": [
+        "Фентезі"
+      ]
+    },
+    {
+      "id": "b028",
+      "title": "Корона ранкової роси",
+      "author": "Умовний автор 3.8",
+      "genres": [
+        "Фентезі",
+        "Історичний роман"
+      ]
+    },
+    {
+      "id": "b029",
+      "title": "Вогонь під кригою",
+      "author": "Умовний автор 3.9",
+      "genres": [
+        "Фентезі"
+      ]
+    },
+    {
+      "id": "b030",
+      "title": "Легенда про тихе море",
+      "author": "Умовний автор 3.10",
+      "genres": [
+        "Фентезі"
+      ]
+    },
+    {
+      "id": "b031",
+      "title": "Листи зі старого міста",
+      "author": "Умовний автор 4.1",
+      "genres": [
+        "Історичний роман"
+      ]
+    },
+    {
+      "id": "b032",
+      "title": "Майстер львівських дзвонів",
+      "author": "Умовний автор 4.2",
+      "genres": [
+        "Історичний роман"
+      ]
+    },
+    {
+      "id": "b033",
+      "title": "Дорога крізь століття",
+      "author": "Умовний автор 4.3",
+      "genres": [
+        "Історичний роман",
+        "Науково-популярна"
+      ]
+    },
+    {
+      "id": "b034",
+      "title": "Щоденник картографа",
+      "author": "Умовний автор 4.4",
+      "genres": [
+        "Історичний роман"
+      ]
+    },
+    {
+      "id": "b035",
+      "title": "Береги давньої ріки",
+      "author": "Умовний автор 4.5",
+      "genres": [
+        "Історичний роман"
+      ]
+    },
+    {
+      "id": "b036",
+      "title": "Скарби друкарського двору",
+      "author": "Умовний автор 4.6",
+      "genres": [
+        "Історичний роман"
+      ]
+    },
+    {
+      "id": "b037",
+      "title": "Міст над забутим часом",
+      "author": "Умовний автор 4.7",
+      "genres": [
+        "Історичний роман"
+      ]
+    },
+    {
+      "id": "b038",
+      "title": "Остання сторінка хроніки",
+      "author": "Умовний автор 4.8",
+      "genres": [
+        "Історичний роман",
+        "Науково-популярна"
+      ]
+    },
+    {
+      "id": "b039",
+      "title": "Ткацька майстерня",
+      "author": "Умовний автор 4.9",
+      "genres": [
+        "Історичний роман"
+      ]
+    },
+    {
+      "id": "b040",
+      "title": "Повернення до фортеці",
+      "author": "Умовний автор 4.10",
+      "genres": [
+        "Історичний роман"
+      ]
+    },
+    {
+      "id": "b041",
+      "title": "Як думає алгоритм",
+      "author": "Умовний автор 5.1",
+      "genres": [
+        "Науково-популярна"
+      ]
+    },
+    {
+      "id": "b042",
+      "title": "Невидимі мережі природи",
+      "author": "Умовний автор 5.2",
+      "genres": [
+        "Науково-популярна"
+      ]
+    },
+    {
+      "id": "b043",
+      "title": "Математика повсякденності",
+      "author": "Умовний автор 5.3",
+      "genres": [
+        "Науково-популярна",
+        "Психологія"
+      ]
+    },
+    {
+      "id": "b044",
+      "title": "Подорож усередину клітини",
+      "author": "Умовний автор 5.4",
+      "genres": [
+        "Науково-популярна"
+      ]
+    },
+    {
+      "id": "b045",
+      "title": "Енергія майбутнього",
+      "author": "Умовний автор 5.5",
+      "genres": [
+        "Науково-популярна"
+      ]
+    },
+    {
+      "id": "b046",
+      "title": "Мова нічного неба",
+      "author": "Умовний автор 5.6",
+      "genres": [
+        "Науково-популярна"
+      ]
+    },
+    {
+      "id": "b047",
+      "title": "Дивовижна фізика води",
+      "author": "Умовний автор 5.7",
+      "genres": [
+        "Науково-популярна"
+      ]
+    },
+    {
+      "id": "b048",
+      "title": "Історія одного атома",
+      "author": "Умовний автор 5.8",
+      "genres": [
+        "Науково-популярна",
+        "Психологія"
+      ]
+    },
+    {
+      "id": "b049",
+      "title": "Дані та людські рішення",
+      "author": "Умовний автор 5.9",
+      "genres": [
+        "Науково-популярна"
+      ]
+    },
+    {
+      "id": "b050",
+      "title": "Геометрія живого світу",
+      "author": "Умовний автор 5.10",
+      "genres": [
+        "Науково-популярна"
+      ]
+    },
+    {
+      "id": "b051",
+      "title": "Звички маленьких кроків",
+      "author": "Умовний автор 6.1",
+      "genres": [
+        "Психологія"
+      ]
+    },
+    {
+      "id": "b052",
+      "title": "Увага у світі шуму",
+      "author": "Умовний автор 6.2",
+      "genres": [
+        "Психологія"
+      ]
+    },
+    {
+      "id": "b053",
+      "title": "Діалог із власними думками",
+      "author": "Умовний автор 6.3",
+      "genres": [
+        "Психологія",
+        "Фантастика"
+      ]
+    },
+    {
+      "id": "b054",
+      "title": "Мистецтво відновлення",
+      "author": "Умовний автор 6.4",
+      "genres": [
+        "Психологія"
+      ]
+    },
+    {
+      "id": "b055",
+      "title": "Емоції та щоденні рішення",
+      "author": "Умовний автор 6.5",
+      "genres": [
+        "Психологія"
+      ]
+    },
+    {
+      "id": "b056",
+      "title": "Пам'ять без таємниць",
+      "author": "Умовний автор 6.6",
+      "genres": [
+        "Психологія"
+      ]
+    },
+    {
+      "id": "b057",
+      "title": "Час для зосередження",
+      "author": "Умовний автор 6.7",
+      "genres": [
+        "Психологія"
+      ]
+    },
+    {
+      "id": "b058",
+      "title": "Межі та взаєморозуміння",
+      "author": "Умовний автор 6.8",
+      "genres": [
+        "Психологія",
+        "Фантастика"
+      ]
+    },
+    {
+      "id": "b059",
+      "title": "Чому ми змінюємо думку",
+      "author": "Умовний автор 6.9",
+      "genres": [
+        "Психологія"
+      ]
+    },
+    {
+      "id": "b060",
+      "title": "Спокій у ритмі міста",
+      "author": "Умовний автор 6.10",
+      "genres": [
+        "Психологія"
+      ]
+    }
+  ],
+  "ratings": [
+    {
+      "userId": "u001",
+      "bookId": "b001",
+      "rating": 5
+    },
+    {
+      "userId": "u001",
+      "bookId": "b005",
+      "rating": 5
+    },
+    {
+      "userId": "u001",
+      "bookId": "b006",
+      "rating": 5
+    },
+    {
+      "userId": "u001",
+      "bookId": "b008",
+      "rating": 4
+    },
+    {
+      "userId": "u001",
+      "bookId": "b009",
+      "rating": 5
+    },
+    {
+      "userId": "u001",
+      "bookId": "b010",
+      "rating": 4
+    },
+    {
+      "userId": "u001",
+      "bookId": "b011",
+      "rating": 4
+    },
+    {
+      "userId": "u001",
+      "bookId": "b012",
+      "rating": 4
+    },
+    {
+      "userId": "u001",
+      "bookId": "b014",
+      "rating": 4
+    },
+    {
+      "userId": "u001",
+      "bookId": "b015",
+      "rating": 4
+    },
+    {
+      "userId": "u001",
+      "bookId": "b018",
+      "rating": 3
+    },
+    {
+      "userId": "u001",
+      "bookId": "b019",
+      "rating": 4
+    },
+    {
+      "userId": "u001",
+      "bookId": "b029",
+      "rating": 2
+    },
+    {
+      "userId": "u001",
+      "bookId": "b031",
+      "rating": 3
+    },
+    {
+      "userId": "u001",
+      "bookId": "b032",
+      "rating": 3
+    },
+    {
+      "userId": "u001",
+      "bookId": "b036",
+      "rating": 4
+    },
+    {
+      "userId": "u001",
+      "bookId": "b040",
+      "rating": 3
+    },
+    {
+      "userId": "u001",
+      "bookId": "b049",
+      "rating": 3
+    },
+    {
+      "userId": "u001",
+      "bookId": "b050",
+      "rating": 4
+    },
+    {
+      "userId": "u001",
+      "bookId": "b056",
+      "rating": 3
+    },
+    {
+      "userId": "u002",
+      "bookId": "b003",
+      "rating": 3
+    },
+    {
+      "userId": "u002",
+      "bookId": "b007",
+      "rating": 2
+    },
+    {
+      "userId": "u002",
+      "bookId": "b010",
+      "rating": 3
+    },
+    {
+      "userId": "u002",
+      "bookId": "b013",
+      "rating": 4
+    },
+    {
+      "userId": "u002",
+      "bookId": "b015",
+      "rating": 5
+    },
+    {
+      "userId": "u002",
+      "bookId": "b017",
+      "rating": 5
+    },
+    {
+      "userId": "u002",
+      "bookId": "b018",
+      "rating": 5
+    },
+    {
+      "userId": "u002",
+      "bookId": "b019",
+      "rating": 4
+    },
+    {
+      "userId": "u002",
+      "bookId": "b021",
+      "rating": 4
+    },
+    {
+      "userId": "u002",
+      "bookId": "b024",
+      "rating": 4
+    },
+    {
+      "userId": "u002",
+      "bookId": "b026",
+      "rating": 4
+    },
+    {
+      "userId": "u002",
+      "bookId": "b028",
+      "rating": 4
+    },
+    {
+      "userId": "u002",
+      "bookId": "b032",
+      "rating": 2
+    },
+    {
+      "userId": "u002",
+      "bookId": "b035",
+      "rating": 1
+    },
+    {
+      "userId": "u002",
+      "bookId": "b041",
+      "rating": 2
+    },
+    {
+      "userId": "u002",
+      "bookId": "b048",
+      "rating": 2
+    },
+    {
+      "userId": "u002",
+      "bookId": "b049",
+      "rating": 3
+    },
+    {
+      "userId": "u002",
+      "bookId": "b054",
+      "rating": 3
+    },
+    {
+      "userId": "u002",
+      "bookId": "b055",
+      "rating": 2
+    },
+    {
+      "userId": "u002",
+      "bookId": "b059",
+      "rating": 2
+    },
+    {
+      "userId": "u003",
+      "bookId": "b005",
+      "rating": 1
+    },
+    {
+      "userId": "u003",
+      "bookId": "b013",
+      "rating": 1
+    },
+    {
+      "userId": "u003",
+      "bookId": "b018",
+      "rating": 1
+    },
+    {
+      "userId": "u003",
+      "bookId": "b019",
+      "rating": 2
+    },
+    {
+      "userId": "u003",
+      "bookId": "b022",
+      "rating": 3
+    },
+    {
+      "userId": "u003",
+      "bookId": "b024",
+      "rating": 4
+    },
+    {
+      "userId": "u003",
+      "bookId": "b025",
+      "rating": 5
+    },
+    {
+      "userId": "u003",
+      "bookId": "b026",
+      "rating": 5
+    },
+    {
+      "userId": "u003",
+      "bookId": "b027",
+      "rating": 5
+    },
+    {
+      "userId": "u003",
+      "bookId": "b028",
+      "rating": 4
+    },
+    {
+      "userId": "u003",
+      "bookId": "b031",
+      "rating": 3
+    },
+    {
+      "userId": "u003",
+      "bookId": "b033",
+      "rating": 5
+    },
+    {
+      "userId": "u003",
+      "bookId": "b034",
+      "rating": 3
+    },
+    {
+      "userId": "u003",
+      "bookId": "b038",
+      "rating": 4
+    },
+    {
+      "userId": "u003",
+      "bookId": "b043",
+      "rating": 2
+    },
+    {
+      "userId": "u003",
+      "bookId": "b046",
+      "rating": 2
+    },
+    {
+      "userId": "u003",
+      "bookId": "b049",
+      "rating": 3
+    },
+    {
+      "userId": "u003",
+      "bookId": "b053",
+      "rating": 4
+    },
+    {
+      "userId": "u003",
+      "bookId": "b055",
+      "rating": 3
+    },
+    {
+      "userId": "u003",
+      "bookId": "b058",
+      "rating": 3
+    },
+    {
+      "userId": "u004",
+      "bookId": "b002",
+      "rating": 3
+    },
+    {
+      "userId": "u004",
+      "bookId": "b003",
+      "rating": 2
+    },
+    {
+      "userId": "u004",
+      "bookId": "b005",
+      "rating": 3
+    },
+    {
+      "userId": "u004",
+      "bookId": "b008",
+      "rating": 4
+    },
+    {
+      "userId": "u004",
+      "bookId": "b011",
+      "rating": 2
+    },
+    {
+      "userId": "u004",
+      "bookId": "b017",
+      "rating": 2
+    },
+    {
+      "userId": "u004",
+      "bookId": "b022",
+      "rating": 2
+    },
+    {
+      "userId": "u004",
+      "bookId": "b029",
+      "rating": 1
+    },
+    {
+      "userId": "u004",
+      "bookId": "b031",
+      "rating": 5
+    },
+    {
+      "userId": "u004",
+      "bookId": "b032",
+      "rating": 5
+    },
+    {
+      "userId": "u004",
+      "bookId": "b035",
+      "rating": 5
+    },
+    {
+      "userId": "u004",
+      "bookId": "b038",
+      "rating": 4
+    },
+    {
+      "userId": "u004",
+      "bookId": "b043",
+      "rating": 1
+    },
+    {
+      "userId": "u004",
+      "bookId": "b044",
+      "rating": 4
+    },
+    {
+      "userId": "u004",
+      "bookId": "b046",
+      "rating": 4
+    },
+    {
+      "userId": "u004",
+      "bookId": "b047",
+      "rating": 3
+    },
+    {
+      "userId": "u004",
+      "bookId": "b049",
+      "rating": 4
+    },
+    {
+      "userId": "u004",
+      "bookId": "b054",
+      "rating": 2
+    },
+    {
+      "userId": "u004",
+      "bookId": "b056",
+      "rating": 2
+    },
+    {
+      "userId": "u004",
+      "bookId": "b057",
+      "rating": 1
+    },
+    {
+      "userId": "u005",
+      "bookId": "b003",
+      "rating": 2
+    },
+    {
+      "userId": "u005",
+      "bookId": "b004",
+      "rating": 2
+    },
+    {
+      "userId": "u005",
+      "bookId": "b018",
+      "rating": 2
+    },
+    {
+      "userId": "u005",
+      "bookId": "b019",
+      "rating": 2
+    },
+    {
+      "userId": "u005",
+      "bookId": "b022",
+      "rating": 1
+    },
+    {
+      "userId": "u005",
+      "bookId": "b026",
+      "rating": 2
+    },
+    {
+      "userId": "u005",
+      "bookId": "b028",
+      "rating": 2
+    },
+    {
+      "userId": "u005",
+      "bookId": "b030",
+      "rating": 3
+    },
+    {
+      "userId": "u005",
+      "bookId": "b031",
+      "rating": 3
+    },
+    {
+      "userId": "u005",
+      "bookId": "b040",
+      "rating": 3
+    },
+    {
+      "userId": "u005",
+      "bookId": "b041",
+      "rating": 5
+    },
+    {
+      "userId": "u005",
+      "bookId": "b042",
+      "rating": 4
+    },
+    {
+      "userId": "u005",
+      "bookId": "b044",
+      "rating": 5
+    },
+    {
+      "userId": "u005",
+      "bookId": "b045",
+      "rating": 5
+    },
+    {
+      "userId": "u005",
+      "bookId": "b046",
+      "rating": 5
+    },
+    {
+      "userId": "u005",
+      "bookId": "b048",
+      "rating": 5
+    },
+    {
+      "userId": "u005",
+      "bookId": "b050",
+      "rating": 5
+    },
+    {
+      "userId": "u005",
+      "bookId": "b056",
+      "rating": 5
+    },
+    {
+      "userId": "u005",
+      "bookId": "b058",
+      "rating": 4
+    },
+    {
+      "userId": "u005",
+      "bookId": "b060",
+      "rating": 3
+    },
+    {
+      "userId": "u006",
+      "bookId": "b001",
+      "rating": 4
+    },
+    {
+      "userId": "u006",
+      "bookId": "b002",
+      "rating": 4
+    },
+    {
+      "userId": "u006",
+      "bookId": "b005",
+      "rating": 4
+    },
+    {
+      "userId": "u006",
+      "bookId": "b007",
+      "rating": 5
+    },
+    {
+      "userId": "u006",
+      "bookId": "b008",
+      "rating": 3
+    },
+    {
+      "userId": "u006",
+      "bookId": "b018",
+      "rating": 3
+    },
+    {
+      "userId": "u006",
+      "bookId": "b024",
+      "rating": 4
+    },
+    {
+      "userId": "u006",
+      "bookId": "b025",
+      "rating": 3
+    },
+    {
+      "userId": "u006",
+      "bookId": "b030",
+      "rating": 3
+    },
+    {
+      "userId": "u006",
+      "bookId": "b031",
+      "rating": 1
+    },
+    {
+      "userId": "u006",
+      "bookId": "b035",
+      "rating": 3
+    },
+    {
+      "userId": "u006",
+      "bookId": "b042",
+      "rating": 3
+    },
+    {
+      "userId": "u006",
+      "bookId": "b051",
+      "rating": 5
+    },
+    {
+      "userId": "u006",
+      "bookId": "b052",
+      "rating": 5
+    },
+    {
+      "userId": "u006",
+      "bookId": "b053",
+      "rating": 5
+    },
+    {
+      "userId": "u006",
+      "bookId": "b055",
+      "rating": 4
+    },
+    {
+      "userId": "u006",
+      "bookId": "b057",
+      "rating": 5
+    },
+    {
+      "userId": "u006",
+      "bookId": "b058",
+      "rating": 4
+    },
+    {
+      "userId": "u006",
+      "bookId": "b059",
+      "rating": 5
+    },
+    {
+      "userId": "u006",
+      "bookId": "b060",
+      "rating": 4
+    },
+    {
+      "userId": "u007",
+      "bookId": "b003",
+      "rating": 4
+    },
+    {
+      "userId": "u007",
+      "bookId": "b004",
+      "rating": 5
+    },
+    {
+      "userId": "u007",
+      "bookId": "b006",
+      "rating": 5
+    },
+    {
+      "userId": "u007",
+      "bookId": "b010",
+      "rating": 5
+    },
+    {
+      "userId": "u007",
+      "bookId": "b011",
+      "rating": 2
+    },
+    {
+      "userId": "u007",
+      "bookId": "b020",
+      "rating": 2
+    },
+    {
+      "userId": "u007",
+      "bookId": "b021",
+      "rating": 4
+    },
+    {
+      "userId": "u007",
+      "bookId": "b024",
+      "rating": 3
+    },
+    {
+      "userId": "u007",
+      "bookId": "b025",
+      "rating": 3
+    },
+    {
+      "userId": "u007",
+      "bookId": "b026",
+      "rating": 4
+    },
+    {
+      "userId": "u007",
+      "bookId": "b033",
+      "rating": 4
+    },
+    {
+      "userId": "u007",
+      "bookId": "b034",
+      "rating": 3
+    },
+    {
+      "userId": "u007",
+      "bookId": "b036",
+      "rating": 3
+    },
+    {
+      "userId": "u007",
+      "bookId": "b040",
+      "rating": 2
+    },
+    {
+      "userId": "u007",
+      "bookId": "b042",
+      "rating": 2
+    },
+    {
+      "userId": "u007",
+      "bookId": "b046",
+      "rating": 2
+    },
+    {
+      "userId": "u007",
+      "bookId": "b047",
+      "rating": 2
+    },
+    {
+      "userId": "u007",
+      "bookId": "b052",
+      "rating": 2
+    },
+    {
+      "userId": "u007",
+      "bookId": "b055",
+      "rating": 2
+    },
+    {
+      "userId": "u007",
+      "bookId": "b057",
+      "rating": 2
+    },
+    {
+      "userId": "u008",
+      "bookId": "b004",
+      "rating": 3
+    },
+    {
+      "userId": "u008",
+      "bookId": "b006",
+      "rating": 3
+    },
+    {
+      "userId": "u008",
+      "bookId": "b010",
+      "rating": 3
+    },
+    {
+      "userId": "u008",
+      "bookId": "b012",
+      "rating": 4
+    },
+    {
+      "userId": "u008",
+      "bookId": "b015",
+      "rating": 4
+    },
+    {
+      "userId": "u008",
+      "bookId": "b017",
+      "rating": 5
+    },
+    {
+      "userId": "u008",
+      "bookId": "b019",
+      "rating": 5
+    },
+    {
+      "userId": "u008",
+      "bookId": "b020",
+      "rating": 5
+    },
+    {
+      "userId": "u008",
+      "bookId": "b023",
+      "rating": 2
+    },
+    {
+      "userId": "u008",
+      "bookId": "b031",
+      "rating": 4
+    },
+    {
+      "userId": "u008",
+      "bookId": "b033",
+      "rating": 5
+    },
+    {
+      "userId": "u008",
+      "bookId": "b035",
+      "rating": 5
+    },
+    {
+      "userId": "u008",
+      "bookId": "b037",
+      "rating": 5
+    },
+    {
+      "userId": "u008",
+      "bookId": "b038",
+      "rating": 3
+    },
+    {
+      "userId": "u008",
+      "bookId": "b039",
+      "rating": 4
+    },
+    {
+      "userId": "u008",
+      "bookId": "b043",
+      "rating": 4
+    },
+    {
+      "userId": "u008",
+      "bookId": "b046",
+      "rating": 3
+    },
+    {
+      "userId": "u008",
+      "bookId": "b050",
+      "rating": 3
+    },
+    {
+      "userId": "u008",
+      "bookId": "b054",
+      "rating": 2
+    },
+    {
+      "userId": "u008",
+      "bookId": "b057",
+      "rating": 2
+    },
+    {
+      "userId": "u009",
+      "bookId": "b007",
+      "rating": 2
+    },
+    {
+      "userId": "u009",
+      "bookId": "b009",
+      "rating": 1
+    },
+    {
+      "userId": "u009",
+      "bookId": "b010",
+      "rating": 2
+    },
+    {
+      "userId": "u009",
+      "bookId": "b016",
+      "rating": 3
+    },
+    {
+      "userId": "u009",
+      "bookId": "b019",
+      "rating": 3
+    },
+    {
+      "userId": "u009",
+      "bookId": "b022",
+      "rating": 5
+    },
+    {
+      "userId": "u009",
+      "bookId": "b023",
+      "rating": 4
+    },
+    {
+      "userId": "u009",
+      "bookId": "b025",
+      "rating": 4
+    },
+    {
+      "userId": "u009",
+      "bookId": "b026",
+      "rating": 5
+    },
+    {
+      "userId": "u009",
+      "bookId": "b028",
+      "rating": 4
+    },
+    {
+      "userId": "u009",
+      "bookId": "b029",
+      "rating": 4
+    },
+    {
+      "userId": "u009",
+      "bookId": "b030",
+      "rating": 3
+    },
+    {
+      "userId": "u009",
+      "bookId": "b040",
+      "rating": 1
+    },
+    {
+      "userId": "u009",
+      "bookId": "b043",
+      "rating": 3
+    },
+    {
+      "userId": "u009",
+      "bookId": "b046",
+      "rating": 5
+    },
+    {
+      "userId": "u009",
+      "bookId": "b049",
+      "rating": 4
+    },
+    {
+      "userId": "u009",
+      "bookId": "b050",
+      "rating": 4
+    },
+    {
+      "userId": "u009",
+      "bookId": "b052",
+      "rating": 3
+    },
+    {
+      "userId": "u009",
+      "bookId": "b054",
+      "rating": 2
+    },
+    {
+      "userId": "u009",
+      "bookId": "b057",
+      "rating": 3
+    },
+    {
+      "userId": "u010",
+      "bookId": "b001",
+      "rating": 2
+    },
+    {
+      "userId": "u010",
+      "bookId": "b005",
+      "rating": 3
+    },
+    {
+      "userId": "u010",
+      "bookId": "b009",
+      "rating": 2
+    },
+    {
+      "userId": "u010",
+      "bookId": "b014",
+      "rating": 2
+    },
+    {
+      "userId": "u010",
+      "bookId": "b017",
+      "rating": 2
+    },
+    {
+      "userId": "u010",
+      "bookId": "b022",
+      "rating": 2
+    },
+    {
+      "userId": "u010",
+      "bookId": "b025",
+      "rating": 1
+    },
+    {
+      "userId": "u010",
+      "bookId": "b031",
+      "rating": 5
+    },
+    {
+      "userId": "u010",
+      "bookId": "b033",
+      "rating": 4
+    },
+    {
+      "userId": "u010",
+      "bookId": "b036",
+      "rating": 5
+    },
+    {
+      "userId": "u010",
+      "bookId": "b037",
+      "rating": 4
+    },
+    {
+      "userId": "u010",
+      "bookId": "b038",
+      "rating": 4
+    },
+    {
+      "userId": "u010",
+      "bookId": "b039",
+      "rating": 5
+    },
+    {
+      "userId": "u010",
+      "bookId": "b046",
+      "rating": 1
+    },
+    {
+      "userId": "u010",
+      "bookId": "b051",
+      "rating": 3
+    },
+    {
+      "userId": "u010",
+      "bookId": "b052",
+      "rating": 4
+    },
+    {
+      "userId": "u010",
+      "bookId": "b054",
+      "rating": 4
+    },
+    {
+      "userId": "u010",
+      "bookId": "b055",
+      "rating": 2
+    },
+    {
+      "userId": "u010",
+      "bookId": "b056",
+      "rating": 3
+    },
+    {
+      "userId": "u010",
+      "bookId": "b059",
+      "rating": 3
+    },
+    {
+      "userId": "u011",
+      "bookId": "b004",
+      "rating": 4
+    },
+    {
+      "userId": "u011",
+      "bookId": "b005",
+      "rating": 5
+    },
+    {
+      "userId": "u011",
+      "bookId": "b007",
+      "rating": 4
+    },
+    {
+      "userId": "u011",
+      "bookId": "b008",
+      "rating": 5
+    },
+    {
+      "userId": "u011",
+      "bookId": "b011",
+      "rating": 3
+    },
+    {
+      "userId": "u011",
+      "bookId": "b015",
+      "rating": 2
+    },
+    {
+      "userId": "u011",
+      "bookId": "b022",
+      "rating": 3
+    },
+    {
+      "userId": "u011",
+      "bookId": "b029",
+      "rating": 2
+    },
+    {
+      "userId": "u011",
+      "bookId": "b033",
+      "rating": 2
+    },
+    {
+      "userId": "u011",
+      "bookId": "b035",
+      "rating": 2
+    },
+    {
+      "userId": "u011",
+      "bookId": "b039",
+      "rating": 2
+    },
+    {
+      "userId": "u011",
+      "bookId": "b042",
+      "rating": 4
+    },
+    {
+      "userId": "u011",
+      "bookId": "b043",
+      "rating": 4
+    },
+    {
+      "userId": "u011",
+      "bookId": "b044",
+      "rating": 4
+    },
+    {
+      "userId": "u011",
+      "bookId": "b045",
+      "rating": 4
+    },
+    {
+      "userId": "u011",
+      "bookId": "b047",
+      "rating": 4
+    },
+    {
+      "userId": "u011",
+      "bookId": "b048",
+      "rating": 5
+    },
+    {
+      "userId": "u011",
+      "bookId": "b050",
+      "rating": 5
+    },
+    {
+      "userId": "u011",
+      "bookId": "b051",
+      "rating": 2
+    },
+    {
+      "userId": "u011",
+      "bookId": "b057",
+      "rating": 2
+    },
+    {
+      "userId": "u012",
+      "bookId": "b003",
+      "rating": 2
+    },
+    {
+      "userId": "u012",
+      "bookId": "b006",
+      "rating": 2
+    },
+    {
+      "userId": "u012",
+      "bookId": "b011",
+      "rating": 4
+    },
+    {
+      "userId": "u012",
+      "bookId": "b012",
+      "rating": 4
+    },
+    {
+      "userId": "u012",
+      "bookId": "b013",
+      "rating": 4
+    },
+    {
+      "userId": "u012",
+      "bookId": "b014",
+      "rating": 4
+    },
+    {
+      "userId": "u012",
+      "bookId": "b015",
+      "rating": 4
+    },
+    {
+      "userId": "u012",
+      "bookId": "b016",
+      "rating": 4
+    },
+    {
+      "userId": "u012",
+      "bookId": "b021",
+      "rating": 2
+    },
+    {
+      "userId": "u012",
+      "bookId": "b023",
+      "rating": 2
+    },
+    {
+      "userId": "u012",
+      "bookId": "b024",
+      "rating": 3
+    },
+    {
+      "userId": "u012",
+      "bookId": "b026",
+      "rating": 3
+    },
+    {
+      "userId": "u012",
+      "bookId": "b033",
+      "rating": 1
+    },
+    {
+      "userId": "u012",
+      "bookId": "b040",
+      "rating": 3
+    },
+    {
+      "userId": "u012",
+      "bookId": "b044",
+      "rating": 1
+    },
+    {
+      "userId": "u012",
+      "bookId": "b051",
+      "rating": 4
+    },
+    {
+      "userId": "u012",
+      "bookId": "b052",
+      "rating": 5
+    },
+    {
+      "userId": "u012",
+      "bookId": "b054",
+      "rating": 5
+    },
+    {
+      "userId": "u012",
+      "bookId": "b057",
+      "rating": 4
+    },
+    {
+      "userId": "u012",
+      "bookId": "b060",
+      "rating": 5
+    },
+    {
+      "userId": "u013",
+      "bookId": "b003",
+      "rating": 4
+    },
+    {
+      "userId": "u013",
+      "bookId": "b005",
+      "rating": 5
+    },
+    {
+      "userId": "u013",
+      "bookId": "b007",
+      "rating": 5
+    },
+    {
+      "userId": "u013",
+      "bookId": "b008",
+      "rating": 5
+    },
+    {
+      "userId": "u013",
+      "bookId": "b010",
+      "rating": 4
+    },
+    {
+      "userId": "u013",
+      "bookId": "b012",
+      "rating": 5
+    },
+    {
+      "userId": "u013",
+      "bookId": "b013",
+      "rating": 4
+    },
+    {
+      "userId": "u013",
+      "bookId": "b014",
+      "rating": 4
+    },
+    {
+      "userId": "u013",
+      "bookId": "b017",
+      "rating": 4
+    },
+    {
+      "userId": "u013",
+      "bookId": "b022",
+      "rating": 2
+    },
+    {
+      "userId": "u013",
+      "bookId": "b025",
+      "rating": 3
+    },
+    {
+      "userId": "u013",
+      "bookId": "b034",
+      "rating": 3
+    },
+    {
+      "userId": "u013",
+      "bookId": "b038",
+      "rating": 3
+    },
+    {
+      "userId": "u013",
+      "bookId": "b041",
+      "rating": 2
+    },
+    {
+      "userId": "u013",
+      "bookId": "b042",
+      "rating": 2
+    },
+    {
+      "userId": "u013",
+      "bookId": "b044",
+      "rating": 2
+    },
+    {
+      "userId": "u013",
+      "bookId": "b048",
+      "rating": 2
+    },
+    {
+      "userId": "u013",
+      "bookId": "b052",
+      "rating": 2
+    },
+    {
+      "userId": "u013",
+      "bookId": "b054",
+      "rating": 2
+    },
+    {
+      "userId": "u013",
+      "bookId": "b057",
+      "rating": 2
+    },
+    {
+      "userId": "u014",
+      "bookId": "b003",
+      "rating": 2
+    },
+    {
+      "userId": "u014",
+      "bookId": "b010",
+      "rating": 2
+    },
+    {
+      "userId": "u014",
+      "bookId": "b014",
+      "rating": 5
+    },
+    {
+      "userId": "u014",
+      "bookId": "b015",
+      "rating": 5
+    },
+    {
+      "userId": "u014",
+      "bookId": "b018",
+      "rating": 4
+    },
+    {
+      "userId": "u014",
+      "bookId": "b019",
+      "rating": 4
+    },
+    {
+      "userId": "u014",
+      "bookId": "b020",
+      "rating": 4
+    },
+    {
+      "userId": "u014",
+      "bookId": "b021",
+      "rating": 4
+    },
+    {
+      "userId": "u014",
+      "bookId": "b025",
+      "rating": 3
+    },
+    {
+      "userId": "u014",
+      "bookId": "b027",
+      "rating": 4
+    },
+    {
+      "userId": "u014",
+      "bookId": "b032",
+      "rating": 2
+    },
+    {
+      "userId": "u014",
+      "bookId": "b033",
+      "rating": 1
+    },
+    {
+      "userId": "u014",
+      "bookId": "b036",
+      "rating": 3
+    },
+    {
+      "userId": "u014",
+      "bookId": "b038",
+      "rating": 2
+    },
+    {
+      "userId": "u014",
+      "bookId": "b039",
+      "rating": 2
+    },
+    {
+      "userId": "u014",
+      "bookId": "b041",
+      "rating": 1
+    },
+    {
+      "userId": "u014",
+      "bookId": "b045",
+      "rating": 2
+    },
+    {
+      "userId": "u014",
+      "bookId": "b046",
+      "rating": 1
+    },
+    {
+      "userId": "u014",
+      "bookId": "b052",
+      "rating": 2
+    },
+    {
+      "userId": "u014",
+      "bookId": "b055",
+      "rating": 2
+    },
+    {
+      "userId": "u015",
+      "bookId": "b005",
+      "rating": 3
+    },
+    {
+      "userId": "u015",
+      "bookId": "b008",
+      "rating": 2
+    },
+    {
+      "userId": "u015",
+      "bookId": "b009",
+      "rating": 2
+    },
+    {
+      "userId": "u015",
+      "bookId": "b012",
+      "rating": 2
+    },
+    {
+      "userId": "u015",
+      "bookId": "b018",
+      "rating": 2
+    },
+    {
+      "userId": "u015",
+      "bookId": "b022",
+      "rating": 4
+    },
+    {
+      "userId": "u015",
+      "bookId": "b023",
+      "rating": 5
+    },
+    {
+      "userId": "u015",
+      "bookId": "b024",
+      "rating": 5
+    },
+    {
+      "userId": "u015",
+      "bookId": "b026",
+      "rating": 4
+    },
+    {
+      "userId": "u015",
+      "bookId": "b028",
+      "rating": 3
+    },
+    {
+      "userId": "u015",
+      "bookId": "b031",
+      "rating": 4
+    },
+    {
+      "userId": "u015",
+      "bookId": "b034",
+      "rating": 4
+    },
+    {
+      "userId": "u015",
+      "bookId": "b036",
+      "rating": 5
+    },
+    {
+      "userId": "u015",
+      "bookId": "b037",
+      "rating": 4
+    },
+    {
+      "userId": "u015",
+      "bookId": "b038",
+      "rating": 5
+    },
+    {
+      "userId": "u015",
+      "bookId": "b043",
+      "rating": 1
+    },
+    {
+      "userId": "u015",
+      "bookId": "b047",
+      "rating": 2
+    },
+    {
+      "userId": "u015",
+      "bookId": "b051",
+      "rating": 3
+    },
+    {
+      "userId": "u015",
+      "bookId": "b052",
+      "rating": 3
+    },
+    {
+      "userId": "u015",
+      "bookId": "b060",
+      "rating": 1
+    },
+    {
+      "userId": "u016",
+      "bookId": "b002",
+      "rating": 4
+    },
+    {
+      "userId": "u016",
+      "bookId": "b004",
+      "rating": 3
+    },
+    {
+      "userId": "u016",
+      "bookId": "b010",
+      "rating": 4
+    },
+    {
+      "userId": "u016",
+      "bookId": "b017",
+      "rating": 2
+    },
+    {
+      "userId": "u016",
+      "bookId": "b020",
+      "rating": 1
+    },
+    {
+      "userId": "u016",
+      "bookId": "b023",
+      "rating": 2
+    },
+    {
+      "userId": "u016",
+      "bookId": "b024",
+      "rating": 2
+    },
+    {
+      "userId": "u016",
+      "bookId": "b028",
+      "rating": 2
+    },
+    {
+      "userId": "u016",
+      "bookId": "b030",
+      "rating": 2
+    },
+    {
+      "userId": "u016",
+      "bookId": "b031",
+      "rating": 4
+    },
+    {
+      "userId": "u016",
+      "bookId": "b034",
+      "rating": 4
+    },
+    {
+      "userId": "u016",
+      "bookId": "b035",
+      "rating": 5
+    },
+    {
+      "userId": "u016",
+      "bookId": "b036",
+      "rating": 5
+    },
+    {
+      "userId": "u016",
+      "bookId": "b041",
+      "rating": 3
+    },
+    {
+      "userId": "u016",
+      "bookId": "b043",
+      "rating": 3
+    },
+    {
+      "userId": "u016",
+      "bookId": "b044",
+      "rating": 4
+    },
+    {
+      "userId": "u016",
+      "bookId": "b045",
+      "rating": 3
+    },
+    {
+      "userId": "u016",
+      "bookId": "b046",
+      "rating": 4
+    },
+    {
+      "userId": "u016",
+      "bookId": "b057",
+      "rating": 2
+    },
+    {
+      "userId": "u016",
+      "bookId": "b060",
+      "rating": 2
+    },
+    {
+      "userId": "u017",
+      "bookId": "b001",
+      "rating": 2
+    },
+    {
+      "userId": "u017",
+      "bookId": "b006",
+      "rating": 2
+    },
+    {
+      "userId": "u017",
+      "bookId": "b008",
+      "rating": 2
+    },
+    {
+      "userId": "u017",
+      "bookId": "b009",
+      "rating": 2
+    },
+    {
+      "userId": "u017",
+      "bookId": "b018",
+      "rating": 3
+    },
+    {
+      "userId": "u017",
+      "bookId": "b027",
+      "rating": 1
+    },
+    {
+      "userId": "u017",
+      "bookId": "b028",
+      "rating": 2
+    },
+    {
+      "userId": "u017",
+      "bookId": "b036",
+      "rating": 3
+    },
+    {
+      "userId": "u017",
+      "bookId": "b041",
+      "rating": 5
+    },
+    {
+      "userId": "u017",
+      "bookId": "b042",
+      "rating": 5
+    },
+    {
+      "userId": "u017",
+      "bookId": "b043",
+      "rating": 4
+    },
+    {
+      "userId": "u017",
+      "bookId": "b046",
+      "rating": 5
+    },
+    {
+      "userId": "u017",
+      "bookId": "b048",
+      "rating": 3
+    },
+    {
+      "userId": "u017",
+      "bookId": "b049",
+      "rating": 4
+    },
+    {
+      "userId": "u017",
+      "bookId": "b050",
+      "rating": 4
+    },
+    {
+      "userId": "u017",
+      "bookId": "b053",
+      "rating": 4
+    },
+    {
+      "userId": "u017",
+      "bookId": "b054",
+      "rating": 4
+    },
+    {
+      "userId": "u017",
+      "bookId": "b055",
+      "rating": 4
+    },
+    {
+      "userId": "u017",
+      "bookId": "b056",
+      "rating": 4
+    },
+    {
+      "userId": "u017",
+      "bookId": "b059",
+      "rating": 5
+    },
+    {
+      "userId": "u018",
+      "bookId": "b002",
+      "rating": 4
+    },
+    {
+      "userId": "u018",
+      "bookId": "b004",
+      "rating": 5
+    },
+    {
+      "userId": "u018",
+      "bookId": "b009",
+      "rating": 5
+    },
+    {
+      "userId": "u018",
+      "bookId": "b021",
+      "rating": 4
+    },
+    {
+      "userId": "u018",
+      "bookId": "b022",
+      "rating": 3
+    },
+    {
+      "userId": "u018",
+      "bookId": "b023",
+      "rating": 3
+    },
+    {
+      "userId": "u018",
+      "bookId": "b024",
+      "rating": 4
+    },
+    {
+      "userId": "u018",
+      "bookId": "b026",
+      "rating": 3
+    },
+    {
+      "userId": "u018",
+      "bookId": "b032",
+      "rating": 2
+    },
+    {
+      "userId": "u018",
+      "bookId": "b038",
+      "rating": 3
+    },
+    {
+      "userId": "u018",
+      "bookId": "b040",
+      "rating": 3
+    },
+    {
+      "userId": "u018",
+      "bookId": "b043",
+      "rating": 3
+    },
+    {
+      "userId": "u018",
+      "bookId": "b047",
+      "rating": 3
+    },
+    {
+      "userId": "u018",
+      "bookId": "b051",
+      "rating": 3
+    },
+    {
+      "userId": "u018",
+      "bookId": "b052",
+      "rating": 5
+    },
+    {
+      "userId": "u018",
+      "bookId": "b053",
+      "rating": 4
+    },
+    {
+      "userId": "u018",
+      "bookId": "b056",
+      "rating": 5
+    },
+    {
+      "userId": "u018",
+      "bookId": "b057",
+      "rating": 5
+    },
+    {
+      "userId": "u018",
+      "bookId": "b059",
+      "rating": 5
+    },
+    {
+      "userId": "u018",
+      "bookId": "b060",
+      "rating": 4
+    },
+    {
+      "userId": "u019",
+      "bookId": "b001",
+      "rating": 5
+    },
+    {
+      "userId": "u019",
+      "bookId": "b003",
+      "rating": 5
+    },
+    {
+      "userId": "u019",
+      "bookId": "b005",
+      "rating": 5
+    },
+    {
+      "userId": "u019",
+      "bookId": "b007",
+      "rating": 5
+    },
+    {
+      "userId": "u019",
+      "bookId": "b009",
+      "rating": 5
+    },
+    {
+      "userId": "u019",
+      "bookId": "b010",
+      "rating": 5
+    },
+    {
+      "userId": "u019",
+      "bookId": "b013",
+      "rating": 2
+    },
+    {
+      "userId": "u019",
+      "bookId": "b018",
+      "rating": 3
+    },
+    {
+      "userId": "u019",
+      "bookId": "b021",
+      "rating": 5
+    },
+    {
+      "userId": "u019",
+      "bookId": "b022",
+      "rating": 5
+    },
+    {
+      "userId": "u019",
+      "bookId": "b023",
+      "rating": 5
+    },
+    {
+      "userId": "u019",
+      "bookId": "b025",
+      "rating": 4
+    },
+    {
+      "userId": "u019",
+      "bookId": "b028",
+      "rating": 5
+    },
+    {
+      "userId": "u019",
+      "bookId": "b030",
+      "rating": 4
+    },
+    {
+      "userId": "u019",
+      "bookId": "b031",
+      "rating": 3
+    },
+    {
+      "userId": "u019",
+      "bookId": "b032",
+      "rating": 3
+    },
+    {
+      "userId": "u019",
+      "bookId": "b039",
+      "rating": 2
+    },
+    {
+      "userId": "u019",
+      "bookId": "b055",
+      "rating": 2
+    },
+    {
+      "userId": "u019",
+      "bookId": "b056",
+      "rating": 2
+    },
+    {
+      "userId": "u019",
+      "bookId": "b058",
+      "rating": 2
+    },
+    {
+      "userId": "u020",
+      "bookId": "b001",
+      "rating": 2
+    },
+    {
+      "userId": "u020",
+      "bookId": "b011",
+      "rating": 5
+    },
+    {
+      "userId": "u020",
+      "bookId": "b012",
+      "rating": 5
+    },
+    {
+      "userId": "u020",
+      "bookId": "b013",
+      "rating": 5
+    },
+    {
+      "userId": "u020",
+      "bookId": "b015",
+      "rating": 4
+    },
+    {
+      "userId": "u020",
+      "bookId": "b017",
+      "rating": 5
+    },
+    {
+      "userId": "u020",
+      "bookId": "b022",
+      "rating": 1
+    },
+    {
+      "userId": "u020",
+      "bookId": "b033",
+      "rating": 4
+    },
+    {
+      "userId": "u020",
+      "bookId": "b034",
+      "rating": 4
+    },
+    {
+      "userId": "u020",
+      "bookId": "b035",
+      "rating": 3
+    },
+    {
+      "userId": "u020",
+      "bookId": "b037",
+      "rating": 4
+    },
+    {
+      "userId": "u020",
+      "bookId": "b038",
+      "rating": 4
+    },
+    {
+      "userId": "u020",
+      "bookId": "b039",
+      "rating": 5
+    },
+    {
+      "userId": "u020",
+      "bookId": "b041",
+      "rating": 2
+    },
+    {
+      "userId": "u020",
+      "bookId": "b042",
+      "rating": 3
+    },
+    {
+      "userId": "u020",
+      "bookId": "b046",
+      "rating": 2
+    },
+    {
+      "userId": "u020",
+      "bookId": "b052",
+      "rating": 2
+    },
+    {
+      "userId": "u020",
+      "bookId": "b053",
+      "rating": 3
+    },
+    {
+      "userId": "u020",
+      "bookId": "b054",
+      "rating": 2
+    },
+    {
+      "userId": "u020",
+      "bookId": "b058",
+      "rating": 3
+    },
+    {
+      "userId": "u021",
+      "bookId": "b007",
+      "rating": 1
+    },
+    {
+      "userId": "u021",
+      "bookId": "b009",
+      "rating": 3
+    },
+    {
+      "userId": "u021",
+      "bookId": "b014",
+      "rating": 2
+    },
+    {
+      "userId": "u021",
+      "bookId": "b024",
+      "rating": 5
+    },
+    {
+      "userId": "u021",
+      "bookId": "b025",
+      "rating": 4
+    },
+    {
+      "userId": "u021",
+      "bookId": "b026",
+      "rating": 4
+    },
+    {
+      "userId": "u021",
+      "bookId": "b029",
+      "rating": 4
+    },
+    {
+      "userId": "u021",
+      "bookId": "b030",
+      "rating": 5
+    },
+    {
+      "userId": "u021",
+      "bookId": "b040",
+      "rating": 3
+    },
+    {
+      "userId": "u021",
+      "bookId": "b041",
+      "rating": 3
+    },
+    {
+      "userId": "u021",
+      "bookId": "b042",
+      "rating": 3
+    },
+    {
+      "userId": "u021",
+      "bookId": "b044",
+      "rating": 4
+    },
+    {
+      "userId": "u021",
+      "bookId": "b045",
+      "rating": 4
+    },
+    {
+      "userId": "u021",
+      "bookId": "b046",
+      "rating": 4
+    },
+    {
+      "userId": "u021",
+      "bookId": "b048",
+      "rating": 3
+    },
+    {
+      "userId": "u021",
+      "bookId": "b050",
+      "rating": 4
+    },
+    {
+      "userId": "u021",
+      "bookId": "b051",
+      "rating": 3
+    },
+    {
+      "userId": "u021",
+      "bookId": "b053",
+      "rating": 2
+    },
+    {
+      "userId": "u021",
+      "bookId": "b054",
+      "rating": 2
+    },
+    {
+      "userId": "u021",
+      "bookId": "b056",
+      "rating": 3
+    },
+    {
+      "userId": "u022",
+      "bookId": "b004",
+      "rating": 3
+    },
+    {
+      "userId": "u022",
+      "bookId": "b006",
+      "rating": 3
+    },
+    {
+      "userId": "u022",
+      "bookId": "b010",
+      "rating": 2
+    },
+    {
+      "userId": "u022",
+      "bookId": "b012",
+      "rating": 2
+    },
+    {
+      "userId": "u022",
+      "bookId": "b015",
+      "rating": 2
+    },
+    {
+      "userId": "u022",
+      "bookId": "b019",
+      "rating": 1
+    },
+    {
+      "userId": "u022",
+      "bookId": "b028",
+      "rating": 3
+    },
+    {
+      "userId": "u022",
+      "bookId": "b030",
+      "rating": 2
+    },
+    {
+      "userId": "u022",
+      "bookId": "b031",
+      "rating": 4
+    },
+    {
+      "userId": "u022",
+      "bookId": "b032",
+      "rating": 5
+    },
+    {
+      "userId": "u022",
+      "bookId": "b034",
+      "rating": 4
+    },
+    {
+      "userId": "u022",
+      "bookId": "b035",
+      "rating": 5
+    },
+    {
+      "userId": "u022",
+      "bookId": "b037",
+      "rating": 4
+    },
+    {
+      "userId": "u022",
+      "bookId": "b039",
+      "rating": 4
+    },
+    {
+      "userId": "u022",
+      "bookId": "b040",
+      "rating": 4
+    },
+    {
+      "userId": "u022",
+      "bookId": "b047",
+      "rating": 2
+    },
+    {
+      "userId": "u022",
+      "bookId": "b049",
+      "rating": 2
+    },
+    {
+      "userId": "u022",
+      "bookId": "b051",
+      "rating": 5
+    },
+    {
+      "userId": "u022",
+      "bookId": "b053",
+      "rating": 4
+    },
+    {
+      "userId": "u022",
+      "bookId": "b056",
+      "rating": 4
+    },
+    {
+      "userId": "u023",
+      "bookId": "b001",
+      "rating": 4
+    },
+    {
+      "userId": "u023",
+      "bookId": "b002",
+      "rating": 3
+    },
+    {
+      "userId": "u023",
+      "bookId": "b003",
+      "rating": 4
+    },
+    {
+      "userId": "u023",
+      "bookId": "b006",
+      "rating": 4
+    },
+    {
+      "userId": "u023",
+      "bookId": "b007",
+      "rating": 4
+    },
+    {
+      "userId": "u023",
+      "bookId": "b009",
+      "rating": 4
+    },
+    {
+      "userId": "u023",
+      "bookId": "b013",
+      "rating": 3
+    },
+    {
+      "userId": "u023",
+      "bookId": "b014",
+      "rating": 2
+    },
+    {
+      "userId": "u023",
+      "bookId": "b019",
+      "rating": 2
+    },
+    {
+      "userId": "u023",
+      "bookId": "b020",
+      "rating": 3
+    },
+    {
+      "userId": "u023",
+      "bookId": "b023",
+      "rating": 2
+    },
+    {
+      "userId": "u023",
+      "bookId": "b024",
+      "rating": 2
+    },
+    {
+      "userId": "u023",
+      "bookId": "b025",
+      "rating": 2
+    },
+    {
+      "userId": "u023",
+      "bookId": "b040",
+      "rating": 1
+    },
+    {
+      "userId": "u023",
+      "bookId": "b042",
+      "rating": 5
+    },
+    {
+      "userId": "u023",
+      "bookId": "b043",
+      "rating": 4
+    },
+    {
+      "userId": "u023",
+      "bookId": "b044",
+      "rating": 5
+    },
+    {
+      "userId": "u023",
+      "bookId": "b052",
+      "rating": 2
+    },
+    {
+      "userId": "u023",
+      "bookId": "b053",
+      "rating": 2
+    },
+    {
+      "userId": "u023",
+      "bookId": "b058",
+      "rating": 2
+    },
+    {
+      "userId": "u024",
+      "bookId": "b002",
+      "rating": 1
+    },
+    {
+      "userId": "u024",
+      "bookId": "b006",
+      "rating": 2
+    },
+    {
+      "userId": "u024",
+      "bookId": "b007",
+      "rating": 2
+    },
+    {
+      "userId": "u024",
+      "bookId": "b009",
+      "rating": 2
+    },
+    {
+      "userId": "u024",
+      "bookId": "b010",
+      "rating": 2
+    },
+    {
+      "userId": "u024",
+      "bookId": "b015",
+      "rating": 4
+    },
+    {
+      "userId": "u024",
+      "bookId": "b016",
+      "rating": 4
+    },
+    {
+      "userId": "u024",
+      "bookId": "b017",
+      "rating": 4
+    },
+    {
+      "userId": "u024",
+      "bookId": "b018",
+      "rating": 5
+    },
+    {
+      "userId": "u024",
+      "bookId": "b020",
+      "rating": 3
+    },
+    {
+      "userId": "u024",
+      "bookId": "b022",
+      "rating": 4
+    },
+    {
+      "userId": "u024",
+      "bookId": "b025",
+      "rating": 2
+    },
+    {
+      "userId": "u024",
+      "bookId": "b032",
+      "rating": 2
+    },
+    {
+      "userId": "u024",
+      "bookId": "b045",
+      "rating": 2
+    },
+    {
+      "userId": "u024",
+      "bookId": "b047",
+      "rating": 2
+    },
+    {
+      "userId": "u024",
+      "bookId": "b048",
+      "rating": 2
+    },
+    {
+      "userId": "u024",
+      "bookId": "b052",
+      "rating": 4
+    },
+    {
+      "userId": "u024",
+      "bookId": "b057",
+      "rating": 5
+    },
+    {
+      "userId": "u024",
+      "bookId": "b059",
+      "rating": 5
+    },
+    {
+      "userId": "u024",
+      "bookId": "b060",
+      "rating": 4
+    },
+    {
+      "userId": "u025",
+      "bookId": "b002",
+      "rating": 4
+    },
+    {
+      "userId": "u025",
+      "bookId": "b003",
+      "rating": 4
+    },
+    {
+      "userId": "u025",
+      "bookId": "b004",
+      "rating": 4
+    },
+    {
+      "userId": "u025",
+      "bookId": "b006",
+      "rating": 5
+    },
+    {
+      "userId": "u025",
+      "bookId": "b009",
+      "rating": 5
+    },
+    {
+      "userId": "u025",
+      "bookId": "b010",
+      "rating": 5
+    },
+    {
+      "userId": "u025",
+      "bookId": "b011",
+      "rating": 4
+    },
+    {
+      "userId": "u025",
+      "bookId": "b012",
+      "rating": 4
+    },
+    {
+      "userId": "u025",
+      "bookId": "b014",
+      "rating": 4
+    },
+    {
+      "userId": "u025",
+      "bookId": "b016",
+      "rating": 4
+    },
+    {
+      "userId": "u025",
+      "bookId": "b018",
+      "rating": 4
+    },
+    {
+      "userId": "u025",
+      "bookId": "b019",
+      "rating": 5
+    },
+    {
+      "userId": "u025",
+      "bookId": "b025",
+      "rating": 2
+    },
+    {
+      "userId": "u025",
+      "bookId": "b029",
+      "rating": 2
+    },
+    {
+      "userId": "u025",
+      "bookId": "b030",
+      "rating": 2
+    },
+    {
+      "userId": "u025",
+      "bookId": "b034",
+      "rating": 4
+    },
+    {
+      "userId": "u025",
+      "bookId": "b038",
+      "rating": 2
+    },
+    {
+      "userId": "u025",
+      "bookId": "b041",
+      "rating": 2
+    },
+    {
+      "userId": "u025",
+      "bookId": "b042",
+      "rating": 2
+    },
+    {
+      "userId": "u025",
+      "bookId": "b057",
+      "rating": 2
+    },
+    {
+      "userId": "u026",
+      "bookId": "b011",
+      "rating": 5
+    },
+    {
+      "userId": "u026",
+      "bookId": "b012",
+      "rating": 4
+    },
+    {
+      "userId": "u026",
+      "bookId": "b013",
+      "rating": 4
+    },
+    {
+      "userId": "u026",
+      "bookId": "b016",
+      "rating": 5
+    },
+    {
+      "userId": "u026",
+      "bookId": "b017",
+      "rating": 5
+    },
+    {
+      "userId": "u026",
+      "bookId": "b018",
+      "rating": 5
+    },
+    {
+      "userId": "u026",
+      "bookId": "b020",
+      "rating": 5
+    },
+    {
+      "userId": "u026",
+      "bookId": "b028",
+      "rating": 3
+    },
+    {
+      "userId": "u026",
+      "bookId": "b030",
+      "rating": 3
+    },
+    {
+      "userId": "u026",
+      "bookId": "b035",
+      "rating": 2
+    },
+    {
+      "userId": "u026",
+      "bookId": "b044",
+      "rating": 1
+    },
+    {
+      "userId": "u026",
+      "bookId": "b045",
+      "rating": 2
+    },
+    {
+      "userId": "u026",
+      "bookId": "b046",
+      "rating": 3
+    },
+    {
+      "userId": "u026",
+      "bookId": "b047",
+      "rating": 3
+    },
+    {
+      "userId": "u026",
+      "bookId": "b049",
+      "rating": 3
+    },
+    {
+      "userId": "u026",
+      "bookId": "b050",
+      "rating": 3
+    },
+    {
+      "userId": "u026",
+      "bookId": "b053",
+      "rating": 2
+    },
+    {
+      "userId": "u026",
+      "bookId": "b054",
+      "rating": 3
+    },
+    {
+      "userId": "u026",
+      "bookId": "b058",
+      "rating": 2
+    },
+    {
+      "userId": "u026",
+      "bookId": "b060",
+      "rating": 2
+    },
+    {
+      "userId": "u027",
+      "bookId": "b009",
+      "rating": 1
+    },
+    {
+      "userId": "u027",
+      "bookId": "b015",
+      "rating": 2
+    },
+    {
+      "userId": "u027",
+      "bookId": "b018",
+      "rating": 2
+    },
+    {
+      "userId": "u027",
+      "bookId": "b019",
+      "rating": 1
+    },
+    {
+      "userId": "u027",
+      "bookId": "b021",
+      "rating": 5
+    },
+    {
+      "userId": "u027",
+      "bookId": "b022",
+      "rating": 5
+    },
+    {
+      "userId": "u027",
+      "bookId": "b023",
+      "rating": 5
+    },
+    {
+      "userId": "u027",
+      "bookId": "b025",
+      "rating": 5
+    },
+    {
+      "userId": "u027",
+      "bookId": "b026",
+      "rating": 5
+    },
+    {
+      "userId": "u027",
+      "bookId": "b027",
+      "rating": 4
+    },
+    {
+      "userId": "u027",
+      "bookId": "b033",
+      "rating": 3
+    },
+    {
+      "userId": "u027",
+      "bookId": "b034",
+      "rating": 4
+    },
+    {
+      "userId": "u027",
+      "bookId": "b037",
+      "rating": 4
+    },
+    {
+      "userId": "u027",
+      "bookId": "b039",
+      "rating": 4
+    },
+    {
+      "userId": "u027",
+      "bookId": "b040",
+      "rating": 5
+    },
+    {
+      "userId": "u027",
+      "bookId": "b043",
+      "rating": 2
+    },
+    {
+      "userId": "u027",
+      "bookId": "b051",
+      "rating": 3
+    },
+    {
+      "userId": "u027",
+      "bookId": "b054",
+      "rating": 3
+    },
+    {
+      "userId": "u027",
+      "bookId": "b056",
+      "rating": 3
+    },
+    {
+      "userId": "u027",
+      "bookId": "b059",
+      "rating": 3
+    },
+    {
+      "userId": "u028",
+      "bookId": "b004",
+      "rating": 3
+    },
+    {
+      "userId": "u028",
+      "bookId": "b005",
+      "rating": 3
+    },
+    {
+      "userId": "u028",
+      "bookId": "b007",
+      "rating": 3
+    },
+    {
+      "userId": "u028",
+      "bookId": "b019",
+      "rating": 2
+    },
+    {
+      "userId": "u028",
+      "bookId": "b024",
+      "rating": 2
+    },
+    {
+      "userId": "u028",
+      "bookId": "b028",
+      "rating": 3
+    },
+    {
+      "userId": "u028",
+      "bookId": "b029",
+      "rating": 4
+    },
+    {
+      "userId": "u028",
+      "bookId": "b031",
+      "rating": 4
+    },
+    {
+      "userId": "u028",
+      "bookId": "b032",
+      "rating": 4
+    },
+    {
+      "userId": "u028",
+      "bookId": "b035",
+      "rating": 5
+    },
+    {
+      "userId": "u028",
+      "bookId": "b036",
+      "rating": 4
+    },
+    {
+      "userId": "u028",
+      "bookId": "b039",
+      "rating": 4
+    },
+    {
+      "userId": "u028",
+      "bookId": "b041",
+      "rating": 3
+    },
+    {
+      "userId": "u028",
+      "bookId": "b043",
+      "rating": 4
+    },
+    {
+      "userId": "u028",
+      "bookId": "b044",
+      "rating": 4
+    },
+    {
+      "userId": "u028",
+      "bookId": "b045",
+      "rating": 4
+    },
+    {
+      "userId": "u028",
+      "bookId": "b049",
+      "rating": 4
+    },
+    {
+      "userId": "u028",
+      "bookId": "b051",
+      "rating": 2
+    },
+    {
+      "userId": "u028",
+      "bookId": "b057",
+      "rating": 3
+    },
+    {
+      "userId": "u028",
+      "bookId": "b058",
+      "rating": 3
+    },
+    {
+      "userId": "u029",
+      "bookId": "b005",
+      "rating": 2
+    },
+    {
+      "userId": "u029",
+      "bookId": "b008",
+      "rating": 1
+    },
+    {
+      "userId": "u029",
+      "bookId": "b011",
+      "rating": 3
+    },
+    {
+      "userId": "u029",
+      "bookId": "b012",
+      "rating": 3
+    },
+    {
+      "userId": "u029",
+      "bookId": "b013",
+      "rating": 3
+    },
+    {
+      "userId": "u029",
+      "bookId": "b014",
+      "rating": 3
+    },
+    {
+      "userId": "u029",
+      "bookId": "b016",
+      "rating": 2
+    },
+    {
+      "userId": "u029",
+      "bookId": "b020",
+      "rating": 4
+    },
+    {
+      "userId": "u029",
+      "bookId": "b027",
+      "rating": 1
+    },
+    {
+      "userId": "u029",
+      "bookId": "b041",
+      "rating": 5
+    },
+    {
+      "userId": "u029",
+      "bookId": "b042",
+      "rating": 4
+    },
+    {
+      "userId": "u029",
+      "bookId": "b043",
+      "rating": 3
+    },
+    {
+      "userId": "u029",
+      "bookId": "b046",
+      "rating": 4
+    },
+    {
+      "userId": "u029",
+      "bookId": "b047",
+      "rating": 5
+    },
+    {
+      "userId": "u029",
+      "bookId": "b051",
+      "rating": 5
+    },
+    {
+      "userId": "u029",
+      "bookId": "b054",
+      "rating": 5
+    },
+    {
+      "userId": "u029",
+      "bookId": "b055",
+      "rating": 4
+    },
+    {
+      "userId": "u029",
+      "bookId": "b056",
+      "rating": 3
+    },
+    {
+      "userId": "u029",
+      "bookId": "b058",
+      "rating": 4
+    },
+    {
+      "userId": "u029",
+      "bookId": "b060",
+      "rating": 3
+    },
+    {
+      "userId": "u030",
+      "bookId": "b002",
+      "rating": 3
+    },
+    {
+      "userId": "u030",
+      "bookId": "b003",
+      "rating": 4
+    },
+    {
+      "userId": "u030",
+      "bookId": "b004",
+      "rating": 4
+    },
+    {
+      "userId": "u030",
+      "bookId": "b006",
+      "rating": 4
+    },
+    {
+      "userId": "u030",
+      "bookId": "b009",
+      "rating": 4
+    },
+    {
+      "userId": "u030",
+      "bookId": "b014",
+      "rating": 1
+    },
+    {
+      "userId": "u030",
+      "bookId": "b016",
+      "rating": 2
+    },
+    {
+      "userId": "u030",
+      "bookId": "b017",
+      "rating": 2
+    },
+    {
+      "userId": "u030",
+      "bookId": "b020",
+      "rating": 3
+    },
+    {
+      "userId": "u030",
+      "bookId": "b025",
+      "rating": 3
+    },
+    {
+      "userId": "u030",
+      "bookId": "b026",
+      "rating": 4
+    },
+    {
+      "userId": "u030",
+      "bookId": "b043",
+      "rating": 2
+    },
+    {
+      "userId": "u030",
+      "bookId": "b050",
+      "rating": 2
+    },
+    {
+      "userId": "u030",
+      "bookId": "b051",
+      "rating": 5
+    },
+    {
+      "userId": "u030",
+      "bookId": "b053",
+      "rating": 5
+    },
+    {
+      "userId": "u030",
+      "bookId": "b055",
+      "rating": 5
+    },
+    {
+      "userId": "u030",
+      "bookId": "b056",
+      "rating": 4
+    },
+    {
+      "userId": "u030",
+      "bookId": "b057",
+      "rating": 5
+    },
+    {
+      "userId": "u030",
+      "bookId": "b058",
+      "rating": 5
+    },
+    {
+      "userId": "u030",
+      "bookId": "b059",
+      "rating": 4
+    },
+    {
+      "userId": "u031",
+      "bookId": "b001",
+      "rating": 5
+    },
+    {
+      "userId": "u031",
+      "bookId": "b003",
+      "rating": 5
+    },
+    {
+      "userId": "u031",
+      "bookId": "b005",
+      "rating": 5
+    },
+    {
+      "userId": "u031",
+      "bookId": "b006",
+      "rating": 5
+    },
+    {
+      "userId": "u031",
+      "bookId": "b007",
+      "rating": 5
+    },
+    {
+      "userId": "u031",
+      "bookId": "b010",
+      "rating": 5
+    },
+    {
+      "userId": "u031",
+      "bookId": "b011",
+      "rating": 3
+    },
+    {
+      "userId": "u031",
+      "bookId": "b014",
+      "rating": 2
+    },
+    {
+      "userId": "u031",
+      "bookId": "b024",
+      "rating": 3
+    },
+    {
+      "userId": "u031",
+      "bookId": "b028",
+      "rating": 4
+    },
+    {
+      "userId": "u031",
+      "bookId": "b029",
+      "rating": 4
+    },
+    {
+      "userId": "u031",
+      "bookId": "b031",
+      "rating": 2
+    },
+    {
+      "userId": "u031",
+      "bookId": "b032",
+      "rating": 3
+    },
+    {
+      "userId": "u031",
+      "bookId": "b033",
+      "rating": 3
+    },
+    {
+      "userId": "u031",
+      "bookId": "b034",
+      "rating": 3
+    },
+    {
+      "userId": "u031",
+      "bookId": "b036",
+      "rating": 3
+    },
+    {
+      "userId": "u031",
+      "bookId": "b037",
+      "rating": 3
+    },
+    {
+      "userId": "u031",
+      "bookId": "b049",
+      "rating": 1
+    },
+    {
+      "userId": "u031",
+      "bookId": "b050",
+      "rating": 2
+    },
+    {
+      "userId": "u031",
+      "bookId": "b055",
+      "rating": 2
+    },
+    {
+      "userId": "u032",
+      "bookId": "b008",
+      "rating": 2
+    },
+    {
+      "userId": "u032",
+      "bookId": "b011",
+      "rating": 4
+    },
+    {
+      "userId": "u032",
+      "bookId": "b013",
+      "rating": 3
+    },
+    {
+      "userId": "u032",
+      "bookId": "b015",
+      "rating": 4
+    },
+    {
+      "userId": "u032",
+      "bookId": "b016",
+      "rating": 5
+    },
+    {
+      "userId": "u032",
+      "bookId": "b017",
+      "rating": 4
+    },
+    {
+      "userId": "u032",
+      "bookId": "b018",
+      "rating": 5
+    },
+    {
+      "userId": "u032",
+      "bookId": "b019",
+      "rating": 4
+    },
+    {
+      "userId": "u032",
+      "bookId": "b020",
+      "rating": 4
+    },
+    {
+      "userId": "u032",
+      "bookId": "b033",
+      "rating": 3
+    },
+    {
+      "userId": "u032",
+      "bookId": "b035",
+      "rating": 3
+    },
+    {
+      "userId": "u032",
+      "bookId": "b036",
+      "rating": 3
+    },
+    {
+      "userId": "u032",
+      "bookId": "b037",
+      "rating": 3
+    },
+    {
+      "userId": "u032",
+      "bookId": "b040",
+      "rating": 5
+    },
+    {
+      "userId": "u032",
+      "bookId": "b043",
+      "rating": 2
+    },
+    {
+      "userId": "u032",
+      "bookId": "b051",
+      "rating": 2
+    },
+    {
+      "userId": "u032",
+      "bookId": "b053",
+      "rating": 3
+    },
+    {
+      "userId": "u032",
+      "bookId": "b057",
+      "rating": 2
+    },
+    {
+      "userId": "u032",
+      "bookId": "b059",
+      "rating": 3
+    },
+    {
+      "userId": "u032",
+      "bookId": "b060",
+      "rating": 1
+    },
+    {
+      "userId": "u033",
+      "bookId": "b002",
+      "rating": 3
+    },
+    {
+      "userId": "u033",
+      "bookId": "b003",
+      "rating": 1
+    },
+    {
+      "userId": "u033",
+      "bookId": "b020",
+      "rating": 3
+    },
+    {
+      "userId": "u033",
+      "bookId": "b021",
+      "rating": 5
+    },
+    {
+      "userId": "u033",
+      "bookId": "b022",
+      "rating": 5
+    },
+    {
+      "userId": "u033",
+      "bookId": "b023",
+      "rating": 4
+    },
+    {
+      "userId": "u033",
+      "bookId": "b024",
+      "rating": 5
+    },
+    {
+      "userId": "u033",
+      "bookId": "b025",
+      "rating": 4
+    },
+    {
+      "userId": "u033",
+      "bookId": "b026",
+      "rating": 5
+    },
+    {
+      "userId": "u033",
+      "bookId": "b027",
+      "rating": 5
+    },
+    {
+      "userId": "u033",
+      "bookId": "b028",
+      "rating": 5
+    },
+    {
+      "userId": "u033",
+      "bookId": "b029",
+      "rating": 4
+    },
+    {
+      "userId": "u033",
+      "bookId": "b031",
+      "rating": 2
+    },
+    {
+      "userId": "u033",
+      "bookId": "b041",
+      "rating": 4
+    },
+    {
+      "userId": "u033",
+      "bookId": "b043",
+      "rating": 4
+    },
+    {
+      "userId": "u033",
+      "bookId": "b044",
+      "rating": 4
+    },
+    {
+      "userId": "u033",
+      "bookId": "b049",
+      "rating": 4
+    },
+    {
+      "userId": "u033",
+      "bookId": "b051",
+      "rating": 2
+    },
+    {
+      "userId": "u033",
+      "bookId": "b052",
+      "rating": 2
+    },
+    {
+      "userId": "u033",
+      "bookId": "b058",
+      "rating": 3
+    },
+    {
+      "userId": "u034",
+      "bookId": "b003",
+      "rating": 2
+    },
+    {
+      "userId": "u034",
+      "bookId": "b007",
+      "rating": 4
+    },
+    {
+      "userId": "u034",
+      "bookId": "b008",
+      "rating": 4
+    },
+    {
+      "userId": "u034",
+      "bookId": "b013",
+      "rating": 3
+    },
+    {
+      "userId": "u034",
+      "bookId": "b015",
+      "rating": 3
+    },
+    {
+      "userId": "u034",
+      "bookId": "b019",
+      "rating": 2
+    },
+    {
+      "userId": "u034",
+      "bookId": "b025",
+      "rating": 2
+    },
+    {
+      "userId": "u034",
+      "bookId": "b026",
+      "rating": 2
+    },
+    {
+      "userId": "u034",
+      "bookId": "b031",
+      "rating": 5
+    },
+    {
+      "userId": "u034",
+      "bookId": "b034",
+      "rating": 5
+    },
+    {
+      "userId": "u034",
+      "bookId": "b036",
+      "rating": 4
+    },
+    {
+      "userId": "u034",
+      "bookId": "b037",
+      "rating": 4
+    },
+    {
+      "userId": "u034",
+      "bookId": "b038",
+      "rating": 4
+    },
+    {
+      "userId": "u034",
+      "bookId": "b039",
+      "rating": 4
+    },
+    {
+      "userId": "u034",
+      "bookId": "b040",
+      "rating": 4
+    },
+    {
+      "userId": "u034",
+      "bookId": "b051",
+      "rating": 4
+    },
+    {
+      "userId": "u034",
+      "bookId": "b052",
+      "rating": 5
+    },
+    {
+      "userId": "u034",
+      "bookId": "b053",
+      "rating": 4
+    },
+    {
+      "userId": "u034",
+      "bookId": "b056",
+      "rating": 5
+    },
+    {
+      "userId": "u034",
+      "bookId": "b060",
+      "rating": 3
+    },
+    {
+      "userId": "u035",
+      "bookId": "b001",
+      "rating": 4
+    },
+    {
+      "userId": "u035",
+      "bookId": "b002",
+      "rating": 4
+    },
+    {
+      "userId": "u035",
+      "bookId": "b006",
+      "rating": 3
+    },
+    {
+      "userId": "u035",
+      "bookId": "b007",
+      "rating": 4
+    },
+    {
+      "userId": "u035",
+      "bookId": "b008",
+      "rating": 4
+    },
+    {
+      "userId": "u035",
+      "bookId": "b009",
+      "rating": 4
+    },
+    {
+      "userId": "u035",
+      "bookId": "b010",
+      "rating": 4
+    },
+    {
+      "userId": "u035",
+      "bookId": "b012",
+      "rating": 3
+    },
+    {
+      "userId": "u035",
+      "bookId": "b015",
+      "rating": 4
+    },
+    {
+      "userId": "u035",
+      "bookId": "b016",
+      "rating": 4
+    },
+    {
+      "userId": "u035",
+      "bookId": "b027",
+      "rating": 2
+    },
+    {
+      "userId": "u035",
+      "bookId": "b029",
+      "rating": 2
+    },
+    {
+      "userId": "u035",
+      "bookId": "b040",
+      "rating": 2
+    },
+    {
+      "userId": "u035",
+      "bookId": "b041",
+      "rating": 5
+    },
+    {
+      "userId": "u035",
+      "bookId": "b042",
+      "rating": 4
+    },
+    {
+      "userId": "u035",
+      "bookId": "b046",
+      "rating": 5
+    },
+    {
+      "userId": "u035",
+      "bookId": "b047",
+      "rating": 5
+    },
+    {
+      "userId": "u035",
+      "bookId": "b048",
+      "rating": 4
+    },
+    {
+      "userId": "u035",
+      "bookId": "b052",
+      "rating": 1
+    },
+    {
+      "userId": "u035",
+      "bookId": "b058",
+      "rating": 2
+    },
+    {
+      "userId": "u036",
+      "bookId": "b004",
+      "rating": 2
+    },
+    {
+      "userId": "u036",
+      "bookId": "b006",
+      "rating": 3
+    },
+    {
+      "userId": "u036",
+      "bookId": "b013",
+      "rating": 3
+    },
+    {
+      "userId": "u036",
+      "bookId": "b015",
+      "rating": 4
+    },
+    {
+      "userId": "u036",
+      "bookId": "b021",
+      "rating": 2
+    },
+    {
+      "userId": "u036",
+      "bookId": "b023",
+      "rating": 2
+    },
+    {
+      "userId": "u036",
+      "bookId": "b024",
+      "rating": 3
+    },
+    {
+      "userId": "u036",
+      "bookId": "b025",
+      "rating": 3
+    },
+    {
+      "userId": "u036",
+      "bookId": "b027",
+      "rating": 3
+    },
+    {
+      "userId": "u036",
+      "bookId": "b029",
+      "rating": 3
+    },
+    {
+      "userId": "u036",
+      "bookId": "b030",
+      "rating": 3
+    },
+    {
+      "userId": "u036",
+      "bookId": "b031",
+      "rating": 2
+    },
+    {
+      "userId": "u036",
+      "bookId": "b032",
+      "rating": 3
+    },
+    {
+      "userId": "u036",
+      "bookId": "b034",
+      "rating": 2
+    },
+    {
+      "userId": "u036",
+      "bookId": "b040",
+      "rating": 3
+    },
+    {
+      "userId": "u036",
+      "bookId": "b041",
+      "rating": 2
+    },
+    {
+      "userId": "u036",
+      "bookId": "b045",
+      "rating": 2
+    },
+    {
+      "userId": "u036",
+      "bookId": "b051",
+      "rating": 4
+    },
+    {
+      "userId": "u036",
+      "bookId": "b053",
+      "rating": 3
+    },
+    {
+      "userId": "u036",
+      "bookId": "b060",
+      "rating": 4
+    }
+  ]
+}

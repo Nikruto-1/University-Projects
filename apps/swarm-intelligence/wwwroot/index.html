@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Work 01, variant 9. University timetable optimization with PSO, ABC and Cuckoo Search in C#.">
+  <title>SwarmTimetable — Timetable optimization | Variant 9</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='25' fill='%231b6e68'/%3E%3Cpath d='M20 65L38 35l17 20 25-30' stroke='white' fill='none' stroke-width='9' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-mark"><svg viewBox="0 0 38 38" width="38" height="38" aria-hidden="true"><path d="M7 25.5 14.4 13l7.2 10 9.1-14" stroke="#fff" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="7" cy="25.5" r="2" fill="white"/><circle cx="30.7" cy="9" r="2" fill="white"/></svg></div>
+      <div><div class="brand-title">swarm<span>time</span><sup>09</sup></div><div class="brand-caption">COMPUTATIONAL INTELLIGENCE</div></div>
+    </div>
+    <div class="swarm-language" role="group" aria-label="Language"><button type="button" data-swarm-language="en" aria-pressed="true">EN</button><button type="button" data-swarm-language="uk" aria-pressed="false">UK</button></div><div class="side-divider"></div>
+    <p class="side-overline">WORK 01</p>
+    <nav class="nav" aria-label="Main navigation">
+      <button class="nav-link active" data-view="overview"><span class="nav-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="8" rx="1.4"/><rect x="14" y="3" width="7" height="5" rx="1.4"/><rect x="14" y="12" width="7" height="9" rx="1.4"/><rect x="3" y="15" width="7" height="6" rx="1.4"/></svg></span><span>Overview</span><span class="nav-count">01</span></button>
+      <button class="nav-link" data-view="schedule"><span class="nav-icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18"/></svg></span><span>Timetable</span></button>
+      <button class="nav-link" data-view="experiments"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M4 20V13M10 20V8M16 20V11M22 20V4M2 20h21"/></svg></span><span>Method comparison</span></button>
+      <button class="nav-link" data-view="theory"><span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H21v18H6.5A2.5 2.5 0 0 0 4 22V4.5Zm0 14A2.5 2.5 0 0 1 6.5 16H21M8 7h9M8 11h7"/></svg></span><span>About this work</span></button>
+    <a class="nav-link" id="handoutExampleLink" href="examples.html?lang=en"><span class="nav-icon">↗</span><span>Handout example: TSP</span></a></nav>
+    <div class="sidebar-bottom">
+      <div class="info-dark"><div class="info-icon">i</div><span>Interactive application<br><strong>C# · ASP.NET Core 8</strong></span></div>
+      <div class="student"><div class="avatar">MK</div><div><strong>Mykola Kosmachevskyi</strong><small>Group АД-221</small></div><span class="student-dots">•••</span></div>
+    </div>
+  </aside>
+  <main class="main">
+    <header class="topbar">
+      <button class="mobile-menu icon-btn" id="menuToggle" aria-label="Open menu"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      <div class="crumb"><span>Work 01</span><span class="slash">/</span><span class="crumb-current" id="crumbCurrent">Overview</span></div>
+      <div class="header-right"><span class="version-tag"><span class="status-dot"></span> Variant 9</span><span class="year-tag">Odesa · 2026</span></div>
+    </header>
+    <div class="page-content">
+      <section class="page-view active" id="view-overview">
+        <div class="hero">
+          <div class="hero-content"><div class="hero-eyebrow"><span class="eyebrow-line"></span> RESEARCH PROJECT / 01</div>
+            <h1>Intelligent<br>timetable <span>planning.</span></h1>
+            <p>Three swarm intelligence algorithms. One goal: a university timetable without overlaps or constraint violations.</p>
+            <div class="hero-pills"><span><i class="tiny-check">✓</i> Optimization in C#</span><span><i class="tiny-check">✓</i> 3 algorithms</span><span><i class="tiny-check">✓</i> Visualization</span></div>
+          </div>
+          <div class="hero-illustration" aria-hidden="true"><div class="orbit orbit-1"></div><div class="orbit orbit-2"></div><div class="orbit orbit-3"></div><div class="orbit-center">S<span>09</span></div><div class="orbit-node n1"></div><div class="orbit-node n2"></div><div class="orbit-node n3"></div><div class="orbit-node n4"></div><div class="orbit-node n5"></div><div class="orbit-node n6"></div><div class="orbit-label">SWARM INTELLIGENCE <span>↗</span></div></div>
+        </div>
+
+        <div class="section-heading"><div><div class="overline">01 / CONTROLS</div><h2>Optimization settings</h2></div><div class="section-help">Configure and run an algorithm</div></div>
+        <div class="control-card">
+          <div class="field-group"><label class="field-label">ALGORITHM</label><div class="algorithm-tabs" role="group" aria-label="Algorithm">
+            <button class="alg-tab" data-alg="pso"><span class="tab-icon tab-blue">◈</span><span>PSO</span><small>Particle swarm</small></button>
+            <button class="alg-tab" data-alg="abc"><span class="tab-icon tab-amber">✿</span><span>ABC</span><small>Artificial bee colony</small></button>
+            <button class="alg-tab active" data-alg="cuckoo"><span class="tab-icon tab-teal">⌁</span><span>Cuckoo</span><small>Cuckoo search</small></button>
+          </div></div>
+          <div class="controls-row">
+            <div class="range-field"><div class="input-top"><label for="agents">Agents</label><output id="agentsValue">50</output></div><input id="agents" type="range" min="5" max="90" value="50" step="5"><div class="range-extents"><span>5</span><span>90</span></div></div>
+            <div class="range-field"><div class="input-top"><label for="iterations">Iterations</label><output id="iterationsValue">80</output></div><input id="iterations" type="range" min="5" max="300" value="80" step="5"><div class="range-extents"><span>5</span><span>300</span></div></div>
+            <div class="small-field param-wrap"><label for="algorithmParam" id="paramLabel">Abandonment probability (pa)</label><div class="input-with-suffix"><input id="algorithmParam" type="number" min="0.01" max="0.99" step="0.05" value="0.35"><span id="paramSuffix">pa</span></div></div>
+            <div class="small-field seed-wrap"><label for="seed">Seed</label><div class="input-with-suffix"><input id="seed" type="number" min="0" max="1000000" step="1" value="0"><span>#</span></div></div>
+          </div>
+          <div class="control-bottom"><div class="control-hint"><span class="hint-symbol">↳</span><span id="algorithmHelp">Cuckoo search improves candidate timetables and replaces weak solutions.</span></div><button class="primary-btn" id="runBtn"><svg viewBox="0 0 24 24"><path d="m8 5 11 7-11 7V5Z"/></svg><span id="runBtnText">Run optimization</span><span class="btn-arrow">↗</span></button></div>
+        </div>
+
+        <div class="section-heading results-heading"><div><div class="overline">02 / RESULTS</div><h2>Optimization result</h2></div><div class="result-state" id="resultStatus"><span class="status-dot"></span> Saved demonstration</div></div>
+        <div class="stat-grid">
+          <div class="stat-card"><div class="stat-top"><span>Constraint violations</span><div class="stat-icon good">✓</div></div><div class="stat-value" id="statViolations">0</div><div class="stat-bottom" id="statViolationsHelp">Feasible timetable</div></div>
+          <div class="stat-card"><div class="stat-top"><span>Scheduled classes</span><div class="stat-icon gray">▦</div></div><div class="stat-value" id="statLessons">18<span class="stat-unit">/ 18</span></div><div class="stat-bottom">All classes assigned</div></div>
+          <div class="stat-card"><div class="stat-top"><span>Iterations</span><div class="stat-icon gray">↺</div></div><div class="stat-value" id="statIterations">80</div><div class="stat-bottom" id="statAlgorithm">Cuckoo Search</div></div>
+          <div class="stat-card"><div class="stat-top"><span>Execution time</span><div class="stat-icon gray">◷</div></div><div class="stat-value" id="statTime">—</div><div class="stat-bottom" id="statTimeHelp">Available after a new run</div></div>
+        </div>
+        <div class="visual-grid">
+          <div class="panel chart-panel"><div class="panel-heading"><div><span class="panel-kicker">ANALYTICS</span><h3>Algorithm convergence</h3><p>Best violation count over iterations</p></div><span class="outline-tag" id="chartAlgo">Cuckoo</span></div><div id="convergenceChart" class="chart-mount"><div class="chart-empty"><div class="empty-chart-icon">⌁</div><b>Ready for a run</b><span>Choose Run optimization to see the measured convergence curve.</span></div></div><div class="chart-footer"><span class="legend-line"><i></i> Best violation count</span><span>Lower values are better</span></div></div>
+          <div class="panel insight-panel"><div class="panel-heading"><div><span class="panel-kicker">ANALYSIS</span><h3>Timetable assessment</h3><p>Checking the model constraints</p></div></div><div class="insight-illustration"><div class="quality-ring"><div><strong id="qualityRate">100%</strong><small>conflict-free</small></div></div></div><div class="checks"><div><span class="check-icon">✓</span> Room allocation <strong id="roomStatus">OK</strong></div><div><span class="check-icon">✓</span> Teacher availability <strong id="teacherStatus">OK</strong></div><div><span class="check-icon">✓</span> Student group timetable <strong id="groupStatus">OK</strong></div><div><span class="check-icon">✓</span> Capacity and availability <strong id="otherStatus">OK</strong></div></div></div>
+        </div>
+        <div class="footer-next"><span>Explore all scheduled classes</span><button class="text-link" data-go="schedule">Open timetable <span>↗</span></button></div>
+      </section>
+
+      <section class="page-view" id="view-schedule">
+        <div class="view-header"><div class="overline">03 / WEEKLY PLAN</div><h1 class="inner-title">Your completed <span>timetable.</span></h1><p>Classes arranged by day, time slot and room. Results update after each optimization.</p></div>
+        <div class="schedule-toolbar"><div class="toolbar-left"><strong>Teaching week</strong><span class="subtle-label" id="scheduleStatus">Saved demonstration</span></div><div class="toolbar-right"><div class="filter-tabs" role="group" aria-label="Select group"><button class="filter active" data-group="all">All</button><button class="filter" data-group="Г1">G1</button><button class="filter" data-group="Г2">G2</button><button class="filter" data-group="Г3">G3</button></div><button class="secondary-btn" id="exportBtn"><svg viewBox="0 0 24 24"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 17v4h14v-4"/></svg> CSV</button></div></div>
+        <div class="timetable-scroll"><div class="timetable" id="timetable"></div></div>
+        <div class="schedule-bottom"><div class="small-summary"><span class="summary-dot green"></span> <span id="scheduleViolationCaption">Violations: 0</span></div><span>Time slots: Mon–Wed, 08:30 / 10:25 / 12:20</span></div>
+        <div class="panel table-panel"><div class="panel-heading"><div><span class="panel-kicker">DETAILS</span><h3>Class list</h3><p>18 classes across three groups</p></div></div><div class="table-scroll"><table class="data-table"><thead><tr><th>№</th><th>Subject</th><th>Group</th><th>Teacher</th><th>Time</th><th>Room</th><th>Students</th></tr></thead><tbody id="lessonsRows"></tbody></table></div></div>
+        <div class="panel conflict-panel"><div class="panel-heading"><div><span class="panel-kicker">DIAGNOSTICS</span><h3>Constraint violations</h3><p>Conflicts identified after optimization</p></div></div><div id="conflictList"></div></div>
+      </section>
+
+      <section class="page-view" id="view-experiments">
+        <div class="view-header"><div class="overline">04 / COMPARISON</div><h1 class="inner-title">Which algorithm <span>performs best?</span></h1><p>Run repeated experiments and compare PSO, ABC and Cuckoo Search by violation counts and the proportion of feasible timetables.</p></div>
+        <div class="experiment-callout"><div><span class="experiment-icon">◈</span><div><strong>Repeated experiments</strong><p>Each method uses the same agent count, iteration count and sequence of seeds.</p></div></div><div class="experiment-actions"><label for="repeats">Repeats</label><select id="repeats"><option value="3">3</option><option value="5" selected>5</option><option value="10">10</option></select><button class="primary-btn" id="compareBtn"><span>Compare methods</span><span class="btn-arrow">↗</span></button></div></div>
+        <div class="compare-metrics"><div class="compare-metric"><span>Algorithms</span><strong>03</strong><small>PSO · ABC · Cuckoo</small></div><div class="compare-metric"><span>Objective function</span><strong>f(x)</strong><small>Constraint violations</small></div><div class="compare-metric"><span>Target value</span><strong>0</strong><small>No constraint violations</small></div></div>
+        <div class="panel compare-panel"><div class="panel-heading"><div><span class="panel-kicker">STATISTICS</span><h3>Experiment summary</h3><p id="compareSubtitle">Run a comparison to calculate results for the selected settings.</p></div><span class="outline-tag" id="compareLabel">AWAITING A RUN</span></div><div class="table-scroll"><table class="data-table comp-table"><thead><tr><th>Method</th><th>Settings</th><th>Mean violations</th><th>Best</th><th>Worst</th><th>Success</th></tr></thead><tbody id="compareRows"><tr><td colspan="6">Choose Compare methods to calculate PSO, ABC and Cuckoo Search statistics.</td></tr></tbody></table></div></div>
+        <div class="panel chart-panel compare-chart-panel"><div class="panel-heading"><div><span class="panel-kicker">CHART</span><h3>Convergence comparison</h3><p>Best objective value at each iteration</p></div></div><div id="compareChart" class="chart-mount"><div class="chart-empty"><div class="empty-chart-icon">↗</div><b>Run a comparison to display the chart</b><span>Choose Compare methods to calculate actual results.</span></div></div><div class="chart-footer"><span class="legend-line"><i style="background:#6178dc"></i> PSO</span><span class="legend-line"><i style="background:#d19c58"></i> ABC</span><span class="legend-line"><i style="background:#208a7c"></i> Cuckoo</span></div></div>
+      </section>
+
+      <section class="page-view" id="view-theory">
+        <div class="view-header"><div class="overline">05 / BACKGROUND</div><h1 class="inner-title">About <span>work 01.</span></h1><p>Implementation of swarm intelligence methods. Individual variant 9: university timetabling.</p></div>
+        <div class="theory-intro"><div><span class="panel-kicker">PURPOSE</span><h2>Implementing swarm intelligence methods</h2><p>Explore swarm intelligence methods and gain experience applying them to optimization problems.</p></div><div class="formula-card"><span>IMPLEMENTED OBJECTIVE</span><strong>min f(x) = Σ violations</strong><small>A feasible timetable has f(x) = 0</small></div></div>
+        <article class="panel assignment-panel" aria-labelledby="assignmentHeading">
+          <span class="panel-kicker">INDIVIDUAL ASSIGNMENT / VARIANT 9</span>
+          <h2 id="assignmentHeading">Assignment</h2>
+          <p>Implement particle swarm optimization, artificial bee colony and cuckoo search for university timetabling. Account for rooms, time slots and teacher occupancy. Compare timetable quality by constraint violations. Run experiments with different algorithm settings and present tables and charts.</p>
+          <h3>Execution</h3>
+          <p>Select the algorithm, agents, iterations and its parameter: w for PSO, limit for ABC or pa for Cuckoo Search. Run optimization and inspect the timetable and conflicts. Use Method comparison for repeated runs, summary tables and convergence curves. Change the settings to explore another configuration.</p>
+          <button class="text-link" data-go="overview">Go to execution <span>↗</span></button>
+        </article>
+        <div class="section-heading"><div><div class="overline">ALGORITHMS</div><h2>Three search methods</h2></div></div>
+        <div class="theory-cards"><article class="theory-card"><span class="theory-symbol blue">◈</span><div class="theory-number">01</div><h3>PSO</h3><strong>Particle Swarm Optimization</strong><p>Each particle represents a timetable and uses its personal and the global best solution. This discrete PSO implementation uses assignment swaps.</p><div class="theory-footer">Parameters: particles, w, c1, c2</div></article>
+          <article class="theory-card"><span class="theory-symbol amber">✿</span><div class="theory-number">02</div><h3>ABC</h3><strong>Artificial Bee Colony</strong><p>Employed bees explore neighboring timetables, observers refine promising solutions, and scouts replace stagnating sources.</p><div class="theory-footer">Parameters: sources, limit</div></article>
+          <article class="theory-card"><span class="theory-symbol teal">⌁</span><div class="theory-number">03</div><h3>Cuckoo Search</h3><strong>Cuckoo search</strong><p>A nest-based metaheuristic with random jumps. The algorithm generates timetables, replaces weak candidates and abandons a fraction of nests while retaining the best solution.</p><div class="theory-footer">Parameters: nests, pa, λ</div></article></div>
+        <div class="panel constraints-panel"><div class="panel-heading"><div><span class="panel-kicker">MATHEMATICAL MODEL</span><h3>Which constraints are checked?</h3></div></div><div class="constraints-grid"><div><span class="constraint-n">01</span><strong>Room conflict</strong><p>A room cannot host two classes at the same time.</p></div><div><span class="constraint-n">02</span><strong>Teacher conflict</strong><p>A teacher cannot teach two classes simultaneously.</p></div><div><span class="constraint-n">03</span><strong>Group conflict</strong><p>A student group cannot attend multiple classes simultaneously.</p></div><div><span class="constraint-n">04</span><strong>Room capacity</strong><p>Room capacity must cover the number of students.</p></div><div><span class="constraint-n">05</span><strong>Unavailable time slots</strong><p>Each class has a predefined forbidden time slot.</p></div><div><span class="constraint-n">06</span><strong>Unique assignments</strong><p>Permutation encoding prevents duplicate time-slot and room pairs.</p></div></div></div>
+        <div class="theory-signature"><span>ODESA POLYTECHNIC NATIONAL UNIVERSITY</span><strong>Mykola Kosmachevskyi · АД-221 · 2026</strong></div>
+      </section>
+      <footer class="footer"><span>© 2026 SwarmTimetable · Work 01</span><span>Computational intelligence / Variant 9 / C#</span></footer>
+    </div>
+  </main>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="sample_data.js" defer></script>
+<script src="i18n.js"></script>
+<script src="app.js" defer></script>
+</body>
+</html>

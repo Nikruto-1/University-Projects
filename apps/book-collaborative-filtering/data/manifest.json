@@ -1,0 +1,54 @@
+{
+  "books": {
+    "sourceUrl": "https://www.kaggle.com/datasets/arashnic/book-recommendation-dataset",
+    "downloadUrl": "https://www.kaggle.com/api/v1/datasets/download/arashnic/book-recommendation-dataset",
+    "sourceVersion": 3,
+    "accessedOn": "2026-10-31",
+    "archiveSha256": "dd13836c315474463e2b6ff2d1f7173835dfc38a52fb29f313ac0ea36c888e87",
+    "license": "CC0: Public Domain (Kaggle dataset card, version 3)",
+    "attribution": "Cai-Nicolas Ziegler, Book-Crossing community; Kaggle mirror by arashnic.",
+    "sourceRecordCounts": {
+      "ratings": 1149780,
+      "usersInRatings": 105283,
+      "itemsInRatings": 340556,
+      "catalogItems": 271360,
+      "explicitRatings": 433671,
+      "implicitInteractionsExcluded": 716109,
+      "explicitWithCatalog": 383842,
+      "deduplicatedExplicitWithCatalog": 383842
+    },
+    "cleaning": "Retain explicit ratings 1–10; exclude 0 implicit interactions; inner join ISBN to Books.csv; retain last duplicate pair. Users.csv, demographics and image URLs are not imported.",
+    "selection": "Keep 120 most-rated items (count descending, source ID ascending tie); then 120 users with most ratings within these items; retain every observed pair in this intersection. Remap by retained count descending and source ID string ascending.",
+    "usersRemapped": true,
+    "demographicsIncluded": false,
+    "syntheticRatings": false,
+    "sampleUsers": 120,
+    "sampleItems": 120,
+    "sampleRatings": 1822,
+    "sampleDensity": 0.12652777777777777
+  },
+  "movies": {
+    "sourceUrl": "https://grouplens.org/datasets/movielens/latest/",
+    "downloadUrl": "https://files.grouplens.org/datasets/movielens/ml-latest-small.zip",
+    "sourceVersion": "ml-latest-small generated 2018-09-26",
+    "accessedOn": "2026-10-31",
+    "archiveSha256": "696d65a3dfceac7c45750ad32df2c259311949efec81f0f144fdfb91ebc9e436",
+    "license": "GroupLens MovieLens research/noncommercial redistribution conditions; see MOVIELENS-LICENSE.txt",
+    "attribution": "F. Maxwell Harper and Joseph A. Konstan. The MovieLens Datasets: History and Context. ACM TiiS 5(4), 2015. DOI 10.1145/2827872.",
+    "sourceRecordCounts": {
+      "ratings": 100836,
+      "users": 610,
+      "ratedItems": 9724,
+      "catalogItems": 9742
+    },
+    "cleaning": "Keep original explicit 0.5–5 ratings. Separate catalog size from distinct rated movie IDs. Remap IDs; no rating generation.",
+    "selection": "Keep 120 most-rated items (count descending, source ID ascending tie); then 120 users with most ratings within these items; retain every observed pair in this intersection. Remap by retained count descending and source ID string ascending.",
+    "usersRemapped": true,
+    "demographicsIncluded": false,
+    "syntheticRatings": false,
+    "sampleUsers": 120,
+    "sampleItems": 120,
+    "sampleRatings": 8858,
+    "sampleDensity": 0.6151388888888889
+  }
+}

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10172a">
+  <meta name="author" content="Микола Космачевський">
+  <meta name="description" content="Master’s Hub — the academic portfolio of Mykola Kosmachevskyi. Explore courses, practical projects and source code in English and Ukrainian.">
+  <title>Master’s Hub — Academic workspace</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%2310172a'/%3E%3Cpath d='M12 25l20-11 20 11-20 11zM20 31v13q12 10 24 0V31M52 26v18' fill='none' stroke='%23d3f77a' stroke-width='3' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=20261029-1">
+  <link rel="stylesheet" href="programming.css?v=20261030-1">
+  <script src="data.js?v=20261030-1" defer></script>
+  <script src="app.js?v=20261030-1" defer></script>
+</head>
+<body>
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="m2 8 10-5 10 5-10 5zM6 10v7c4 3 8 3 12 0v-7M22 8v8"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 5c-4-3-8-2-10-1v15c3-1 6-1 10 1 4-2 7-2 10-1V4c-2-1-6-2-10 1Zm0 0v15"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 3h7v7M21 3 11 13M10 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 5-6 7 6 7m8-14 6 7-6 7m-3-17-2 20"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="3"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/></symbol>
+    <symbol id="i-nodes" viewBox="0 0 24 24"><circle cx="12" cy="5" r="3"/><circle cx="5" cy="18" r="3"/><circle cx="19" cy="18" r="3"/><path d="m10 8-4 7m8-7 4 7m-10 3h8"/></symbol>
+    <symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 4 18 4 18 0V5M3 12c0 4 18 4 18 0"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3l-5.6 2.9 1.1-6.2L3 9.6l6.2-.9Z"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 20c-4 1-4-2-6-2m12 4v-4c0-1-.2-2-1-2.5 4-.5 7-2 7-6a5 5 0 0 0-1.5-3.5A5 5 0 0 0 19 2s-2 0-4 1.5a12 12 0 0 0-6 0C7 2 5 2 5 2a5 5 0 0 0-.5 4A5 5 0 0 0 3 9.5c0 4 3 5.5 7 6-.8.5-1 1.5-1 2.5v4"/></symbol>
+  </defs></svg>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+  <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+    <a class="brand" href="#/"><span class="brand-mark"><svg class="icon"><use href="#i-cap"/></svg></span><span>Master’s Hub<small data-i18n="academicWorkspace">ACADEMIC WORKSPACE</small></span></a>
+    <p class="nav-label" data-i18n="workspace">WORKSPACE</p>
+    <nav class="main-nav">
+      <a href="#/" data-nav="overview"><svg class="icon"><use href="#i-grid"/></svg><span data-i18n="overview">Overview</span></a>
+      <a href="#/courses" data-nav="courses"><svg class="icon"><use href="#i-book"/></svg><span data-i18n="courses">Courses</span><span class="nav-count">03</span></a>
+      <a href="#/projects" data-nav="projects"><svg class="icon"><use href="#i-folder"/></svg><span data-i18n="projects">Projects</span><span class="nav-count">01</span></a>
+    </nav>
+    <p class="nav-label course-nav-label" data-i18n="yourCourses">YOUR COURSES</p>
+    <nav class="course-nav" id="courseNav"></nav>
+    <div class="sidebar-bottom">
+      <a class="repository-card" href="https://github.com/Nikruto-1/University-Projects" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-github"/></svg><span><strong data-i18n="allYourCode">All your code, together.</strong><small>University-Projects <svg class="icon"><use href="#i-external"/></svg></small></span></a>
+      <div class="workspace-profile"><div class="profile-icon" aria-hidden="true">MK</div><span><strong class="profile-name" data-i18n="authorName">Mykola Kosmachevskyi</strong><small class="profile-role" data-i18n="authorRole">Master’s student · Project author</small></span></div>
+    </div>
+  </aside>
+  <button class="sidebar-backdrop" id="sidebarBackdrop" aria-label="Close menu" hidden></button>
+  <div class="workspace-shell">
+    <header class="topbar">
+      <div class="topbar-left"><button class="icon-button mobile-menu" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="sidebar"><svg class="icon"><use href="#i-menu"/></svg></button><span class="breadcrumb-root" data-i18n="workspaceTitle">My workspace</span><span class="breadcrumb-slash">/</span><span id="breadcrumb">Overview</span></div>
+      <div class="topbar-right"><label class="global-search"><svg class="icon"><use href="#i-search"/></svg><input id="globalSearch" type="search" placeholder="Search your workspace…" aria-label="Search courses and projects" autocomplete="off"><kbd>/</kbd></label><div class="language-switch" role="group" aria-label="Language"><button type="button" data-language="en" aria-pressed="true" aria-label="English">EN</button><button type="button" data-language="uk" aria-pressed="false" aria-label="Українська">UK</button></div></div>
+    </header>
+    <main id="main" tabindex="-1"></main>
+    <footer class="site-footer"><span class="footer-author" data-i18n="authorCredit">Created by Mykola Kosmachevskyi</span><span>Master’s Hub <span class="footer-dot">·</span> 2026 <span class="footer-dot">·</span> EN / UK</span></footer>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

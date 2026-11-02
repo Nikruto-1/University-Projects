@@ -1,0 +1,28 @@
+{
+  "source": "synthetic",
+  "sourceUk": "Синтетичні навчальні дані, не реальні профілі чи видання",
+  "generator": "scripts/generate_data.py",
+  "generatorSeed": 2026,
+  "command": "python scripts/generate_data.py --seed 2026",
+  "sha256": "c9245f3e3e12be8ae410b500bc02274da64c0f5478951fd48d055948d3155af1",
+  "userCount": 36,
+  "itemCount": 60,
+  "ratingCount": 720,
+  "genres": [
+    "Фантастика",
+    "Детектив",
+    "Фентезі",
+    "Історичний роман",
+    "Науково-популярна",
+    "Психологія"
+  ],
+  "ratingScale": [
+    1,
+    5
+  ],
+  "method": "36 anonymous fictional readers, 60 fictional books, 20 explicit noisy preference-based ratings per reader; weighted sampling without replacement.",
+  "limitations": [
+    "Synthetic preference structure does not establish performance on real readers.",
+    "No personal data or text of published books is used."
+  ]
+}
