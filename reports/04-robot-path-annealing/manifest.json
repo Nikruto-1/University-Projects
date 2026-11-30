@@ -1,0 +1,27 @@
+{
+  "project": "04-robot-path-annealing",
+  "variant": 9,
+  "status": "completed-verified",
+  "author": "Микола Космачевський",
+  "report": "Report_04_Variant_09_Kosmachevskyi.docx",
+  "reportSha256": "2f5f6f35635bf92d9aad6ab5c385b2b8e0ada0cbd7f28f21c33307f824d8c201",
+  "pages": 12,
+  "figures": 4,
+  "controlQuestions": 10,
+  "backendChecks": 41,
+  "sourceCommit": "27f3783bb2834eeeadd552606e9d6510f9adffc9",
+  "portalCommit": "4958dbc2b23b286ae5d7376d83f6899d8d9d733a",
+  "applicationUrl": "https://masters-hub-nikruto.vercel.app/#/apps/04-robot-path-annealing",
+  "algorithms": [
+    "SA",
+    "GA"
+  ],
+  "mainRuns": 10,
+  "evaluationsPerRun": 3000,
+  "studyConfigurations": 15,
+  "studyRunsPerConfiguration": 3,
+  "finalCollisions": 0,
+  "model": "3D cuboid robot, six interior waypoints, three fixed AABBs, exact whole-segment collision checks; local finite-budget optimization, no global continuous optimum claimed.",
+  "reportAccess": "Private GitHub permissions apply; report excluded from Vercel.",
+  "verifiedAt": "2026-11-30T18:28:37.646121+00:00"
+}

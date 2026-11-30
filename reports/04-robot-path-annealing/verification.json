@@ -1,0 +1,203 @@
+{
+  "passed": 41,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "segment crossing despite both endpoints outside",
+      "passed": true
+    },
+    {
+      "name": "parallel non-crossing segment",
+      "passed": true
+    },
+    {
+      "name": "face contact is collision",
+      "passed": true
+    },
+    {
+      "name": "zero-length point inside",
+      "passed": true
+    },
+    {
+      "name": "zero-length point outside distance",
+      "passed": true
+    },
+    {
+      "name": "minimum clearance attained inside segment",
+      "passed": true
+    },
+    {
+      "name": "diagonal corner clearance",
+      "passed": true
+    },
+    {
+      "name": "inflated obstacle catches robot volume",
+      "passed": true
+    },
+    {
+      "name": "exact segment distance against independent dense point samples",
+      "passed": true
+    },
+    {
+      "name": "fixed initial corridor safe across permitted robot sizes",
+      "passed": true
+    },
+    {
+      "name": "straight route actually collides",
+      "passed": true
+    },
+    {
+      "name": "out-of-bounds route rejected",
+      "passed": true
+    },
+    {
+      "name": "positive proximity penalty before contact",
+      "passed": true
+    },
+    {
+      "name": "Metropolis probability",
+      "passed": true
+    },
+    {
+      "name": "invalid numerical options rejected",
+      "passed": true
+    },
+    {
+      "name": "invalid budget rejected",
+      "passed": true
+    },
+    {
+      "name": "SA exact evaluation budget",
+      "passed": true
+    },
+    {
+      "name": "SA returned route geometrically safe",
+      "passed": true
+    },
+    {
+      "name": "SA fixed endpoints and dimensional bounds",
+      "passed": true
+    },
+    {
+      "name": "SA best score non-increasing",
+      "passed": true
+    },
+    {
+      "name": "SA repeated seed retains every route coordinate",
+      "passed": true
+    },
+    {
+      "name": "SA seed affects actual search",
+      "passed": true
+    },
+    {
+      "name": "SA improves constructive corridor",
+      "passed": true
+    },
+    {
+      "name": "SA convergence metric uses objective evaluations",
+      "passed": true
+    },
+    {
+      "name": "GA exact evaluation budget",
+      "passed": true
+    },
+    {
+      "name": "GA returned route geometrically safe",
+      "passed": true
+    },
+    {
+      "name": "GA fixed endpoints and dimensional bounds",
+      "passed": true
+    },
+    {
+      "name": "GA best score non-increasing",
+      "passed": true
+    },
+    {
+      "name": "GA repeated seed retains every route coordinate",
+      "passed": true
+    },
+    {
+      "name": "GA seed affects actual search",
+      "passed": true
+    },
+    {
+      "name": "GA improves constructive corridor",
+      "passed": true
+    },
+    {
+      "name": "GA convergence metric uses objective evaluations",
+      "passed": true
+    },
+    {
+      "name": "grid reference route safe including diagonal edges",
+      "passed": true
+    },
+    {
+      "name": "reference length independently recomputed",
+      "passed": true
+    },
+    {
+      "name": "lower bound does not exceed feasible routes",
+      "passed": true
+    },
+    {
+      "name": "sample standard deviation",
+      "passed": true
+    },
+    {
+      "name": "ten NumPy seed42 city coordinates retained",
+      "passed": true
+    },
+    {
+      "name": "Held-Karp optimum matches independent known ten-city tour length",
+      "passed": true
+    },
+    {
+      "name": "TSP classic tour is a full permutation and closed length",
+      "passed": true
+    },
+    {
+      "name": "TSP adaptive tour is a full permutation and closed length",
+      "passed": true
+    },
+    {
+      "name": "handout adaptive code really executes extra cooling",
+      "passed": true
+    }
+  ],
+  "results": [
+    {
+      "algorithm": "SA",
+      "fitness": {
+        "length": 25.344880931394247,
+        "proximity": 0.035124365036107996,
+        "score": 25.415129661466462,
+        "collisions": 0,
+        "minimumClearance": 0.9180064901690717,
+        "inBounds": true,
+        "feasible": true
+      },
+      "acceptedWorse": 484,
+      "unsafeCandidates": 57
+    },
+    {
+      "algorithm": "GA",
+      "fitness": {
+        "length": 25.72866611048218,
+        "proximity": 0.00676532107303351,
+        "score": 25.742196752628246,
+        "collisions": 0,
+        "minimumClearance": 0.9632121018305793,
+        "inBounds": true,
+        "feasible": true
+      },
+      "acceptedWorse": 0,
+      "unsafeCandidates": 320
+    }
+  ],
+  "gridLength": 26.145535412082967,
+  "tspExact": 290.3067737777875,
+  "scope": "Geometry, real SA/GA runs and source-example reproduction. No claim of global continuous optimality."
+}
