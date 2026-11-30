@@ -12,6 +12,10 @@ public static class Verification
   var bars=MarketData.Generate(10000,9);Check("10000 genuine generated records",bars.Length==10000&&bars.All(b=>b.Close>0&&b.Open>0&&double.IsFinite(b.Volume)));
   Check("strictly chronological business dates",bars.Zip(bars.Skip(1),(a,b)=>DateOnly.Parse(a.Date)<DateOnly.Parse(b.Date)).All(x=>x)&&bars.All(b=>DateOnly.Parse(b.Date).DayOfWeek is not(DayOfWeek.Saturday or DayOfWeek.Sunday)));
   string csv=MarketData.Csv(bars);var parsed=MarketData.Parse(csv);Check("complete nine-column CSV roundtrip",parsed.SequenceEqual(bars));
+  byte[] Compress(string text){using var output=new MemoryStream();using(var gzip=new System.IO.Compression.GZipStream(output,System.IO.Compression.CompressionLevel.Optimal,leaveOpen:true)){gzip.Write(System.Text.Encoding.UTF8.GetBytes(text));}return output.ToArray();}
+  Check("gzip upload preserves every CSV byte",CompressedCsv.ReadAsync(new MemoryStream(Compress(csv))).GetAwaiter().GetResult()==csv);
+  Check("decompressed size is bounded",Reject(()=>CompressedCsv.ReadAsync(new MemoryStream(Compress(new string('x',100))),maximum:20).GetAwaiter().GetResult()));
+  bool invalidGzip=false;try{CompressedCsv.ReadAsync(new MemoryStream([1,2,3,4,5])).GetAwaiter().GetResult();}catch(System.IO.InvalidDataException){invalidGzip=true;}Check("malformed compressed upload is rejected",invalidGzip);
   Check("deterministic generated CSV",MarketData.Sha(csv)==MarketData.Sha(MarketData.Csv(MarketData.Generate(10000,9))));
   Check("seed changes observations",bars[100].Close!=MarketData.Generate(10000,10)[100].Close);
   Check("invalid record limits rejected",Reject(()=>MarketData.Generate(9999,9))&&Reject(()=>MarketData.Generate(50001,9)));

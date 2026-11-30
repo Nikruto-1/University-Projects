@@ -119,13 +119,13 @@ window.PORTAL_DATA = {
           "Generate, download and import full 10,000–50,000-row market CSV.",
           "Three real forecast models, persistence, price/return metrics and next-session prediction.",
           "Genetic threshold search plus exact validation refinement, fees, drawdown and full equity histories.",
-          "Both handout protocols, corrected stored coefficients and a literal random-output diagnostic; 40 checks and ten answers."
+          "Both handout protocols, corrected stored coefficients and a literal random-output diagnostic; 43 checks and ten answers."
         ],
         "uk": [
           "Генерація, завантаження й імпорт повного ринкового CSV на 10 000–50 000 рядків.",
           "Три справжні моделі, persistence, метрики цін/доходностей і прогноз наступної сесії.",
           "GA-пошук порога та точне validation-уточнення, комісії, просідання й повні історії капіталу.",
-          "Два протоколи методички, збережені коефіцієнти та діагностика випадкового виходу; 40 перевірок і десять відповідей."
+          "Два протоколи методички, збережені коефіцієнти та діагностика випадкового виходу; 43 перевірки і десять відповідей."
         ]
       },
       "status": "completed",
@@ -150,7 +150,7 @@ window.PORTAL_DATA = {
       "stats": {
         "dataRows": 10000,
         "forecastMethods": 3,
-        "verificationChecks": 40
+        "verificationChecks": 43
       },
       "createdAt": "2026-12-01"
     },
