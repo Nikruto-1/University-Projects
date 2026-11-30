@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>ClusterCoordination</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup><PackageReference Include="ZooKeeperNetEx" Version="3.4.12.4" /></ItemGroup>
+  <ItemGroup><Content Update="evidence/**" CopyToOutputDirectory="PreserveNewest" /></ItemGroup>
+  <PropertyGroup Condition="'$(CoordinationEmbedded)'=='true'"><StaticWebAssetsEnabled>false</StaticWebAssetsEnabled></PropertyGroup>
+  <ItemGroup Condition="'$(CoordinationEmbedded)'=='true'"><Content Remove="wwwroot/**;evidence/**" /></ItemGroup>
+</Project>

@@ -10,6 +10,9 @@ public static class Program
         try
         {
             var command = args.FirstOrDefault() ?? "serve";
+#if COORDINATION_HOST
+            if (command == "coordination-worker") return await ClusterCoordination.Program.WorkerCommand(args);
+#endif
             var folder = Value(args, "--data") ?? Environment.GetEnvironmentVariable("INTEREST_DATA_DIR") ?? Path.Combine(AppContext.BaseDirectory, "data");
             if (command == "prepare") { await MovieDataset.PrepareAsync(folder, Value(args, "--archive")); Console.WriteLine("Verified official MovieLens 100K files prepared."); return 0; }
             var data = MovieDataset.Load(folder);
@@ -53,6 +56,9 @@ public static class Program
 #endif
 #if RETAIL_HOST
             RetailCategoryAnalytics.Program.MapEndpoints(app,"/apps/retail-category-analytics",Path.Combine(AppContext.BaseDirectory,"retail-wwwroot"),Path.Combine(AppContext.BaseDirectory,"retail-evidence"));
+#endif
+#if COORDINATION_HOST
+            ClusterCoordination.Program.MapEndpoints(app,"/apps/cluster-coordination",Path.Combine(AppContext.BaseDirectory,"coordination-wwwroot"),Path.Combine(AppContext.BaseDirectory,"coordination-evidence"),"coordination-worker");
 #endif
             var gate = new SemaphoreSlim(1, 1);
             async Task<T> Exclusive<T>(Func<T> operation, CancellationToken token)

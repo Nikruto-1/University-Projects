@@ -70,6 +70,92 @@ window.PORTAL_DATA = {
   ],
   "projects": [
     {
+      "id": "05-cluster-coordination",
+      "number": "05",
+      "courseId": "big-data-processing",
+      "applicationName": "Cluster Pulse",
+      "title": {
+        "en": "Cluster Coordination with ZooKeeper",
+        "uk": "Координація кластера через ZooKeeper"
+      },
+      "description": {
+        "en": "Five separate C# worker processes, a real ZooKeeper registry, sequential task queue, leader election and partial-failure recovery.",
+        "uk": "П’ять окремих C#-процесів, справжній реєстр ZooKeeper, послідовна черга задач, вибори лідера та відновлення після часткової відмови."
+      },
+      "assignment": {
+        "variant": 9,
+        "topic": {
+          "en": "Managing a cluster of computing nodes with Apache ZooKeeper",
+          "uk": "Особливості керування кластером обчислювальних вузлів з використанням Apache ZooKeeper"
+        },
+        "goal": {
+          "en": "Register workers, produce at least ten tasks, observe failure and asynchronous recovery, and display live membership and queue length.",
+          "uk": "Зареєструвати worker, створити щонайменше десять задач, дослідити відмову й асинхронне відновлення та показати поточний склад і довжину черги."
+        },
+        "statement": {
+          "en": "Variant 9: start five workers, stop two and restart only one. The actions imply 5 → 3 → 4 active workers; the handout’s 5 → 4 → 5 figures are an arithmetic error. Replace Python/Kazoo with instructor-approved C#/.NET and ZooKeeperNetEx, retaining a real Apache ZooKeeper server. The implemented persistent queue retains interrupted tasks until an atomic result commit.",
+          "uk": "Варіант 9: запустити п’ять worker, зупинити два й повернути лише один. Із цих дій випливає 5 → 3 → 4 активних вузлів; числа 5 → 4 → 5 у методичці є арифметичною помилкою. За дозволом викладача Python/Kazoo замінено на C#/.NET і ZooKeeperNetEx, але сервер Apache ZooKeeper справжній. Постійна черга зберігає перервані задачі до атомарного підтвердження результату."
+        },
+        "inputs": {
+          "en": "10–40 tasks, 200–1500 ms base duration, and restart worker-1 or worker-2. Each run uses an isolated local server and five separate OS processes.",
+          "uk": "10–40 задач, базова тривалість 200–1500 мс та повернення worker-1 або worker-2. Кожен запуск використовує ізольований локальний сервер і п’ять окремих процесів ОС."
+        }
+      },
+      "technologies": [
+        "C#",
+        ".NET 10",
+        "ASP.NET Core",
+        "Apache ZooKeeper",
+        "ZooKeeperNetEx",
+        "JavaScript"
+      ],
+      "algorithms": [
+        "Ephemeral service registry",
+        "Sequential task queue",
+        "Predecessor-watch leader election",
+        "Version-fenced atomic commit"
+      ],
+      "features": {
+        "en": [
+          "Real worker PIDs, TCP sessions and session-owned ephemeral registrations.",
+          "Variant 9 membership 5 → 3 → 4, leader failover and retry of interrupted tasks.",
+          "Live event stream, znode tree, task results, twenty checks and JSON/CSV/ZIP exports.",
+          "English/Ukrainian interface, assignment, protocol and ten control questions."
+        ],
+        "uk": [
+          "Справжні PID worker, TCP-сесії та ephemeral-реєстрації, що належать сесіям.",
+          "Склад 5 → 3 → 4, зміна лідера й повторне виконання перерваних задач.",
+          "Живий журнал, дерево znode, результати, двадцять перевірок та експорт JSON/CSV/ZIP.",
+          "Інтерфейс EN/UK, умова, протокол і десять контрольних питань."
+        ]
+      },
+      "status": "completed",
+      "appPath": "/apps/cluster-coordination/",
+      "sourceUrl": "https://github.com/Nikruto-1/University-Projects/tree/big-data-processing/05-cluster-coordination",
+      "readmeUrl": "https://github.com/Nikruto-1/University-Projects/blob/big-data-processing/05-cluster-coordination/IMPLEMENTATION.md",
+      "reportUrl": "https://github.com/Nikruto-1/University-Projects/raw/refs/heads/big-data-processing/reports/05-cluster-coordination/Big_Data_05_Kosmachevskyi.docx",
+      "runCommand": "dotnet run --project 05-cluster-coordination -c Release -- serve",
+      "launchNote": {
+        "en": "Requires .NET SDK 10, Java 21 and Apache ZooKeeper 3.9.7. Set JAVA_HOME and ZOOKEEPER_HOME. Local address: http://127.0.0.1:5070/apps/cluster-coordination/.",
+        "uk": "Потрібні .NET SDK 10, Java 21 та Apache ZooKeeper 3.9.7. Задайте JAVA_HOME і ZOOKEEPER_HOME. Локальна адреса: http://127.0.0.1:5070/apps/cluster-coordination/."
+      },
+      "visualKind": "coordination",
+      "modelTitle": {
+        "en": "A cluster that recovers.",
+        "uk": "Кластер, що відновлюється."
+      },
+      "modelCaption": {
+        "en": "Five workers → two failures → one restart. A real ZooKeeper experiment.",
+        "uk": "П’ять worker → дві відмови → один перезапуск. Справжній експеримент ZooKeeper."
+      },
+      "stats": {
+        "workerProcesses": 5,
+        "minimumTasks": 10,
+        "liveChecks": 20
+      },
+      "createdAt": "2026-11-30"
+    },
+    {
       "id": "04-retail-category-analytics",
       "number": "04",
       "courseId": "big-data-processing",

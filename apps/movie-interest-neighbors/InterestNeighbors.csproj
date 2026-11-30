@@ -11,4 +11,6 @@
   <ItemGroup Condition="Exists('../iot-sensor-analytics/SensorAnalytics.csproj')"><ProjectReference Include="../iot-sensor-analytics/SensorAnalytics.csproj" /></ItemGroup>
   <PropertyGroup Condition="Exists('../retail-category-analytics/RetailCategoryAnalytics.csproj')"><DefineConstants>$(DefineConstants);RETAIL_HOST</DefineConstants></PropertyGroup>
   <ItemGroup Condition="Exists('../retail-category-analytics/RetailCategoryAnalytics.csproj')"><ProjectReference Include="../retail-category-analytics/RetailCategoryAnalytics.csproj" /></ItemGroup>
+  <PropertyGroup Condition="Exists('../cluster-coordination/ClusterCoordination.csproj')"><DefineConstants>$(DefineConstants);COORDINATION_HOST</DefineConstants></PropertyGroup>
+  <ItemGroup Condition="Exists('../cluster-coordination/ClusterCoordination.csproj')"><ProjectReference Include="../cluster-coordination/ClusterCoordination.csproj" /></ItemGroup>
 </Project>

@@ -58,6 +58,11 @@
   },
   "redirects": [
     {
+      "source": "/apps/cluster-coordination",
+      "destination": "/apps/cluster-coordination/",
+      "permanent": true
+    },
+    {
       "source": "/apps/retail-category-analytics",
       "destination": "/apps/retail-category-analytics/",
       "permanent": true
@@ -124,6 +129,12 @@
     }
   ],
   "rewrites": [
+    {
+      "source": "/apps/cluster-coordination/(.*)",
+      "destination": {
+        "service": "interests"
+      }
+    },
     {
       "source": "/apps/retail-category-analytics/(.*)",
       "destination": {

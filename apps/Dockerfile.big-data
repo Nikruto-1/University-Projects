@@ -1,9 +1,18 @@
+FROM eclipse-temurin:21-jre AS coordination-runtime
+RUN apt-get update && apt-get install -y --no-install-recommends curl ca-certificates && \
+    curl -fsSL https://downloads.apache.org/zookeeper/zookeeper-3.9.7/apache-zookeeper-3.9.7-bin.tar.gz -o /tmp/zk.tgz && \
+    echo '69ce6bf0b6df9a9ecdf080bdc15758eef97ef176a88f1408214f2327fe6e5349fedf738031977e6fc2f52cb636b45779653389a6bfda75be9c82dd3e72f24f25  /tmp/zk.tgz' | sha512sum -c - && \
+    mkdir /opt/zookeeper && tar -xzf /tmp/zk.tgz --strip-components=1 -C /opt/zookeeper
 FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
 WORKDIR /src
+COPY --from=coordination-runtime /opt/java/openjdk /opt/java/openjdk
+COPY --from=coordination-runtime /opt/zookeeper /opt/zookeeper
+ENV JAVA_HOME=/opt/java/openjdk ZOOKEEPER_HOME=/opt/zookeeper
 COPY movie-interest-neighbors/InterestNeighbors.csproj movie-interest-neighbors/
 COPY loan-portfolio-etl/LoanPortfolioEtl.csproj loan-portfolio-etl/
 COPY iot-sensor-analytics/SensorAnalytics.csproj iot-sensor-analytics/
 COPY retail-category-analytics/RetailCategoryAnalytics.csproj retail-category-analytics/
+COPY cluster-coordination/ClusterCoordination.csproj cluster-coordination/
 RUN dotnet restore movie-interest-neighbors/InterestNeighbors.csproj
 COPY movie-interest-neighbors/*.cs movie-interest-neighbors/
 COPY movie-interest-neighbors/wwwroot movie-interest-neighbors/wwwroot
@@ -12,15 +21,20 @@ COPY loan-portfolio-etl/wwwroot loan-portfolio-etl/wwwroot
 COPY iot-sensor-analytics/*.cs iot-sensor-analytics/
 COPY iot-sensor-analytics/wwwroot iot-sensor-analytics/wwwroot
 COPY retail-category-analytics/ retail-category-analytics/
+COPY cluster-coordination/ cluster-coordination/
+RUN dotnet run --project cluster-coordination -c Release -- verify --output /coordination-evidence/verification.json
 RUN dotnet run --project retail-category-analytics -c Release -- verify --output /retail-evidence/verification.json
 RUN dotnet run --project iot-sensor-analytics -c Release -- verify --output /sensor-evidence/verification.json
 RUN dotnet run --project loan-portfolio-etl -c Release -- verify --output /portfolio-evidence/verification.json
-RUN dotnet publish movie-interest-neighbors/InterestNeighbors.csproj -c Release -r linux-x64 --self-contained false -p:PortfolioEmbedded=true -p:HubEmbedded=true -p:RetailEmbedded=true -o /publish
+RUN dotnet publish movie-interest-neighbors/InterestNeighbors.csproj -c Release -r linux-x64 --self-contained false -p:PortfolioEmbedded=true -p:HubEmbedded=true -p:RetailEmbedded=true -p:CoordinationEmbedded=true -o /publish
 WORKDIR /src/movie-interest-neighbors
 RUN dotnet /publish/InterestNeighbors.dll prepare --data /dataset
 RUN dotnet /publish/InterestNeighbors.dll --verify --data /dataset --output /evidence/verification.json
 FROM mcr.microsoft.com/dotnet/aspnet:10.0
 WORKDIR /app
+COPY --from=coordination-runtime /opt/java/openjdk /opt/java/openjdk
+COPY --from=coordination-runtime /opt/zookeeper /opt/zookeeper
+ENV JAVA_HOME=/opt/java/openjdk ZOOKEEPER_HOME=/opt/zookeeper
 COPY --from=build /publish ./
 COPY --from=build /dataset ./data
 COPY --from=build /evidence ./evidence
@@ -28,6 +42,8 @@ COPY --from=build /portfolio-evidence ./portfolio-evidence
 COPY --from=build /src/loan-portfolio-etl/wwwroot ./portfolio-wwwroot
 COPY --from=build /sensor-evidence ./sensor-evidence
 COPY --from=build /src/iot-sensor-analytics/wwwroot ./sensor-wwwroot
+COPY --from=build /coordination-evidence ./coordination-evidence
+COPY --from=build /src/cluster-coordination/wwwroot ./coordination-wwwroot
 COPY --from=build /retail-evidence ./retail-evidence
 COPY --from=build /src/retail-category-analytics/wwwroot ./retail-wwwroot
 ENV ASPNETCORE_URLS=http://0.0.0.0:80

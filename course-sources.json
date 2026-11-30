@@ -48,7 +48,7 @@
     },
     {
       "branch": "big-data-processing",
-      "commit": "6001a9566e770759efe69f61c30b5f3833bc8a20",
+      "commit": "608344b93fc85ff1d58b8c53b8d5afffe0dd9880",
       "applications": [
         {
           "source": "01-hdfs-batch-processing",
@@ -69,18 +69,22 @@
         {
           "source": "04-retail-category-analytics",
           "destination": "apps/retail-category-analytics"
+        },
+        {
+          "source": "05-cluster-coordination",
+          "destination": "apps/cluster-coordination"
         }
       ]
     }
   ],
   "hostingOverrides": {
     "apps/movie-interest-neighbors/InterestNeighbors.csproj": {
-      "sha256": "5dbbfe3626b9b0ff38091a8ebeaabc2d486267076f2d15631b2b9a3afb1e4948",
-      "reason": "Спільний .NET-контейнер для MovieLens, ETL кредитів, IoT і Retail Lens; додано ProjectReference та HTTP-маршрути роботи 04. Обчислювальні модулі предметних робіт не змінені."
+      "sha256": "400dd1b92fcf581a89c695cf0f84686079d53d31f0778317fade8595a5f97dbf",
+      "reason": "Спільний .NET-контейнер для MovieLens, ETL кредитів, IoT, Retail Lens і Cluster Pulse; додано маршрути ZooKeeper-сценарію та окремий режим дочірнього worker до завантаження MovieLens. Обчислювальні модулі попередніх робіт не змінені."
     },
     "apps/movie-interest-neighbors/Program.cs": {
-      "sha256": "4be276a743db848f9f003f887d0d37a0831ace324da866a5c6005f3f5c92ae1f",
-      "reason": "Спільний .NET-контейнер для MovieLens, ETL кредитів, IoT і Retail Lens; додано ProjectReference та HTTP-маршрути роботи 04. Обчислювальні модулі предметних робіт не змінені."
+      "sha256": "51491e8731db9f3cfe0b22c7bf9e6112058a713e15fed056bbcb0c5bb1c3dd40",
+      "reason": "Спільний .NET-контейнер для MovieLens, ETL кредитів, IoT, Retail Lens і Cluster Pulse; додано маршрути ZooKeeper-сценарію та окремий режим дочірнього worker до завантаження MovieLens. Обчислювальні модулі попередніх робіт не змінені."
     }
   },
   "hostingComponents": [

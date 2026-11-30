@@ -1,0 +1,3455 @@
+{
+  "runId": "dcb73399ce8b43618f47ce502e3091a3",
+  "options": {
+    "tasks": 20,
+    "workMilliseconds": 700,
+    "restartWorker": 1
+  },
+  "serverVersion": "Apache ZooKeeper 3.9.7 (standalone)",
+  "clientVersion": "ZooKeeperNetEx 3.4.12.4",
+  "membership": [
+    5,
+    3,
+    4
+  ],
+  "snapshots": [
+    {
+      "milliseconds": 6756,
+      "stage": "registering",
+      "workers": [
+        {
+          "id": "worker-1",
+          "processId": 9884,
+          "generation": "1",
+          "session": "10013d441260001"
+        }
+      ],
+      "leader": "worker-1",
+      "queued": 0,
+      "inFlight": 0,
+      "completed": 0,
+      "results": [],
+      "nodes": [
+        {
+          "path": "",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/control",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022paused\u0022:true}"
+        },
+        {
+          "path": "/election",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/election/node-0000000000",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260001",
+          "data": "worker-1"
+        },
+        {
+          "path": "/services",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/services/workers",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/services/workers/worker-1",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260001",
+          "data": "{\u0022id\u0022:\u0022worker-1\u0022,\u0022processId\u0022:9884,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013d441260001\u0022}"
+        },
+        {
+          "path": "/tasks",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/tasks/claims",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/tasks/queue",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/tasks/results",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        }
+      ]
+    },
+    {
+      "milliseconds": 7132,
+      "stage": "registering",
+      "workers": [
+        {
+          "id": "worker-1",
+          "processId": 9884,
+          "generation": "1",
+          "session": "10013d441260001"
+        },
+        {
+          "id": "worker-2",
+          "processId": 2044,
+          "generation": "1",
+          "session": "10013d441260002"
+        }
+      ],
+      "leader": "worker-1",
+      "queued": 0,
+      "inFlight": 0,
+      "completed": 0,
+      "results": [],
+      "nodes": [
+        {
+          "path": "",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/control",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022paused\u0022:true}"
+        },
+        {
+          "path": "/election",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/election/node-0000000000",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260001",
+          "data": "worker-1"
+        },
+        {
+          "path": "/election/node-0000000001",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260002",
+          "data": "worker-2"
+        },
+        {
+          "path": "/services",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/services/workers",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/services/workers/worker-1",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260001",
+          "data": "{\u0022id\u0022:\u0022worker-1\u0022,\u0022processId\u0022:9884,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013d441260001\u0022}"
+        },
+        {
+          "path": "/services/workers/worker-2",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260002",
+          "data": "{\u0022id\u0022:\u0022worker-2\u0022,\u0022processId\u0022:2044,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013d441260002\u0022}"
+        },
+        {
+          "path": "/tasks",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/tasks/claims",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/tasks/queue",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/tasks/results",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        }
+      ]
+    },
+    {
+      "milliseconds": 7316,
+      "stage": "registering",
+      "workers": [
+        {
+          "id": "worker-1",
+          "processId": 9884,
+          "generation": "1",
+          "session": "10013d441260001"
+        },
+        {
+          "id": "worker-2",
+          "processId": 2044,
+          "generation": "1",
+          "session": "10013d441260002"
+        },
+        {
+          "id": "worker-3",
+          "processId": 28572,
+          "generation": "1",
+          "session": "10013d441260003"
+        }
+      ],
+      "leader": "worker-1",
+      "queued": 0,
+      "inFlight": 0,
+      "completed": 0,
+      "results": [],
+      "nodes": [
+        {
+          "path": "",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/control",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022paused\u0022:true}"
+        },
+        {
+          "path": "/election",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/election/node-0000000000",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260001",
+          "data": "worker-1"
+        },
+        {
+          "path": "/election/node-0000000001",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260002",
+          "data": "worker-2"
+        },
+        {
+          "path": "/election/node-0000000002",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260003",
+          "data": "worker-3"
+        },
+        {
+          "path": "/services",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/services/workers",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/services/workers/worker-1",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260001",
+          "data": "{\u0022id\u0022:\u0022worker-1\u0022,\u0022processId\u0022:9884,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013d441260001\u0022}"
+        },
+        {
+          "path": "/services/workers/worker-2",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260002",
+          "data": "{\u0022id\u0022:\u0022worker-2\u0022,\u0022processId\u0022:2044,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013d441260002\u0022}"
+        },
+        {
+          "path": "/services/workers/worker-3",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260003",
+          "data": "{\u0022id\u0022:\u0022worker-3\u0022,\u0022processId\u0022:28572,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013d441260003\u0022}"
+        },
+        {
+          "path": "/tasks",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/tasks/claims",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/tasks/queue",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/tasks/results",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        }
+      ]
+    },
+    {
+      "milliseconds": 8389,
+      "stage": "registering",
+      "workers": [
+        {
+          "id": "worker-1",
+          "processId": 9884,
+          "generation": "1",
+          "session": "10013d441260001"
+        },
+        {
+          "id": "worker-2",
+          "processId": 2044,
+          "generation": "1",
+          "session": "10013d441260002"
+        },
+        {
+          "id": "worker-3",
+          "processId": 28572,
+          "generation": "1",
+          "session": "10013d441260003"
+        },
+        {
+          "id": "worker-4",
+          "processId": 23440,
+          "generation": "1",
+          "session": "10013d441260004"
+        }
+      ],
+      "leader": "worker-1",
+      "queued": 0,
+      "inFlight": 0,
+      "completed": 0,
+      "results": [],
+      "nodes": [
+        {
+          "path": "",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/control",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022paused\u0022:true}"
+        },
+        {
+          "path": "/election",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/election/node-0000000000",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260001",
+          "data": "worker-1"
+        },
+        {
+          "path": "/election/node-0000000001",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260002",
+          "data": "worker-2"
+        },
+        {
+          "path": "/election/node-0000000002",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260003",
+          "data": "worker-3"
+        },
+        {
+          "path": "/election/node-0000000003",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260004",
+          "data": "worker-4"
+        },
+        {
+          "path": "/services",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/services/workers",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/services/workers/worker-1",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260001",
+          "data": "{\u0022id\u0022:\u0022worker-1\u0022,\u0022processId\u0022:9884,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013d441260001\u0022}"
+        },
+        {
+          "path": "/services/workers/worker-2",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260002",
+          "data": "{\u0022id\u0022:\u0022worker-2\u0022,\u0022processId\u0022:2044,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013d441260002\u0022}"
+        },
+        {
+          "path": "/services/workers/worker-3",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260003",
+          "data": "{\u0022id\u0022:\u0022worker-3\u0022,\u0022processId\u0022:28572,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013d441260003\u0022}"
+        },
+        {
+          "path": "/services/workers/worker-4",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260004",
+          "data": "{\u0022id\u0022:\u0022worker-4\u0022,\u0022processId\u0022:23440,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013d441260004\u0022}"
+        },
+        {
+          "path": "/tasks",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/tasks/claims",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/tasks/queue",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/tasks/results",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        }
+      ]
+    },
+    {
+      "milliseconds": 10781,
+      "stage": "registering",
+      "workers": [
+        {
+          "id": "worker-1",
+          "processId": 9884,
+          "generation": "1",
+          "session": "10013d441260001"
+        },
+        {
+          "id": "worker-2",
+          "processId": 2044,
+          "generation": "1",
+          "session": "10013d441260002"
+        },
+        {
+          "id": "worker-3",
+          "processId": 28572,
+          "generation": "1",
+          "session": "10013d441260003"
+        },
+        {
+          "id": "worker-4",
+          "processId": 23440,
+          "generation": "1",
+          "session": "10013d441260004"
+        },
+        {
+          "id": "worker-5",
+          "processId": 23872,
+          "generation": "1",
+          "session": "10013d441260005"
+        }
+      ],
+      "leader": "worker-1",
+      "queued": 0,
+      "inFlight": 0,
+      "completed": 0,
+      "results": [],
+      "nodes": [
+        {
+          "path": "",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/control",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022paused\u0022:true}"
+        },
+        {
+          "path": "/election",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/election/node-0000000000",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260001",
+          "data": "worker-1"
+        },
+        {
+          "path": "/election/node-0000000001",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260002",
+          "data": "worker-2"
+        },
+        {
+          "path": "/election/node-0000000002",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260003",
+          "data": "worker-3"
+        },
+        {
+          "path": "/election/node-0000000003",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260004",
+          "data": "worker-4"
+        },
+        {
+          "path": "/election/node-0000000004",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260005",
+          "data": "worker-5"
+        },
+        {
+          "path": "/services",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/services/workers",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/services/workers/worker-1",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260001",
+          "data": "{\u0022id\u0022:\u0022worker-1\u0022,\u0022processId\u0022:9884,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013d441260001\u0022}"
+        },
+        {
+          "path": "/services/workers/worker-2",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260002",
+          "data": "{\u0022id\u0022:\u0022worker-2\u0022,\u0022processId\u0022:2044,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013d441260002\u0022}"
+        },
+        {
+          "path": "/services/workers/worker-3",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260003",
+          "data": "{\u0022id\u0022:\u0022worker-3\u0022,\u0022processId\u0022:28572,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013d441260003\u0022}"
+        },
+        {
+          "path": "/services/workers/worker-4",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260004",
+          "data": "{\u0022id\u0022:\u0022worker-4\u0022,\u0022processId\u0022:23440,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013d441260004\u0022}"
+        },
+        {
+          "path": "/services/workers/worker-5",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260005",
+          "data": "{\u0022id\u0022:\u0022worker-5\u0022,\u0022processId\u0022:23872,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013d441260005\u0022}"
+        },
+        {
+          "path": "/tasks",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/tasks/claims",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/tasks/queue",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/tasks/results",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        }
+      ]
+    },
+    {
+      "milliseconds": 10828,
+      "stage": "initial",
+      "workers": [
+        {
+          "id": "worker-1",
+          "processId": 9884,
+          "generation": "1",
+          "session": "10013d441260001"
+        },
+        {
+          "id": "worker-2",
+          "processId": 2044,
+          "generation": "1",
+          "session": "10013d441260002"
+        },
+        {
+          "id": "worker-3",
+          "processId": 28572,
+          "generation": "1",
+          "session": "10013d441260003"
+        },
+        {
+          "id": "worker-4",
+          "processId": 23440,
+          "generation": "1",
+          "session": "10013d441260004"
+        },
+        {
+          "id": "worker-5",
+          "processId": 23872,
+          "generation": "1",
+          "session": "10013d441260005"
+        }
+      ],
+      "leader": "worker-1",
+      "queued": 20,
+      "inFlight": 0,
+      "completed": 0,
+      "results": [],
+      "nodes": [
+        {
+          "path": "",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/control",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022paused\u0022:true}"
+        },
+        {
+          "path": "/election",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/election/node-0000000000",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260001",
+          "data": "worker-1"
+        },
+        {
+          "path": "/election/node-0000000001",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260002",
+          "data": "worker-2"
+        },
+        {
+          "path": "/election/node-0000000002",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260003",
+          "data": "worker-3"
+        },
+        {
+          "path": "/election/node-0000000003",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260004",
+          "data": "worker-4"
+        },
+        {
+          "path": "/election/node-0000000004",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260005",
+          "data": "worker-5"
+        },
+        {
+          "path": "/services",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/services/workers",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/services/workers/worker-1",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260001",
+          "data": "{\u0022id\u0022:\u0022worker-1\u0022,\u0022processId\u0022:9884,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013d441260001\u0022}"
+        },
+        {
+          "path": "/services/workers/worker-2",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260002",
+          "data": "{\u0022id\u0022:\u0022worker-2\u0022,\u0022processId\u0022:2044,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013d441260002\u0022}"
+        },
+        {
+          "path": "/services/workers/worker-3",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260003",
+          "data": "{\u0022id\u0022:\u0022worker-3\u0022,\u0022processId\u0022:28572,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013d441260003\u0022}"
+        },
+        {
+          "path": "/services/workers/worker-4",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260004",
+          "data": "{\u0022id\u0022:\u0022worker-4\u0022,\u0022processId\u0022:23440,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013d441260004\u0022}"
+        },
+        {
+          "path": "/services/workers/worker-5",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260005",
+          "data": "{\u0022id\u0022:\u0022worker-5\u0022,\u0022processId\u0022:23872,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013d441260005\u0022}"
+        },
+        {
+          "path": "/tasks",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/tasks/claims",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/tasks/queue",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/tasks/queue/task-0000000000",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:1,\u0022value\u0022:10,\u0022milliseconds\u0022:1500,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000001",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:2,\u0022value\u0022:11,\u0022milliseconds\u0022:1500,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000002",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:3,\u0022value\u0022:12,\u0022milliseconds\u0022:700,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000003",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:4,\u0022value\u0022:13,\u0022milliseconds\u0022:700,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000004",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:5,\u0022value\u0022:14,\u0022milliseconds\u0022:700,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000005",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:6,\u0022value\u0022:15,\u0022milliseconds\u0022:700,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000006",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:7,\u0022value\u0022:16,\u0022milliseconds\u0022:700,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000007",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:8,\u0022value\u0022:17,\u0022milliseconds\u0022:700,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000008",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:9,\u0022value\u0022:18,\u0022milliseconds\u0022:700,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000009",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:10,\u0022value\u0022:19,\u0022milliseconds\u0022:700,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000010",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:11,\u0022value\u0022:20,\u0022milliseconds\u0022:700,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000011",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:12,\u0022value\u0022:21,\u0022milliseconds\u0022:700,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000012",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:13,\u0022value\u0022:22,\u0022milliseconds\u0022:700,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000013",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:14,\u0022value\u0022:23,\u0022milliseconds\u0022:700,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000014",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:15,\u0022value\u0022:24,\u0022milliseconds\u0022:700,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000015",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:16,\u0022value\u0022:25,\u0022milliseconds\u0022:700,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000016",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:17,\u0022value\u0022:26,\u0022milliseconds\u0022:700,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000017",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:18,\u0022value\u0022:27,\u0022milliseconds\u0022:700,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000018",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:19,\u0022value\u0022:28,\u0022milliseconds\u0022:700,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000019",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:20,\u0022value\u0022:29,\u0022milliseconds\u0022:700,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/results",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        }
+      ]
+    },
+    {
+      "milliseconds": 11640,
+      "stage": "processing",
+      "workers": [
+        {
+          "id": "worker-1",
+          "processId": 9884,
+          "generation": "1",
+          "session": "10013d441260001"
+        },
+        {
+          "id": "worker-2",
+          "processId": 2044,
+          "generation": "1",
+          "session": "10013d441260002"
+        },
+        {
+          "id": "worker-3",
+          "processId": 28572,
+          "generation": "1",
+          "session": "10013d441260003"
+        },
+        {
+          "id": "worker-4",
+          "processId": 23440,
+          "generation": "1",
+          "session": "10013d441260004"
+        },
+        {
+          "id": "worker-5",
+          "processId": 23872,
+          "generation": "1",
+          "session": "10013d441260005"
+        }
+      ],
+      "leader": "worker-1",
+      "queued": 18,
+      "inFlight": 2,
+      "completed": 0,
+      "results": [],
+      "nodes": [
+        {
+          "path": "",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/control",
+          "kind": "persistent",
+          "version": 1,
+          "owner": "0",
+          "data": "{\u0022paused\u0022:false,\u0022eligible\u0022:[\u0022worker-1\u0022,\u0022worker-2\u0022]}"
+        },
+        {
+          "path": "/election",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/election/node-0000000000",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260001",
+          "data": "worker-1"
+        },
+        {
+          "path": "/election/node-0000000001",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260002",
+          "data": "worker-2"
+        },
+        {
+          "path": "/election/node-0000000002",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260003",
+          "data": "worker-3"
+        },
+        {
+          "path": "/election/node-0000000003",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260004",
+          "data": "worker-4"
+        },
+        {
+          "path": "/election/node-0000000004",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260005",
+          "data": "worker-5"
+        },
+        {
+          "path": "/services",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/services/workers",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/services/workers/worker-1",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260001",
+          "data": "{\u0022id\u0022:\u0022worker-1\u0022,\u0022processId\u0022:9884,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013d441260001\u0022}"
+        },
+        {
+          "path": "/services/workers/worker-2",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260002",
+          "data": "{\u0022id\u0022:\u0022worker-2\u0022,\u0022processId\u0022:2044,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013d441260002\u0022}"
+        },
+        {
+          "path": "/services/workers/worker-3",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260003",
+          "data": "{\u0022id\u0022:\u0022worker-3\u0022,\u0022processId\u0022:28572,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013d441260003\u0022}"
+        },
+        {
+          "path": "/services/workers/worker-4",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260004",
+          "data": "{\u0022id\u0022:\u0022worker-4\u0022,\u0022processId\u0022:23440,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013d441260004\u0022}"
+        },
+        {
+          "path": "/services/workers/worker-5",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260005",
+          "data": "{\u0022id\u0022:\u0022worker-5\u0022,\u0022processId\u0022:23872,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013d441260005\u0022}"
+        },
+        {
+          "path": "/tasks",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/tasks/claims",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/tasks/claims/task-0000000000",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260002",
+          "data": "worker-2"
+        },
+        {
+          "path": "/tasks/claims/task-0000000001",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260001",
+          "data": "worker-1"
+        },
+        {
+          "path": "/tasks/queue",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/tasks/queue/task-0000000000",
+          "kind": "persistent",
+          "version": 1,
+          "owner": "0",
+          "data": "{\u0022id\u0022:1,\u0022value\u0022:10,\u0022milliseconds\u0022:1500,\u0022attempt\u0022:1,\u0022owner\u0022:\u0022worker-2\u0022}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000001",
+          "kind": "persistent",
+          "version": 1,
+          "owner": "0",
+          "data": "{\u0022id\u0022:2,\u0022value\u0022:11,\u0022milliseconds\u0022:1500,\u0022attempt\u0022:1,\u0022owner\u0022:\u0022worker-1\u0022}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000002",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:3,\u0022value\u0022:12,\u0022milliseconds\u0022:700,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000003",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:4,\u0022value\u0022:13,\u0022milliseconds\u0022:700,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000004",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:5,\u0022value\u0022:14,\u0022milliseconds\u0022:700,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000005",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:6,\u0022value\u0022:15,\u0022milliseconds\u0022:700,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000006",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:7,\u0022value\u0022:16,\u0022milliseconds\u0022:700,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000007",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:8,\u0022value\u0022:17,\u0022milliseconds\u0022:700,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000008",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:9,\u0022value\u0022:18,\u0022milliseconds\u0022:700,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000009",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:10,\u0022value\u0022:19,\u0022milliseconds\u0022:700,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000010",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:11,\u0022value\u0022:20,\u0022milliseconds\u0022:700,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000011",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:12,\u0022value\u0022:21,\u0022milliseconds\u0022:700,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000012",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:13,\u0022value\u0022:22,\u0022milliseconds\u0022:700,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000013",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:14,\u0022value\u0022:23,\u0022milliseconds\u0022:700,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000014",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:15,\u0022value\u0022:24,\u0022milliseconds\u0022:700,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000015",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:16,\u0022value\u0022:25,\u0022milliseconds\u0022:700,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000016",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:17,\u0022value\u0022:26,\u0022milliseconds\u0022:700,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000017",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:18,\u0022value\u0022:27,\u0022milliseconds\u0022:700,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000018",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:19,\u0022value\u0022:28,\u0022milliseconds\u0022:700,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000019",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:20,\u0022value\u0022:29,\u0022milliseconds\u0022:700,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/results",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        }
+      ]
+    },
+    {
+      "milliseconds": 15251,
+      "stage": "after-loss",
+      "workers": [
+        {
+          "id": "worker-3",
+          "processId": 28572,
+          "generation": "1",
+          "session": "10013d441260003"
+        },
+        {
+          "id": "worker-4",
+          "processId": 23440,
+          "generation": "1",
+          "session": "10013d441260004"
+        },
+        {
+          "id": "worker-5",
+          "processId": 23872,
+          "generation": "1",
+          "session": "10013d441260005"
+        }
+      ],
+      "leader": "worker-3",
+      "queued": 5,
+      "inFlight": 3,
+      "completed": 12,
+      "results": [
+        {
+          "id": 3,
+          "value": 12,
+          "result": 144,
+          "worker": "worker-3",
+          "attempt": 1
+        },
+        {
+          "id": 4,
+          "value": 13,
+          "result": 169,
+          "worker": "worker-5",
+          "attempt": 1
+        },
+        {
+          "id": 5,
+          "value": 14,
+          "result": 196,
+          "worker": "worker-4",
+          "attempt": 1
+        },
+        {
+          "id": 6,
+          "value": 15,
+          "result": 225,
+          "worker": "worker-3",
+          "attempt": 1
+        },
+        {
+          "id": 7,
+          "value": 16,
+          "result": 256,
+          "worker": "worker-5",
+          "attempt": 1
+        },
+        {
+          "id": 8,
+          "value": 17,
+          "result": 289,
+          "worker": "worker-4",
+          "attempt": 1
+        },
+        {
+          "id": 9,
+          "value": 18,
+          "result": 324,
+          "worker": "worker-3",
+          "attempt": 1
+        },
+        {
+          "id": 10,
+          "value": 19,
+          "result": 361,
+          "worker": "worker-5",
+          "attempt": 1
+        },
+        {
+          "id": 11,
+          "value": 20,
+          "result": 400,
+          "worker": "worker-4",
+          "attempt": 1
+        },
+        {
+          "id": 12,
+          "value": 21,
+          "result": 441,
+          "worker": "worker-3",
+          "attempt": 1
+        },
+        {
+          "id": 13,
+          "value": 22,
+          "result": 484,
+          "worker": "worker-5",
+          "attempt": 1
+        },
+        {
+          "id": 14,
+          "value": 23,
+          "result": 529,
+          "worker": "worker-4",
+          "attempt": 1
+        }
+      ],
+      "nodes": [
+        {
+          "path": "",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/control",
+          "kind": "persistent",
+          "version": 2,
+          "owner": "0",
+          "data": "{\u0022paused\u0022:false}"
+        },
+        {
+          "path": "/election",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/election/node-0000000002",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260003",
+          "data": "worker-3"
+        },
+        {
+          "path": "/election/node-0000000003",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260004",
+          "data": "worker-4"
+        },
+        {
+          "path": "/election/node-0000000004",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260005",
+          "data": "worker-5"
+        },
+        {
+          "path": "/services",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/services/workers",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/services/workers/worker-3",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260003",
+          "data": "{\u0022id\u0022:\u0022worker-3\u0022,\u0022processId\u0022:28572,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013d441260003\u0022}"
+        },
+        {
+          "path": "/services/workers/worker-4",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260004",
+          "data": "{\u0022id\u0022:\u0022worker-4\u0022,\u0022processId\u0022:23440,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013d441260004\u0022}"
+        },
+        {
+          "path": "/services/workers/worker-5",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260005",
+          "data": "{\u0022id\u0022:\u0022worker-5\u0022,\u0022processId\u0022:23872,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013d441260005\u0022}"
+        },
+        {
+          "path": "/tasks",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/tasks/claims",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/tasks/claims/task-0000000000",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260003",
+          "data": "worker-3"
+        },
+        {
+          "path": "/tasks/claims/task-0000000014",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260005",
+          "data": "worker-5"
+        },
+        {
+          "path": "/tasks/claims/task-0000000015",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260004",
+          "data": "worker-4"
+        },
+        {
+          "path": "/tasks/queue",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/tasks/queue/task-0000000000",
+          "kind": "persistent",
+          "version": 2,
+          "owner": "0",
+          "data": "{\u0022id\u0022:1,\u0022value\u0022:10,\u0022milliseconds\u0022:1500,\u0022attempt\u0022:2,\u0022owner\u0022:\u0022worker-3\u0022}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000001",
+          "kind": "persistent",
+          "version": 1,
+          "owner": "0",
+          "data": "{\u0022id\u0022:2,\u0022value\u0022:11,\u0022milliseconds\u0022:1500,\u0022attempt\u0022:1,\u0022owner\u0022:\u0022worker-1\u0022}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000014",
+          "kind": "persistent",
+          "version": 1,
+          "owner": "0",
+          "data": "{\u0022id\u0022:15,\u0022value\u0022:24,\u0022milliseconds\u0022:700,\u0022attempt\u0022:1,\u0022owner\u0022:\u0022worker-5\u0022}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000015",
+          "kind": "persistent",
+          "version": 1,
+          "owner": "0",
+          "data": "{\u0022id\u0022:16,\u0022value\u0022:25,\u0022milliseconds\u0022:700,\u0022attempt\u0022:1,\u0022owner\u0022:\u0022worker-4\u0022}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000016",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:17,\u0022value\u0022:26,\u0022milliseconds\u0022:700,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000017",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:18,\u0022value\u0022:27,\u0022milliseconds\u0022:700,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000018",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:19,\u0022value\u0022:28,\u0022milliseconds\u0022:700,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000019",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:20,\u0022value\u0022:29,\u0022milliseconds\u0022:700,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/results",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/tasks/results/task-0000000002",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:3,\u0022value\u0022:12,\u0022result\u0022:144,\u0022worker\u0022:\u0022worker-3\u0022,\u0022attempt\u0022:1}"
+        },
+        {
+          "path": "/tasks/results/task-0000000003",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:4,\u0022value\u0022:13,\u0022result\u0022:169,\u0022worker\u0022:\u0022worker-5\u0022,\u0022attempt\u0022:1}"
+        },
+        {
+          "path": "/tasks/results/task-0000000004",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:5,\u0022value\u0022:14,\u0022result\u0022:196,\u0022worker\u0022:\u0022worker-4\u0022,\u0022attempt\u0022:1}"
+        },
+        {
+          "path": "/tasks/results/task-0000000005",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:6,\u0022value\u0022:15,\u0022result\u0022:225,\u0022worker\u0022:\u0022worker-3\u0022,\u0022attempt\u0022:1}"
+        },
+        {
+          "path": "/tasks/results/task-0000000006",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:7,\u0022value\u0022:16,\u0022result\u0022:256,\u0022worker\u0022:\u0022worker-5\u0022,\u0022attempt\u0022:1}"
+        },
+        {
+          "path": "/tasks/results/task-0000000007",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:8,\u0022value\u0022:17,\u0022result\u0022:289,\u0022worker\u0022:\u0022worker-4\u0022,\u0022attempt\u0022:1}"
+        },
+        {
+          "path": "/tasks/results/task-0000000008",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:9,\u0022value\u0022:18,\u0022result\u0022:324,\u0022worker\u0022:\u0022worker-3\u0022,\u0022attempt\u0022:1}"
+        },
+        {
+          "path": "/tasks/results/task-0000000009",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:10,\u0022value\u0022:19,\u0022result\u0022:361,\u0022worker\u0022:\u0022worker-5\u0022,\u0022attempt\u0022:1}"
+        },
+        {
+          "path": "/tasks/results/task-0000000010",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:11,\u0022value\u0022:20,\u0022result\u0022:400,\u0022worker\u0022:\u0022worker-4\u0022,\u0022attempt\u0022:1}"
+        },
+        {
+          "path": "/tasks/results/task-0000000011",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:12,\u0022value\u0022:21,\u0022result\u0022:441,\u0022worker\u0022:\u0022worker-3\u0022,\u0022attempt\u0022:1}"
+        },
+        {
+          "path": "/tasks/results/task-0000000012",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:13,\u0022value\u0022:22,\u0022result\u0022:484,\u0022worker\u0022:\u0022worker-5\u0022,\u0022attempt\u0022:1}"
+        },
+        {
+          "path": "/tasks/results/task-0000000013",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:14,\u0022value\u0022:23,\u0022result\u0022:529,\u0022worker\u0022:\u0022worker-4\u0022,\u0022attempt\u0022:1}"
+        }
+      ]
+    },
+    {
+      "milliseconds": 16107,
+      "stage": "after-recovery",
+      "workers": [
+        {
+          "id": "worker-1",
+          "processId": 16888,
+          "generation": "2",
+          "session": "10013d441260006"
+        },
+        {
+          "id": "worker-3",
+          "processId": 28572,
+          "generation": "1",
+          "session": "10013d441260003"
+        },
+        {
+          "id": "worker-4",
+          "processId": 23440,
+          "generation": "1",
+          "session": "10013d441260004"
+        },
+        {
+          "id": "worker-5",
+          "processId": 23872,
+          "generation": "1",
+          "session": "10013d441260005"
+        }
+      ],
+      "leader": "worker-3",
+      "queued": 1,
+      "inFlight": 3,
+      "completed": 16,
+      "results": [
+        {
+          "id": 1,
+          "value": 10,
+          "result": 100,
+          "worker": "worker-3",
+          "attempt": 2
+        },
+        {
+          "id": 3,
+          "value": 12,
+          "result": 144,
+          "worker": "worker-3",
+          "attempt": 1
+        },
+        {
+          "id": 4,
+          "value": 13,
+          "result": 169,
+          "worker": "worker-5",
+          "attempt": 1
+        },
+        {
+          "id": 5,
+          "value": 14,
+          "result": 196,
+          "worker": "worker-4",
+          "attempt": 1
+        },
+        {
+          "id": 6,
+          "value": 15,
+          "result": 225,
+          "worker": "worker-3",
+          "attempt": 1
+        },
+        {
+          "id": 7,
+          "value": 16,
+          "result": 256,
+          "worker": "worker-5",
+          "attempt": 1
+        },
+        {
+          "id": 8,
+          "value": 17,
+          "result": 289,
+          "worker": "worker-4",
+          "attempt": 1
+        },
+        {
+          "id": 9,
+          "value": 18,
+          "result": 324,
+          "worker": "worker-3",
+          "attempt": 1
+        },
+        {
+          "id": 10,
+          "value": 19,
+          "result": 361,
+          "worker": "worker-5",
+          "attempt": 1
+        },
+        {
+          "id": 11,
+          "value": 20,
+          "result": 400,
+          "worker": "worker-4",
+          "attempt": 1
+        },
+        {
+          "id": 12,
+          "value": 21,
+          "result": 441,
+          "worker": "worker-3",
+          "attempt": 1
+        },
+        {
+          "id": 13,
+          "value": 22,
+          "result": 484,
+          "worker": "worker-5",
+          "attempt": 1
+        },
+        {
+          "id": 14,
+          "value": 23,
+          "result": 529,
+          "worker": "worker-4",
+          "attempt": 1
+        },
+        {
+          "id": 15,
+          "value": 24,
+          "result": 576,
+          "worker": "worker-5",
+          "attempt": 1
+        },
+        {
+          "id": 16,
+          "value": 25,
+          "result": 625,
+          "worker": "worker-4",
+          "attempt": 1
+        },
+        {
+          "id": 17,
+          "value": 26,
+          "result": 676,
+          "worker": "worker-4",
+          "attempt": 1
+        }
+      ],
+      "nodes": [
+        {
+          "path": "",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/control",
+          "kind": "persistent",
+          "version": 2,
+          "owner": "0",
+          "data": "{\u0022paused\u0022:false}"
+        },
+        {
+          "path": "/election",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/election/node-0000000002",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260003",
+          "data": "worker-3"
+        },
+        {
+          "path": "/election/node-0000000003",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260004",
+          "data": "worker-4"
+        },
+        {
+          "path": "/election/node-0000000004",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260005",
+          "data": "worker-5"
+        },
+        {
+          "path": "/election/node-0000000005",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260006",
+          "data": "worker-1"
+        },
+        {
+          "path": "/services",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/services/workers",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/services/workers/worker-1",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260006",
+          "data": "{\u0022id\u0022:\u0022worker-1\u0022,\u0022processId\u0022:16888,\u0022generation\u0022:\u00222\u0022,\u0022session\u0022:\u002210013d441260006\u0022}"
+        },
+        {
+          "path": "/services/workers/worker-3",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260003",
+          "data": "{\u0022id\u0022:\u0022worker-3\u0022,\u0022processId\u0022:28572,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013d441260003\u0022}"
+        },
+        {
+          "path": "/services/workers/worker-4",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260004",
+          "data": "{\u0022id\u0022:\u0022worker-4\u0022,\u0022processId\u0022:23440,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013d441260004\u0022}"
+        },
+        {
+          "path": "/services/workers/worker-5",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260005",
+          "data": "{\u0022id\u0022:\u0022worker-5\u0022,\u0022processId\u0022:23872,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013d441260005\u0022}"
+        },
+        {
+          "path": "/tasks",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/tasks/claims",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/tasks/claims/task-0000000001",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260005",
+          "data": "worker-5"
+        },
+        {
+          "path": "/tasks/claims/task-0000000017",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260006",
+          "data": "worker-1"
+        },
+        {
+          "path": "/tasks/claims/task-0000000018",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260003",
+          "data": "worker-3"
+        },
+        {
+          "path": "/tasks/queue",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/tasks/queue/task-0000000001",
+          "kind": "persistent",
+          "version": 2,
+          "owner": "0",
+          "data": "{\u0022id\u0022:2,\u0022value\u0022:11,\u0022milliseconds\u0022:1500,\u0022attempt\u0022:2,\u0022owner\u0022:\u0022worker-5\u0022}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000017",
+          "kind": "persistent",
+          "version": 1,
+          "owner": "0",
+          "data": "{\u0022id\u0022:18,\u0022value\u0022:27,\u0022milliseconds\u0022:700,\u0022attempt\u0022:1,\u0022owner\u0022:\u0022worker-1\u0022}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000018",
+          "kind": "persistent",
+          "version": 1,
+          "owner": "0",
+          "data": "{\u0022id\u0022:19,\u0022value\u0022:28,\u0022milliseconds\u0022:700,\u0022attempt\u0022:1,\u0022owner\u0022:\u0022worker-3\u0022}"
+        },
+        {
+          "path": "/tasks/queue/task-0000000019",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:20,\u0022value\u0022:29,\u0022milliseconds\u0022:700,\u0022attempt\u0022:0,\u0022owner\u0022:null}"
+        },
+        {
+          "path": "/tasks/results",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/tasks/results/task-0000000000",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:1,\u0022value\u0022:10,\u0022result\u0022:100,\u0022worker\u0022:\u0022worker-3\u0022,\u0022attempt\u0022:2}"
+        },
+        {
+          "path": "/tasks/results/task-0000000002",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:3,\u0022value\u0022:12,\u0022result\u0022:144,\u0022worker\u0022:\u0022worker-3\u0022,\u0022attempt\u0022:1}"
+        },
+        {
+          "path": "/tasks/results/task-0000000003",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:4,\u0022value\u0022:13,\u0022result\u0022:169,\u0022worker\u0022:\u0022worker-5\u0022,\u0022attempt\u0022:1}"
+        },
+        {
+          "path": "/tasks/results/task-0000000004",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:5,\u0022value\u0022:14,\u0022result\u0022:196,\u0022worker\u0022:\u0022worker-4\u0022,\u0022attempt\u0022:1}"
+        },
+        {
+          "path": "/tasks/results/task-0000000005",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:6,\u0022value\u0022:15,\u0022result\u0022:225,\u0022worker\u0022:\u0022worker-3\u0022,\u0022attempt\u0022:1}"
+        },
+        {
+          "path": "/tasks/results/task-0000000006",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:7,\u0022value\u0022:16,\u0022result\u0022:256,\u0022worker\u0022:\u0022worker-5\u0022,\u0022attempt\u0022:1}"
+        },
+        {
+          "path": "/tasks/results/task-0000000007",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:8,\u0022value\u0022:17,\u0022result\u0022:289,\u0022worker\u0022:\u0022worker-4\u0022,\u0022attempt\u0022:1}"
+        },
+        {
+          "path": "/tasks/results/task-0000000008",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:9,\u0022value\u0022:18,\u0022result\u0022:324,\u0022worker\u0022:\u0022worker-3\u0022,\u0022attempt\u0022:1}"
+        },
+        {
+          "path": "/tasks/results/task-0000000009",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:10,\u0022value\u0022:19,\u0022result\u0022:361,\u0022worker\u0022:\u0022worker-5\u0022,\u0022attempt\u0022:1}"
+        },
+        {
+          "path": "/tasks/results/task-0000000010",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:11,\u0022value\u0022:20,\u0022result\u0022:400,\u0022worker\u0022:\u0022worker-4\u0022,\u0022attempt\u0022:1}"
+        },
+        {
+          "path": "/tasks/results/task-0000000011",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:12,\u0022value\u0022:21,\u0022result\u0022:441,\u0022worker\u0022:\u0022worker-3\u0022,\u0022attempt\u0022:1}"
+        },
+        {
+          "path": "/tasks/results/task-0000000012",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:13,\u0022value\u0022:22,\u0022result\u0022:484,\u0022worker\u0022:\u0022worker-5\u0022,\u0022attempt\u0022:1}"
+        },
+        {
+          "path": "/tasks/results/task-0000000013",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:14,\u0022value\u0022:23,\u0022result\u0022:529,\u0022worker\u0022:\u0022worker-4\u0022,\u0022attempt\u0022:1}"
+        },
+        {
+          "path": "/tasks/results/task-0000000014",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:15,\u0022value\u0022:24,\u0022result\u0022:576,\u0022worker\u0022:\u0022worker-5\u0022,\u0022attempt\u0022:1}"
+        },
+        {
+          "path": "/tasks/results/task-0000000015",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:16,\u0022value\u0022:25,\u0022result\u0022:625,\u0022worker\u0022:\u0022worker-4\u0022,\u0022attempt\u0022:1}"
+        },
+        {
+          "path": "/tasks/results/task-0000000016",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:17,\u0022value\u0022:26,\u0022result\u0022:676,\u0022worker\u0022:\u0022worker-4\u0022,\u0022attempt\u0022:1}"
+        }
+      ]
+    },
+    {
+      "milliseconds": 17039,
+      "stage": "completed",
+      "workers": [
+        {
+          "id": "worker-1",
+          "processId": 16888,
+          "generation": "2",
+          "session": "10013d441260006"
+        },
+        {
+          "id": "worker-3",
+          "processId": 28572,
+          "generation": "1",
+          "session": "10013d441260003"
+        },
+        {
+          "id": "worker-4",
+          "processId": 23440,
+          "generation": "1",
+          "session": "10013d441260004"
+        },
+        {
+          "id": "worker-5",
+          "processId": 23872,
+          "generation": "1",
+          "session": "10013d441260005"
+        }
+      ],
+      "leader": "worker-3",
+      "queued": 0,
+      "inFlight": 0,
+      "completed": 20,
+      "results": [
+        {
+          "id": 1,
+          "value": 10,
+          "result": 100,
+          "worker": "worker-3",
+          "attempt": 2
+        },
+        {
+          "id": 2,
+          "value": 11,
+          "result": 121,
+          "worker": "worker-5",
+          "attempt": 2
+        },
+        {
+          "id": 3,
+          "value": 12,
+          "result": 144,
+          "worker": "worker-3",
+          "attempt": 1
+        },
+        {
+          "id": 4,
+          "value": 13,
+          "result": 169,
+          "worker": "worker-5",
+          "attempt": 1
+        },
+        {
+          "id": 5,
+          "value": 14,
+          "result": 196,
+          "worker": "worker-4",
+          "attempt": 1
+        },
+        {
+          "id": 6,
+          "value": 15,
+          "result": 225,
+          "worker": "worker-3",
+          "attempt": 1
+        },
+        {
+          "id": 7,
+          "value": 16,
+          "result": 256,
+          "worker": "worker-5",
+          "attempt": 1
+        },
+        {
+          "id": 8,
+          "value": 17,
+          "result": 289,
+          "worker": "worker-4",
+          "attempt": 1
+        },
+        {
+          "id": 9,
+          "value": 18,
+          "result": 324,
+          "worker": "worker-3",
+          "attempt": 1
+        },
+        {
+          "id": 10,
+          "value": 19,
+          "result": 361,
+          "worker": "worker-5",
+          "attempt": 1
+        },
+        {
+          "id": 11,
+          "value": 20,
+          "result": 400,
+          "worker": "worker-4",
+          "attempt": 1
+        },
+        {
+          "id": 12,
+          "value": 21,
+          "result": 441,
+          "worker": "worker-3",
+          "attempt": 1
+        },
+        {
+          "id": 13,
+          "value": 22,
+          "result": 484,
+          "worker": "worker-5",
+          "attempt": 1
+        },
+        {
+          "id": 14,
+          "value": 23,
+          "result": 529,
+          "worker": "worker-4",
+          "attempt": 1
+        },
+        {
+          "id": 15,
+          "value": 24,
+          "result": 576,
+          "worker": "worker-5",
+          "attempt": 1
+        },
+        {
+          "id": 16,
+          "value": 25,
+          "result": 625,
+          "worker": "worker-4",
+          "attempt": 1
+        },
+        {
+          "id": 17,
+          "value": 26,
+          "result": 676,
+          "worker": "worker-4",
+          "attempt": 1
+        },
+        {
+          "id": 18,
+          "value": 27,
+          "result": 729,
+          "worker": "worker-1",
+          "attempt": 1
+        },
+        {
+          "id": 19,
+          "value": 28,
+          "result": 784,
+          "worker": "worker-3",
+          "attempt": 1
+        },
+        {
+          "id": 20,
+          "value": 29,
+          "result": 841,
+          "worker": "worker-4",
+          "attempt": 1
+        }
+      ],
+      "nodes": [
+        {
+          "path": "",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/control",
+          "kind": "persistent",
+          "version": 2,
+          "owner": "0",
+          "data": "{\u0022paused\u0022:false}"
+        },
+        {
+          "path": "/election",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/election/node-0000000002",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260003",
+          "data": "worker-3"
+        },
+        {
+          "path": "/election/node-0000000003",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260004",
+          "data": "worker-4"
+        },
+        {
+          "path": "/election/node-0000000004",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260005",
+          "data": "worker-5"
+        },
+        {
+          "path": "/election/node-0000000005",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260006",
+          "data": "worker-1"
+        },
+        {
+          "path": "/services",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/services/workers",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/services/workers/worker-1",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260006",
+          "data": "{\u0022id\u0022:\u0022worker-1\u0022,\u0022processId\u0022:16888,\u0022generation\u0022:\u00222\u0022,\u0022session\u0022:\u002210013d441260006\u0022}"
+        },
+        {
+          "path": "/services/workers/worker-3",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260003",
+          "data": "{\u0022id\u0022:\u0022worker-3\u0022,\u0022processId\u0022:28572,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013d441260003\u0022}"
+        },
+        {
+          "path": "/services/workers/worker-4",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260004",
+          "data": "{\u0022id\u0022:\u0022worker-4\u0022,\u0022processId\u0022:23440,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013d441260004\u0022}"
+        },
+        {
+          "path": "/services/workers/worker-5",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "10013d441260005",
+          "data": "{\u0022id\u0022:\u0022worker-5\u0022,\u0022processId\u0022:23872,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013d441260005\u0022}"
+        },
+        {
+          "path": "/tasks",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/tasks/claims",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/tasks/queue",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/tasks/results",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": ""
+        },
+        {
+          "path": "/tasks/results/task-0000000000",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:1,\u0022value\u0022:10,\u0022result\u0022:100,\u0022worker\u0022:\u0022worker-3\u0022,\u0022attempt\u0022:2}"
+        },
+        {
+          "path": "/tasks/results/task-0000000001",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:2,\u0022value\u0022:11,\u0022result\u0022:121,\u0022worker\u0022:\u0022worker-5\u0022,\u0022attempt\u0022:2}"
+        },
+        {
+          "path": "/tasks/results/task-0000000002",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:3,\u0022value\u0022:12,\u0022result\u0022:144,\u0022worker\u0022:\u0022worker-3\u0022,\u0022attempt\u0022:1}"
+        },
+        {
+          "path": "/tasks/results/task-0000000003",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:4,\u0022value\u0022:13,\u0022result\u0022:169,\u0022worker\u0022:\u0022worker-5\u0022,\u0022attempt\u0022:1}"
+        },
+        {
+          "path": "/tasks/results/task-0000000004",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:5,\u0022value\u0022:14,\u0022result\u0022:196,\u0022worker\u0022:\u0022worker-4\u0022,\u0022attempt\u0022:1}"
+        },
+        {
+          "path": "/tasks/results/task-0000000005",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:6,\u0022value\u0022:15,\u0022result\u0022:225,\u0022worker\u0022:\u0022worker-3\u0022,\u0022attempt\u0022:1}"
+        },
+        {
+          "path": "/tasks/results/task-0000000006",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:7,\u0022value\u0022:16,\u0022result\u0022:256,\u0022worker\u0022:\u0022worker-5\u0022,\u0022attempt\u0022:1}"
+        },
+        {
+          "path": "/tasks/results/task-0000000007",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:8,\u0022value\u0022:17,\u0022result\u0022:289,\u0022worker\u0022:\u0022worker-4\u0022,\u0022attempt\u0022:1}"
+        },
+        {
+          "path": "/tasks/results/task-0000000008",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:9,\u0022value\u0022:18,\u0022result\u0022:324,\u0022worker\u0022:\u0022worker-3\u0022,\u0022attempt\u0022:1}"
+        },
+        {
+          "path": "/tasks/results/task-0000000009",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:10,\u0022value\u0022:19,\u0022result\u0022:361,\u0022worker\u0022:\u0022worker-5\u0022,\u0022attempt\u0022:1}"
+        },
+        {
+          "path": "/tasks/results/task-0000000010",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:11,\u0022value\u0022:20,\u0022result\u0022:400,\u0022worker\u0022:\u0022worker-4\u0022,\u0022attempt\u0022:1}"
+        },
+        {
+          "path": "/tasks/results/task-0000000011",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:12,\u0022value\u0022:21,\u0022result\u0022:441,\u0022worker\u0022:\u0022worker-3\u0022,\u0022attempt\u0022:1}"
+        },
+        {
+          "path": "/tasks/results/task-0000000012",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:13,\u0022value\u0022:22,\u0022result\u0022:484,\u0022worker\u0022:\u0022worker-5\u0022,\u0022attempt\u0022:1}"
+        },
+        {
+          "path": "/tasks/results/task-0000000013",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:14,\u0022value\u0022:23,\u0022result\u0022:529,\u0022worker\u0022:\u0022worker-4\u0022,\u0022attempt\u0022:1}"
+        },
+        {
+          "path": "/tasks/results/task-0000000014",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:15,\u0022value\u0022:24,\u0022result\u0022:576,\u0022worker\u0022:\u0022worker-5\u0022,\u0022attempt\u0022:1}"
+        },
+        {
+          "path": "/tasks/results/task-0000000015",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:16,\u0022value\u0022:25,\u0022result\u0022:625,\u0022worker\u0022:\u0022worker-4\u0022,\u0022attempt\u0022:1}"
+        },
+        {
+          "path": "/tasks/results/task-0000000016",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:17,\u0022value\u0022:26,\u0022result\u0022:676,\u0022worker\u0022:\u0022worker-4\u0022,\u0022attempt\u0022:1}"
+        },
+        {
+          "path": "/tasks/results/task-0000000017",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:18,\u0022value\u0022:27,\u0022result\u0022:729,\u0022worker\u0022:\u0022worker-1\u0022,\u0022attempt\u0022:1}"
+        },
+        {
+          "path": "/tasks/results/task-0000000018",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:19,\u0022value\u0022:28,\u0022result\u0022:784,\u0022worker\u0022:\u0022worker-3\u0022,\u0022attempt\u0022:1}"
+        },
+        {
+          "path": "/tasks/results/task-0000000019",
+          "kind": "persistent",
+          "version": 0,
+          "owner": "0",
+          "data": "{\u0022id\u0022:20,\u0022value\u0022:29,\u0022result\u0022:841,\u0022worker\u0022:\u0022worker-4\u0022,\u0022attempt\u0022:1}"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "milliseconds": 6399,
+      "source": "server",
+      "event": "serverStarted",
+      "message": "Apache ZooKeeper 3.9.7 started on loopback; real TCP sessions.",
+      "node": null
+    },
+    {
+      "milliseconds": 6560,
+      "source": "controller",
+      "event": "processStarted",
+      "message": "Started worker-1, PID 9884, generation 1.",
+      "node": null
+    },
+    {
+      "milliseconds": 6770,
+      "source": "worker-1",
+      "event": "registered",
+      "message": "Ephemeral worker registered; PID 9884",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/services/workers/worker-1"
+    },
+    {
+      "milliseconds": 6775,
+      "source": "worker-1",
+      "event": "membership",
+      "message": "Active workers: 1 [worker-1]",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/services/workers"
+    },
+    {
+      "milliseconds": 6776,
+      "source": "worker-1",
+      "event": "leader",
+      "message": "Leader: worker-1",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/election/node-0000000000"
+    },
+    {
+      "milliseconds": 6790,
+      "source": "controller",
+      "event": "processStarted",
+      "message": "Started worker-2, PID 2044, generation 1.",
+      "node": null
+    },
+    {
+      "milliseconds": 6982,
+      "source": "worker-1",
+      "event": "membership",
+      "message": "Active workers: 2 [worker-1, worker-2]",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/services/workers"
+    },
+    {
+      "milliseconds": 6985,
+      "source": "worker-2",
+      "event": "registered",
+      "message": "Ephemeral worker registered; PID 2044",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/services/workers/worker-2"
+    },
+    {
+      "milliseconds": 6991,
+      "source": "worker-2",
+      "event": "membership",
+      "message": "Active workers: 2 [worker-1, worker-2]",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/services/workers"
+    },
+    {
+      "milliseconds": 6992,
+      "source": "worker-2",
+      "event": "follower",
+      "message": "Leader: worker-1",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/election/node-0000000000"
+    },
+    {
+      "milliseconds": 7151,
+      "source": "controller",
+      "event": "processStarted",
+      "message": "Started worker-3, PID 28572, generation 1.",
+      "node": null
+    },
+    {
+      "milliseconds": 7339,
+      "source": "worker-1",
+      "event": "membership",
+      "message": "Active workers: 3 [worker-1, worker-2, worker-3]",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/services/workers"
+    },
+    {
+      "milliseconds": 7341,
+      "source": "worker-2",
+      "event": "membership",
+      "message": "Active workers: 3 [worker-1, worker-2, worker-3]",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/services/workers"
+    },
+    {
+      "milliseconds": 7345,
+      "source": "worker-3",
+      "event": "registered",
+      "message": "Ephemeral worker registered; PID 28572",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/services/workers/worker-3"
+    },
+    {
+      "milliseconds": 7351,
+      "source": "worker-3",
+      "event": "membership",
+      "message": "Active workers: 3 [worker-1, worker-2, worker-3]",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/services/workers"
+    },
+    {
+      "milliseconds": 7352,
+      "source": "worker-3",
+      "event": "follower",
+      "message": "Leader: worker-1",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/election/node-0000000000"
+    },
+    {
+      "milliseconds": 8389,
+      "source": "controller",
+      "event": "processStarted",
+      "message": "Started worker-4, PID 23440, generation 1.",
+      "node": null
+    },
+    {
+      "milliseconds": 8574,
+      "source": "worker-2",
+      "event": "membership",
+      "message": "Active workers: 4 [worker-1, worker-2, worker-3, worker-4]",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/services/workers"
+    },
+    {
+      "milliseconds": 8574,
+      "source": "worker-1",
+      "event": "membership",
+      "message": "Active workers: 4 [worker-1, worker-2, worker-3, worker-4]",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/services/workers"
+    },
+    {
+      "milliseconds": 8577,
+      "source": "worker-3",
+      "event": "membership",
+      "message": "Active workers: 4 [worker-1, worker-2, worker-3, worker-4]",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/services/workers"
+    },
+    {
+      "milliseconds": 9910,
+      "source": "worker-4",
+      "event": "registered",
+      "message": "Ephemeral worker registered; PID 23440",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/services/workers/worker-4"
+    },
+    {
+      "milliseconds": 9910,
+      "source": "worker-4",
+      "event": "membership",
+      "message": "Active workers: 4 [worker-1, worker-2, worker-3, worker-4]",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/services/workers"
+    },
+    {
+      "milliseconds": 9910,
+      "source": "worker-4",
+      "event": "follower",
+      "message": "Leader: worker-1",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/election/node-0000000000"
+    },
+    {
+      "milliseconds": 10443,
+      "source": "controller",
+      "event": "processStarted",
+      "message": "Started worker-5, PID 23872, generation 1.",
+      "node": null
+    },
+    {
+      "milliseconds": 10651,
+      "source": "worker-1",
+      "event": "membership",
+      "message": "Active workers: 5 [worker-1, worker-2, worker-3, worker-4, worker-5]",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/services/workers"
+    },
+    {
+      "milliseconds": 10651,
+      "source": "worker-2",
+      "event": "membership",
+      "message": "Active workers: 5 [worker-1, worker-2, worker-3, worker-4, worker-5]",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/services/workers"
+    },
+    {
+      "milliseconds": 10652,
+      "source": "worker-3",
+      "event": "membership",
+      "message": "Active workers: 5 [worker-1, worker-2, worker-3, worker-4, worker-5]",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/services/workers"
+    },
+    {
+      "milliseconds": 10654,
+      "source": "worker-4",
+      "event": "membership",
+      "message": "Active workers: 5 [worker-1, worker-2, worker-3, worker-4, worker-5]",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/services/workers"
+    },
+    {
+      "milliseconds": 10657,
+      "source": "worker-5",
+      "event": "registered",
+      "message": "Ephemeral worker registered; PID 23872",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/services/workers/worker-5"
+    },
+    {
+      "milliseconds": 10663,
+      "source": "worker-5",
+      "event": "membership",
+      "message": "Active workers: 5 [worker-1, worker-2, worker-3, worker-4, worker-5]",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/services/workers"
+    },
+    {
+      "milliseconds": 10665,
+      "source": "worker-5",
+      "event": "follower",
+      "message": "Leader: worker-1",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/election/node-0000000000"
+    },
+    {
+      "milliseconds": 10801,
+      "source": "producer",
+      "event": "enqueued",
+      "message": "Task 1: square 10",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000000"
+    },
+    {
+      "milliseconds": 10802,
+      "source": "producer",
+      "event": "enqueued",
+      "message": "Task 2: square 11",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000001"
+    },
+    {
+      "milliseconds": 10804,
+      "source": "producer",
+      "event": "enqueued",
+      "message": "Task 3: square 12",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000002"
+    },
+    {
+      "milliseconds": 10805,
+      "source": "producer",
+      "event": "enqueued",
+      "message": "Task 4: square 13",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000003"
+    },
+    {
+      "milliseconds": 10806,
+      "source": "producer",
+      "event": "enqueued",
+      "message": "Task 5: square 14",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000004"
+    },
+    {
+      "milliseconds": 10807,
+      "source": "producer",
+      "event": "enqueued",
+      "message": "Task 6: square 15",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000005"
+    },
+    {
+      "milliseconds": 10809,
+      "source": "producer",
+      "event": "enqueued",
+      "message": "Task 7: square 16",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000006"
+    },
+    {
+      "milliseconds": 10811,
+      "source": "producer",
+      "event": "enqueued",
+      "message": "Task 8: square 17",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000007"
+    },
+    {
+      "milliseconds": 10812,
+      "source": "producer",
+      "event": "enqueued",
+      "message": "Task 9: square 18",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000008"
+    },
+    {
+      "milliseconds": 10814,
+      "source": "producer",
+      "event": "enqueued",
+      "message": "Task 10: square 19",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000009"
+    },
+    {
+      "milliseconds": 10816,
+      "source": "producer",
+      "event": "enqueued",
+      "message": "Task 11: square 20",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000010"
+    },
+    {
+      "milliseconds": 10818,
+      "source": "producer",
+      "event": "enqueued",
+      "message": "Task 12: square 21",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000011"
+    },
+    {
+      "milliseconds": 10820,
+      "source": "producer",
+      "event": "enqueued",
+      "message": "Task 13: square 22",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000012"
+    },
+    {
+      "milliseconds": 10821,
+      "source": "producer",
+      "event": "enqueued",
+      "message": "Task 14: square 23",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000013"
+    },
+    {
+      "milliseconds": 10822,
+      "source": "producer",
+      "event": "enqueued",
+      "message": "Task 15: square 24",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000014"
+    },
+    {
+      "milliseconds": 10823,
+      "source": "producer",
+      "event": "enqueued",
+      "message": "Task 16: square 25",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000015"
+    },
+    {
+      "milliseconds": 10824,
+      "source": "producer",
+      "event": "enqueued",
+      "message": "Task 17: square 26",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000016"
+    },
+    {
+      "milliseconds": 10825,
+      "source": "producer",
+      "event": "enqueued",
+      "message": "Task 18: square 27",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000017"
+    },
+    {
+      "milliseconds": 10827,
+      "source": "producer",
+      "event": "enqueued",
+      "message": "Task 19: square 28",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000018"
+    },
+    {
+      "milliseconds": 10828,
+      "source": "producer",
+      "event": "enqueued",
+      "message": "Task 20: square 29",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000019"
+    },
+    {
+      "milliseconds": 11534,
+      "source": "worker-2",
+      "event": "claimed",
+      "message": "Task 1: attempt 1",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000000"
+    },
+    {
+      "milliseconds": 11616,
+      "source": "worker-1",
+      "event": "claimed",
+      "message": "Task 2: attempt 1",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000001"
+    },
+    {
+      "milliseconds": 11683,
+      "source": "controller",
+      "event": "processKilled",
+      "message": "Killed worker-1, PID 9884; ZooKeeper will expire its session, not delete it immediately.",
+      "node": null
+    },
+    {
+      "milliseconds": 11699,
+      "source": "controller",
+      "event": "processKilled",
+      "message": "Killed worker-2, PID 2044; ZooKeeper will expire its session, not delete it immediately.",
+      "node": null
+    },
+    {
+      "milliseconds": 11729,
+      "source": "worker-3",
+      "event": "claimed",
+      "message": "Task 3: attempt 1",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000002"
+    },
+    {
+      "milliseconds": 11789,
+      "source": "worker-5",
+      "event": "claimed",
+      "message": "Task 4: attempt 1",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000003"
+    },
+    {
+      "milliseconds": 11818,
+      "source": "worker-4",
+      "event": "claimed",
+      "message": "Task 5: attempt 1",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000004"
+    },
+    {
+      "milliseconds": 12455,
+      "source": "worker-3",
+      "event": "completed",
+      "message": "Task 3: 12\u00B2 = 144",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000002"
+    },
+    {
+      "milliseconds": 12469,
+      "source": "worker-3",
+      "event": "claimed",
+      "message": "Task 6: attempt 1",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000005"
+    },
+    {
+      "milliseconds": 12501,
+      "source": "worker-5",
+      "event": "completed",
+      "message": "Task 4: 13\u00B2 = 169",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000003"
+    },
+    {
+      "milliseconds": 12507,
+      "source": "worker-5",
+      "event": "claimed",
+      "message": "Task 7: attempt 1",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000006"
+    },
+    {
+      "milliseconds": 12537,
+      "source": "worker-4",
+      "event": "completed",
+      "message": "Task 5: 14\u00B2 = 196",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000004"
+    },
+    {
+      "milliseconds": 12543,
+      "source": "worker-4",
+      "event": "claimed",
+      "message": "Task 8: attempt 1",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000007"
+    },
+    {
+      "milliseconds": 13175,
+      "source": "worker-3",
+      "event": "completed",
+      "message": "Task 6: 15\u00B2 = 225",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000005"
+    },
+    {
+      "milliseconds": 13187,
+      "source": "worker-3",
+      "event": "claimed",
+      "message": "Task 9: attempt 1",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000008"
+    },
+    {
+      "milliseconds": 13220,
+      "source": "worker-5",
+      "event": "completed",
+      "message": "Task 7: 16\u00B2 = 256",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000006"
+    },
+    {
+      "milliseconds": 13237,
+      "source": "worker-5",
+      "event": "claimed",
+      "message": "Task 10: attempt 1",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000009"
+    },
+    {
+      "milliseconds": 13249,
+      "source": "worker-4",
+      "event": "completed",
+      "message": "Task 8: 17\u00B2 = 289",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000007"
+    },
+    {
+      "milliseconds": 13254,
+      "source": "worker-4",
+      "event": "claimed",
+      "message": "Task 11: attempt 1",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000010"
+    },
+    {
+      "milliseconds": 13902,
+      "source": "worker-3",
+      "event": "completed",
+      "message": "Task 9: 18\u00B2 = 324",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000008"
+    },
+    {
+      "milliseconds": 13912,
+      "source": "worker-3",
+      "event": "claimed",
+      "message": "Task 12: attempt 1",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000011"
+    },
+    {
+      "milliseconds": 13949,
+      "source": "worker-5",
+      "event": "completed",
+      "message": "Task 10: 19\u00B2 = 361",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000009"
+    },
+    {
+      "milliseconds": 13961,
+      "source": "worker-5",
+      "event": "claimed",
+      "message": "Task 13: attempt 1",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000012"
+    },
+    {
+      "milliseconds": 13963,
+      "source": "worker-4",
+      "event": "completed",
+      "message": "Task 11: 20\u00B2 = 400",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000010"
+    },
+    {
+      "milliseconds": 13975,
+      "source": "worker-4",
+      "event": "claimed",
+      "message": "Task 14: attempt 1",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000013"
+    },
+    {
+      "milliseconds": 14611,
+      "source": "worker-3",
+      "event": "membership",
+      "message": "Active workers: 4 [worker-1, worker-3, worker-4, worker-5]",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/services/workers"
+    },
+    {
+      "milliseconds": 14611,
+      "source": "worker-4",
+      "event": "membership",
+      "message": "Active workers: 4 [worker-1, worker-3, worker-4, worker-5]",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/services/workers"
+    },
+    {
+      "milliseconds": 14613,
+      "source": "worker-5",
+      "event": "membership",
+      "message": "Active workers: 4 [worker-1, worker-3, worker-4, worker-5]",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/services/workers"
+    },
+    {
+      "milliseconds": 14613,
+      "source": "worker-3",
+      "event": "completed",
+      "message": "Task 12: 21\u00B2 = 441",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000011"
+    },
+    {
+      "milliseconds": 14619,
+      "source": "worker-3",
+      "event": "claimed",
+      "message": "Task 1: attempt 2",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000000"
+    },
+    {
+      "milliseconds": 14676,
+      "source": "worker-5",
+      "event": "completed",
+      "message": "Task 13: 22\u00B2 = 484",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000012"
+    },
+    {
+      "milliseconds": 14683,
+      "source": "worker-5",
+      "event": "claimed",
+      "message": "Task 15: attempt 1",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000014"
+    },
+    {
+      "milliseconds": 14691,
+      "source": "worker-4",
+      "event": "completed",
+      "message": "Task 14: 23\u00B2 = 529",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000013"
+    },
+    {
+      "milliseconds": 14697,
+      "source": "worker-4",
+      "event": "claimed",
+      "message": "Task 16: attempt 1",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000015"
+    },
+    {
+      "milliseconds": 15109,
+      "source": "worker-4",
+      "event": "membership",
+      "message": "Active workers: 3 [worker-3, worker-4, worker-5]",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/services/workers"
+    },
+    {
+      "milliseconds": 15109,
+      "source": "worker-3",
+      "event": "membership",
+      "message": "Active workers: 3 [worker-3, worker-4, worker-5]",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/services/workers"
+    },
+    {
+      "milliseconds": 15109,
+      "source": "worker-5",
+      "event": "membership",
+      "message": "Active workers: 3 [worker-3, worker-4, worker-5]",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/services/workers"
+    },
+    {
+      "milliseconds": 15109,
+      "source": "worker-3",
+      "event": "leader",
+      "message": "Leader: worker-3",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/election/node-0000000002"
+    },
+    {
+      "milliseconds": 15395,
+      "source": "worker-5",
+      "event": "completed",
+      "message": "Task 15: 24\u00B2 = 576",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000014"
+    },
+    {
+      "milliseconds": 15403,
+      "source": "worker-5",
+      "event": "claimed",
+      "message": "Task 2: attempt 2",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000001"
+    },
+    {
+      "milliseconds": 15408,
+      "source": "worker-4",
+      "event": "completed",
+      "message": "Task 16: 25\u00B2 = 625",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000015"
+    },
+    {
+      "milliseconds": 15415,
+      "source": "worker-4",
+      "event": "claimed",
+      "message": "Task 17: attempt 1",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000016"
+    },
+    {
+      "milliseconds": 15757,
+      "source": "controller",
+      "event": "processStarted",
+      "message": "Started worker-1, PID 16888, generation 2.",
+      "node": null
+    },
+    {
+      "milliseconds": 15948,
+      "source": "worker-5",
+      "event": "membership",
+      "message": "Active workers: 4 [worker-1, worker-3, worker-4, worker-5]",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/services/workers"
+    },
+    {
+      "milliseconds": 15948,
+      "source": "worker-4",
+      "event": "membership",
+      "message": "Active workers: 4 [worker-1, worker-3, worker-4, worker-5]",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/services/workers"
+    },
+    {
+      "milliseconds": 15948,
+      "source": "worker-3",
+      "event": "membership",
+      "message": "Active workers: 4 [worker-1, worker-3, worker-4, worker-5]",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/services/workers"
+    },
+    {
+      "milliseconds": 15956,
+      "source": "worker-1",
+      "event": "registered",
+      "message": "Ephemeral worker registered; PID 16888",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/services/workers/worker-1"
+    },
+    {
+      "milliseconds": 15962,
+      "source": "worker-1",
+      "event": "membership",
+      "message": "Active workers: 4 [worker-1, worker-3, worker-4, worker-5]",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/services/workers"
+    },
+    {
+      "milliseconds": 15963,
+      "source": "worker-1",
+      "event": "follower",
+      "message": "Leader: worker-3",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/election/node-0000000002"
+    },
+    {
+      "milliseconds": 15985,
+      "source": "worker-1",
+      "event": "claimed",
+      "message": "Task 18: attempt 1",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000017"
+    },
+    {
+      "milliseconds": 16127,
+      "source": "worker-3",
+      "event": "completed",
+      "message": "Task 1: 10\u00B2 = 100",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000000"
+    },
+    {
+      "milliseconds": 16128,
+      "source": "worker-4",
+      "event": "completed",
+      "message": "Task 17: 26\u00B2 = 676",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000016"
+    },
+    {
+      "milliseconds": 16137,
+      "source": "worker-3",
+      "event": "claimed",
+      "message": "Task 19: attempt 1",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000018"
+    },
+    {
+      "milliseconds": 16224,
+      "source": "worker-4",
+      "event": "claimed",
+      "message": "Task 20: attempt 1",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000019"
+    },
+    {
+      "milliseconds": 16619,
+      "source": "worker-4",
+      "event": "follower",
+      "message": "Leader: worker-3",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/election/node-0000000002"
+    },
+    {
+      "milliseconds": 16681,
+      "source": "worker-5",
+      "event": "follower",
+      "message": "Leader: worker-3",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/election/node-0000000002"
+    },
+    {
+      "milliseconds": 16713,
+      "source": "worker-1",
+      "event": "completed",
+      "message": "Task 18: 27\u00B2 = 729",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000017"
+    },
+    {
+      "milliseconds": 16856,
+      "source": "worker-3",
+      "event": "completed",
+      "message": "Task 19: 28\u00B2 = 784",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000018"
+    },
+    {
+      "milliseconds": 16918,
+      "source": "worker-5",
+      "event": "completed",
+      "message": "Task 2: 11\u00B2 = 121",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000001"
+    },
+    {
+      "milliseconds": 16933,
+      "source": "worker-4",
+      "event": "completed",
+      "message": "Task 20: 29\u00B2 = 841",
+      "node": "/university-runs/dcb73399ce8b43618f47ce502e3091a3/tasks/queue/task-0000000019"
+    }
+  ],
+  "checks": [
+    {
+      "name": "Five separate OS worker processes registered",
+      "passed": true
+    },
+    {
+      "name": "Registry nodes are session-owned ephemeral znodes",
+      "passed": true
+    },
+    {
+      "name": "Producer created at least ten persistent sequential tasks",
+      "passed": true
+    },
+    {
+      "name": "Sequential node order matches producer task IDs",
+      "passed": true
+    },
+    {
+      "name": "Both stopped processes held a claimed task",
+      "passed": true
+    },
+    {
+      "name": "Two forced process failures were observed",
+      "passed": true
+    },
+    {
+      "name": "ZooKeeper removed both failed worker sessions",
+      "passed": true
+    },
+    {
+      "name": "Actual membership follows 5 to 3 to 4",
+      "passed": true
+    },
+    {
+      "name": "Exactly one of the stopped workers restarted",
+      "passed": true
+    },
+    {
+      "name": "Restart used a new PID and ZooKeeper session",
+      "passed": true
+    },
+    {
+      "name": "Smallest election znode initially elected worker-1",
+      "passed": true
+    },
+    {
+      "name": "Leadership moved to worker-3 after failure",
+      "passed": true
+    },
+    {
+      "name": "Worker watcher callbacks observed the membership change",
+      "passed": true
+    },
+    {
+      "name": "All produced tasks have a committed result",
+      "passed": true
+    },
+    {
+      "name": "Every task has exactly one committed result",
+      "passed": true
+    },
+    {
+      "name": "All deterministic arithmetic results are correct",
+      "passed": true
+    },
+    {
+      "name": "Both interrupted tasks were retried",
+      "passed": true
+    },
+    {
+      "name": "No tasks or claims remain after completion",
+      "passed": true
+    },
+    {
+      "name": "Remaining workers continued after the failure",
+      "passed": true
+    },
+    {
+      "name": "No worker execution errors were reported",
+      "passed": true
+    }
+  ],
+  "durationSeconds": 17.218,
+  "archiveBase64": null
+}
