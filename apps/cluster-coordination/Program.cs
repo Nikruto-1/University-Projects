@@ -68,7 +68,7 @@ public static class Program
             catch (Exception ex)
             {
                 app.Logger.LogError(ex, "Coordination experiment failed");
-                if (!context.RequestAborted.IsCancellationRequested) await context.Response.WriteAsync(JsonSerializer.Serialize(new { type = "error", error = "The experiment failed. Check the server log and retry." }, Coordination.Json) + "\n", context.RequestAborted);
+                if (!context.RequestAborted.IsCancellationRequested) await context.Response.WriteAsync(JsonSerializer.Serialize(new { type = "error", error = "The experiment failed. Check the server log and retry.", errorCode = ex.GetType().Name }, Coordination.Json) + "\n", context.RequestAborted);
             }
             finally { gate.Release(); }
         });

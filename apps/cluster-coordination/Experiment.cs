@@ -62,7 +62,7 @@ public static class Experiment
             }
             async Task<ClusterSnapshot> Capture(string stage, bool keep = false)
             {
-                var snapshot = await SnapshotAsync(client, root, stage, timer.ElapsedMilliseconds);
+                var snapshot = await SnapshotAsync(client, root, stage, timer.ElapsedMilliseconds, ct);
                 if (keep) snapshots.Add(snapshot);
                 await Publish(new { type = "snapshot", data = snapshot, events = events.TakeLast(100).ToArray() });
                 return snapshot;
@@ -150,7 +150,7 @@ public static class Experiment
             await client.closeAsync();
         }
     }
-    private static async Task<ClusterSnapshot> SnapshotAsync(ZooKeeper client, string root, string stage, long elapsed)
+    private static async Task<ClusterSnapshot> SnapshotAsync(ZooKeeper client, string root, string stage, long elapsed, CancellationToken token)
     {
         var nodes = new List<NodeInfo>();
         async Task Walk(string path, int depth)
@@ -158,10 +158,10 @@ public static class Experiment
             if (depth > 5) return;
             try
             {
-                var data = await client.getDataAsync(path);
+                var data = await Coordination.ReadAsync(() => client.getDataAsync(path), token);
                 var stat = data.Stat;
                 nodes.Add(new(path[root.Length..], stat.getEphemeralOwner() == 0 ? "persistent" : "ephemeral", stat.getVersion(), stat.getEphemeralOwner().ToString("x"), Encoding.UTF8.GetString(data.Data)));
-                foreach (var child in (await client.getChildrenAsync(path)).Children.Order(StringComparer.Ordinal)) await Walk(path + "/" + child, depth + 1);
+                foreach (var child in (await Coordination.ReadAsync(() => client.getChildrenAsync(path), token)).Children.Order(StringComparer.Ordinal)) await Walk(path + "/" + child, depth + 1);
             }
             catch (KeeperException.NoNodeException) { }
         }
