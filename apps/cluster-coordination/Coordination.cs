@@ -124,6 +124,20 @@ public static class Worker
                 if (claimed is null) { await Task.Delay(70, token); continue; }
                 var (path, item, version) = claimed.Value;
                 Emit("claimed", $"Task {item.Id}: attempt {item.Attempt}", path);
+                // A real coordination barrier keeps the two first-generation workers
+                // inside their claimed task until the controller performs the failure.
+                // A fixed delay alone races slow snapshot collection in CI.
+                if (generation == "1" && (id is "worker-1" or "worker-2"))
+                {
+                    var announced = false;
+                    while (true)
+                    {
+                        using var barrier = JsonDocument.Parse((await Coordination.ReadAsync(() => client.getDataAsync(root + "/control"), token)).Data);
+                        if (!barrier.RootElement.TryGetProperty("holdInterruptedClaims", out var hold) || !hold.GetBoolean()) break;
+                        if (!announced) { Emit("interruptionBarrier", "Holding the actual claim until the controller stops this process.", path); announced = true; }
+                        await Task.Delay(70, token);
+                    }
+                }
                 await Task.Delay(item.Milliseconds, token);
                 var result = new WorkResult(item.Id, item.Value, checked(item.Value * item.Value), id, item.Attempt);
                 var claim = root + "/tasks/claims/" + path.Split('/')[^1];
