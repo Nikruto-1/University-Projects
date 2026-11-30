@@ -8,6 +8,7 @@
   "evaluationsPerRun": 3000,
   "studyConfigurations": 15,
   "studyRepeats": 3,
+  "standardDeviationBars": 15,
   "theoryQuestions": 10,
   "independentJsRouteSafety": true,
   "independentJsLengths": true,

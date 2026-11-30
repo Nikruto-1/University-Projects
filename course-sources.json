@@ -4,7 +4,7 @@
   "courses": [
     {
       "branch": "computational-technologies",
-      "commit": "5a84e43879f35349840555ad9c943c4836764da1",
+      "commit": "27f3783bb2834eeeadd552606e9d6510f9adffc9",
       "applications": [
         {
           "source": "01-swarm-intelligence/src/SwarmTimetable",
