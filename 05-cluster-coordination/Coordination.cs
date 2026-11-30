@@ -40,10 +40,25 @@ public static class Coordination
     public static readonly JsonSerializerOptions Json = new(JsonSerializerDefaults.Web) { WriteIndented = false };
     public static byte[] Bytes<T>(T value) => JsonSerializer.SerializeToUtf8Bytes(value, Json);
     public static T Decode<T>(byte[] value) => JsonSerializer.Deserialize<T>(value, Json) ?? throw new InvalidDataException("Missing znode data.");
+    public static async Task<T> ReadAsync<T>(Func<Task<T>> operation, CancellationToken token, Action? retry = null)
+    {
+        using var deadline = CancellationTokenSource.CreateLinkedTokenSource(token);
+        deadline.CancelAfter(TimeSpan.FromSeconds(10));
+        try
+        {
+            while (true)
+            {
+                deadline.Token.ThrowIfCancellationRequested();
+                try { return await operation().WaitAsync(deadline.Token); }
+                catch (KeeperException.ConnectionLossException) { retry?.Invoke(); await Task.Delay(150, deadline.Token); }
+            }
+        }
+        catch (OperationCanceledException) when (!token.IsCancellationRequested) { throw new TimeoutException("ZooKeeper did not reconnect within ten seconds for a read operation."); }
+    }
     public static async Task<ZooKeeper> ConnectAsync(string address, CancellationToken token)
     {
         var watcher = new SignalWatcher();
-        var client = new ZooKeeper(address, 3000, watcher);
+        var client = new ZooKeeper(address, 6000, watcher);
         try
         {
             using var timeout = CancellationTokenSource.CreateLinkedTokenSource(token);
@@ -100,13 +115,13 @@ public static class Worker
             {
                 if (registryTask.IsFaulted) await registryTask;
                 if (electionTask.IsFaulted) await electionTask;
-                var control = await client.getDataAsync(root + "/control");
+                var control = await Coordination.ReadAsync(() => client.getDataAsync(root + "/control"), token, () => Emit("connectionRetry", "Transient connection loss; waiting for the existing session to reconnect."));
                 using var controlJson = JsonDocument.Parse(control.Data);
                 var settings = controlJson.RootElement;
                 if (settings.GetProperty("paused").GetBoolean() ||
                     (settings.TryGetProperty("eligible", out var eligible) && eligible.ValueKind == JsonValueKind.Array && !eligible.EnumerateArray().Any(x => x.GetString() == id)))
                 { await Task.Delay(70, token); continue; }
-                var claimed = await ClaimAsync(client, root, id);
+                var claimed = await ClaimAsync(client, root, id, token);
                 if (claimed is null) { await Task.Delay(70, token); continue; }
                 var (path, item, version) = claimed.Value;
                 Emit("claimed", $"Task {item.Id}: attempt {item.Attempt}", path);
@@ -123,24 +138,26 @@ public static class Worker
             await Task.WhenAll(registryTask, electionTask);
             return 0;
         }
-        catch (OperationCanceledException) { return 0; }
+        catch (OperationCanceledException) when (token.IsCancellationRequested) { return 0; }
         catch (Exception ex) { Emit("workerError", ex.GetType().Name + ": " + ex.Message); return 1; }
         finally { lifetime.Cancel(); if (client is not null) await client.closeAsync(); }
     }
-    private static async Task<(string Path, WorkItem Item, int Version)?> ClaimAsync(ZooKeeper client, string root, string id)
+    private static async Task<(string Path, WorkItem Item, int Version)?> ClaimAsync(ZooKeeper client, string root, string id, CancellationToken token)
     {
         var lockPath = root + "/claim-lock";
         try { await client.createAsync(lockPath, Encoding.UTF8.GetBytes(id), ZooDefs.Ids.OPEN_ACL_UNSAFE, CreateMode.EPHEMERAL); }
         catch (KeeperException.NodeExistsException) { return null; }
         try
         {
-            var pending = (await client.getChildrenAsync(root + "/tasks/queue")).Children.Order(StringComparer.Ordinal);
+            var pending = (await Coordination.ReadAsync(() => client.getChildrenAsync(root + "/tasks/queue"), token)).Children.Order(StringComparer.Ordinal);
             foreach (var name in pending)
             {
+                try
+                {
                 var path = root + "/tasks/queue/" + name;
                 var claim = root + "/tasks/claims/" + name;
-                if (await client.existsAsync(claim) is not null) continue;
-                var data = await client.getDataAsync(path);
+                if (await Coordination.ReadAsync(() => client.existsAsync(claim), token) is not null) continue;
+                var data = await Coordination.ReadAsync(() => client.getDataAsync(path), token);
                 var item = Coordination.Decode<WorkItem>(data.Data);
                 item = item with { Attempt = item.Attempt + 1, Owner = id };
                 await client.multiAsync([
@@ -149,6 +166,8 @@ public static class Worker
                     Op.setData(path, Coordination.Bytes(item), data.Stat.getVersion())
                 ]);
                 return (path, item, data.Stat.getVersion() + 1);
+                }
+                catch (KeeperException.NoNodeException) { }
             }
             return null;
         }
@@ -160,7 +179,7 @@ public static class Worker
         string? last = null;
         while (!token.IsCancellationRequested)
         {
-            var children = (await client.getChildrenAsync(root + "/services/workers", watcher)).Children.Order(StringComparer.Ordinal).ToArray();
+            var children = (await Coordination.ReadAsync(() => client.getChildrenAsync(root + "/services/workers", watcher), token)).Children.Order(StringComparer.Ordinal).ToArray();
             var joined = string.Join(", ", children);
             if (joined != last) { emit("membership", $"Active workers: {children.Length} [{joined}]", root + "/services/workers"); last = joined; }
             await watcher.WaitAsync(token);
@@ -175,14 +194,14 @@ public static class Worker
         {
             try
             {
-            var ordered = (await client.getChildrenAsync(root + "/election")).Children.Order(StringComparer.Ordinal).ToArray();
+            var ordered = (await Coordination.ReadAsync(() => client.getChildrenAsync(root + "/election"), token)).Children.Order(StringComparer.Ordinal).ToArray();
             var index = Array.IndexOf(ordered, name);
             if (index < 0) throw new InvalidOperationException("Election node disappeared; this worker must stop.");
-            var leader = Encoding.UTF8.GetString((await client.getDataAsync(root + "/election/" + ordered[0])).Data);
+            var leader = Encoding.UTF8.GetString((await Coordination.ReadAsync(() => client.getDataAsync(root + "/election/" + ordered[0]), token)).Data);
             if (lastLeader != leader) { emit(leader == id ? "leader" : "follower", "Leader: " + leader, root + "/election/" + ordered[0]); lastLeader = leader; }
             if (index > 0)
             {
-                if (await client.existsAsync(root + "/election/" + ordered[index - 1], watcher) is null) continue;
+                if (await Coordination.ReadAsync(() => client.existsAsync(root + "/election/" + ordered[index - 1], watcher), token) is null) continue;
             }
             await watcher.WaitAsync(token);
             }
