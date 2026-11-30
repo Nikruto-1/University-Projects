@@ -1,0 +1,32 @@
+{
+  "project": "module-02-store-rating-analytics",
+  "variant": 9,
+  "theoryQuestions": [
+    9,
+    24,
+    39,
+    54
+  ],
+  "status": "completed-verified",
+  "author": "Микола Космачевський",
+  "report": "Big_Data_Module_02_Kosmachevskyi.docx",
+  "reportSha256": "a248a23611e383b03fab8213acec8661856e39b8c43c01259949959030a2ee16",
+  "pages": 9,
+  "figures": 4,
+  "sourceCommit": "f39537dd8488638eed6854f79dca985600aed0cb",
+  "portalCommit": "d119b3420e53485e20186b6e56bc37a746aacbe1",
+  "applicationUrl": "https://masters-hub-nikruto.vercel.app/#/apps/module-02-store-rating-analytics",
+  "backendChecks": 31,
+  "liveSqlChecks": 4,
+  "failed": 0,
+  "generatedRecords": 20000,
+  "seed": 9,
+  "stores": 12,
+  "products": 40,
+  "cubeRows": 533,
+  "inputSha256": "ddce2a6690019d27ca2a76006aea01bf19245413b50d8df0b566ae580b874cbf",
+  "dataOrigin": "Synthetic teaching data; not real reviews.",
+  "reportAccess": "Private repository permissions apply; DOCX is excluded from the Vercel deployment.",
+  "implementation": "C# local map/combiner/hash shuffle/reduce with sum/count, OLAP store/product cube and independent DuckDB SQL CUBE. Instructor-approved replacement of Python/mrjob/PySpark; not a distributed Hadoop/Spark cluster.",
+  "verifiedAt": "2026-11-30T17:07:51.161386+00:00"
+}
