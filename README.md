@@ -10,7 +10,7 @@
 | --- | --- | --- |
 | Обчислювальні технології | [computational-technologies](https://github.com/Nikruto-1/University-Projects/tree/computational-technologies) | Роботи 01–03 та модуль 01 |
 | Алгоритми та технології побудови рекомендаційних систем | [recommendation-systems](https://github.com/Nikruto-1/University-Projects/tree/recommendation-systems) | Роботи 01–03 та модуль 01 |
-| Методи та інформаційні технології обробки великих даних | [big-data-processing](https://github.com/Nikruto-1/University-Projects/tree/big-data-processing) | Роботи 01–06 та модуль 01 |
+| Методи та інформаційні технології обробки великих даних | [big-data-processing](https://github.com/Nikruto-1/University-Projects/tree/big-data-processing) | Роботи 01–06 та модулі 01–02 |
 
 ## Виконані роботи
 
@@ -45,12 +45,13 @@
 | 05 | [Координація кластера через ZooKeeper](https://github.com/Nikruto-1/University-Projects/tree/big-data-processing/05-cluster-coordination) | C#, .NET 10, Apache ZooKeeper, ZooKeeperNetEx | [Відкрити](https://masters-hub-nikruto.vercel.app/#/apps/05-cluster-coordination) |
 | 06 | [Візуальний аналіз міжнародної торгівлі](https://github.com/Nikruto-1/University-Projects/tree/big-data-processing/06-trade-visual-analytics) | C#, .NET 10, D3.js, WDI/WITS | [Відкрити](https://masters-hub-nikruto.vercel.app/#/apps/06-trade-visual-analytics) |
 | M01 | [Аналіз IoT-сенсорів і MapReduce](https://github.com/Nikruto-1/University-Projects/tree/big-data-processing/module-01-iot-sensor-analytics) | C#, .NET 10, DuckDB SQL, Parquet, Parallel.For | [Відкрити](https://masters-hub-nikruto.vercel.app/#/apps/module-01-iot-sensor-analytics) |
+| M02 | [MapReduce та OLAP рейтингів магазинів](https://github.com/Nikruto-1/University-Projects/tree/big-data-processing/module-02-store-rating-analytics) | C#, .NET 10, DuckDB SQL, Parallel.For | [Відкрити](https://masters-hub-nikruto.vercel.app/#/apps/module-02-store-rating-analytics) |
 
 За дозволом викладача роботи з обробки великих даних виконані на C# із технологіями, що забезпечують потрібні функції. Режим виконання, модельні припущення, походження даних і обмеження описано в документації реалізації кожної роботи. HDFS використовує стандартні компоненти Hadoop; локальні DuckDB / PLINQ реалізації мають власні пояснення відповідності умові.
 
 ## Платформа
 
-[Master’s Hub](https://masters-hub-nikruto.vercel.app/) об’єднує умови завдань, сторінки дисциплін і 15 працюючих навчальних застосунків на одному домені. Повний код порталу та конфігурація публікації розміщені в [academic-portal](https://github.com/Nikruto-1/University-Projects/tree/academic-portal). Предметні гілки містять самостійні реалізації відповідних робіт.
+[Master’s Hub](https://masters-hub-nikruto.vercel.app/) об’єднує умови завдань, сторінки дисциплін і 16 працюючих навчальних застосунків на одному домені. Повний код порталу та конфігурація публікації розміщені в [academic-portal](https://github.com/Nikruto-1/University-Projects/tree/academic-portal). Предметні гілки містять самостійні реалізації відповідних робіт.
 
 ## Основні технології
 
