@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "origin": "http://127.0.0.1:5082",
+  "backendChecks": 41,
+  "dimensions": 3,
+  "algorithms": 2,
+  "runs": 10,
+  "evaluationsPerRun": 3000,
+  "studyConfigurations": 15,
+  "studyRepeats": 3,
+  "theoryQuestions": 10,
+  "independentJsRouteSafety": true,
+  "independentJsLengths": true,
+  "languageSwitch": true,
+  "downloads": [
+    "JSON",
+    "CSV"
+  ],
+  "mobileWidth": 390,
+  "mobileOverflow": false,
+  "errors": []
+}
