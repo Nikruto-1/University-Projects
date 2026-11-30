@@ -93,8 +93,13 @@ public static class Experiment
                 Log("producer", "enqueued", $"Task {n}: square {item.Value}", path);
             }
             var initial = await WaitFor("initial", x => x.Workers.Length == 5 && x.Queued == options.Tasks && x.Leader == "worker-1");
-            await ZkOperations.SetAsync(client, root + "/control", Coordination.Bytes(new { paused = false, eligible = new[] { "worker-1", "worker-2" } }), ct);
-            await WaitFor("processing", _ => events.Any(e => e.Source == "worker-1" && e.Event == "claimed") && events.Any(e => e.Source == "worker-2" && e.Event == "claimed"));
+            await ZkOperations.SetAsync(client, root + "/control", Coordination.Bytes(new { paused = false, eligible = new[] { "worker-1", "worker-2" }, holdInterruptedClaims = true }), ct);
+            var processing = await WaitFor("processing", x => new[] { "worker-1", "worker-2" }.All(id =>
+                events.Any(e => e.Source == id && e.Event == "claimed") &&
+                x.Nodes.Any(n => n.Path.StartsWith("/tasks/claims/task-", StringComparison.Ordinal) && n.Kind == "ephemeral" && n.Data == id)));
+            var interruptedIds = processing.Nodes.Where(n => n.Path.StartsWith("/tasks/queue/task-", StringComparison.Ordinal))
+                .Select(n => JsonSerializer.Deserialize<WorkItem>(n.Data, Coordination.Json)!)
+                .Where(item => item.Owner is "worker-1" or "worker-2").Select(item => item.Id).ToArray();
             foreach (var id in new[] { "worker-1", "worker-2" })
             {
                 var process = processes[id];
@@ -118,7 +123,7 @@ public static class Experiment
                 new Check("Registry nodes are session-owned ephemeral znodes", initial.Nodes.Count(x => x.Path.Contains("/services/workers/", StringComparison.Ordinal) && x.Kind == "ephemeral") == 5),
                 new Check("Producer created at least ten persistent sequential tasks", queueNodes.Length == options.Tasks && queueNodes.All(x => x.Kind == "persistent")),
                 new Check("Sequential node order matches producer task IDs", queueNodes.Select(x => JsonSerializer.Deserialize<WorkItem>(x.Data, Coordination.Json)!.Id).SequenceEqual(Enumerable.Range(1, options.Tasks))),
-                new Check("Both stopped processes held a claimed task", new[] { "worker-1", "worker-2" }.All(id => history.Any(e => e.Source == id && e.Event == "claimed"))),
+                new Check("Both stopped processes held a claimed task", interruptedIds.Length == 2 && new[] { "worker-1", "worker-2" }.All(id => processing.Nodes.Any(n => n.Path.StartsWith("/tasks/claims/task-", StringComparison.Ordinal) && n.Kind == "ephemeral" && n.Data == id))),
                 new Check("Two forced process failures were observed", history.Count(x => x.Event == "processKilled") == 2),
                 new Check("ZooKeeper removed both failed worker sessions", afterLoss.Workers.Select(x => x.Id).Order().SequenceEqual(new[] { "worker-3", "worker-4", "worker-5" })),
                 new Check("Actual membership follows 5 to 3 to 4", new[] { initial.Workers.Length, afterLoss.Workers.Length, afterRecovery.Workers.Length }.SequenceEqual(new[] { 5, 3, 4 })),
@@ -130,7 +135,7 @@ public static class Experiment
                 new Check("All produced tasks have a committed result", complete.Results.Length == options.Tasks),
                 new Check("Every task has exactly one committed result", complete.Results.Select(x => x.Id).Distinct().Count() == options.Tasks),
                 new Check("All deterministic arithmetic results are correct", complete.Results.All(x => x.Result == (9 + x.Id) * (9 + x.Id))),
-                new Check("Both interrupted tasks were retried", complete.Results.Count(x => x.Attempt >= 2) >= 2),
+                new Check("Both interrupted tasks were retried", interruptedIds.Length == 2 && interruptedIds.All(id => complete.Results.Any(x => x.Id == id && x.Attempt >= 2))),
                 new Check("No tasks or claims remain after completion", complete.Queued == 0 && complete.InFlight == 0 && !complete.Nodes.Any(x => x.Path.Contains("/tasks/queue/task-", StringComparison.Ordinal) || x.Path.Contains("/tasks/claims/task-", StringComparison.Ordinal))),
                 new Check("Remaining workers continued after the failure", history.Any(x => x.Event == "completed" && (x.Source is "worker-3" or "worker-4" or "worker-5") && x.Milliseconds >= history.Where(e => e.Event == "processKilled").Max(e => e.Milliseconds))),
                 new Check("No worker execution errors were reported", !history.Any(x => x.Event == "workerError"))
