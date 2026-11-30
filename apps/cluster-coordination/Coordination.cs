@@ -68,14 +68,13 @@ public static class Coordination
         }
         catch { await client.closeAsync(); throw; }
     }
-    public static async Task EnsureAsync(ZooKeeper client, string path)
+    public static async Task EnsureAsync(ZooKeeper client, string path, CancellationToken token)
     {
         var current = "";
         foreach (var part in path.Split('/', StringSplitOptions.RemoveEmptyEntries))
         {
             current += "/" + part;
-            try { await client.createAsync(current, [], ZooDefs.Ids.OPEN_ACL_UNSAFE, CreateMode.PERSISTENT); }
-            catch (KeeperException.NodeExistsException) { }
+            await ZkOperations.CreatePersistentAsync(client, current, [], token);
         }
     }
     public static async Task DeleteTreeAsync(ZooKeeper client, string path)
@@ -87,10 +86,10 @@ public static class Coordination
         }
         catch (KeeperException.NoNodeException) { }
     }
-    public static async Task InitializeAsync(ZooKeeper client, string root)
+    public static async Task InitializeAsync(ZooKeeper client, string root, CancellationToken token)
     {
-        foreach (var path in new[] { root + "/services/workers", root + "/tasks/queue", root + "/tasks/claims", root + "/tasks/results", root + "/election" }) await EnsureAsync(client, path);
-        await client.createAsync(root + "/control", Bytes(new { paused = true }), ZooDefs.Ids.OPEN_ACL_UNSAFE, CreateMode.PERSISTENT);
+        foreach (var path in new[] { root + "/services/workers", root + "/tasks/queue", root + "/tasks/claims", root + "/tasks/results", root + "/election" }) await EnsureAsync(client, path, token);
+        await ZkOperations.CreatePersistentAsync(client, root + "/control", Bytes(new { paused = true }), token);
     }
 }
 
@@ -106,8 +105,8 @@ public static class Worker
         {
             client = await Coordination.ConnectAsync(address, token);
             var metadata = new WorkerInfo(id, Environment.ProcessId, generation, client.getSessionId().ToString("x"));
-            await client.createAsync(root + "/services/workers/" + id, Coordination.Bytes(metadata), ZooDefs.Ids.OPEN_ACL_UNSAFE, CreateMode.EPHEMERAL);
-            var election = await client.createAsync(root + "/election/node-", Encoding.UTF8.GetBytes(id), ZooDefs.Ids.OPEN_ACL_UNSAFE, CreateMode.EPHEMERAL_SEQUENTIAL);
+            if (!await ZkOperations.OwnEphemeralAsync(client, root + "/services/workers/" + id, Coordination.Bytes(metadata), token)) throw new InvalidOperationException("A different session owns this worker name.");
+            var election = await ZkOperations.SequentialAsync(client, root + "/election", "node-", Encoding.UTF8.GetBytes(id), true, token);
             Emit("registered", "Ephemeral worker registered; PID " + Environment.ProcessId, root + "/services/workers/" + id);
             var registryTask = WatchRegistryAsync(client, root, Emit, token);
             var electionTask = WatchElectionAsync(client, root, election, id, Emit, token);
@@ -128,12 +127,9 @@ public static class Worker
                 await Task.Delay(item.Milliseconds, token);
                 var result = new WorkResult(item.Id, item.Value, checked(item.Value * item.Value), id, item.Attempt);
                 var claim = root + "/tasks/claims/" + path.Split('/')[^1];
-                await client.multiAsync([
-                    Op.check(path, version),
-                    Op.create(root + "/tasks/results/" + path.Split('/')[^1], Coordination.Bytes(result), ZooDefs.Ids.OPEN_ACL_UNSAFE, CreateMode.PERSISTENT),
-                    Op.delete(path, version), Op.delete(claim, 0)
-                ]);
-                Emit("completed", $"Task {item.Id}: {item.Value}² = {result.Result}", path);
+                if (await ZkOperations.CompleteAsync(client, path, claim, root + "/tasks/results/" + path.Split('/')[^1], result, version, token))
+                    Emit("completed", $"Task {item.Id}: {item.Value}² = {result.Result}", path);
+                else Emit("staleAttempt", $"Task {item.Id}: ownership changed; this attempt did not commit.", path);
             }
             await Task.WhenAll(registryTask, electionTask);
             return 0;
@@ -145,8 +141,7 @@ public static class Worker
     private static async Task<(string Path, WorkItem Item, int Version)?> ClaimAsync(ZooKeeper client, string root, string id, CancellationToken token)
     {
         var lockPath = root + "/claim-lock";
-        try { await client.createAsync(lockPath, Encoding.UTF8.GetBytes(id), ZooDefs.Ids.OPEN_ACL_UNSAFE, CreateMode.EPHEMERAL); }
-        catch (KeeperException.NodeExistsException) { return null; }
+        if (!await ZkOperations.OwnEphemeralAsync(client, lockPath, Encoding.UTF8.GetBytes(id), token)) return null;
         try
         {
             var pending = (await Coordination.ReadAsync(() => client.getChildrenAsync(root + "/tasks/queue"), token)).Children.Order(StringComparer.Ordinal);
@@ -157,21 +152,14 @@ public static class Worker
                 var path = root + "/tasks/queue/" + name;
                 var claim = root + "/tasks/claims/" + name;
                 if (await Coordination.ReadAsync(() => client.existsAsync(claim), token) is not null) continue;
-                var data = await Coordination.ReadAsync(() => client.getDataAsync(path), token);
-                var item = Coordination.Decode<WorkItem>(data.Data);
-                item = item with { Attempt = item.Attempt + 1, Owner = id };
-                await client.multiAsync([
-                    Op.check(path, data.Stat.getVersion()),
-                    Op.create(claim, Encoding.UTF8.GetBytes(id), ZooDefs.Ids.OPEN_ACL_UNSAFE, CreateMode.EPHEMERAL),
-                    Op.setData(path, Coordination.Bytes(item), data.Stat.getVersion())
-                ]);
-                return (path, item, data.Stat.getVersion() + 1);
+                var acquired = await ZkOperations.ClaimAsync(client, path, claim, id, token);
+                if (acquired is not null) return (path, acquired.Value.Item, acquired.Value.Version);
                 }
                 catch (KeeperException.NoNodeException) { }
             }
             return null;
         }
-        finally { try { await client.deleteAsync(lockPath); } catch (KeeperException.NoNodeException) { } }
+        finally { await ZkOperations.ReleaseOwnedAsync(client, lockPath, token); }
     }
     private static async Task WatchRegistryAsync(ZooKeeper client, string root, Action<string, string, string?> emit, CancellationToken token)
     {

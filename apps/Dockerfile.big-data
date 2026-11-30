@@ -23,6 +23,7 @@ COPY iot-sensor-analytics/wwwroot iot-sensor-analytics/wwwroot
 COPY retail-category-analytics/ retail-category-analytics/
 COPY cluster-coordination/ cluster-coordination/
 RUN dotnet run --project cluster-coordination -c Release -- verify --output /coordination-evidence/verification.json
+RUN dotnet run --project cluster-coordination -c Release -- verify-recovery --output /coordination-evidence/ack-loss-verification.json
 RUN dotnet run --project retail-category-analytics -c Release -- verify --output /retail-evidence/verification.json
 RUN dotnet run --project iot-sensor-analytics -c Release -- verify --output /sensor-evidence/verification.json
 RUN dotnet run --project loan-portfolio-etl -c Release -- verify --output /portfolio-evidence/verification.json

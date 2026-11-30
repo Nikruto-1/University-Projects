@@ -1,5 +1,5 @@
 {
-  "runId": "4f454f2af1294211aa61f2d914714f40",
+  "runId": "b56f27afe5c24273beed55f3d4129cec",
   "options": {
     "tasks": 20,
     "workMilliseconds": 700,
@@ -14,14 +14,14 @@
   ],
   "snapshots": [
     {
-      "milliseconds": 6426,
+      "milliseconds": 7652,
       "stage": "registering",
       "workers": [
         {
           "id": "worker-1",
-          "processId": 27848,
+          "processId": 13524,
           "generation": "1",
-          "session": "10013edc86b0001"
+          "session": "1001550fe0d0001"
         }
       ],
       "leader": "worker-1",
@@ -55,7 +55,7 @@
           "path": "/election/node-0000000000",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0001",
+          "owner": "1001550fe0d0001",
           "data": "worker-1"
         },
         {
@@ -76,8 +76,8 @@
           "path": "/services/workers/worker-1",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0001",
-          "data": "{\u0022id\u0022:\u0022worker-1\u0022,\u0022processId\u0022:27848,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013edc86b0001\u0022}"
+          "owner": "1001550fe0d0001",
+          "data": "{\u0022id\u0022:\u0022worker-1\u0022,\u0022processId\u0022:13524,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u00221001550fe0d0001\u0022}"
         },
         {
           "path": "/tasks",
@@ -110,20 +110,20 @@
       ]
     },
     {
-      "milliseconds": 6798,
+      "milliseconds": 8041,
       "stage": "registering",
       "workers": [
         {
           "id": "worker-1",
-          "processId": 27848,
+          "processId": 13524,
           "generation": "1",
-          "session": "10013edc86b0001"
+          "session": "1001550fe0d0001"
         },
         {
           "id": "worker-2",
-          "processId": 20196,
+          "processId": 25000,
           "generation": "1",
-          "session": "10013edc86b0002"
+          "session": "1001550fe0d0002"
         }
       ],
       "leader": "worker-1",
@@ -157,14 +157,14 @@
           "path": "/election/node-0000000000",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0001",
+          "owner": "1001550fe0d0001",
           "data": "worker-1"
         },
         {
           "path": "/election/node-0000000001",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0002",
+          "owner": "1001550fe0d0002",
           "data": "worker-2"
         },
         {
@@ -185,15 +185,15 @@
           "path": "/services/workers/worker-1",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0001",
-          "data": "{\u0022id\u0022:\u0022worker-1\u0022,\u0022processId\u0022:27848,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013edc86b0001\u0022}"
+          "owner": "1001550fe0d0001",
+          "data": "{\u0022id\u0022:\u0022worker-1\u0022,\u0022processId\u0022:13524,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u00221001550fe0d0001\u0022}"
         },
         {
           "path": "/services/workers/worker-2",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0002",
-          "data": "{\u0022id\u0022:\u0022worker-2\u0022,\u0022processId\u0022:20196,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013edc86b0002\u0022}"
+          "owner": "1001550fe0d0002",
+          "data": "{\u0022id\u0022:\u0022worker-2\u0022,\u0022processId\u0022:25000,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u00221001550fe0d0002\u0022}"
         },
         {
           "path": "/tasks",
@@ -226,26 +226,26 @@
       ]
     },
     {
-      "milliseconds": 6842,
+      "milliseconds": 8230,
       "stage": "registering",
       "workers": [
         {
           "id": "worker-1",
-          "processId": 27848,
+          "processId": 13524,
           "generation": "1",
-          "session": "10013edc86b0001"
+          "session": "1001550fe0d0001"
         },
         {
           "id": "worker-2",
-          "processId": 20196,
+          "processId": 25000,
           "generation": "1",
-          "session": "10013edc86b0002"
+          "session": "1001550fe0d0002"
         },
         {
           "id": "worker-3",
-          "processId": 27368,
+          "processId": 5696,
           "generation": "1",
-          "session": "10013edc86b0003"
+          "session": "1001550fe0d0003"
         }
       ],
       "leader": "worker-1",
@@ -279,21 +279,21 @@
           "path": "/election/node-0000000000",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0001",
+          "owner": "1001550fe0d0001",
           "data": "worker-1"
         },
         {
           "path": "/election/node-0000000001",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0002",
+          "owner": "1001550fe0d0002",
           "data": "worker-2"
         },
         {
           "path": "/election/node-0000000002",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0003",
+          "owner": "1001550fe0d0003",
           "data": "worker-3"
         },
         {
@@ -314,22 +314,22 @@
           "path": "/services/workers/worker-1",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0001",
-          "data": "{\u0022id\u0022:\u0022worker-1\u0022,\u0022processId\u0022:27848,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013edc86b0001\u0022}"
+          "owner": "1001550fe0d0001",
+          "data": "{\u0022id\u0022:\u0022worker-1\u0022,\u0022processId\u0022:13524,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u00221001550fe0d0001\u0022}"
         },
         {
           "path": "/services/workers/worker-2",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0002",
-          "data": "{\u0022id\u0022:\u0022worker-2\u0022,\u0022processId\u0022:20196,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013edc86b0002\u0022}"
+          "owner": "1001550fe0d0002",
+          "data": "{\u0022id\u0022:\u0022worker-2\u0022,\u0022processId\u0022:25000,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u00221001550fe0d0002\u0022}"
         },
         {
           "path": "/services/workers/worker-3",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0003",
-          "data": "{\u0022id\u0022:\u0022worker-3\u0022,\u0022processId\u0022:27368,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013edc86b0003\u0022}"
+          "owner": "1001550fe0d0003",
+          "data": "{\u0022id\u0022:\u0022worker-3\u0022,\u0022processId\u0022:5696,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u00221001550fe0d0003\u0022}"
         },
         {
           "path": "/tasks",
@@ -362,32 +362,32 @@
       ]
     },
     {
-      "milliseconds": 8014,
+      "milliseconds": 8906,
       "stage": "registering",
       "workers": [
         {
           "id": "worker-1",
-          "processId": 27848,
+          "processId": 13524,
           "generation": "1",
-          "session": "10013edc86b0001"
+          "session": "1001550fe0d0001"
         },
         {
           "id": "worker-2",
-          "processId": 20196,
+          "processId": 25000,
           "generation": "1",
-          "session": "10013edc86b0002"
+          "session": "1001550fe0d0002"
         },
         {
           "id": "worker-3",
-          "processId": 27368,
+          "processId": 5696,
           "generation": "1",
-          "session": "10013edc86b0003"
+          "session": "1001550fe0d0003"
         },
         {
           "id": "worker-4",
-          "processId": 6920,
+          "processId": 15824,
           "generation": "1",
-          "session": "10013edc86b0004"
+          "session": "1001550fe0d0004"
         }
       ],
       "leader": "worker-1",
@@ -421,28 +421,28 @@
           "path": "/election/node-0000000000",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0001",
+          "owner": "1001550fe0d0001",
           "data": "worker-1"
         },
         {
           "path": "/election/node-0000000001",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0002",
+          "owner": "1001550fe0d0002",
           "data": "worker-2"
         },
         {
           "path": "/election/node-0000000002",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0003",
+          "owner": "1001550fe0d0003",
           "data": "worker-3"
         },
         {
           "path": "/election/node-0000000003",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0004",
+          "owner": "1001550fe0d0004",
           "data": "worker-4"
         },
         {
@@ -463,29 +463,29 @@
           "path": "/services/workers/worker-1",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0001",
-          "data": "{\u0022id\u0022:\u0022worker-1\u0022,\u0022processId\u0022:27848,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013edc86b0001\u0022}"
+          "owner": "1001550fe0d0001",
+          "data": "{\u0022id\u0022:\u0022worker-1\u0022,\u0022processId\u0022:13524,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u00221001550fe0d0001\u0022}"
         },
         {
           "path": "/services/workers/worker-2",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0002",
-          "data": "{\u0022id\u0022:\u0022worker-2\u0022,\u0022processId\u0022:20196,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013edc86b0002\u0022}"
+          "owner": "1001550fe0d0002",
+          "data": "{\u0022id\u0022:\u0022worker-2\u0022,\u0022processId\u0022:25000,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u00221001550fe0d0002\u0022}"
         },
         {
           "path": "/services/workers/worker-3",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0003",
-          "data": "{\u0022id\u0022:\u0022worker-3\u0022,\u0022processId\u0022:27368,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013edc86b0003\u0022}"
+          "owner": "1001550fe0d0003",
+          "data": "{\u0022id\u0022:\u0022worker-3\u0022,\u0022processId\u0022:5696,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u00221001550fe0d0003\u0022}"
         },
         {
           "path": "/services/workers/worker-4",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0004",
-          "data": "{\u0022id\u0022:\u0022worker-4\u0022,\u0022processId\u0022:6920,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013edc86b0004\u0022}"
+          "owner": "1001550fe0d0004",
+          "data": "{\u0022id\u0022:\u0022worker-4\u0022,\u0022processId\u0022:15824,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u00221001550fe0d0004\u0022}"
         },
         {
           "path": "/tasks",
@@ -518,38 +518,38 @@
       ]
     },
     {
-      "milliseconds": 10067,
+      "milliseconds": 10715,
       "stage": "registering",
       "workers": [
         {
           "id": "worker-1",
-          "processId": 27848,
+          "processId": 13524,
           "generation": "1",
-          "session": "10013edc86b0001"
+          "session": "1001550fe0d0001"
         },
         {
           "id": "worker-2",
-          "processId": 20196,
+          "processId": 25000,
           "generation": "1",
-          "session": "10013edc86b0002"
+          "session": "1001550fe0d0002"
         },
         {
           "id": "worker-3",
-          "processId": 27368,
+          "processId": 5696,
           "generation": "1",
-          "session": "10013edc86b0003"
+          "session": "1001550fe0d0003"
         },
         {
           "id": "worker-4",
-          "processId": 6920,
+          "processId": 15824,
           "generation": "1",
-          "session": "10013edc86b0004"
+          "session": "1001550fe0d0004"
         },
         {
           "id": "worker-5",
-          "processId": 23784,
+          "processId": 8100,
           "generation": "1",
-          "session": "10013edc86b0005"
+          "session": "1001550fe0d0005"
         }
       ],
       "leader": "worker-1",
@@ -583,35 +583,35 @@
           "path": "/election/node-0000000000",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0001",
+          "owner": "1001550fe0d0001",
           "data": "worker-1"
         },
         {
           "path": "/election/node-0000000001",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0002",
+          "owner": "1001550fe0d0002",
           "data": "worker-2"
         },
         {
           "path": "/election/node-0000000002",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0003",
+          "owner": "1001550fe0d0003",
           "data": "worker-3"
         },
         {
           "path": "/election/node-0000000003",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0004",
+          "owner": "1001550fe0d0004",
           "data": "worker-4"
         },
         {
           "path": "/election/node-0000000004",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0005",
+          "owner": "1001550fe0d0005",
           "data": "worker-5"
         },
         {
@@ -632,36 +632,36 @@
           "path": "/services/workers/worker-1",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0001",
-          "data": "{\u0022id\u0022:\u0022worker-1\u0022,\u0022processId\u0022:27848,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013edc86b0001\u0022}"
+          "owner": "1001550fe0d0001",
+          "data": "{\u0022id\u0022:\u0022worker-1\u0022,\u0022processId\u0022:13524,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u00221001550fe0d0001\u0022}"
         },
         {
           "path": "/services/workers/worker-2",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0002",
-          "data": "{\u0022id\u0022:\u0022worker-2\u0022,\u0022processId\u0022:20196,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013edc86b0002\u0022}"
+          "owner": "1001550fe0d0002",
+          "data": "{\u0022id\u0022:\u0022worker-2\u0022,\u0022processId\u0022:25000,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u00221001550fe0d0002\u0022}"
         },
         {
           "path": "/services/workers/worker-3",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0003",
-          "data": "{\u0022id\u0022:\u0022worker-3\u0022,\u0022processId\u0022:27368,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013edc86b0003\u0022}"
+          "owner": "1001550fe0d0003",
+          "data": "{\u0022id\u0022:\u0022worker-3\u0022,\u0022processId\u0022:5696,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u00221001550fe0d0003\u0022}"
         },
         {
           "path": "/services/workers/worker-4",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0004",
-          "data": "{\u0022id\u0022:\u0022worker-4\u0022,\u0022processId\u0022:6920,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013edc86b0004\u0022}"
+          "owner": "1001550fe0d0004",
+          "data": "{\u0022id\u0022:\u0022worker-4\u0022,\u0022processId\u0022:15824,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u00221001550fe0d0004\u0022}"
         },
         {
           "path": "/services/workers/worker-5",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0005",
-          "data": "{\u0022id\u0022:\u0022worker-5\u0022,\u0022processId\u0022:23784,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013edc86b0005\u0022}"
+          "owner": "1001550fe0d0005",
+          "data": "{\u0022id\u0022:\u0022worker-5\u0022,\u0022processId\u0022:8100,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u00221001550fe0d0005\u0022}"
         },
         {
           "path": "/tasks",
@@ -694,38 +694,38 @@
       ]
     },
     {
-      "milliseconds": 10303,
+      "milliseconds": 10770,
       "stage": "initial",
       "workers": [
         {
           "id": "worker-1",
-          "processId": 27848,
+          "processId": 13524,
           "generation": "1",
-          "session": "10013edc86b0001"
+          "session": "1001550fe0d0001"
         },
         {
           "id": "worker-2",
-          "processId": 20196,
+          "processId": 25000,
           "generation": "1",
-          "session": "10013edc86b0002"
+          "session": "1001550fe0d0002"
         },
         {
           "id": "worker-3",
-          "processId": 27368,
+          "processId": 5696,
           "generation": "1",
-          "session": "10013edc86b0003"
+          "session": "1001550fe0d0003"
         },
         {
           "id": "worker-4",
-          "processId": 6920,
+          "processId": 15824,
           "generation": "1",
-          "session": "10013edc86b0004"
+          "session": "1001550fe0d0004"
         },
         {
           "id": "worker-5",
-          "processId": 23784,
+          "processId": 8100,
           "generation": "1",
-          "session": "10013edc86b0005"
+          "session": "1001550fe0d0005"
         }
       ],
       "leader": "worker-1",
@@ -759,35 +759,35 @@
           "path": "/election/node-0000000000",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0001",
+          "owner": "1001550fe0d0001",
           "data": "worker-1"
         },
         {
           "path": "/election/node-0000000001",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0002",
+          "owner": "1001550fe0d0002",
           "data": "worker-2"
         },
         {
           "path": "/election/node-0000000002",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0003",
+          "owner": "1001550fe0d0003",
           "data": "worker-3"
         },
         {
           "path": "/election/node-0000000003",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0004",
+          "owner": "1001550fe0d0004",
           "data": "worker-4"
         },
         {
           "path": "/election/node-0000000004",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0005",
+          "owner": "1001550fe0d0005",
           "data": "worker-5"
         },
         {
@@ -808,36 +808,36 @@
           "path": "/services/workers/worker-1",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0001",
-          "data": "{\u0022id\u0022:\u0022worker-1\u0022,\u0022processId\u0022:27848,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013edc86b0001\u0022}"
+          "owner": "1001550fe0d0001",
+          "data": "{\u0022id\u0022:\u0022worker-1\u0022,\u0022processId\u0022:13524,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u00221001550fe0d0001\u0022}"
         },
         {
           "path": "/services/workers/worker-2",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0002",
-          "data": "{\u0022id\u0022:\u0022worker-2\u0022,\u0022processId\u0022:20196,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013edc86b0002\u0022}"
+          "owner": "1001550fe0d0002",
+          "data": "{\u0022id\u0022:\u0022worker-2\u0022,\u0022processId\u0022:25000,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u00221001550fe0d0002\u0022}"
         },
         {
           "path": "/services/workers/worker-3",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0003",
-          "data": "{\u0022id\u0022:\u0022worker-3\u0022,\u0022processId\u0022:27368,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013edc86b0003\u0022}"
+          "owner": "1001550fe0d0003",
+          "data": "{\u0022id\u0022:\u0022worker-3\u0022,\u0022processId\u0022:5696,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u00221001550fe0d0003\u0022}"
         },
         {
           "path": "/services/workers/worker-4",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0004",
-          "data": "{\u0022id\u0022:\u0022worker-4\u0022,\u0022processId\u0022:6920,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013edc86b0004\u0022}"
+          "owner": "1001550fe0d0004",
+          "data": "{\u0022id\u0022:\u0022worker-4\u0022,\u0022processId\u0022:15824,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u00221001550fe0d0004\u0022}"
         },
         {
           "path": "/services/workers/worker-5",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0005",
-          "data": "{\u0022id\u0022:\u0022worker-5\u0022,\u0022processId\u0022:23784,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013edc86b0005\u0022}"
+          "owner": "1001550fe0d0005",
+          "data": "{\u0022id\u0022:\u0022worker-5\u0022,\u0022processId\u0022:8100,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u00221001550fe0d0005\u0022}"
         },
         {
           "path": "/tasks",
@@ -1010,43 +1010,43 @@
       ]
     },
     {
-      "milliseconds": 10517,
+      "milliseconds": 11572,
       "stage": "processing",
       "workers": [
         {
           "id": "worker-1",
-          "processId": 27848,
+          "processId": 13524,
           "generation": "1",
-          "session": "10013edc86b0001"
+          "session": "1001550fe0d0001"
         },
         {
           "id": "worker-2",
-          "processId": 20196,
+          "processId": 25000,
           "generation": "1",
-          "session": "10013edc86b0002"
+          "session": "1001550fe0d0002"
         },
         {
           "id": "worker-3",
-          "processId": 27368,
+          "processId": 5696,
           "generation": "1",
-          "session": "10013edc86b0003"
+          "session": "1001550fe0d0003"
         },
         {
           "id": "worker-4",
-          "processId": 6920,
+          "processId": 15824,
           "generation": "1",
-          "session": "10013edc86b0004"
+          "session": "1001550fe0d0004"
         },
         {
           "id": "worker-5",
-          "processId": 23784,
+          "processId": 8100,
           "generation": "1",
-          "session": "10013edc86b0005"
+          "session": "1001550fe0d0005"
         }
       ],
       "leader": "worker-1",
-      "queued": 19,
-      "inFlight": 1,
+      "queued": 18,
+      "inFlight": 2,
       "completed": 0,
       "results": [],
       "nodes": [
@@ -1061,7 +1061,7 @@
           "path": "/claim-lock",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0001",
+          "owner": "1001550fe0d0001",
           "data": "worker-1"
         },
         {
@@ -1082,35 +1082,35 @@
           "path": "/election/node-0000000000",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0001",
+          "owner": "1001550fe0d0001",
           "data": "worker-1"
         },
         {
           "path": "/election/node-0000000001",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0002",
+          "owner": "1001550fe0d0002",
           "data": "worker-2"
         },
         {
           "path": "/election/node-0000000002",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0003",
+          "owner": "1001550fe0d0003",
           "data": "worker-3"
         },
         {
           "path": "/election/node-0000000003",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0004",
+          "owner": "1001550fe0d0004",
           "data": "worker-4"
         },
         {
           "path": "/election/node-0000000004",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0005",
+          "owner": "1001550fe0d0005",
           "data": "worker-5"
         },
         {
@@ -1131,36 +1131,36 @@
           "path": "/services/workers/worker-1",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0001",
-          "data": "{\u0022id\u0022:\u0022worker-1\u0022,\u0022processId\u0022:27848,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013edc86b0001\u0022}"
+          "owner": "1001550fe0d0001",
+          "data": "{\u0022id\u0022:\u0022worker-1\u0022,\u0022processId\u0022:13524,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u00221001550fe0d0001\u0022}"
         },
         {
           "path": "/services/workers/worker-2",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0002",
-          "data": "{\u0022id\u0022:\u0022worker-2\u0022,\u0022processId\u0022:20196,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013edc86b0002\u0022}"
+          "owner": "1001550fe0d0002",
+          "data": "{\u0022id\u0022:\u0022worker-2\u0022,\u0022processId\u0022:25000,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u00221001550fe0d0002\u0022}"
         },
         {
           "path": "/services/workers/worker-3",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0003",
-          "data": "{\u0022id\u0022:\u0022worker-3\u0022,\u0022processId\u0022:27368,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013edc86b0003\u0022}"
+          "owner": "1001550fe0d0003",
+          "data": "{\u0022id\u0022:\u0022worker-3\u0022,\u0022processId\u0022:5696,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u00221001550fe0d0003\u0022}"
         },
         {
           "path": "/services/workers/worker-4",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0004",
-          "data": "{\u0022id\u0022:\u0022worker-4\u0022,\u0022processId\u0022:6920,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013edc86b0004\u0022}"
+          "owner": "1001550fe0d0004",
+          "data": "{\u0022id\u0022:\u0022worker-4\u0022,\u0022processId\u0022:15824,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u00221001550fe0d0004\u0022}"
         },
         {
           "path": "/services/workers/worker-5",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0005",
-          "data": "{\u0022id\u0022:\u0022worker-5\u0022,\u0022processId\u0022:23784,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013edc86b0005\u0022}"
+          "owner": "1001550fe0d0005",
+          "data": "{\u0022id\u0022:\u0022worker-5\u0022,\u0022processId\u0022:8100,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u00221001550fe0d0005\u0022}"
         },
         {
           "path": "/tasks",
@@ -1180,8 +1180,15 @@
           "path": "/tasks/claims/task-0000000000",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0002",
+          "owner": "1001550fe0d0002",
           "data": "worker-2"
+        },
+        {
+          "path": "/tasks/claims/task-0000000001",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "1001550fe0d0001",
+          "data": "worker-1"
         },
         {
           "path": "/tasks/queue",
@@ -1340,31 +1347,31 @@
       ]
     },
     {
-      "milliseconds": 16703,
+      "milliseconds": 17948,
       "stage": "after-loss",
       "workers": [
         {
           "id": "worker-3",
-          "processId": 27368,
+          "processId": 5696,
           "generation": "1",
-          "session": "10013edc86b0003"
+          "session": "1001550fe0d0003"
         },
         {
           "id": "worker-4",
-          "processId": 6920,
+          "processId": 15824,
           "generation": "1",
-          "session": "10013edc86b0004"
+          "session": "1001550fe0d0004"
         },
         {
           "id": "worker-5",
-          "processId": 23784,
+          "processId": 8100,
           "generation": "1",
-          "session": "10013edc86b0005"
+          "session": "1001550fe0d0005"
         }
       ],
       "leader": "worker-3",
-      "queued": 0,
-      "inFlight": 2,
+      "queued": 1,
+      "inFlight": 1,
       "completed": 18,
       "results": [
         {
@@ -1503,6 +1510,13 @@
           "data": ""
         },
         {
+          "path": "/claim-lock",
+          "kind": "ephemeral",
+          "version": 0,
+          "owner": "1001550fe0d0004",
+          "data": "worker-4"
+        },
+        {
           "path": "/control",
           "kind": "persistent",
           "version": 2,
@@ -1520,21 +1534,21 @@
           "path": "/election/node-0000000002",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0003",
+          "owner": "1001550fe0d0003",
           "data": "worker-3"
         },
         {
           "path": "/election/node-0000000003",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0004",
+          "owner": "1001550fe0d0004",
           "data": "worker-4"
         },
         {
           "path": "/election/node-0000000004",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0005",
+          "owner": "1001550fe0d0005",
           "data": "worker-5"
         },
         {
@@ -1555,22 +1569,22 @@
           "path": "/services/workers/worker-3",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0003",
-          "data": "{\u0022id\u0022:\u0022worker-3\u0022,\u0022processId\u0022:27368,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013edc86b0003\u0022}"
+          "owner": "1001550fe0d0003",
+          "data": "{\u0022id\u0022:\u0022worker-3\u0022,\u0022processId\u0022:5696,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u00221001550fe0d0003\u0022}"
         },
         {
           "path": "/services/workers/worker-4",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0004",
-          "data": "{\u0022id\u0022:\u0022worker-4\u0022,\u0022processId\u0022:6920,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013edc86b0004\u0022}"
+          "owner": "1001550fe0d0004",
+          "data": "{\u0022id\u0022:\u0022worker-4\u0022,\u0022processId\u0022:15824,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u00221001550fe0d0004\u0022}"
         },
         {
           "path": "/services/workers/worker-5",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0005",
-          "data": "{\u0022id\u0022:\u0022worker-5\u0022,\u0022processId\u0022:23784,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013edc86b0005\u0022}"
+          "owner": "1001550fe0d0005",
+          "data": "{\u0022id\u0022:\u0022worker-5\u0022,\u0022processId\u0022:8100,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u00221001550fe0d0005\u0022}"
         },
         {
           "path": "/tasks",
@@ -1590,15 +1604,8 @@
           "path": "/tasks/claims/task-0000000000",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0005",
-          "data": "worker-5"
-        },
-        {
-          "path": "/tasks/claims/task-0000000001",
-          "kind": "ephemeral",
-          "version": 0,
-          "owner": "10013edc86b0003",
-          "data": "worker-3"
+          "owner": "1001550fe0d0004",
+          "data": "worker-4"
         },
         {
           "path": "/tasks/queue",
@@ -1612,14 +1619,14 @@
           "kind": "persistent",
           "version": 2,
           "owner": "0",
-          "data": "{\u0022id\u0022:1,\u0022value\u0022:10,\u0022milliseconds\u0022:1500,\u0022attempt\u0022:2,\u0022owner\u0022:\u0022worker-5\u0022}"
+          "data": "{\u0022id\u0022:1,\u0022value\u0022:10,\u0022milliseconds\u0022:1500,\u0022attempt\u0022:2,\u0022owner\u0022:\u0022worker-4\u0022}"
         },
         {
           "path": "/tasks/queue/task-0000000001",
           "kind": "persistent",
-          "version": 2,
+          "version": 1,
           "owner": "0",
-          "data": "{\u0022id\u0022:2,\u0022value\u0022:11,\u0022milliseconds\u0022:1500,\u0022attempt\u0022:2,\u0022owner\u0022:\u0022worker-3\u0022}"
+          "data": "{\u0022id\u0022:2,\u0022value\u0022:11,\u0022milliseconds\u0022:1500,\u0022attempt\u0022:1,\u0022owner\u0022:\u0022worker-1\u0022}"
         },
         {
           "path": "/tasks/results",
@@ -1757,32 +1764,32 @@
       ]
     },
     {
-      "milliseconds": 17553,
+      "milliseconds": 18803,
       "stage": "after-recovery",
       "workers": [
         {
           "id": "worker-1",
-          "processId": 15412,
+          "processId": 7440,
           "generation": "2",
-          "session": "10013edc86b0006"
+          "session": "1001550fe0d0006"
         },
         {
           "id": "worker-3",
-          "processId": 27368,
+          "processId": 5696,
           "generation": "1",
-          "session": "10013edc86b0003"
+          "session": "1001550fe0d0003"
         },
         {
           "id": "worker-4",
-          "processId": 6920,
+          "processId": 15824,
           "generation": "1",
-          "session": "10013edc86b0004"
+          "session": "1001550fe0d0004"
         },
         {
           "id": "worker-5",
-          "processId": 23784,
+          "processId": 8100,
           "generation": "1",
-          "session": "10013edc86b0005"
+          "session": "1001550fe0d0005"
         }
       ],
       "leader": "worker-3",
@@ -1943,28 +1950,28 @@
           "path": "/election/node-0000000002",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0003",
+          "owner": "1001550fe0d0003",
           "data": "worker-3"
         },
         {
           "path": "/election/node-0000000003",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0004",
+          "owner": "1001550fe0d0004",
           "data": "worker-4"
         },
         {
           "path": "/election/node-0000000004",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0005",
+          "owner": "1001550fe0d0005",
           "data": "worker-5"
         },
         {
           "path": "/election/node-0000000005",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0006",
+          "owner": "1001550fe0d0006",
           "data": "worker-1"
         },
         {
@@ -1985,29 +1992,29 @@
           "path": "/services/workers/worker-1",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0006",
-          "data": "{\u0022id\u0022:\u0022worker-1\u0022,\u0022processId\u0022:15412,\u0022generation\u0022:\u00222\u0022,\u0022session\u0022:\u002210013edc86b0006\u0022}"
+          "owner": "1001550fe0d0006",
+          "data": "{\u0022id\u0022:\u0022worker-1\u0022,\u0022processId\u0022:7440,\u0022generation\u0022:\u00222\u0022,\u0022session\u0022:\u00221001550fe0d0006\u0022}"
         },
         {
           "path": "/services/workers/worker-3",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0003",
-          "data": "{\u0022id\u0022:\u0022worker-3\u0022,\u0022processId\u0022:27368,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013edc86b0003\u0022}"
+          "owner": "1001550fe0d0003",
+          "data": "{\u0022id\u0022:\u0022worker-3\u0022,\u0022processId\u0022:5696,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u00221001550fe0d0003\u0022}"
         },
         {
           "path": "/services/workers/worker-4",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0004",
-          "data": "{\u0022id\u0022:\u0022worker-4\u0022,\u0022processId\u0022:6920,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013edc86b0004\u0022}"
+          "owner": "1001550fe0d0004",
+          "data": "{\u0022id\u0022:\u0022worker-4\u0022,\u0022processId\u0022:15824,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u00221001550fe0d0004\u0022}"
         },
         {
           "path": "/services/workers/worker-5",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0005",
-          "data": "{\u0022id\u0022:\u0022worker-5\u0022,\u0022processId\u0022:23784,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013edc86b0005\u0022}"
+          "owner": "1001550fe0d0005",
+          "data": "{\u0022id\u0022:\u0022worker-5\u0022,\u0022processId\u0022:8100,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u00221001550fe0d0005\u0022}"
         },
         {
           "path": "/tasks",
@@ -2027,14 +2034,14 @@
           "path": "/tasks/claims/task-0000000000",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0005",
-          "data": "worker-5"
+          "owner": "1001550fe0d0004",
+          "data": "worker-4"
         },
         {
           "path": "/tasks/claims/task-0000000001",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0003",
+          "owner": "1001550fe0d0003",
           "data": "worker-3"
         },
         {
@@ -2049,7 +2056,7 @@
           "kind": "persistent",
           "version": 2,
           "owner": "0",
-          "data": "{\u0022id\u0022:1,\u0022value\u0022:10,\u0022milliseconds\u0022:1500,\u0022attempt\u0022:2,\u0022owner\u0022:\u0022worker-5\u0022}"
+          "data": "{\u0022id\u0022:1,\u0022value\u0022:10,\u0022milliseconds\u0022:1500,\u0022attempt\u0022:2,\u0022owner\u0022:\u0022worker-4\u0022}"
         },
         {
           "path": "/tasks/queue/task-0000000001",
@@ -2194,32 +2201,32 @@
       ]
     },
     {
-      "milliseconds": 18269,
+      "milliseconds": 19548,
       "stage": "completed",
       "workers": [
         {
           "id": "worker-1",
-          "processId": 15412,
+          "processId": 7440,
           "generation": "2",
-          "session": "10013edc86b0006"
+          "session": "1001550fe0d0006"
         },
         {
           "id": "worker-3",
-          "processId": 27368,
+          "processId": 5696,
           "generation": "1",
-          "session": "10013edc86b0003"
+          "session": "1001550fe0d0003"
         },
         {
           "id": "worker-4",
-          "processId": 6920,
+          "processId": 15824,
           "generation": "1",
-          "session": "10013edc86b0004"
+          "session": "1001550fe0d0004"
         },
         {
           "id": "worker-5",
-          "processId": 23784,
+          "processId": 8100,
           "generation": "1",
-          "session": "10013edc86b0005"
+          "session": "1001550fe0d0005"
         }
       ],
       "leader": "worker-3",
@@ -2231,7 +2238,7 @@
           "id": 1,
           "value": 10,
           "result": 100,
-          "worker": "worker-5",
+          "worker": "worker-4",
           "attempt": 2
         },
         {
@@ -2394,28 +2401,28 @@
           "path": "/election/node-0000000002",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0003",
+          "owner": "1001550fe0d0003",
           "data": "worker-3"
         },
         {
           "path": "/election/node-0000000003",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0004",
+          "owner": "1001550fe0d0004",
           "data": "worker-4"
         },
         {
           "path": "/election/node-0000000004",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0005",
+          "owner": "1001550fe0d0005",
           "data": "worker-5"
         },
         {
           "path": "/election/node-0000000005",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0006",
+          "owner": "1001550fe0d0006",
           "data": "worker-1"
         },
         {
@@ -2436,29 +2443,29 @@
           "path": "/services/workers/worker-1",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0006",
-          "data": "{\u0022id\u0022:\u0022worker-1\u0022,\u0022processId\u0022:15412,\u0022generation\u0022:\u00222\u0022,\u0022session\u0022:\u002210013edc86b0006\u0022}"
+          "owner": "1001550fe0d0006",
+          "data": "{\u0022id\u0022:\u0022worker-1\u0022,\u0022processId\u0022:7440,\u0022generation\u0022:\u00222\u0022,\u0022session\u0022:\u00221001550fe0d0006\u0022}"
         },
         {
           "path": "/services/workers/worker-3",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0003",
-          "data": "{\u0022id\u0022:\u0022worker-3\u0022,\u0022processId\u0022:27368,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013edc86b0003\u0022}"
+          "owner": "1001550fe0d0003",
+          "data": "{\u0022id\u0022:\u0022worker-3\u0022,\u0022processId\u0022:5696,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u00221001550fe0d0003\u0022}"
         },
         {
           "path": "/services/workers/worker-4",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0004",
-          "data": "{\u0022id\u0022:\u0022worker-4\u0022,\u0022processId\u0022:6920,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013edc86b0004\u0022}"
+          "owner": "1001550fe0d0004",
+          "data": "{\u0022id\u0022:\u0022worker-4\u0022,\u0022processId\u0022:15824,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u00221001550fe0d0004\u0022}"
         },
         {
           "path": "/services/workers/worker-5",
           "kind": "ephemeral",
           "version": 0,
-          "owner": "10013edc86b0005",
-          "data": "{\u0022id\u0022:\u0022worker-5\u0022,\u0022processId\u0022:23784,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u002210013edc86b0005\u0022}"
+          "owner": "1001550fe0d0005",
+          "data": "{\u0022id\u0022:\u0022worker-5\u0022,\u0022processId\u0022:8100,\u0022generation\u0022:\u00221\u0022,\u0022session\u0022:\u00221001550fe0d0005\u0022}"
         },
         {
           "path": "/tasks",
@@ -2493,7 +2500,7 @@
           "kind": "persistent",
           "version": 0,
           "owner": "0",
-          "data": "{\u0022id\u0022:1,\u0022value\u0022:10,\u0022result\u0022:100,\u0022worker\u0022:\u0022worker-5\u0022,\u0022attempt\u0022:2}"
+          "data": "{\u0022id\u0022:1,\u0022value\u0022:10,\u0022result\u0022:100,\u0022worker\u0022:\u0022worker-4\u0022,\u0022attempt\u0022:2}"
         },
         {
           "path": "/tasks/results/task-0000000001",
@@ -2633,760 +2640,760 @@
   ],
   "events": [
     {
-      "milliseconds": 5900,
+      "milliseconds": 5877,
       "source": "server",
       "event": "serverStarted",
       "message": "Apache ZooKeeper 3.9.7 started on loopback; real TCP sessions.",
       "node": null
     },
     {
-      "milliseconds": 6067,
+      "milliseconds": 7283,
       "source": "controller",
       "event": "processStarted",
-      "message": "Started worker-1, PID 27848, generation 1.",
+      "message": "Started worker-1, PID 13524, generation 1.",
       "node": null
     },
     {
-      "milliseconds": 6279,
+      "milliseconds": 7506,
       "source": "worker-1",
       "event": "registered",
-      "message": "Ephemeral worker registered; PID 27848",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/services/workers/worker-1"
+      "message": "Ephemeral worker registered; PID 13524",
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/services/workers/worker-1"
     },
     {
-      "milliseconds": 6284,
+      "milliseconds": 7512,
       "source": "worker-1",
       "event": "membership",
       "message": "Active workers: 1 [worker-1]",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/services/workers"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/services/workers"
     },
     {
-      "milliseconds": 6287,
+      "milliseconds": 7513,
       "source": "worker-1",
       "event": "leader",
       "message": "Leader: worker-1",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/election/node-0000000000"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/election/node-0000000000"
     },
     {
-      "milliseconds": 6461,
+      "milliseconds": 7688,
       "source": "controller",
       "event": "processStarted",
-      "message": "Started worker-2, PID 20196, generation 1.",
+      "message": "Started worker-2, PID 25000, generation 1.",
       "node": null
     },
     {
-      "milliseconds": 6658,
+      "milliseconds": 7907,
       "source": "worker-1",
       "event": "membership",
       "message": "Active workers: 2 [worker-1, worker-2]",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/services/workers"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/services/workers"
     },
     {
-      "milliseconds": 6661,
+      "milliseconds": 7914,
       "source": "worker-2",
       "event": "registered",
-      "message": "Ephemeral worker registered; PID 20196",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/services/workers/worker-2"
+      "message": "Ephemeral worker registered; PID 25000",
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/services/workers/worker-2"
     },
     {
-      "milliseconds": 6669,
+      "milliseconds": 7923,
       "source": "worker-2",
       "event": "membership",
       "message": "Active workers: 2 [worker-1, worker-2]",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/services/workers"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/services/workers"
     },
     {
-      "milliseconds": 6671,
+      "milliseconds": 7925,
       "source": "worker-2",
       "event": "follower",
       "message": "Leader: worker-1",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/election/node-0000000000"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/election/node-0000000000"
     },
     {
-      "milliseconds": 6842,
+      "milliseconds": 8060,
       "source": "controller",
       "event": "processStarted",
-      "message": "Started worker-3, PID 27368, generation 1.",
+      "message": "Started worker-3, PID 5696, generation 1.",
       "node": null
     },
     {
-      "milliseconds": 7035,
+      "milliseconds": 8266,
       "source": "worker-1",
       "event": "membership",
       "message": "Active workers: 3 [worker-1, worker-2, worker-3]",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/services/workers"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/services/workers"
     },
     {
-      "milliseconds": 7038,
+      "milliseconds": 8269,
       "source": "worker-2",
       "event": "membership",
       "message": "Active workers: 3 [worker-1, worker-2, worker-3]",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/services/workers"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/services/workers"
     },
     {
-      "milliseconds": 7041,
+      "milliseconds": 8275,
       "source": "worker-3",
       "event": "registered",
-      "message": "Ephemeral worker registered; PID 27368",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/services/workers/worker-3"
+      "message": "Ephemeral worker registered; PID 5696",
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/services/workers/worker-3"
     },
     {
-      "milliseconds": 7049,
+      "milliseconds": 8287,
       "source": "worker-3",
       "event": "membership",
       "message": "Active workers: 3 [worker-1, worker-2, worker-3]",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/services/workers"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/services/workers"
     },
     {
-      "milliseconds": 7051,
+      "milliseconds": 8288,
       "source": "worker-3",
       "event": "follower",
       "message": "Leader: worker-1",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/election/node-0000000000"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/election/node-0000000000"
     },
     {
-      "milliseconds": 8014,
+      "milliseconds": 8906,
       "source": "controller",
       "event": "processStarted",
-      "message": "Started worker-4, PID 6920, generation 1.",
+      "message": "Started worker-4, PID 15824, generation 1.",
       "node": null
     },
     {
-      "milliseconds": 8204,
+      "milliseconds": 9164,
       "source": "worker-1",
       "event": "membership",
       "message": "Active workers: 4 [worker-1, worker-2, worker-3, worker-4]",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/services/workers"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/services/workers"
     },
     {
-      "milliseconds": 8204,
+      "milliseconds": 9165,
       "source": "worker-2",
       "event": "membership",
       "message": "Active workers: 4 [worker-1, worker-2, worker-3, worker-4]",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/services/workers"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/services/workers"
     },
     {
-      "milliseconds": 8207,
+      "milliseconds": 9168,
       "source": "worker-3",
       "event": "membership",
       "message": "Active workers: 4 [worker-1, worker-2, worker-3, worker-4]",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/services/workers"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/services/workers"
     },
     {
-      "milliseconds": 9022,
+      "milliseconds": 9829,
       "source": "worker-4",
       "event": "registered",
-      "message": "Ephemeral worker registered; PID 6920",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/services/workers/worker-4"
+      "message": "Ephemeral worker registered; PID 15824",
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/services/workers/worker-4"
     },
     {
-      "milliseconds": 9022,
+      "milliseconds": 9829,
       "source": "worker-4",
       "event": "membership",
       "message": "Active workers: 4 [worker-1, worker-2, worker-3, worker-4]",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/services/workers"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/services/workers"
     },
     {
-      "milliseconds": 9022,
+      "milliseconds": 9829,
       "source": "worker-4",
       "event": "follower",
       "message": "Leader: worker-1",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/election/node-0000000000"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/election/node-0000000000"
     },
     {
-      "milliseconds": 10067,
+      "milliseconds": 10364,
       "source": "controller",
       "event": "processStarted",
-      "message": "Started worker-5, PID 23784, generation 1.",
+      "message": "Started worker-5, PID 8100, generation 1.",
       "node": null
     },
     {
-      "milliseconds": 10254,
+      "milliseconds": 10583,
       "source": "worker-1",
       "event": "membership",
       "message": "Active workers: 5 [worker-1, worker-2, worker-3, worker-4, worker-5]",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/services/workers"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/services/workers"
     },
     {
-      "milliseconds": 10255,
-      "source": "worker-2",
-      "event": "membership",
-      "message": "Active workers: 5 [worker-1, worker-2, worker-3, worker-4, worker-5]",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/services/workers"
-    },
-    {
-      "milliseconds": 10255,
+      "milliseconds": 10584,
       "source": "worker-3",
       "event": "membership",
       "message": "Active workers: 5 [worker-1, worker-2, worker-3, worker-4, worker-5]",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/services/workers"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/services/workers"
     },
     {
-      "milliseconds": 10257,
+      "milliseconds": 10585,
+      "source": "worker-2",
+      "event": "membership",
+      "message": "Active workers: 5 [worker-1, worker-2, worker-3, worker-4, worker-5]",
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/services/workers"
+    },
+    {
+      "milliseconds": 10585,
       "source": "worker-4",
       "event": "membership",
       "message": "Active workers: 5 [worker-1, worker-2, worker-3, worker-4, worker-5]",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/services/workers"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/services/workers"
     },
     {
-      "milliseconds": 10266,
+      "milliseconds": 10595,
       "source": "worker-5",
       "event": "registered",
-      "message": "Ephemeral worker registered; PID 23784",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/services/workers/worker-5"
+      "message": "Ephemeral worker registered; PID 8100",
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/services/workers/worker-5"
     },
     {
-      "milliseconds": 10273,
+      "milliseconds": 10603,
       "source": "worker-5",
       "event": "membership",
       "message": "Active workers: 5 [worker-1, worker-2, worker-3, worker-4, worker-5]",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/services/workers"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/services/workers"
     },
     {
-      "milliseconds": 10276,
+      "milliseconds": 10607,
       "source": "worker-5",
       "event": "follower",
       "message": "Leader: worker-1",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/election/node-0000000000"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/election/node-0000000000"
     },
     {
-      "milliseconds": 10278,
+      "milliseconds": 10738,
       "source": "producer",
       "event": "enqueued",
       "message": "Task 1: square 10",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000000"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000000"
     },
     {
-      "milliseconds": 10280,
+      "milliseconds": 10740,
       "source": "producer",
       "event": "enqueued",
       "message": "Task 2: square 11",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000001"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000001"
     },
     {
-      "milliseconds": 10281,
+      "milliseconds": 10741,
       "source": "producer",
       "event": "enqueued",
       "message": "Task 3: square 12",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000002"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000002"
     },
     {
-      "milliseconds": 10282,
+      "milliseconds": 10743,
       "source": "producer",
       "event": "enqueued",
       "message": "Task 4: square 13",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000003"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000003"
     },
     {
-      "milliseconds": 10283,
+      "milliseconds": 10745,
       "source": "producer",
       "event": "enqueued",
       "message": "Task 5: square 14",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000004"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000004"
     },
     {
-      "milliseconds": 10285,
+      "milliseconds": 10746,
       "source": "producer",
       "event": "enqueued",
       "message": "Task 6: square 15",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000005"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000005"
     },
     {
-      "milliseconds": 10286,
+      "milliseconds": 10748,
       "source": "producer",
       "event": "enqueued",
       "message": "Task 7: square 16",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000006"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000006"
     },
     {
-      "milliseconds": 10288,
+      "milliseconds": 10749,
       "source": "producer",
       "event": "enqueued",
       "message": "Task 8: square 17",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000007"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000007"
     },
     {
-      "milliseconds": 10289,
+      "milliseconds": 10751,
       "source": "producer",
       "event": "enqueued",
       "message": "Task 9: square 18",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000008"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000008"
     },
     {
-      "milliseconds": 10291,
+      "milliseconds": 10753,
       "source": "producer",
       "event": "enqueued",
       "message": "Task 10: square 19",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000009"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000009"
     },
     {
-      "milliseconds": 10292,
+      "milliseconds": 10755,
       "source": "producer",
       "event": "enqueued",
       "message": "Task 11: square 20",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000010"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000010"
     },
     {
-      "milliseconds": 10294,
+      "milliseconds": 10757,
       "source": "producer",
       "event": "enqueued",
       "message": "Task 12: square 21",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000011"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000011"
     },
     {
-      "milliseconds": 10295,
+      "milliseconds": 10759,
       "source": "producer",
       "event": "enqueued",
       "message": "Task 13: square 22",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000012"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000012"
     },
     {
-      "milliseconds": 10296,
+      "milliseconds": 10761,
       "source": "producer",
       "event": "enqueued",
       "message": "Task 14: square 23",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000013"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000013"
     },
     {
-      "milliseconds": 10297,
+      "milliseconds": 10763,
       "source": "producer",
       "event": "enqueued",
       "message": "Task 15: square 24",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000014"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000014"
     },
     {
-      "milliseconds": 10298,
+      "milliseconds": 10764,
       "source": "producer",
       "event": "enqueued",
       "message": "Task 16: square 25",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000015"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000015"
     },
     {
-      "milliseconds": 10300,
+      "milliseconds": 10766,
       "source": "producer",
       "event": "enqueued",
       "message": "Task 17: square 26",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000016"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000016"
     },
     {
-      "milliseconds": 10301,
+      "milliseconds": 10767,
       "source": "producer",
       "event": "enqueued",
       "message": "Task 18: square 27",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000017"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000017"
     },
     {
-      "milliseconds": 10302,
+      "milliseconds": 10769,
       "source": "producer",
       "event": "enqueued",
       "message": "Task 19: square 28",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000018"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000018"
     },
     {
-      "milliseconds": 10303,
+      "milliseconds": 10770,
       "source": "producer",
       "event": "enqueued",
       "message": "Task 20: square 29",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000019"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000019"
     },
     {
-      "milliseconds": 10444,
+      "milliseconds": 11476,
       "source": "worker-2",
       "event": "claimed",
       "message": "Task 1: attempt 1",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000000"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000000"
     },
     {
-      "milliseconds": 10543,
+      "milliseconds": 11595,
       "source": "worker-1",
       "event": "claimed",
       "message": "Task 2: attempt 1",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000001"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000001"
     },
     {
-      "milliseconds": 10576,
+      "milliseconds": 11626,
       "source": "controller",
       "event": "processKilled",
-      "message": "Killed worker-1, PID 27848; ZooKeeper will expire its session, not delete it immediately.",
+      "message": "Killed worker-1, PID 13524; ZooKeeper will expire its session, not delete it immediately.",
       "node": null
     },
     {
-      "milliseconds": 10654,
+      "milliseconds": 11640,
       "source": "controller",
       "event": "processKilled",
-      "message": "Killed worker-2, PID 20196; ZooKeeper will expire its session, not delete it immediately.",
+      "message": "Killed worker-2, PID 25000; ZooKeeper will expire its session, not delete it immediately.",
       "node": null
     },
     {
-      "milliseconds": 10777,
+      "milliseconds": 11717,
       "source": "worker-3",
       "event": "claimed",
       "message": "Task 3: attempt 1",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000002"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000002"
     },
     {
-      "milliseconds": 10801,
+      "milliseconds": 11790,
       "source": "worker-4",
       "event": "claimed",
       "message": "Task 4: attempt 1",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000003"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000003"
     },
     {
-      "milliseconds": 10886,
+      "milliseconds": 11819,
       "source": "worker-5",
       "event": "claimed",
       "message": "Task 5: attempt 1",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000004"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000004"
     },
     {
-      "milliseconds": 11483,
+      "milliseconds": 12425,
       "source": "worker-3",
       "event": "completed",
       "message": "Task 3: 12\u00B2 = 144",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000002"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000002"
     },
     {
-      "milliseconds": 11489,
+      "milliseconds": 12432,
       "source": "worker-3",
       "event": "claimed",
       "message": "Task 6: attempt 1",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000005"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000005"
     },
     {
-      "milliseconds": 11516,
+      "milliseconds": 12501,
       "source": "worker-4",
       "event": "completed",
       "message": "Task 4: 13\u00B2 = 169",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000003"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000003"
     },
     {
-      "milliseconds": 11522,
+      "milliseconds": 12508,
       "source": "worker-4",
       "event": "claimed",
       "message": "Task 7: attempt 1",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000006"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000006"
     },
     {
-      "milliseconds": 11597,
+      "milliseconds": 12532,
       "source": "worker-5",
       "event": "completed",
       "message": "Task 5: 14\u00B2 = 196",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000004"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000004"
     },
     {
-      "milliseconds": 11612,
+      "milliseconds": 12541,
       "source": "worker-5",
       "event": "claimed",
       "message": "Task 8: attempt 1",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000007"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000007"
     },
     {
-      "milliseconds": 12200,
+      "milliseconds": 13154,
       "source": "worker-3",
       "event": "completed",
       "message": "Task 6: 15\u00B2 = 225",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000005"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000005"
     },
     {
-      "milliseconds": 12212,
+      "milliseconds": 13174,
       "source": "worker-3",
       "event": "claimed",
       "message": "Task 9: attempt 1",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000008"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000008"
     },
     {
-      "milliseconds": 12228,
+      "milliseconds": 13211,
       "source": "worker-4",
       "event": "completed",
       "message": "Task 7: 16\u00B2 = 256",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000006"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000006"
     },
     {
-      "milliseconds": 12234,
+      "milliseconds": 13219,
       "source": "worker-4",
       "event": "claimed",
       "message": "Task 10: attempt 1",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000009"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000009"
     },
     {
-      "milliseconds": 12325,
+      "milliseconds": 13257,
       "source": "worker-5",
       "event": "completed",
       "message": "Task 8: 17\u00B2 = 289",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000007"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000007"
     },
     {
-      "milliseconds": 12333,
+      "milliseconds": 13263,
       "source": "worker-5",
       "event": "claimed",
       "message": "Task 11: attempt 1",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000010"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000010"
     },
     {
-      "milliseconds": 12918,
+      "milliseconds": 13893,
       "source": "worker-3",
       "event": "completed",
       "message": "Task 9: 18\u00B2 = 324",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000008"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000008"
     },
     {
-      "milliseconds": 12928,
+      "milliseconds": 13901,
       "source": "worker-3",
       "event": "claimed",
       "message": "Task 12: attempt 1",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000011"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000011"
     },
     {
-      "milliseconds": 12948,
+      "milliseconds": 13922,
       "source": "worker-4",
       "event": "completed",
       "message": "Task 10: 19\u00B2 = 361",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000009"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000009"
     },
     {
-      "milliseconds": 12954,
+      "milliseconds": 13927,
       "source": "worker-4",
       "event": "claimed",
       "message": "Task 13: attempt 1",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000012"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000012"
     },
     {
-      "milliseconds": 13042,
+      "milliseconds": 13968,
       "source": "worker-5",
       "event": "completed",
       "message": "Task 11: 20\u00B2 = 400",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000010"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000010"
     },
     {
-      "milliseconds": 13047,
+      "milliseconds": 13975,
       "source": "worker-5",
       "event": "claimed",
       "message": "Task 14: attempt 1",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000013"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000013"
     },
     {
-      "milliseconds": 13637,
+      "milliseconds": 14605,
       "source": "worker-3",
       "event": "completed",
       "message": "Task 12: 21\u00B2 = 441",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000011"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000011"
     },
     {
-      "milliseconds": 13644,
+      "milliseconds": 14614,
       "source": "worker-3",
       "event": "claimed",
       "message": "Task 15: attempt 1",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000014"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000014"
     },
     {
-      "milliseconds": 13664,
+      "milliseconds": 14635,
       "source": "worker-4",
       "event": "completed",
       "message": "Task 13: 22\u00B2 = 484",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000012"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000012"
     },
     {
-      "milliseconds": 13671,
+      "milliseconds": 14644,
       "source": "worker-4",
       "event": "claimed",
       "message": "Task 16: attempt 1",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000015"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000015"
     },
     {
-      "milliseconds": 13762,
+      "milliseconds": 14682,
       "source": "worker-5",
       "event": "completed",
       "message": "Task 14: 23\u00B2 = 529",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000013"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000013"
     },
     {
-      "milliseconds": 13767,
+      "milliseconds": 14689,
       "source": "worker-5",
       "event": "claimed",
       "message": "Task 17: attempt 1",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000016"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000016"
     },
     {
-      "milliseconds": 14351,
+      "milliseconds": 15322,
       "source": "worker-3",
       "event": "completed",
       "message": "Task 15: 24\u00B2 = 576",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000014"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000014"
     },
     {
-      "milliseconds": 14362,
+      "milliseconds": 15328,
       "source": "worker-3",
       "event": "claimed",
       "message": "Task 18: attempt 1",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000017"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000017"
     },
     {
-      "milliseconds": 14381,
+      "milliseconds": 15351,
       "source": "worker-4",
       "event": "completed",
       "message": "Task 16: 25\u00B2 = 625",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000015"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000015"
     },
     {
-      "milliseconds": 14388,
+      "milliseconds": 15356,
       "source": "worker-4",
       "event": "claimed",
       "message": "Task 19: attempt 1",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000018"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000018"
     },
     {
-      "milliseconds": 14476,
+      "milliseconds": 15397,
       "source": "worker-5",
       "event": "completed",
       "message": "Task 17: 26\u00B2 = 676",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000016"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000016"
     },
     {
-      "milliseconds": 14482,
+      "milliseconds": 15404,
       "source": "worker-5",
       "event": "claimed",
       "message": "Task 20: attempt 1",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000019"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000019"
     },
     {
-      "milliseconds": 15069,
+      "milliseconds": 16036,
       "source": "worker-3",
       "event": "completed",
       "message": "Task 18: 27\u00B2 = 729",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000017"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000017"
     },
     {
-      "milliseconds": 15098,
+      "milliseconds": 16066,
       "source": "worker-4",
       "event": "completed",
       "message": "Task 19: 28\u00B2 = 784",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000018"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000018"
     },
     {
-      "milliseconds": 15190,
+      "milliseconds": 16114,
       "source": "worker-5",
       "event": "completed",
       "message": "Task 20: 29\u00B2 = 841",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000019"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000019"
     },
     {
-      "milliseconds": 16616,
+      "milliseconds": 17930,
       "source": "worker-4",
       "event": "membership",
       "message": "Active workers: 3 [worker-3, worker-4, worker-5]",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/services/workers"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/services/workers"
     },
     {
-      "milliseconds": 16616,
+      "milliseconds": 17930,
       "source": "worker-3",
       "event": "membership",
       "message": "Active workers: 3 [worker-3, worker-4, worker-5]",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/services/workers"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/services/workers"
     },
     {
-      "milliseconds": 16616,
+      "milliseconds": 17930,
       "source": "worker-3",
       "event": "leader",
       "message": "Leader: worker-3",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/election/node-0000000002"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/election/node-0000000002"
     },
     {
-      "milliseconds": 16617,
+      "milliseconds": 17933,
       "source": "worker-5",
       "event": "membership",
       "message": "Active workers: 3 [worker-3, worker-4, worker-5]",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/services/workers"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/services/workers"
     },
     {
-      "milliseconds": 16630,
-      "source": "worker-5",
+      "milliseconds": 17954,
+      "source": "worker-4",
       "event": "claimed",
       "message": "Task 1: attempt 2",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000000"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000000"
     },
     {
-      "milliseconds": 16677,
+      "milliseconds": 18001,
       "source": "worker-3",
       "event": "claimed",
       "message": "Task 2: attempt 2",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000001"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000001"
     },
     {
-      "milliseconds": 17188,
+      "milliseconds": 18439,
       "source": "controller",
       "event": "processStarted",
-      "message": "Started worker-1, PID 15412, generation 2.",
+      "message": "Started worker-1, PID 7440, generation 2.",
       "node": null
     },
     {
-      "milliseconds": 17376,
-      "source": "worker-4",
-      "event": "membership",
-      "message": "Active workers: 4 [worker-1, worker-3, worker-4, worker-5]",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/services/workers"
+      "milliseconds": 18651,
+      "source": "worker-5",
+      "event": "follower",
+      "message": "Leader: worker-3",
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/election/node-0000000002"
     },
     {
-      "milliseconds": 17376,
+      "milliseconds": 18655,
       "source": "worker-5",
       "event": "membership",
       "message": "Active workers: 4 [worker-1, worker-3, worker-4, worker-5]",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/services/workers"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/services/workers"
     },
     {
-      "milliseconds": 17376,
+      "milliseconds": 18655,
       "source": "worker-3",
       "event": "membership",
       "message": "Active workers: 4 [worker-1, worker-3, worker-4, worker-5]",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/services/workers"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/services/workers"
     },
     {
-      "milliseconds": 17385,
+      "milliseconds": 18655,
+      "source": "worker-4",
+      "event": "membership",
+      "message": "Active workers: 4 [worker-1, worker-3, worker-4, worker-5]",
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/services/workers"
+    },
+    {
+      "milliseconds": 18666,
       "source": "worker-1",
       "event": "registered",
-      "message": "Ephemeral worker registered; PID 15412",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/services/workers/worker-1"
+      "message": "Ephemeral worker registered; PID 7440",
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/services/workers/worker-1"
     },
     {
-      "milliseconds": 17393,
+      "milliseconds": 18674,
       "source": "worker-1",
       "event": "membership",
       "message": "Active workers: 4 [worker-1, worker-3, worker-4, worker-5]",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/services/workers"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/services/workers"
     },
     {
-      "milliseconds": 17395,
+      "milliseconds": 18675,
       "source": "worker-1",
       "event": "follower",
       "message": "Leader: worker-3",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/election/node-0000000002"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/election/node-0000000002"
     },
     {
-      "milliseconds": 18131,
-      "source": "worker-5",
+      "milliseconds": 19238,
+      "source": "worker-4",
+      "event": "follower",
+      "message": "Leader: worker-3",
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/election/node-0000000002"
+    },
+    {
+      "milliseconds": 19472,
+      "source": "worker-4",
       "event": "completed",
       "message": "Task 1: 10\u00B2 = 100",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000000"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000000"
     },
     {
-      "milliseconds": 18177,
+      "milliseconds": 19504,
       "source": "worker-3",
       "event": "completed",
       "message": "Task 2: 11\u00B2 = 121",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/tasks/queue/task-0000000001"
-    },
-    {
-      "milliseconds": 18255,
-      "source": "worker-4",
-      "event": "follower",
-      "message": "Leader: worker-3",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/election/node-0000000002"
-    },
-    {
-      "milliseconds": 18317,
-      "source": "worker-5",
-      "event": "follower",
-      "message": "Leader: worker-3",
-      "node": "/university-runs/4f454f2af1294211aa61f2d914714f40/election/node-0000000002"
+      "node": "/university-runs/b56f27afe5c24273beed55f3d4129cec/tasks/queue/task-0000000001"
     }
   ],
   "checks": [
@@ -3471,6 +3478,6 @@
       "passed": true
     }
   ],
-  "durationSeconds": 18.45,
+  "durationSeconds": 19.724,
   "archiveBase64": null
 }

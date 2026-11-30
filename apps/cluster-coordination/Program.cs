@@ -12,18 +12,19 @@ public static class Program
         {
             var command = args.FirstOrDefault() ?? "serve";
             if (command == "worker") return await WorkerCommand(args);
-            if (command is "run" or "verify")
+            if (command is "run" or "verify" or "verify-recovery")
             {
+                if (command == "verify-recovery") Environment.SetEnvironmentVariable("COORDINATION_TEST_ACK_LOSS", "1");
                 var report = await Experiment.RunAsync(new RunOptions(int.Parse(Value(args, "--tasks") ?? "20"), int.Parse(Value(args, "--duration") ?? "700"), int.Parse(Value(args, "--restart") ?? "1")));
-                var output = Value(args, "--output") ?? (command == "verify" ? "evidence/verification.json" : "results/run.json");
+                var output = Value(args, "--output") ?? (command == "verify" ? "evidence/verification.json" : command == "verify-recovery" ? "evidence/ack-loss-verification.json" : "results/run.json");
                 Directory.CreateDirectory(Path.GetDirectoryName(Path.GetFullPath(output))!);
-                var proof = new { passed = report.Checks.Count(x => x.Passed), failed = report.Checks.Count(x => !x.Passed), checks = report.Checks, membership = report.Membership, report.RunId, report.ServerVersion, report.ClientVersion, report.DurationSeconds };
-                await File.WriteAllTextAsync(output, JsonSerializer.Serialize(command == "verify" ? (object)proof : report, new JsonSerializerOptions(Coordination.Json) { WriteIndented = true }));
-                if (command == "verify") await File.WriteAllTextAsync(Path.Combine(Path.GetDirectoryName(Path.GetFullPath(output))!, "run.json"), JsonSerializer.Serialize(report with { ArchiveBase64 = null }, new JsonSerializerOptions(Coordination.Json) { WriteIndented = true }));
+                var proof = new { passed = report.Checks.Count(x => x.Passed), failed = report.Checks.Count(x => !x.Passed), checks = report.Checks, membership = report.Membership, report.RunId, report.ServerVersion, report.ClientVersion, report.DurationSeconds, faultInjection = command == "verify-recovery" ? "Lost acknowledgements after successful real ZooKeeper writes" : null };
+                await File.WriteAllTextAsync(output, JsonSerializer.Serialize(command.StartsWith("verify", StringComparison.Ordinal) ? (object)proof : report, new JsonSerializerOptions(Coordination.Json) { WriteIndented = true }));
+                if (command.StartsWith("verify", StringComparison.Ordinal)) await File.WriteAllTextAsync(Path.Combine(Path.GetDirectoryName(Path.GetFullPath(output))!, command == "verify" ? "run.json" : "ack-loss-run.json"), JsonSerializer.Serialize(report with { ArchiveBase64 = null }, new JsonSerializerOptions(Coordination.Json) { WriteIndented = true }));
                 Console.WriteLine(JsonSerializer.Serialize(proof, new JsonSerializerOptions(Coordination.Json) { WriteIndented = true }));
                 return report.Checks.All(x => x.Passed) ? 0 : 1;
             }
-            if (command != "serve") throw new ArgumentException("Commands: serve, run, verify, worker.");
+            if (command != "serve") throw new ArgumentException("Commands: serve, run, verify, verify-recovery, worker.");
             var builder = WebApplication.CreateBuilder();
             if (string.IsNullOrEmpty(Environment.GetEnvironmentVariable("ASPNETCORE_URLS"))) builder.WebHost.UseUrls("http://127.0.0.1:5070");
             var app = builder.Build();

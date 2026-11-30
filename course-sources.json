@@ -48,7 +48,7 @@
     },
     {
       "branch": "big-data-processing",
-      "commit": "36b19fd42f41887c5ff373e5bc609bfbacfc0599",
+      "commit": "cc2ec85032bbc42cd4d51fb77f5cf38e0aeacfb2",
       "applications": [
         {
           "source": "01-hdfs-batch-processing",
