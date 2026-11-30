@@ -1,0 +1,19 @@
+{
+  "passed": 12,
+  "failed": 0,
+  "checks": [
+    "Regional median for income and obligations",
+    "Global fallback when a region has no observed income",
+    "Partial payment, future-paid installment, due-today and future-due boundaries",
+    "Independent expected risk score 50\u00D70.2 \u002B 30\u00D760/90 \u002B 20\u00D70.2 = 34",
+    "Future credit history excluded from the as-of snapshot",
+    "Loan-weighted term 16 months and exact overdue total 1600 UAH",
+    "Real PAR1 Parquet, full SQL table round-trip and ZSTD metadata",
+    "Filtered OLAP reads the Parquet file",
+    "All-null solvency quarantined with dependent orphans; valid empty Parquet",
+    "Invalid date is rejected before transformation",
+    "Five JSON sources: deterministic seed 9, duplicate and orphan rejection",
+    "Demo monetary and risk invariants"
+  ],
+  "runtime": ".NET 10.0.14"
+}

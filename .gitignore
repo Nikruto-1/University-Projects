@@ -48,3 +48,9 @@ Desktop.ini
 *.docx
 *.odt
 **/reports/
+
+# Completed reports are published only in this explicitly requested archive.
+!reports/**/*.docx
+
+!/reports/
+!reports/**/*.docx

@@ -1,0 +1,169 @@
+{
+  "passed": true,
+  "successful": true,
+  "testsRun": 13,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "mode": "hdfs-streaming-csharp-local-mapreduce",
+  "checks": [
+    {
+      "name": "mapper_counts_blank_lines_and_unterminated_final_line",
+      "description": "mapper counts blank lines and unterminated final line",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "mapper_empty_input_has_no_records",
+      "description": "mapper empty input has no records",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "relative_keys_distinguish_duplicate_basenames",
+      "description": "relative keys distinguish duplicate basenames",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "reducer_groups_and_sums_long_counts",
+      "description": "reducer groups and sums long counts",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "reducer_rejects_overflow_and_unsorted_records",
+      "description": "reducer rejects overflow and unsorted records",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "validation_rejects_paths_duplicates_null_and_invalid_unicode",
+      "description": "validation rejects paths duplicates null and invalid unicode",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "validation_enforces_utf8_byte_limit_and_file_limit",
+      "description": "validation enforces utf8 byte limit and file limit",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "counter_parser_uses_actual_last_values_and_nullable_missing",
+      "description": "counter parser uses actual last values and nullable missing",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "base_hdfs_upload_read_count_write_and_list",
+      "description": "base hdfs upload read count write and list",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "real_hdfs_streaming_default_sample",
+      "description": "real hdfs streaming default sample",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "real_hdfs_streaming_all_empty_batch",
+      "description": "real hdfs streaming all empty batch",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "real_hdfs_streaming_crlf_unicode_and_no_terminal_newline",
+      "description": "real hdfs streaming crlf unicode and no terminal newline",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "published_path_serves_json_api_and_executes_batch",
+      "description": "published path serves json api and executes batch",
+      "passed": true,
+      "error": null
+    }
+  ],
+  "cases": [
+    {
+      "name": "mapper_counts_blank_lines_and_unterminated_final_line",
+      "description": "mapper counts blank lines and unterminated final line",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "mapper_empty_input_has_no_records",
+      "description": "mapper empty input has no records",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "relative_keys_distinguish_duplicate_basenames",
+      "description": "relative keys distinguish duplicate basenames",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "reducer_groups_and_sums_long_counts",
+      "description": "reducer groups and sums long counts",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "reducer_rejects_overflow_and_unsorted_records",
+      "description": "reducer rejects overflow and unsorted records",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "validation_rejects_paths_duplicates_null_and_invalid_unicode",
+      "description": "validation rejects paths duplicates null and invalid unicode",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "validation_enforces_utf8_byte_limit_and_file_limit",
+      "description": "validation enforces utf8 byte limit and file limit",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "counter_parser_uses_actual_last_values_and_nullable_missing",
+      "description": "counter parser uses actual last values and nullable missing",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "base_hdfs_upload_read_count_write_and_list",
+      "description": "base hdfs upload read count write and list",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "real_hdfs_streaming_default_sample",
+      "description": "real hdfs streaming default sample",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "real_hdfs_streaming_all_empty_batch",
+      "description": "real hdfs streaming all empty batch",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "real_hdfs_streaming_crlf_unicode_and_no_terminal_newline",
+      "description": "real hdfs streaming crlf unicode and no terminal newline",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "published_path_serves_json_api_and_executes_batch",
+      "description": "published path serves json api and executes batch",
+      "passed": true,
+      "error": null
+    }
+  ]
+}

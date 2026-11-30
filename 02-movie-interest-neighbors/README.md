@@ -4,7 +4,7 @@ Interest Atlas знаходить користувачів зі схожими �
 
 **Дисципліна:** Методи та інформаційні технології обробки великих даних. **Варіант 9.**
 
-[Відкрити застосунок](https://masters-hub-nikruto.vercel.app/#/apps/02-movie-interest-neighbors)
+[Архів роботи на платформі](https://masters-hub-nikruto.vercel.app/#/projects/02-movie-interest-neighbors)
 
 ## Можливості
 
@@ -21,3 +21,7 @@ C#, .NET 10, ASP.NET Core, локальний MapReduce, PLINQ, HTML, CSS, JavaS
 [Умова, алгоритми, дані та локальний запуск](IMPLEMENTATION.md).
 
 Виконав **Микола Космачевський**.
+
+Вебверсію переведено в архів. Вихідний код збережено повністю; реалізацію виконано й перевірено.
+
+[Завантажити звіт](../reports/02-movie-interest-neighbors/Big_Data_02_Kosmachevskyi.docx) · [Результати попередніх перевірок](../reports/02-movie-interest-neighbors/verification.json). Доступ до звіту потребує дозволу на приватний репозиторій.

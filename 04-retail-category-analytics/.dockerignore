@@ -1,0 +1,7 @@
+bin
+obj
+results
+assets
+reports
+.git
+*.docx

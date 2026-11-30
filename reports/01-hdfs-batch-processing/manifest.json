@@ -1,0 +1,10 @@
+{
+  "project": "01-hdfs-batch-processing",
+  "status": "completed-verified",
+  "report": "Big_Data_01_Kosmachevskyi.docx",
+  "reportSha256": "b3c30270a67b0899d2737b2a9a8a447c5db9bcbc1aba2b01e429b517abf639e3",
+  "verification": "verification.json",
+  "passed": 13,
+  "sourceCommit": "6b3cd4b3bb49f7edae984e447b56ed9eb3e83b2b",
+  "note": "Preserved verification from the original implementation, not a new execution of an archived web service."
+}

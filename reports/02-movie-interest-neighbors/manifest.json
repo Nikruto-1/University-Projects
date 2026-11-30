@@ -1,0 +1,10 @@
+{
+  "project": "02-movie-interest-neighbors",
+  "status": "completed-verified",
+  "report": "Big_Data_02_Kosmachevskyi.docx",
+  "reportSha256": "3f2722cf66345a21c566127a7147de0909e50d99b622587c93b4d4a518b6973b",
+  "verification": "verification.json",
+  "passed": 10,
+  "sourceCommit": "6b3cd4b3bb49f7edae984e447b56ed9eb3e83b2b",
+  "note": "Preserved verification from the original implementation, not a new execution of an archived web service."
+}

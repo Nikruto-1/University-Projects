@@ -1,0 +1,10 @@
+{
+  "project": "03-loan-portfolio-etl",
+  "status": "completed-verified",
+  "report": "Big_Data_03_Kosmachevskyi.docx",
+  "reportSha256": "9c409af2b03a307ac0687dff8268880a8b37ce2e81a39db5d92a1ef8295ec241",
+  "verification": "verification.json",
+  "passed": 12,
+  "sourceCommit": "6b3cd4b3bb49f7edae984e447b56ed9eb3e83b2b",
+  "note": "Preserved verification from the original implementation, not a new execution of an archived web service."
+}

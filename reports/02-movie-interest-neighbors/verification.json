@@ -1,0 +1,60 @@
+{
+  "successful": true,
+  "testsRun": 10,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "cases": [
+    {
+      "name": "known_intersections_and_jaccard",
+      "passed": true
+    },
+    {
+      "name": "deduplicates_user_movie_observations",
+      "passed": true
+    },
+    {
+      "name": "threshold_is_inclusive_and_common_filter_is_after_reduce",
+      "passed": true
+    },
+    {
+      "name": "no_self_neighbors_zero_like_users_and_empty_results",
+      "passed": true
+    },
+    {
+      "name": "deterministic_ties_and_top_k",
+      "passed": true
+    },
+    {
+      "name": "random_fixtures_match_independent_set_oracle",
+      "passed": true
+    },
+    {
+      "name": "rejects_invalid_parameters",
+      "passed": true
+    },
+    {
+      "name": "full_movielens_metadata_and_two_engine_equivalence",
+      "passed": true
+    },
+    {
+      "name": "full_movielens_user42_matches_set_oracle_and_partition_invariance",
+      "passed": true
+    },
+    {
+      "name": "http_prefixed_routes_json_validation_and_complete_csv",
+      "passed": true
+    }
+  ],
+  "mode": "csharp-mapreduce-plinq-movielens-100k",
+  "dataset": {
+    "name": "MovieLens 100K",
+    "ratings": 100000,
+    "users": 943,
+    "movies": 1682,
+    "archiveSha256": "50d2a982c66986937beb9ffb3aa76efe955bf3d5c6b761f4e3a7cd717c6a3229",
+    "ratingsSha256": "06416e597f82b7342361e41163890c81036900f418ad91315590814211dca490",
+    "source": "https://grouplens.org/datasets/movielens/100k/"
+  },
+  "runtime": ".NET 10.0.14"
+}

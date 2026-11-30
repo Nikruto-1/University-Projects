@@ -9,8 +9,11 @@
 | 01 | Пакетна обробка текстових файлів у HDFS | C#, .NET 8, ASP.NET Core, Apache Hadoop 3.3.6, WebHDFS, Hadoop Streaming, Docker | [01-hdfs-batch-processing](01-hdfs-batch-processing/) |
 | 02 | Спільні інтереси користувачів MovieLens | C#, .NET 10, ASP.NET Core, локальний MapReduce, PLINQ, HTML, CSS, JavaScript | [02-movie-interest-neighbors](02-movie-interest-neighbors/) |
 | 03 | ETL аналіз споживчих кредитів | C#, .NET 10, ASP.NET Core, DuckDB SQL, System.Text.Json, Parquet/ZSTD, HTML, CSS, JavaScript | [03-loan-portfolio-etl](03-loan-portfolio-etl/) |
+| 04 | Агрегація продажів за категоріями — варіант 9 | C#, .NET 10, DuckDB SQL, Parquet/ZSTD | [04-retail-category-analytics](04-retail-category-analytics/) |
 | М01 | Аналіз вимірювань IoT-сенсорів | C#, .NET 10, ASP.NET Core, DuckDB SQL, Parquet/ZSTD, Parallel.For, HTML, CSS, JavaScript, SVG | [module-01-iot-sensor-analytics](module-01-iot-sensor-analytics/) |
 
 [Предмет на платформі](https://masters-hub-nikruto.vercel.app/#/courses/big-data-processing) · [University Projects](https://github.com/Nikruto-1/University-Projects/tree/main)
 
 Виконав **Микола Космачевський**.
+
+Роботи 01–03 представлені на платформі як архів виконаних і перевірених завдань: повний код та [звіти](reports/) збережені в цій гілці. Робота 04 і модуль 01 мають активні вебреалізації.
