@@ -1,0 +1,171 @@
+{
+  "application": {
+    "passed": true,
+    "origin": "https://masters-hub-nikruto.vercel.app",
+    "backendChecks": 36,
+    "records": 178,
+    "inputDimensions": 13,
+    "outputDimensions": 2,
+    "train": 124,
+    "test": 54,
+    "modelRuns": 6,
+    "independentJsMetrics": true,
+    "studyConfigurations": 9,
+    "studyRepeats": 3,
+    "standardDeviationBars": 9,
+    "exampleAlgorithms": 3,
+    "exampleProtocols": 2,
+    "exampleTestRows": 300,
+    "independentConfusionsAndAuc": true,
+    "theoryQuestions": 10,
+    "languageSwitch": true,
+    "downloads": [
+      "JSON",
+      "CSV",
+      "UCI data"
+    ],
+    "mobileWidth": 390,
+    "mobileOverflow": false,
+    "errors": []
+  },
+  "portal": {
+    "passed": true,
+    "origin": "https://masters-hub-nikruto.vercel.app",
+    "activeProjects": 18,
+    "computationalProjects": 6,
+    "reportLink": "https://github.com/Nikruto-1/University-Projects/raw/refs/heads/computational-technologies/reports/05-immune-dimensionality/Report_05_Variant_09_Kosmachevskyi.docx",
+    "immuneEmbedded": true,
+    "priorClusterCompleted": 10,
+    "priorClusterActive": 4,
+    "errors": []
+  },
+  "shared": {
+    "passed": true,
+    "origin": "https://masters-hub-nikruto.vercel.app",
+    "activePages": 18,
+    "pages": [
+      {
+        "id": "05-immune-dimensionality",
+        "status": 200
+      },
+      {
+        "id": "04-robot-path-annealing",
+        "status": 200
+      },
+      {
+        "id": "module-02-store-rating-analytics",
+        "status": 200
+      },
+      {
+        "id": "06-trade-visual-analytics",
+        "status": 200
+      },
+      {
+        "id": "05-cluster-coordination",
+        "status": 200
+      },
+      {
+        "id": "04-retail-category-analytics",
+        "status": 200
+      },
+      {
+        "id": "module-01-iot-sensor-analytics",
+        "status": 200
+      },
+      {
+        "id": "03-loan-portfolio-etl",
+        "status": 200
+      },
+      {
+        "id": "02-movie-interest-neighbors",
+        "status": 200
+      },
+      {
+        "id": "01-hdfs-batch-processing",
+        "status": 200
+      },
+      {
+        "id": "module-01-ebook-recommendations",
+        "status": 200
+      },
+      {
+        "id": "03-svd-book-recommendations",
+        "status": 200
+      },
+      {
+        "id": "02-book-collaborative-filtering",
+        "status": 200
+      },
+      {
+        "id": "01-programming-recommendations",
+        "status": 200
+      },
+      {
+        "id": "module-01-bee-production",
+        "status": 200
+      },
+      {
+        "id": "03-ant-colony-pavilion",
+        "status": 200
+      },
+      {
+        "id": "02-genetic-game-strategies",
+        "status": 200
+      },
+      {
+        "id": "01-swarm-intelligence",
+        "status": 200
+      }
+    ],
+    "checks": [
+      {
+        "app": "movie-interest-neighbors",
+        "equal": true,
+        "digest": "b08f9f580572e5147141b9f271e7492f28621e08eb7fed6cf8fd2a654f090957"
+      },
+      {
+        "app": "loan-portfolio-etl",
+        "completed": true,
+        "zip": true
+      },
+      {
+        "app": "iot-sensor-analytics",
+        "completed": true,
+        "zip": true
+      },
+      {
+        "app": "retail-category-analytics",
+        "completed": true,
+        "zip": true
+      },
+      {
+        "app": "cluster-coordination",
+        "health": true
+      },
+      {
+        "app": "trade-visual-analytics",
+        "checks": 25
+      },
+      {
+        "app": "store-rating-analytics",
+        "records": 20000,
+        "sqlChecks": 4,
+        "backendChecks": 31,
+        "zip": true
+      },
+      {
+        "app": "robot-path-annealing",
+        "checks": 41,
+        "safeRoutes": 2,
+        "evaluations": 500
+      },
+      {
+        "app": "immune-dimensionality",
+        "checks": 36,
+        "records": 178,
+        "inputDimensions": 13,
+        "outputDimensions": 2
+      }
+    ]
+  }
+}

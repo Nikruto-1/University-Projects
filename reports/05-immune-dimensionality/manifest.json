@@ -1,0 +1,40 @@
+{
+  "project": "05-immune-dimensionality",
+  "variant": 9,
+  "status": "completed-verified",
+  "author": "Микола Космачевський",
+  "report": "Report_05_Variant_09_Kosmachevskyi.docx",
+  "reportSha256": "c1ec648a5c846bbfd73801323f5aae61b10311000c76729bb3094db62ae50cbd",
+  "pages": 13,
+  "figures": 5,
+  "controlQuestions": 10,
+  "backendChecks": 36,
+  "sourceCommit": "9188cbd2659c9b3ba2a3d91690f0b2b3ef109391",
+  "portalCommit": "23b4fcc0330a48ed376f8c4f99036dac8f3e742b",
+  "applicationUrl": "https://masters-hub-nikruto.vercel.app/#/apps/05-immune-dimensionality",
+  "algorithms": [
+    "bounded aiNet–Sammon",
+    "PCA"
+  ],
+  "mainRuns": 6,
+  "inputDimensions": 13,
+  "outputDimensions": 2,
+  "trainingRows": 124,
+  "testRows": 54,
+  "dataset": "UCI Wine",
+  "datasetSha256": "6be6b1203f3d51df0b553a70e57b8a723cd405683958204f96d23d7cd6aea659",
+  "studyConfigurations": 9,
+  "studyRunsPerConfiguration": 3,
+  "exampleProtocols": [
+    "train-only-scaler",
+    "source-full-scaler"
+  ],
+  "exampleAlgorithms": [
+    "NSA",
+    "CSA",
+    "source-AIN"
+  ],
+  "model": "aiNet compresses prototype count; an explicit nonlinear Sammon stage maps landmarks and independent new samples to 2D. No class labels train either projection. Evaluation uses the fixed holdout only. Literal handout thresholds yield zero recall and are reported without score inversion.",
+  "reportAccess": "Private GitHub permissions apply; report excluded from Vercel.",
+  "verifiedAt": "2026-11-30T19:22:43.110673+00:00"
+}
