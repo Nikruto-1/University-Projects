@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "origin": "http://127.0.0.1:5090",
+  "backendChecks": 40,
+  "records": 10000,
+  "maximumRecordsBackendVerified": 50000,
+  "train": 5987,
+  "validation": 1995,
+  "test": 1997,
+  "trainedMethods": 3,
+  "reference": "persistence",
+  "independentlyReconstructedAllModelPredictions": true,
+  "independentlyVerifiedMetrics": true,
+  "independentlyVerifiedFeesAndAllEquityPoints": true,
+  "validationThresholdBruteForce": true,
+  "exampleProtocols": 2,
+  "exampleHybrids": 3,
+  "independentlyReconstructedEnergyPredictions": true,
+  "csvUploadRoundTrip": true,
+  "invalidCsvHandled": true,
+  "downloads": [
+    "input CSV",
+    "test predictions CSV",
+    "JSON"
+  ],
+  "theoryQuestions": 10,
+  "mobileWidth": 390,
+  "mobileOverflow": false,
+  "errors": []
+}

@@ -34,7 +34,7 @@ public static class Program
                 Console.WriteLine(json); return 0;
             }
             var builder = WebApplication.CreateBuilder();
-            builder.WebHost.ConfigureKestrel(x => x.Limits.MaxRequestBodySize = 4_000_000);
+            builder.WebHost.ConfigureKestrel(x => x.Limits.MaxRequestBodySize = 16_000_000);
             if (string.IsNullOrEmpty(Environment.GetEnvironmentVariable("ASPNETCORE_URLS"))) builder.WebHost.UseUrls("http://127.0.0.1:5064");
             var app = builder.Build();
             app.UsePathBase(Environment.GetEnvironmentVariable("INTEREST_PATH_BASE") ?? "/apps/movie-interest-neighbors");
@@ -71,6 +71,9 @@ public static class Program
 #endif
 #if IMMUNE_HOST
             ImmuneProjection.Program.MapEndpoints(app,"/apps/immune-dimensionality",Path.Combine(AppContext.BaseDirectory,"immune-wwwroot"),Path.Combine(AppContext.BaseDirectory,"immune-data"),Path.Combine(AppContext.BaseDirectory,"immune-evidence"));
+#endif
+#if MARKET_HOST
+            HybridMarketForecast.Program.MapEndpoints(app,"/apps/hybrid-market-forecasting",Path.Combine(AppContext.BaseDirectory,"market-wwwroot"),Path.Combine(AppContext.BaseDirectory,"market-data"),Path.Combine(AppContext.BaseDirectory,"market-evidence"));
 #endif
             var gate = new SemaphoreSlim(1, 1);
             async Task<T> Exclusive<T>(Func<T> operation, CancellationToken token)

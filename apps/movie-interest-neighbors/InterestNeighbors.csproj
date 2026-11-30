@@ -21,4 +21,6 @@
   <ItemGroup Condition="Exists('../robot-path-annealing/RobotPathAnnealing.csproj')"><ProjectReference Include="../robot-path-annealing/RobotPathAnnealing.csproj" /></ItemGroup>
   <PropertyGroup Condition="Exists('../immune-dimensionality/ImmuneProjection.csproj')"><DefineConstants>$(DefineConstants);IMMUNE_HOST</DefineConstants></PropertyGroup>
   <ItemGroup Condition="Exists('../immune-dimensionality/ImmuneProjection.csproj')"><ProjectReference Include="../immune-dimensionality/ImmuneProjection.csproj" /></ItemGroup>
+  <PropertyGroup Condition="Exists('../hybrid-market-forecasting/HybridMarketForecast.csproj')"><DefineConstants>$(DefineConstants);MARKET_HOST</DefineConstants></PropertyGroup>
+  <ItemGroup Condition="Exists('../hybrid-market-forecasting/HybridMarketForecast.csproj')"><ProjectReference Include="../hybrid-market-forecasting/HybridMarketForecast.csproj" /></ItemGroup>
 </Project>

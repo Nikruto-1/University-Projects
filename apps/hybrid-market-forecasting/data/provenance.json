@@ -1,0 +1,10 @@
+{
+  "energy": "Exact NumPy RandomState(42) handout input; fixed 1000 samples, daily/weekly cycles, trend and Gaussian noise. This is synthetic teaching data.",
+  "randomSplit": "Exact RandomState(42).permutation(990), first198 test, remaining792 train; handout mode only.",
+  "market": "Synthetic causal daily OHLC/volume/index process generated in C#; 10000–50000 records, never presented as actual market observations.",
+  "sha256": {
+    "energy-split.json": "cee203dd1ffdf5d451be93a43b15edf78771d2f8332e8c7abb7ff82bf803084f",
+    "energy.csv": "b1fadebf07e5a86aca310a03ae729479cbd494cc08450b2c41bc697639ff1efe",
+    "numeric-reference.json": "c0a0032c1b7e8f1f96ec12a1bb15f7f6d0f8c634637722066f4bbbe3df374638"
+  }
+}

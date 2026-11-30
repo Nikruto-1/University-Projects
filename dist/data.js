@@ -70,6 +70,91 @@ window.PORTAL_DATA = {
   ],
   "projects": [
     {
+      "id": "06-hybrid-market-forecasting",
+      "number": "06",
+      "courseId": "computational-technologies",
+      "applicationName": "Market Weave",
+      "title": {
+        "en": "Hybrid Financial Market Forecasting",
+        "uk": "Гібридне прогнозування фінансових ринків"
+      },
+      "description": {
+        "en": "Combine GA, a neural network and polynomial regression to forecast the next close and evaluate a validation-selected strategy.",
+        "uk": "GA, нейромережа та поліноміальна регресія для прогнозу наступного закриття й перевірки стратегії, обраної за validation."
+      },
+      "assignment": {
+        "variant": 9,
+        "topic": {
+          "en": "Hybrid computational-intelligence algorithms",
+          "uk": "Гібридні алгоритми обчислювального інтелекту"
+        },
+        "goal": {
+          "en": "Reproduce the energy example, implement variant 9 and answer all ten control questions.",
+          "uk": "Відтворити енергетичний приклад, виконати варіант 9 і відповісти на всі десять контрольних питань."
+        },
+        "statement": {
+          "en": "Use financial-market CSV data with share prices, trading volumes and market indicators. Predict the next trading day’s price, build an investment strategy and compare the accuracy of three methods. Hybrid: genetic algorithm + neural network + polynomial regression.",
+          "uk": "Використати CSV фінансового ринку з цінами акцій, обсягами торгів та індикаторами. Отримати прогноз ціни на найближчий торговий день, стратегію інвестування й порівняння точності трьох методів. Гібрид: генетичний алгоритм + нейронна мережа + поліноміальна регресія."
+        },
+        "inputs": {
+          "en": "The handout permits 10,000–50,000 generated records. The built-in data are explicitly synthetic. Chronological 60/20/20 fit/validation/test, train-only scaling, a frozen holdout, next-open execution and two-sided fees. The threshold optimum is restricted to fixed validation forecasts and the stated long/cash rule.",
+          "uk": "Методичка дозволяє 10 000–50 000 згенерованих записів. Вбудовані дані явно синтетичні. Хронологія 60/20/20 train/validation/test, scaler лише за train, незалежний test, виконання на наступному відкритті й дві комісії. Оптимум порога обмежений фіксованими validation-прогнозами та заданим правилом купівлі/готівки."
+        }
+      },
+      "technologies": [
+        "C#",
+        ".NET 10",
+        "ASP.NET Core",
+        "JavaScript",
+        "SVG"
+      ],
+      "algorithms": [
+        "Genetic Algorithm",
+        "Neural MLP / Adam",
+        "Polynomial ridge",
+        "Fuzzy GA / Neural PSO / Evolution"
+      ],
+      "features": {
+        "en": [
+          "Generate, download and import full 10,000–50,000-row market CSV.",
+          "Three real forecast models, persistence, price/return metrics and next-session prediction.",
+          "Genetic threshold search plus exact validation refinement, fees, drawdown and full equity histories.",
+          "Both handout protocols, corrected stored coefficients and a literal random-output diagnostic; 40 checks and ten answers."
+        ],
+        "uk": [
+          "Генерація, завантаження й імпорт повного ринкового CSV на 10 000–50 000 рядків.",
+          "Три справжні моделі, persistence, метрики цін/доходностей і прогноз наступної сесії.",
+          "GA-пошук порога та точне validation-уточнення, комісії, просідання й повні історії капіталу.",
+          "Два протоколи методички, збережені коефіцієнти та діагностика випадкового виходу; 40 перевірок і десять відповідей."
+        ]
+      },
+      "status": "completed",
+      "appPath": "/apps/hybrid-market-forecasting/",
+      "sourceUrl": "https://github.com/Nikruto-1/University-Projects/tree/computational-technologies/06-hybrid-market-forecasting",
+      "readmeUrl": "https://github.com/Nikruto-1/University-Projects/blob/computational-technologies/06-hybrid-market-forecasting/IMPLEMENTATION.md",
+      "reportUrl": "https://github.com/Nikruto-1/University-Projects/raw/refs/heads/computational-technologies/reports/06-hybrid-market-forecasting/Report_06_Variant_09_Kosmachevskyi.docx",
+      "runCommand": "dotnet run --project 06-hybrid-market-forecasting -c Release -- serve",
+      "launchNote": {
+        "en": "Requires .NET SDK 10. Local: http://127.0.0.1:5088/apps/hybrid-market-forecasting/. Algorithms run in C#; Python is not needed.",
+        "uk": "Потрібен .NET SDK 10. Локально: http://127.0.0.1:5088/apps/hybrid-market-forecasting/. Алгоритми працюють на C#; Python не потрібний."
+      },
+      "visualKind": "market",
+      "modelTitle": {
+        "en": "Structure, residuals and evolutionary selection",
+        "uk": "Структура, залишки та еволюційний добір"
+      },
+      "modelCaption": {
+        "en": "A chronological forecast with explicit trading assumptions.",
+        "uk": "Хронологічний прогноз із явними припущеннями стратегії."
+      },
+      "stats": {
+        "dataRows": 10000,
+        "forecastMethods": 3,
+        "verificationChecks": 40
+      },
+      "createdAt": "2026-12-01"
+    },
+    {
       "id": "05-immune-dimensionality",
       "number": "05",
       "courseId": "computational-technologies",

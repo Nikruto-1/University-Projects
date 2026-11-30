@@ -58,6 +58,11 @@
   },
   "redirects": [
     {
+      "source": "/apps/hybrid-market-forecasting",
+      "destination": "/apps/hybrid-market-forecasting/",
+      "permanent": true
+    },
+    {
       "source": "/apps/immune-dimensionality",
       "destination": "/apps/immune-dimensionality/",
       "permanent": true
@@ -149,6 +154,12 @@
     }
   ],
   "rewrites": [
+    {
+      "source": "/apps/hybrid-market-forecasting/(.*)",
+      "destination": {
+        "service": "interests"
+      }
+    },
     {
       "source": "/apps/immune-dimensionality/(.*)",
       "destination": {

@@ -4,7 +4,7 @@
   "courses": [
     {
       "branch": "computational-technologies",
-      "commit": "9188cbd2659c9b3ba2a3d91690f0b2b3ef109391",
+      "commit": "77ea098396e14d2cf198cb2d49c3db481924e694",
       "applications": [
         {
           "source": "01-swarm-intelligence/src/SwarmTimetable",
@@ -29,6 +29,10 @@
         {
           "source": "05-immune-dimensionality",
           "destination": "apps/immune-dimensionality"
+        },
+        {
+          "source": "06-hybrid-market-forecasting",
+          "destination": "apps/hybrid-market-forecasting"
         }
       ]
     },
@@ -95,12 +99,12 @@
   ],
   "hostingOverrides": {
     "apps/movie-interest-neighbors/InterestNeighbors.csproj": {
-      "sha256": "01896cac0a9ea5fe4f162650bf52a4a8dddd08c5b21151bf775a112681efba47",
-      "reason": "Спільний .NET-контейнер дев’яти застосунків; додано окремі маршрути Immune Lens. Алгоритми попередніх робіт та ранній запуск ZooKeeper-worker збережені."
+      "sha256": "da35ee1f8ba3b2292c362910676172ee1d26a2febb60ea0aa7e33e33ba9fb21f",
+      "reason": "Спільний .NET-контейнер десяти застосунків; додано Market Weave та ліміт16 МБ для повного CSV50 000 рядків. Алгоритми попередніх робіт та ранній запуск ZooKeeper-worker збережені."
     },
     "apps/movie-interest-neighbors/Program.cs": {
-      "sha256": "449db2912ead7554459682ea69b9613c82f93b95416f5437644e9853c2413403",
-      "reason": "Спільний .NET-контейнер дев’яти застосунків; додано окремі маршрути Immune Lens. Алгоритми попередніх робіт та ранній запуск ZooKeeper-worker збережені."
+      "sha256": "501e05f7f8f2114c24b89299685d31772d5ce3b2a7fd15e29f5301df2bac7848",
+      "reason": "Спільний .NET-контейнер десяти застосунків; додано Market Weave та ліміт16 МБ для повного CSV50 000 рядків. Алгоритми попередніх робіт та ранній запуск ZooKeeper-worker збережені."
     }
   },
   "hostingComponents": [
