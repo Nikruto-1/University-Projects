@@ -1,0 +1,98 @@
+[
+  {
+    "number": 9,
+    "uk": {
+      "question": "Яким чином Spark, будучи частиною широкої екосистеми Hadoop, долає обмеження MapReduce, і які особливості його архітектури (RРD, DAG, in-memory обчислення) забезпечують приріст продуктивності?",
+      "answer": "Spark планує залежні обчислення як DAG і виконує задачі в довгоживучих executor-процесах. RDD — розподілена колекція партицій із lineage для відновлення втрачених частин. Трансформації ліниві; action запускає виконання. Persist/cache дозволяють повторно використовувати матеріалізовані дані, що корисно для ітерацій. Shuffle та дисковий обмін залишаються можливими; прискорення залежить від навантаження. Тут RРD трактуємо як RDD."
+    },
+    "en": {
+      "question": "How does Spark overcome MapReduce limitations through RDDs, DAGs and in-memory execution?",
+      "answer": "Spark schedules a dependency DAG on long-lived executors. RDD partitions retain lineage for recovery. Transformations are lazy; actions trigger work. Explicit persistence can reuse materialized partitions, especially across iterations. Shuffle and disk I/O still occur, so speedup depends on the workload. The handout’s RРD is understood as RDD."
+    },
+    "reportUk": "Spark узагальнює двостадійну схему MapReduce до графа залежностей DAG. Driver формує задачі для executor-процесів; вузькі трансформації можна виконувати в одному stage, а широкі залежності потребують shuffle. RDD є розподіленою колекцією партицій із lineage, за яким можна повторно обчислити втрачений фрагмент. Трансформації ліниві, фактичну роботу запускає action. Саме persist/cache, а не саме створення RDD, забезпечує повторне використання матеріалізованих даних. Довгоживучі executors і менше повторного читання можуть прискорювати ітеративні задачі. Spark не усуває всі дискові операції та не гарантує прискорення кожного запиту. Позначення RРD у формулюванні розумію як RDD. Наша локальна C#-реалізація відтворює практичну агрегацію, але не заявляє розподілених гарантій Spark.",
+    "sources": [
+      {
+        "title": "Spark RDD guide",
+        "url": "https://spark.apache.org/docs/latest/rdd-programming-guide.html"
+      },
+      {
+        "title": "Spark cluster overview",
+        "url": "https://spark.apache.org/docs/latest/cluster-overview.html"
+      },
+      {
+        "title": "Spark tuning",
+        "url": "https://spark.apache.org/docs/latest/tuning.html"
+      }
+    ]
+  },
+  {
+    "number": 24,
+    "uk": {
+      "question": "Які особливості роботи Apache Impala забезпечують швидке виконання SQL-запитів на HDFS і чому вона відрізняється від Hive у підході до обробки даних?",
+      "answer": "Impala виконує розподілений SQL через спеціалізований MPP-рушій із постійними процесами виконання та напряму читає дані, зокрема HDFS. Запит не потребує запуску MapReduce job, тому зменшується стартова затримка. Hive й Impala можуть спільно використовувати метадані та файли, але їхні шляхи виконання різні. Сучасний Hive також має інтерактивні режими; результат залежить від конфігурації, запиту та формату даних."
+    },
+    "en": {
+      "question": "Why can Impala run low-latency SQL on HDFS, and how does it differ from Hive?",
+      "answer": "Impala uses a specialized distributed MPP engine and persistent execution processes, accessing data without starting a MapReduce job for each query. It can share files and metadata with Hive while following a different execution path. Modern Hive also offers interactive execution options; actual latency depends on configuration, data layout and the query."
+    },
+    "reportUk": "Impala має спеціалізований розподілений MPP-рушій: план SQL розділяється між процесами виконання, які працюють постійно й обмінюються проміжними результатами. Пряме читання HDFS та відсутність запуску окремої MapReduce job для кожного запиту зменшують стартову затримку інтерактивної аналітики. Продуктивності також допомагають придатні формати даних, відсікання зайвих частин і паралельна обробка. Impala може спільно з Hive використовувати метадані та файли, проте не є лише іншим інтерфейсом того самого виконання. Порівняння «Hive завжди повільний» некоректне: сучасні рушії Hive й інтерактивні режими змінюють поведінку. Висновок залежить від запиту, розміщення даних та ресурсів. У практичній частині локальний DuckDB використано для OLAP SQL, а не названо повною заміною розподіленого Impala.",
+    "sources": [
+      {
+        "title": "Apache Impala overview",
+        "url": "https://impala.apache.org/overview.html"
+      },
+      {
+        "title": "Introducing Impala",
+        "url": "https://impala.apache.org/docs/build/html/topics/impala_intro.html"
+      }
+    ]
+  },
+  {
+    "number": 39,
+    "uk": {
+      "question": "У чому полягає перевага використання графових візуалізацій для аналізу взаємозв’язків у великих мережах даних і які обмеження існують при масштабуванні?",
+      "answer": "Граф показує не лише значення вузлів, а й зв’язки: напрямки, ваги, групи та вузли-посередники. За великої кількості елементів виникають перекриття ребер, перевантаження уваги та висока вартість layout і рендерингу. Допомагають фільтри, агрегація спільнот, деталізація, просторові наближення й Canvas/WebGL. Прискорення малювання не усуває всіх витрат обчислення. Видимий зв’язок не доводить причинності."
+    },
+    "en": {
+      "question": "What do graph visualizations reveal in large networks, and what limits their scalability?",
+      "answer": "Graphs expose relationships, direction, weights, communities and connecting nodes. Dense networks suffer from edge overlap, cognitive overload and expensive layout and rendering. Filtering, community aggregation, drill-down, spatial approximations and Canvas/WebGL can help. Faster rendering alone does not solve layout or data-transfer costs. A visible relationship is not proof of causation."
+    },
+    "reportUk": "Графове подання доречне, коли головне питання стосується взаємозв’язків: хто з ким взаємодіє, куди спрямований потік, яка його вага та які групи чи вузли-посередники утворюються. Воно доповнює таблиці й статистичні діаграми, але не є найкращим способом ранжування будь-якого показника. Масштабування обмежують щільність ребер, перекриття, когнітивне навантаження, передавання даних і розрахунок розташування. Фільтрація, агрегація спільнот, поступова деталізація й виділення підмножин зберігають читабельність. Canvas/WebGL зменшують витрати малювання, а просторові наближення, зокрема Barnes–Hut у many-body force, можуть прискорити окремі розрахунки. Вони не гарантують зрозумілості щільного графа. Ваги й напрямки мають предметний зміст; геометрична близькість сама по собі не доводить причинного впливу.",
+    "sources": [
+      {
+        "title": "D3 force simulation",
+        "url": "https://d3js.org/d3-force"
+      },
+      {
+        "title": "Many-body force",
+        "url": "https://d3js.org/d3-force/many-body"
+      }
+    ]
+  },
+  {
+    "number": 54,
+    "uk": {
+      "question": "Які переваги дає використання in-memory обчислень у Spark у порівнянні з класичною моделлю MapReduce?",
+      "answer": "Кешування повторно використовуваних партицій зменшує повторне читання й матеріалізацію проміжних даних, тому особливо корисне для ітераційних алгоритмів та повторних запитів. Ціна — пам’ять, серіалізація та GC. Коли дані не вміщуються, потрібні інші рівні persistence, витіснення або повторне обчислення. Shuffle, збереження результатів і checkpoint можуть використовувати диск чи мережу; in-memory не означає відсутності I/O."
+    },
+    "en": {
+      "question": "What benefits and trade-offs does Spark’s in-memory execution have compared with classic MapReduce?",
+      "answer": "Reusing cached partitions reduces repeated reads and intermediate materialization, benefiting iterative algorithms and repeated queries. It consumes memory and incurs serialization and garbage-collection costs. Insufficient memory may require disk-backed persistence, eviction or recomputation. Shuffle, outputs and checkpoints can still use storage and networks; in-memory does not mean zero I/O."
+    },
+    "reportUk": "Перевага in-memory підходу полягає у повторному використанні вже матеріалізованих партицій без повторного повного читання джерела та частини проміжних записів. Це особливо корисно для ітерацій машинного навчання, повторних аналітичних запитів і розгалужених обчислень над тим самим набором. Класичні ланцюжки MapReduce частіше матеріалізують результати між окремими jobs. Проте збереження в пам’яті треба обирати за реальним повторним використанням: одноразова задача може не отримати вигоди. Обсяг пам’яті, об’єктні накладні витрати, серіалізація та garbage collection можуть обмежити результат. Persistence допускає дискові рівні й витіснення; lineage дозволяє повторне обчислення. Мережевий shuffle, checkpoint і вихідні файли не зникають. Тому коректно вимірювати конкретне навантаження, а не обіцяти універсальне кратне прискорення.",
+    "sources": [
+      {
+        "title": "Spark RDD guide",
+        "url": "https://spark.apache.org/docs/latest/rdd-programming-guide.html"
+      },
+      {
+        "title": "Spark cluster overview",
+        "url": "https://spark.apache.org/docs/latest/cluster-overview.html"
+      },
+      {
+        "title": "Spark tuning",
+        "url": "https://spark.apache.org/docs/latest/tuning.html"
+      }
+    ]
+  }
+]

@@ -12,3 +12,4 @@
 | 04 | [Агрегація продажів за категоріями](04-retail-category-analytics/Big_Data_04_Kosmachevskyi.docx) |
 | 05 | [Координація кластера через ZooKeeper](05-cluster-coordination/Big_Data_05_Kosmachevskyi.docx) |
 | 06 | [Візуальний аналіз міжнародної торгівлі](06-trade-visual-analytics/Big_Data_06_Kosmachevskyi.docx) |
+| М02 | [MapReduce та OLAP рейтингів магазинів](module-02-store-rating-analytics/Big_Data_Module_02_Kosmachevskyi.docx) |
