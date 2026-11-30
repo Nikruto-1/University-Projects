@@ -1,0 +1,8 @@
+bin
+obj
+results
+runtime
+zk-data
+.git
+*.docx
+*.doc

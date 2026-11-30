@@ -1,6 +1,6 @@
 # Методи та інформаційні технології обробки великих даних
 
-Проєкти з пакетної обробки файлів, пошуку спільних інтересів, перетворення кредитних даних та аналізу вимірювань IoT-сенсорів.
+Проєкти з пакетної обробки файлів, пошуку спільних інтересів, перетворення кредитних даних аналізу вимірювань IoT-сенсорів та координації worker через ZooKeeper.
 
 Гілка містить самостійні проєкти цієї дисципліни з вихідним кодом та описом реалізації.
 
@@ -10,6 +10,7 @@
 | 02 | Спільні інтереси користувачів MovieLens | C#, .NET 10, ASP.NET Core, локальний MapReduce, PLINQ, HTML, CSS, JavaScript | [02-movie-interest-neighbors](02-movie-interest-neighbors/) |
 | 03 | ETL аналіз споживчих кредитів | C#, .NET 10, ASP.NET Core, DuckDB SQL, System.Text.Json, Parquet/ZSTD, HTML, CSS, JavaScript | [03-loan-portfolio-etl](03-loan-portfolio-etl/) |
 | 04 | Агрегація продажів за категоріями — варіант 9 | C#, .NET 10, DuckDB SQL, Parquet/ZSTD | [04-retail-category-analytics](04-retail-category-analytics/) |
+| 05 | Координація кластера через ZooKeeper — варіант 9 | C#, .NET 10, Apache ZooKeeper 3.9.7, ZooKeeperNetEx | [05-cluster-coordination](05-cluster-coordination/) |
 | М01 | Аналіз вимірювань IoT-сенсорів | C#, .NET 10, ASP.NET Core, DuckDB SQL, Parquet/ZSTD, Parallel.For, HTML, CSS, JavaScript, SVG | [module-01-iot-sensor-analytics](module-01-iot-sensor-analytics/) |
 
 [Предмет на платформі](https://masters-hub-nikruto.vercel.app/#/courses/big-data-processing) · [University Projects](https://github.com/Nikruto-1/University-Projects/tree/main)
@@ -17,4 +18,4 @@
 Виконав **Микола Космачевський**.
 
 
-Роботи 01–04 і модуль 01 мають активні вебреалізації на платформі. Повний код і [готові звіти](reports/) зберігаються в цій гілці.
+Роботи 01–05 і модуль 01 мають активні вебреалізації на платформі. Повний код і [готові звіти](reports/) зберігаються в цій гілці.

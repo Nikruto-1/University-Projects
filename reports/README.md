@@ -10,3 +10,4 @@
 | 02 | [Спільні інтереси MovieLens](02-movie-interest-neighbors/Big_Data_02_Kosmachevskyi.docx) |
 | 03 | [ETL кредитного портфеля](03-loan-portfolio-etl/Big_Data_03_Kosmachevskyi.docx) |
 | 04 | [Агрегація продажів за категоріями](04-retail-category-analytics/Big_Data_04_Kosmachevskyi.docx) |
+| 05 | [Координація кластера через ZooKeeper](05-cluster-coordination/Big_Data_05_Kosmachevskyi.docx) |
