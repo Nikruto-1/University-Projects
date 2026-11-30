@@ -1,0 +1,24 @@
+{
+  "project": "05-cluster-coordination",
+  "status": "completed-verified",
+  "variant": 9,
+  "author": "Микола Космачевський",
+  "report": "Big_Data_05_Kosmachevskyi.docx",
+  "reportSha256": "85a42f971193c927520abbedd6a63fea644fb6ff9172a2cb899301646ed1035b",
+  "pages": 10,
+  "figures": 4,
+  "controlQuestions": 10,
+  "sourceCommit": "cc2ec85032bbc42cd4d51fb77f5cf38e0aeacfb2",
+  "portalCommit": "64a198bfda930eab9afa63dddbd43a4f02b1bd4e",
+  "applicationUrl": "https://masters-hub-nikruto.vercel.app/#/apps/05-cluster-coordination",
+  "passed": 20,
+  "failed": 0,
+  "membership": [
+    5,
+    3,
+    4
+  ],
+  "reportAccess": "Private repository permissions apply; the report is excluded from the public Vercel deployment.",
+  "implementation": "C#/.NET and ZooKeeperNetEx replace Python/Kazoo. Real Apache ZooKeeper 3.9.7, five separate OS worker processes and an isolated standalone server. Safe reads retry transient connection loss; ambiguous writes are not blindly replayed.",
+  "verifiedAt": "2026-11-30T12:04:48.954385+00:00"
+}

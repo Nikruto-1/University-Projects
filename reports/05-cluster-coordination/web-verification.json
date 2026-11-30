@@ -1,0 +1,121 @@
+{
+  "application": {
+    "passed": true,
+    "origin": "https://masters-hub-nikruto.vercel.app",
+    "checks": 20,
+    "membership": [
+      5,
+      3,
+      4
+    ],
+    "completed": 20,
+    "retried": 2,
+    "mobile": {
+      "inner": 390,
+      "scroll": 390
+    },
+    "errors": [],
+    "zipDownloaded": true,
+    "englishDefault": true,
+    "ukrainianSwitch": true,
+    "invalidOptionsRejected": true,
+    "concurrentRunRejected": null,
+    "concurrencyGuardScope": "per service instance, verified locally"
+  },
+  "portal": {
+    "passed": true,
+    "origin": "https://masters-hub-nikruto.vercel.app",
+    "activeProjects": 14,
+    "bigDataActive": 6,
+    "reportLink": "https://github.com/Nikruto-1/University-Projects/raw/refs/heads/big-data-processing/reports/05-cluster-coordination/Big_Data_05_Kosmachevskyi.docx",
+    "embeddedCompleted": 10,
+    "embeddedActive": 4,
+    "errors": []
+  },
+  "previousApplications": {
+    "passed": true,
+    "origin": "https://masters-hub-nikruto.vercel.app",
+    "activeProjects": 14,
+    "pages": [
+      {
+        "id": "05-cluster-coordination",
+        "status": 200
+      },
+      {
+        "id": "04-retail-category-analytics",
+        "status": 200
+      },
+      {
+        "id": "module-01-iot-sensor-analytics",
+        "status": 200
+      },
+      {
+        "id": "03-loan-portfolio-etl",
+        "status": 200
+      },
+      {
+        "id": "02-movie-interest-neighbors",
+        "status": 200
+      },
+      {
+        "id": "01-hdfs-batch-processing",
+        "status": 200
+      },
+      {
+        "id": "module-01-ebook-recommendations",
+        "status": 200
+      },
+      {
+        "id": "03-svd-book-recommendations",
+        "status": 200
+      },
+      {
+        "id": "02-book-collaborative-filtering",
+        "status": 200
+      },
+      {
+        "id": "01-programming-recommendations",
+        "status": 200
+      },
+      {
+        "id": "module-01-bee-production",
+        "status": 200
+      },
+      {
+        "id": "03-ant-colony-pavilion",
+        "status": 200
+      },
+      {
+        "id": "02-genetic-game-strategies",
+        "status": 200
+      },
+      {
+        "id": "01-swarm-intelligence",
+        "status": 200
+      }
+    ],
+    "checks": [
+      {
+        "app": "movie-interest-neighbors",
+        "equal": true,
+        "neighbors": 10,
+        "digest": "b08f9f580572e5147141b9f271e7492f28621e08eb7fed6cf8fd2a654f090957"
+      },
+      {
+        "app": "loan-portfolio-etl",
+        "completed": true,
+        "zip": true
+      },
+      {
+        "app": "iot-sensor-analytics",
+        "completed": true,
+        "zip": true
+      },
+      {
+        "app": "retail-category-analytics",
+        "completed": true,
+        "zip": true
+      }
+    ]
+  }
+}
