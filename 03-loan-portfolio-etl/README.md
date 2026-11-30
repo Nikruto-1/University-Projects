@@ -4,7 +4,7 @@ Portfolio Flow перетворює дані про клієнтів, креди
 
 **Дисципліна:** Методи та інформаційні технології обробки великих даних. **Варіант 9.**
 
-[Архів роботи на платформі](https://masters-hub-nikruto.vercel.app/#/projects/03-loan-portfolio-etl)
+[Відкрити застосунок](https://masters-hub-nikruto.vercel.app/#/apps/03-loan-portfolio-etl)
 
 ## Можливості
 
@@ -22,6 +22,4 @@ C#, .NET 10, ASP.NET Core, DuckDB SQL, System.Text.Json, Parquet/ZSTD, HTML, CSS
 
 Виконав **Микола Космачевський**.
 
-Вебверсію переведено в архів. Вихідний код збережено повністю; реалізацію виконано й перевірено.
-
-[Завантажити звіт](../reports/03-loan-portfolio-etl/Big_Data_03_Kosmachevskyi.docx) · [Результати попередніх перевірок](../reports/03-loan-portfolio-etl/verification.json). Доступ до звіту потребує дозволу на приватний репозиторій.
+[Завантажити звіт](../reports/03-loan-portfolio-etl/Big_Data_03_Kosmachevskyi.docx) · [Результати перевірок](../reports/03-loan-portfolio-etl/verification.json). Доступ до звіту потребує дозволу на приватний репозиторій.

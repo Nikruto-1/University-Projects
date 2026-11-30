@@ -4,7 +4,7 @@
 
 **Дисципліна:** Методи та інформаційні технології обробки великих даних. **Варіант 9.**
 
-[Архів роботи на платформі](https://masters-hub-nikruto.vercel.app/#/projects/01-hdfs-batch-processing)
+[Відкрити застосунок](https://masters-hub-nikruto.vercel.app/#/apps/01-hdfs-batch-processing)
 
 ## Можливості
 
@@ -22,6 +22,4 @@ C#, .NET 8, ASP.NET Core, Apache Hadoop 3.3.6, WebHDFS, Hadoop Streaming, Docker
 
 Виконав **Микола Космачевський**.
 
-Вебверсію переведено в архів. Вихідний код збережено повністю; реалізацію виконано й перевірено.
-
-[Завантажити звіт](../reports/01-hdfs-batch-processing/Big_Data_01_Kosmachevskyi.docx) · [Результати попередніх перевірок](../reports/01-hdfs-batch-processing/verification.json). Доступ до звіту потребує дозволу на приватний репозиторій.
+[Завантажити звіт](../reports/01-hdfs-batch-processing/Big_Data_01_Kosmachevskyi.docx) · [Результати перевірок](../reports/01-hdfs-batch-processing/verification.json). Доступ до звіту потребує дозволу на приватний репозиторій.
