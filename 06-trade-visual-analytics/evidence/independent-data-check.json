@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "allWdiRecordsMatchOriginalApi": true,
+  "countryYears": 11818,
+  "scalarObservations": 31688,
+  "tradePctRecords": 8719,
+  "witsRecords": 2933,
+  "usCanada2023": {
+    "rawThousandsUsd": 352760090.331,
+    "normalizedUsd": 352760090331
+  },
+  "unavailableReporters": [
+    {
+      "reporter": "BGD",
+      "url": "https://wits.worldbank.org/API/V1/SDMX/V21/datasource/tradestats-trade/reporter/bgd/year/2023/partner/all/product/Total/indicator/XPRT-TRD-VL?format=JSON",
+      "status": 404,
+      "reason": "No response data for the requested reporter/year. Not imputed."
+    },
+    {
+      "reporter": "RWA",
+      "url": "https://wits.worldbank.org/API/V1/SDMX/V21/datasource/tradestats-trade/reporter/rwa/year/2023/partner/all/product/Total/indicator/XPRT-TRD-VL?format=JSON",
+      "status": 404,
+      "reason": "No response data for the requested reporter/year. Not imputed."
+    },
+    {
+      "reporter": "NPL",
+      "url": "https://wits.worldbank.org/API/V1/SDMX/V21/datasource/tradestats-trade/reporter/npl/year/2023/partner/all/product/Total/indicator/XPRT-TRD-VL?format=JSON",
+      "status": 404,
+      "reason": "No response data for the requested reporter/year. Not imputed."
+    }
+  ],
+  "snapshotSha256": "b49dca9cfe74b908af6c2629b3e0b5957e522d4659695ea8ee7ea9a65ef16862"
+}

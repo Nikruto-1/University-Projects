@@ -11,6 +11,7 @@
 | 03 | ETL аналіз споживчих кредитів | C#, .NET 10, ASP.NET Core, DuckDB SQL, System.Text.Json, Parquet/ZSTD, HTML, CSS, JavaScript | [03-loan-portfolio-etl](03-loan-portfolio-etl/) |
 | 04 | Агрегація продажів за категоріями — варіант 9 | C#, .NET 10, DuckDB SQL, Parquet/ZSTD | [04-retail-category-analytics](04-retail-category-analytics/) |
 | 05 | Координація кластера через ZooKeeper — варіант 9 | C#, .NET 10, Apache ZooKeeper 3.9.7, ZooKeeperNetEx | [05-cluster-coordination](05-cluster-coordination/) |
+| 06 | Візуальний аналіз міжнародної торгівлі — варіант 9 | C#, .NET 10, ASP.NET Core, D3.js, World Bank WDI/WITS | [06-trade-visual-analytics](06-trade-visual-analytics/) |
 | М01 | Аналіз вимірювань IoT-сенсорів | C#, .NET 10, ASP.NET Core, DuckDB SQL, Parquet/ZSTD, Parallel.For, HTML, CSS, JavaScript, SVG | [module-01-iot-sensor-analytics](module-01-iot-sensor-analytics/) |
 
 [Предмет на платформі](https://masters-hub-nikruto.vercel.app/#/courses/big-data-processing) · [University Projects](https://github.com/Nikruto-1/University-Projects/tree/main)
@@ -18,4 +19,4 @@
 Виконав **Микола Космачевський**.
 
 
-Роботи 01–05 і модуль 01 мають активні вебреалізації на платформі. Повний код і [готові звіти](reports/) зберігаються в цій гілці.
+Роботи 01–06 і модуль 01 мають активні вебреалізації на платформі. Повний код і [готові звіти](reports/) зберігаються в цій гілці.
