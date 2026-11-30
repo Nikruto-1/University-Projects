@@ -1,0 +1,105 @@
+{
+  "application": {
+    "passed": true,
+    "origin": "https://masters-hub-nikruto.vercel.app",
+    "defaultResult": {
+      "title": "Retail Lens — Category analytics",
+      "metrics": "Revenue\n↗\n2,250,080.00\ncurrency units\nReceipts\n▤\n900\ndistinct transaction IDs\nAverage receipt\n∅\n2,500.09\ntotal revenue / receipts\nUnique customers\n♧\n80\ndistinct IDs in selected sales",
+      "rows": 4
+    },
+    "mobile": {
+      "inner": 390,
+      "scroll": 390
+    },
+    "errors": [],
+    "screenshots": 7,
+    "zipDownloaded": true,
+    "languageSwitch": true,
+    "invalidDateRejected": true
+  },
+  "portal": {
+    "passed": true,
+    "origin": "https://masters-hub-nikruto.vercel.app",
+    "activeProjects": 13,
+    "bigDataActive": 5,
+    "privateReportLink": "https://github.com/Nikruto-1/University-Projects/raw/refs/heads/big-data-processing/reports/01-hdfs-batch-processing/Big_Data_01_Kosmachevskyi.docx",
+    "embeddedRevenue": 2250080,
+    "errors": []
+  },
+  "existingApplications": {
+    "passed": true,
+    "pages": [
+      {
+        "id": "01-hdfs-batch-processing",
+        "status": 200
+      },
+      {
+        "id": "01-programming-recommendations",
+        "status": 200
+      },
+      {
+        "id": "01-swarm-intelligence",
+        "status": 200
+      },
+      {
+        "id": "02-book-collaborative-filtering",
+        "status": 200
+      },
+      {
+        "id": "02-genetic-game-strategies",
+        "status": 200
+      },
+      {
+        "id": "02-movie-interest-neighbors",
+        "status": 200
+      },
+      {
+        "id": "03-ant-colony-pavilion",
+        "status": 200
+      },
+      {
+        "id": "03-loan-portfolio-etl",
+        "status": 200
+      },
+      {
+        "id": "03-svd-book-recommendations",
+        "status": 200
+      },
+      {
+        "id": "04-retail-category-analytics",
+        "status": 200
+      },
+      {
+        "id": "module-01-bee-production",
+        "status": 200
+      },
+      {
+        "id": "module-01-ebook-recommendations",
+        "status": 200
+      },
+      {
+        "id": "module-01-iot-sensor-analytics",
+        "status": 200
+      }
+    ],
+    "movie": {
+      "equal": true,
+      "neighbors": 10,
+      "digest": "b08f9f580572e5147141b9f271e7492f28621e08eb7fed6cf8fd2a654f090957"
+    },
+    "loan": {
+      "completed": true,
+      "archive": true
+    },
+    "sensor": {
+      "completed": true,
+      "archive": true
+    },
+    "hdfs": {
+      "lines": 3,
+      "job": "job_local1305335939_0001",
+      "state": "SUCCEEDED",
+      "buildChecks": 13
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "project": "04-retail-category-analytics",
+  "status": "completed-verified",
+  "variant": 9,
+  "author": "Микола Космачевський",
+  "report": "Big_Data_04_Kosmachevskyi.docx",
+  "reportSha256": "84ab845a27427cf576279dfe859d03125de0e501e658af9c20aae140bac0303b",
+  "pages": 11,
+  "figures": 5,
+  "controlQuestions": 10,
+  "sourceCommit": "6001a9566e770759efe69f61c30b5f3833bc8a20",
+  "portalCommit": "fb1401c8930272dcd7d489018c627606046e5af0",
+  "productionDeployment": "dpl_DxPwx9wDahh7c3spfVG1QB2GD9pe",
+  "applicationUrl": "https://masters-hub-nikruto.vercel.app/#/apps/04-retail-category-analytics",
+  "verification": "verification.json",
+  "webVerification": "web-verification.json",
+  "passed": 29,
+  "failed": 0,
+  "reportAccess": "Private repository permissions apply; the report is excluded from the public deployment.",
+  "implementation": "Instructor-approved C#/.NET analogue: DuckDB SQL, actual Parquet/ZSTD date partitions, ASP.NET Core. Reference HiveQL is included but is not claimed to have been executed in Hive.",
+  "verifiedAt": "2026-11-30T01:53:43.986103+00:00"
+}
