@@ -1,0 +1,112 @@
+[
+  {
+    "number": 1,
+    "uk": {
+      "question": "Що таке гібридний алгоритм обчислювального інтелекту і в чому полягає його основна перевага порівняно з використанням одного методу?",
+      "answer": "Гібрид поєднує різні методи в одній схемі, наприклад поліном описує гладку частину залежності, нейромережа — залишок, а GA обирає структуру й вагу. Можна поєднати сильні сторони компонентів, але перевагу потрібно перевіряти на незалежних даних; сам факт поєднання не гарантує кращої точності."
+    },
+    "en": {
+      "question": "What is a hybrid computational-intelligence algorithm and its main advantage?",
+      "answer": "A hybrid combines distinct methods in one system. Here a polynomial models structure, a neural network fits residuals, and GA selects the degree and residual weight. Complementary components may help, but improvement must be measured on unseen data."
+    }
+  },
+  {
+    "number": 2,
+    "uk": {
+      "question": "Які типи архітектурного поєднання алгоритмів виділяють у гібридних системах і чим вони відрізняються?",
+      "answer": "Послідовна архітектура передає результат одного етапу наступному, паралельна агрегує виходи кількох моделей, ієрархічна має керуючий рівень над нижчими компонентами. У Market Weave послідовно навчається регресія й залишкова мережа, їхні виходи додаються, а GA керує вибором за validation. Це не спільне енд-ту-енд навчання всіх параметрів."
+    },
+    "en": {
+      "question": "Which architectural integration types exist, and how do they differ?",
+      "answer": "Sequential architectures pass outputs between stages; parallel architectures aggregate model outputs; hierarchical architectures use a coordinating level. Market Weave trains polynomial and residual stages, sums their outputs, and uses GA to select their composition on validation."
+    }
+  },
+  {
+    "number": 3,
+    "uk": {
+      "question": "Яким чином нечітка логіка може бути поєднана з генетичними алгоритмами для підвищення точності моделей?",
+      "answer": "Хромосома може кодувати центри й ширини функцій належності та ваги правил. Пристосованість оцінюється за помилкою на виділених даних. Відбір, схрещування й мутація змінюють параметри. Практичний код методички використовує гауссові активації та зважені одиничні виходи; це не повна Мамдані-система з окремою дефазифікацією."
+    },
+    "en": {
+      "question": "How can fuzzy logic be combined with genetic algorithms?",
+      "answer": "A chromosome can encode membership centres, widths and rule weights. Selection, crossover and mutation search for lower prediction loss. The actual supplied code uses Gaussian activations with weighted singleton outputs rather than a complete Mamdani inference system."
+    }
+  },
+  {
+    "number": 4,
+    "uk": {
+      "question": "Опишіть приклад використання ройового інтелекту у комбінації з нейронними мережами Які переваги такої інтеграції?",
+      "answer": "У прикладі PSO частинка кодує 121 вагу мережі 10–10–1. Швидкість залежить від інерції 0,7, особистого найкращого та глобального найкращого з коефіцієнтами 1,5. Метод не потребує градієнта, проте скінченний рій не гарантує виходу з усіх локальних мінімумів і може бути обчислювально дорогим."
+    },
+    "en": {
+      "question": "How can swarm intelligence be combined with neural networks?",
+      "answer": "The energy example encodes all 121 weights of a 10–10–1 network in each PSO particle. Inertia is 0.7 and cognitive/social coefficients are 1.5. It is gradient-free, but finite PSO neither guarantees global optimality nor eliminates every local minimum."
+    }
+  },
+  {
+    "number": 5,
+    "uk": {
+      "question": "Що означає глибока інтеграція компонентів у гібридній системі та які переваги вона дає?",
+      "answer": "Глибока інтеграція означає спільну адаптаційну логіку або узгоджене навчання параметрів компонентів, а не лише обмін готовими прогнозами. Це може підвищити узгодженість, але ускладнює навчання, перевірку й пояснення. Поточна модель має поетапне навчання та зовнішню селекцію GA; називати її повністю спільно навченою було б неточно."
+    },
+    "en": {
+      "question": "What is deep integration, and what can it offer?",
+      "answer": "Deep integration shares adaptation or joint parameter training rather than merely exchanging outputs. It can improve coordination while making validation and interpretation harder. The implemented staged fitting with outer GA selection is not claimed to be fully joint end-to-end training."
+    }
+  },
+  {
+    "number": 6,
+    "uk": {
+      "question": "Наведіть приклад практичної задачі, де ефективно застосовуються еволюційні алгоритми разом із поліноміальною регресією",
+      "answer": "У прогнозуванні енергоспоживання еволюційний алгоритм обирає степені полінома, а коефіцієнти оцінюються за навчальними даними. У фінансовому варіанті GA також обирає поліноміальний степінь та вагу нейронної корекції. Коефіцієнти потрібно зберігати після fit: випадкові числа у predict не є навченим прогнозом."
+    },
+    "en": {
+      "question": "Give an example combining evolution with polynomial regression.",
+      "answer": "Evolution can select polynomial degrees for energy forecasting while regression estimates coefficients. The market variant also evolves polynomial degree and neural residual weight. Fitted coefficients must persist into prediction; generating random coefficients in predict is a source defect."
+    }
+  },
+  {
+    "number": 7,
+    "uk": {
+      "question": "Які метрики оцінки ефективності гібридних моделей використовуються у задачах прогнозування?",
+      "answer": "Для прогнозу застосовано RMSE, MAE, R², RMSE логарифмічних доходностей і точність напряму. R² може бути від’ємним. Окремо оцінюються час навчання, дохідність після двох комісій, просідання й активність стратегії. Високий R² цін без переваги над прогнозом останньої ціни не доводить корисності торгівлі."
+    },
+    "en": {
+      "question": "Which metrics evaluate forecasting hybrids?",
+      "answer": "Use RMSE, MAE, R², log-return RMSE and direction accuracy. R² can be negative. Training time, after-fee strategy return, drawdown and activity measure different aspects. High price R² alone does not establish a useful trading edge over persistence."
+    }
+  },
+  {
+    "number": 8,
+    "uk": {
+      "question": "Як поєднання адаптивних і оптимізаційних компонентів впливає на стійкість інтелектуальної системи до шуму та невизначеності в даних?",
+      "answer": "Регуляризація, обмеження складності та добір за validation можуть зменшити перенавчання. Популяційний пошук дає різні кандидати, але може підібрати й шум. Потрібні незалежний test, часовий порядок та перевірка чутливості. Синтетичний експеримент не доводить стійкості до реальних ринкових зламів чи невідомої невизначеності."
+    },
+    "en": {
+      "question": "How can adaptive and optimization components affect noise robustness?",
+      "answer": "Regularization, bounded complexity and validation can reduce overfitting. Population search explores candidates but can also fit noise. An untouched chronological test and sensitivity checks remain necessary. Synthetic results do not prove robustness to real market regime shifts."
+    }
+  },
+  {
+    "number": 9,
+    "uk": {
+      "question": "Чим відрізняються послідовна і паралельна інтеграція алгоритмів у гібридних моделях і коли доцільно застосовувати кожну з них?",
+      "answer": "Послідовне поєднання доречне, коли наступний компонент виправляє залишкову помилку попереднього або використовує підготовлені ним ознаки. Паралельне доречне для незалежних моделей із подальшим агрегуванням. Потрібно відокремлювати етапи fit, добору та оцінювання; проста сума моделей сама по собі не усуває витік майбутніх даних."
+    },
+    "en": {
+      "question": "How do sequential and parallel integration differ, and when are they useful?",
+      "answer": "Sequential integration fits when a later stage corrects residuals or uses prepared features; parallel integration suits separately fitted models whose outputs are combined. Both need separate fitting, selection and evaluation. Aggregation does not prevent future-data leakage by itself."
+    }
+  },
+  {
+    "number": 10,
+    "uk": {
+      "question": "Які ключові фактори слід враховувати при виборі комбінації алгоритмів для створення гібридної системи обчислювального інтелекту у конкретній науково-практичній задачі?",
+      "answer": "Слід враховувати тип цілі, обсяг і часову структуру даних, шум, пояснюваність, доступний час і пам’ять, спосіб інтеграції, базові методи та чесний протокол перевірки. Для стратегії також важливі момент доступності сигналу, ціна виконання, комісії та обмежений клас правил. Оптимум за validation не є гарантією прибутку на test."
+    },
+    "en": {
+      "question": "Which factors determine a suitable hybrid for a practical task?",
+      "answer": "Consider target, data size and chronology, noise, interpretability, compute, integration design, baselines and evaluation protocol. Trading also requires signal timing, executable prices, fees and a defined rule class. A validation optimum is not a guarantee of test profitability."
+    }
+  }
+]

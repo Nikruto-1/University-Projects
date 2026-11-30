@@ -11,6 +11,7 @@
 | 03 | Мурашина оптимізація переміщень у павільйоні | C#, .NET 8, ASP.NET Core, HTML, CSS, JavaScript, SVG | [03-ant-colony-pavilion](03-ant-colony-pavilion/) |
 | 04 | Імітація відпалу для безпечного шляху робота — варіант 9 | C#, .NET 10, ASP.NET Core, SA, GA, SVG | [04-robot-path-annealing](04-robot-path-annealing/) |
 | 05 | Імунні мережі для скорочення розмірності — варіант 9 | C#, .NET 10, aiNet, Sammon, PCA, SVG | [05-immune-dimensionality](05-immune-dimensionality/) |
+| 06 | Гібридне прогнозування фінансових ринків — варіант 9 | C#, .NET 10, GA, MLP, polynomial ridge, SVG | [06-hybrid-market-forecasting](06-hybrid-market-forecasting/) |
 | М01 | Оптимізація прибутку виробництва | C#, .NET 8, ASP.NET Core, Artificial Bee Colony, HTML, CSS, JavaScript, SVG | [module-01-bee-production](module-01-bee-production/) |
 
 [Предмет на платформі](https://masters-hub-nikruto.vercel.app/#/courses/computational-technologies) · [University Projects](https://github.com/Nikruto-1/University-Projects/tree/main)

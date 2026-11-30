@@ -6,3 +6,4 @@
 | --- | --- |
 | 04 | [Імітація відпалу для шляху робота](04-robot-path-annealing/Report_04_Variant_09_Kosmachevskyi.docx) |
 | 05 | [Імунні мережі для скорочення розмірності](05-immune-dimensionality/Report_05_Variant_09_Kosmachevskyi.docx) |
+| 06 | [Гібридне прогнозування фінансових ринків](06-hybrid-market-forecasting/Report_06_Variant_09_Kosmachevskyi.docx) |
