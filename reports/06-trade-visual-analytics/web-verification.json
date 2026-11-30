@@ -1,0 +1,146 @@
+{
+  "application": {
+    "passed": true,
+    "url": "https://masters-hub-nikruto.vercel.app/apps/trade-visual-analytics/",
+    "snapshotSha256": "b49dca9cfe74b908af6c2629b3e0b5957e522d4659695ea8ee7ea9a65ef16862",
+    "backendChecks": 25,
+    "englishDefault": true,
+    "ukrainian": true,
+    "incomeFilter": true,
+    "emptyFilter": true,
+    "zoom": true,
+    "mobile390": true,
+    "errors": [],
+    "downloads": [
+      {
+        "chart": "comparison",
+        "name": "trade-atlas-comparison-2023-uk.png",
+        "bytes": 162788,
+        "width": 2000,
+        "height": 1040
+      },
+      {
+        "chart": "sankey",
+        "name": "trade-atlas-sankey-2023-uk.png",
+        "bytes": 908845,
+        "width": 2000,
+        "height": 1220
+      },
+      {
+        "chart": "sunburst",
+        "name": "trade-atlas-sunburst-2023-uk.png",
+        "bytes": 519458,
+        "width": 2000,
+        "height": 1220
+      }
+    ]
+  },
+  "portal": {
+    "passed": true,
+    "origin": "https://masters-hub-nikruto.vercel.app",
+    "activeProjects": 15,
+    "bigDataActive": 7,
+    "reportLink": "https://github.com/Nikruto-1/University-Projects/raw/refs/heads/big-data-processing/reports/06-trade-visual-analytics/Big_Data_06_Kosmachevskyi.docx",
+    "tradeEmbeddedFilter": true,
+    "priorClusterCompleted": 10,
+    "priorClusterActive": 4,
+    "errors": []
+  },
+  "previousApplications": {
+    "passed": true,
+    "origin": "https://masters-hub-nikruto.vercel.app",
+    "activePages": 15,
+    "pages": [
+      {
+        "id": "06-trade-visual-analytics",
+        "status": 200
+      },
+      {
+        "id": "05-cluster-coordination",
+        "status": 200
+      },
+      {
+        "id": "04-retail-category-analytics",
+        "status": 200
+      },
+      {
+        "id": "module-01-iot-sensor-analytics",
+        "status": 200
+      },
+      {
+        "id": "03-loan-portfolio-etl",
+        "status": 200
+      },
+      {
+        "id": "02-movie-interest-neighbors",
+        "status": 200
+      },
+      {
+        "id": "01-hdfs-batch-processing",
+        "status": 200
+      },
+      {
+        "id": "module-01-ebook-recommendations",
+        "status": 200
+      },
+      {
+        "id": "03-svd-book-recommendations",
+        "status": 200
+      },
+      {
+        "id": "02-book-collaborative-filtering",
+        "status": 200
+      },
+      {
+        "id": "01-programming-recommendations",
+        "status": 200
+      },
+      {
+        "id": "module-01-bee-production",
+        "status": 200
+      },
+      {
+        "id": "03-ant-colony-pavilion",
+        "status": 200
+      },
+      {
+        "id": "02-genetic-game-strategies",
+        "status": 200
+      },
+      {
+        "id": "01-swarm-intelligence",
+        "status": 200
+      }
+    ],
+    "checks": [
+      {
+        "app": "movie-interest-neighbors",
+        "equal": true,
+        "digest": "b08f9f580572e5147141b9f271e7492f28621e08eb7fed6cf8fd2a654f090957"
+      },
+      {
+        "app": "loan-portfolio-etl",
+        "completed": true,
+        "zip": true
+      },
+      {
+        "app": "iot-sensor-analytics",
+        "completed": true,
+        "zip": true
+      },
+      {
+        "app": "retail-category-analytics",
+        "completed": true,
+        "zip": true
+      },
+      {
+        "app": "cluster-coordination",
+        "health": true
+      },
+      {
+        "app": "trade-visual-analytics",
+        "checks": 25
+      }
+    ]
+  }
+}
