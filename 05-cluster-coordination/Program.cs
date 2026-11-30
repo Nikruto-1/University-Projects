@@ -1,5 +1,4 @@
 using System.Text.Json;
-using Microsoft.Extensions.FileProviders;
 
 namespace ClusterCoordination;
 
@@ -36,9 +35,12 @@ public static class Program
     public static void MapEndpoints(WebApplication app, string prefix, string staticFolder, string evidenceFolder, string workerCommand = "worker")
     {
         Experiment.ChildCommand = workerCommand;
-        var files = new PhysicalFileProvider(staticFolder);
-        app.UseDefaultFiles(new DefaultFilesOptions { FileProvider = files, RequestPath = prefix });
-        app.UseStaticFiles(new StaticFileOptions { FileProvider = files, RequestPath = prefix });
+        var routes = app.MapGroup(prefix);
+        foreach (var (name, mime) in new[] { ("index.html", "text/html; charset=utf-8"), ("app.js", "text/javascript; charset=utf-8"), ("style.css", "text/css; charset=utf-8") })
+        {
+            var file = Path.Combine(staticFolder, name);
+            routes.MapGet(name == "index.html" ? "/" : "/" + name, () => Results.File(file, mime));
+        }
         var group = app.MapGroup(prefix + "/api");
         var gate = new SemaphoreSlim(1, 1);
         group.MapGet("/config", () => new { defaults = new RunOptions(), variant = 9, workers = 5, expectedMembership = new[] { 5, 3, 4 }, server = "Apache ZooKeeper 3.9.7", client = "ZooKeeperNetEx 3.4.12.4", runtime = ".NET 10", isolatedRun = true });
