@@ -5,3 +5,4 @@
 | № | Звіт |
 | --- | --- |
 | 04 | [Імітація відпалу для шляху робота](04-robot-path-annealing/Report_04_Variant_09_Kosmachevskyi.docx) |
+| 05 | [Імунні мережі для скорочення розмірності](05-immune-dimensionality/Report_05_Variant_09_Kosmachevskyi.docx) |

@@ -1,0 +1,30 @@
+{
+  "wine": {
+    "source": "https://archive.ics.uci.edu/dataset/109/wine",
+    "download": "https://archive.ics.uci.edu/static/public/109/wine.zip",
+    "citation": "Aeberhard, S. & Forina, M. (1992). Wine [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5PC7J",
+    "license": "CC BY 4.0",
+    "records": 178,
+    "features": 13,
+    "classes": 3,
+    "classUsage": "Display only; not a feature or an immune/PCA training target."
+  },
+  "example": {
+    "source": "Supplied assignment NumPy RandomState(42) Gaussian generator",
+    "records": 1000,
+    "features": 5,
+    "normal": 800,
+    "fraud": 200,
+    "train": 700,
+    "test": 300,
+    "numpyVersion": "2.3.5",
+    "description": "Exact generated raw rows and source stratified split retained. Gaussian amounts/hours can be outside physical ranges; these are synthetic teaching observations, not real bank transactions."
+  },
+  "files": {
+    "example-split.json": "2f02d4759f878da798a2c6ebfbd5170d38aeaf72e1e70f1631b1925db3f591db",
+    "transactions.csv": "85cf2e13c6a8ba246803dff24fb7688815698bcc1e83851abc3998d784f11bbb",
+    "wine.data": "6be6b1203f3d51df0b553a70e57b8a723cd405683958204f96d23d7cd6aea659",
+    "wine.names": "f1b84f2ef845e0bdebf13e14fa7a213e56de4f1baa40c5974dbd1ee51c5ae710",
+    "numeric-reference.json": "e8cdd66492c54ebed56eae19d7195e822c1780041710331c8a4bf8d00871e7d2"
+  }
+}

@@ -1,0 +1,112 @@
+[
+  {
+    "number": 1,
+    "uk": {
+      "question": "У чому полягає основна ідея біологічного прототипу штучних імунних систем і як вона переноситься у математичні моделі.",
+      "answer": "Біологічний прототип поєднує розпізнавання антигенів, добір ефективних клітин, клонування, мутації, пригнічення й пам’ять. У математичній моделі антиген і антитіло — вектори, афінність — числова міра подібності. Це обчислювальна аналогія, а не точна модель біології. Тут aiNet навчає прототипи ознак, а окреме відображення Семмона формує дві координати."
+    },
+    "en": {
+      "question": "What is the biological analogy behind artificial immune systems and its mathematical interpretation?",
+      "answer": "The analogy combines recognition, selection, cloning, mutation, suppression and memory. Antigens and antibodies become vectors and affinity is a numerical similarity. It is not a faithful simulation of biology. Here aiNet learns feature-space prototypes; a separate Sammon mapping supplies the two coordinates."
+    }
+  },
+  {
+    "number": 2,
+    "uk": {
+      "question": "Яке призначення має механізм негативного відбору в контексті виявлення аномалій у штучних імунних мережах.",
+      "answer": "Негативний відбір вилучає детектори, які надто близькі до відомих нормальних self-зразків. Решта мають реагувати на non-self. Важливі покриття простору й пороги, а не лише кількість детекторів. У прикладі детектори перевіряються проти нормальних навчальних транзакцій; віддалені нові аномалії можуть залишитися непокритими."
+    },
+    "en": {
+      "question": "What does negative selection do in anomaly detection?",
+      "answer": "Negative selection discards detectors that match known normal self examples. Remaining detectors should cover non-self regions. Coverage and thresholds matter as much as detector count; unseen anomalies outside their coverage can be missed."
+    }
+  },
+  {
+    "number": 3,
+    "uk": {
+      "question": "Як відбувається процес клонального відбору та яку роль відіграють мутації у підвищенні афінності антитіл до антигенів.",
+      "answer": "Клональний відбір оцінює афінність, розмножує відібрані антитіла й змінює клони мутаціями. Мутація зазвичай слабша за високої афінності й сильніша за низької. Після повторної оцінки зберігаються кращі кандидати. У наданому CSA порядок обрізання списку населення також впливає на різноманіття; цю особливість прикладу збережено."
+    },
+    "en": {
+      "question": "How do clonal selection and mutation improve affinity?",
+      "answer": "Selected high-affinity antibodies are cloned and mutated, then reevaluated. High affinity usually reduces mutation strength. The supplied CSA also truncates its generated population by order; that source behaviour is retained and documented."
+    }
+  },
+  {
+    "number": 4,
+    "uk": {
+      "question": "Яким чином у моделі aiNet реалізується принцип взаємного пригнічення антитіл і яку мету він переслідує.",
+      "answer": "У aiNet схожі антитіла конкурують. У нашій моделі мережеве пригнічення залишає клітини з попарною відстанню не меншою за заданий радіус. Після цього ліміт пам’яті застосовує додатковий відбір різноманітних представників. Пригнічення зменшує надлишковість, але великий поріг може втратити локальну структуру; це не саме по собі скорочення кількості ознак."
+    },
+    "en": {
+      "question": "How does aiNet suppression work, and why is it used?",
+      "answer": "Similar antibodies compete. This implementation keeps cells at least the suppression radius apart, then applies a separate diversity-based memory cap. A large radius may lose local structure. Reducing the number of cells alone does not reduce feature dimensionality."
+    }
+  },
+  {
+    "number": 5,
+    "uk": {
+      "question": "У чому полягає різниця між імунною пам’яттю та короткочасною реакцією системи на нові антигени.",
+      "answer": "Пам’ять зберігає відібрані представлення для наступних входів, короткочасна реакція — відповідь на поточний зразок. Тут навчена мережа й координати її прототипів заморожуються перед обробкою test. Кожна нова точка відображається щодо них незалежно; тестові дані не оновлюють пам’ять."
+    },
+    "en": {
+      "question": "How does immune memory differ from a short-lived response?",
+      "answer": "Memory retains representations for future inputs; a short-lived response concerns one sample. The learned network and landmark map are frozen before test transformation. Each query is transformed independently without updating the memory."
+    }
+  },
+  {
+    "number": 6,
+    "uk": {
+      "question": "Які фактори впливають на обчислювальну складність алгоритмів штучних імунних мереж при збільшенні розміру вхідних даних.",
+      "answer": "Витрати зростають із кількістю зразків, ознак, клітин, клонів та ітерацій. Попарне пригнічення може бути квадратичним за кількістю кандидатів. Відображення Семмона також порівнює пари прототипів; нова точка має обчислювати відстані до них. Кап пам’яті, векторизація й індекси сусідів можуть допомогти, але їхню користь потрібно вимірювати."
+    },
+    "en": {
+      "question": "Which factors determine computational complexity as data grows?",
+      "answer": "Samples, features, cells, clones and iterations determine cost. Pairwise suppression can be quadratic. Sammon compares landmark pairs, and query transformation uses distances to the fixed landmarks. Resource caps and neighbour indexes may help, but performance should be measured."
+    }
+  },
+  {
+    "number": 7,
+    "uk": {
+      "question": "Як визначається афінність у математичній моделі та чому вибір функції відстані є критичним для результатів навчання.",
+      "answer": "У роботі використано афінність 1/(1+евклідова відстань) у стандартизованому просторі. Більша подібність означає більшу афінність. Без масштабування ознаки з великими одиницями домінують. Параметри масштабування оцінюються лише на train; інша метрика змінює сусідство, клональний добір і результати пригнічення."
+    },
+    "en": {
+      "question": "How is affinity defined, and why does the distance function matter?",
+      "answer": "Affinity is 1/(1+Euclidean distance) after standardization. Large-unit features would otherwise dominate. Scale statistics use train only. Changing the metric changes neighbourhoods, clone selection and suppression."
+    }
+  },
+  {
+    "number": 8,
+    "uk": {
+      "question": "Які переваги мають імунні алгоритми порівняно з традиційними методами оптимізації у задачах з неповними або шумними даними.",
+      "answer": "Популяція прототипів і контроль різноманіття можуть зберігати кілька локальних представлень та допомагати адаптації. Проте перевага над іншими методами не гарантована. Шум може створювати зайві клітини, а пропуски потребують окремої обробки. У вибраному Wine пропусків немає; ця реалізація не заявляє автоматичної роботи з NaN або універсальної стійкості."
+    },
+    "en": {
+      "question": "What advantages and limitations do immune methods have with noisy or incomplete data?",
+      "answer": "Diverse prototypes can support multiple local representations and adaptation, but do not guarantee superiority. Noise may create redundant cells and missing values need a separate policy. Wine has no missing values; automatic NaN handling and universal robustness are not claimed."
+    }
+  },
+  {
+    "number": 9,
+    "uk": {
+      "question": "Як реалізується принцип толерантності до власних елементів системи у процесі формування імунної моделі.",
+      "answer": "Толерантність означає пригнічення неправильної реакції на self. У NSA кандидат відкидається, коли він ближче self_radius до нормального навчального прикладу. Це спирається на якість і представність self-даних. Помилково включені аномалії або непокриті нормальні режими змінюють хибні спрацювання; повна біологічна толерантність не моделюється."
+    },
+    "en": {
+      "question": "How is tolerance to self implemented?",
+      "answer": "NSA rejects a detector when it is within self_radius of a normal training row. Correct tolerance depends on representative and correctly labelled self data. It is a computational mechanism rather than a complete model of biological tolerance."
+    }
+  },
+  {
+    "number": 10,
+    "uk": {
+      "question": "Яким чином можна поєднати штучні імунні мережі з іншими підходами обчислювального інтелекту для створення гібридних адаптивних систем.",
+      "answer": "Імунні мережі можна поєднувати з нейронними моделями, еволюційним пошуком, лісами для аномалій чи геометричними відображеннями. Треба явно розділяти внесок кожного етапу та уникати використання test при навчанні. Тут оцінюється композиція aiNet–Sammon проти PCA; 2D-відображення забезпечує Sammon, а не лише зменшення числа клітин aiNet."
+    },
+    "en": {
+      "question": "How can immune networks form hybrid adaptive systems?",
+      "answer": "Immune methods can combine with neural, evolutionary, anomaly-detection or geometric methods. Separate each stage’s contribution and keep test data out of fitting. This project evaluates aiNet–Sammon against PCA, explicitly attributing the nonlinear two-coordinate readout to Sammon."
+    }
+  }
+]

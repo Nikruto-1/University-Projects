@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "origin": "http://127.0.0.1:5086",
+  "backendChecks": 36,
+  "records": 178,
+  "inputDimensions": 13,
+  "outputDimensions": 2,
+  "train": 124,
+  "test": 54,
+  "modelRuns": 6,
+  "independentJsMetrics": true,
+  "studyConfigurations": 9,
+  "studyRepeats": 3,
+  "standardDeviationBars": 9,
+  "exampleAlgorithms": 3,
+  "exampleProtocols": 2,
+  "exampleTestRows": 300,
+  "independentConfusionsAndAuc": true,
+  "theoryQuestions": 10,
+  "languageSwitch": true,
+  "downloads": [
+    "JSON",
+    "CSV",
+    "UCI data"
+  ],
+  "mobileWidth": 390,
+  "mobileOverflow": false,
+  "errors": []
+}
