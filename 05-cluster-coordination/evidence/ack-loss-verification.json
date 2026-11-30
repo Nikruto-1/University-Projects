@@ -1,0 +1,96 @@
+{
+  "passed": 20,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "Five separate OS worker processes registered",
+      "passed": true
+    },
+    {
+      "name": "Registry nodes are session-owned ephemeral znodes",
+      "passed": true
+    },
+    {
+      "name": "Producer created at least ten persistent sequential tasks",
+      "passed": true
+    },
+    {
+      "name": "Sequential node order matches producer task IDs",
+      "passed": true
+    },
+    {
+      "name": "Both stopped processes held a claimed task",
+      "passed": true
+    },
+    {
+      "name": "Two forced process failures were observed",
+      "passed": true
+    },
+    {
+      "name": "ZooKeeper removed both failed worker sessions",
+      "passed": true
+    },
+    {
+      "name": "Actual membership follows 5 to 3 to 4",
+      "passed": true
+    },
+    {
+      "name": "Exactly one of the stopped workers restarted",
+      "passed": true
+    },
+    {
+      "name": "Restart used a new PID and ZooKeeper session",
+      "passed": true
+    },
+    {
+      "name": "Smallest election znode initially elected worker-1",
+      "passed": true
+    },
+    {
+      "name": "Leadership moved to worker-3 after failure",
+      "passed": true
+    },
+    {
+      "name": "Worker watcher callbacks observed the membership change",
+      "passed": true
+    },
+    {
+      "name": "All produced tasks have a committed result",
+      "passed": true
+    },
+    {
+      "name": "Every task has exactly one committed result",
+      "passed": true
+    },
+    {
+      "name": "All deterministic arithmetic results are correct",
+      "passed": true
+    },
+    {
+      "name": "Both interrupted tasks were retried",
+      "passed": true
+    },
+    {
+      "name": "No tasks or claims remain after completion",
+      "passed": true
+    },
+    {
+      "name": "Remaining workers continued after the failure",
+      "passed": true
+    },
+    {
+      "name": "No worker execution errors were reported",
+      "passed": true
+    }
+  ],
+  "membership": [
+    5,
+    3,
+    4
+  ],
+  "runId": "170f9c555cf3457daefeb6cc1299d606",
+  "serverVersion": "Apache ZooKeeper 3.9.7 (standalone)",
+  "clientVersion": "ZooKeeperNetEx 3.4.12.4",
+  "durationSeconds": 20.132,
+  "faultInjection": "Lost acknowledgements after successful real ZooKeeper writes"
+}

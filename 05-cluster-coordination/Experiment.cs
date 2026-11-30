@@ -36,7 +36,7 @@ public static class Experiment
         var client = await Coordination.ConnectAsync(runtime.Address, ct);
         try
         {
-            await Coordination.InitializeAsync(client, root);
+            await Coordination.InitializeAsync(client, root, ct);
             Process Start(string id, string generation)
             {
                 var entry = Assembly.GetEntryAssembly()?.Location ?? throw new InvalidOperationException("Missing executable assembly.");
@@ -89,11 +89,11 @@ public static class Experiment
             for (var n = 1; n <= options.Tasks; n++)
             {
                 var item = new WorkItem(n, 9 + n, n <= 2 ? Math.Max(1500, options.WorkMilliseconds) : options.WorkMilliseconds);
-                var path = await client.createAsync(root + "/tasks/queue/task-", Coordination.Bytes(item), ZooDefs.Ids.OPEN_ACL_UNSAFE, CreateMode.PERSISTENT_SEQUENTIAL);
+                var path = await ZkOperations.SequentialAsync(client, root + "/tasks/queue", "task-", Coordination.Bytes(item), false, ct);
                 Log("producer", "enqueued", $"Task {n}: square {item.Value}", path);
             }
             var initial = await WaitFor("initial", x => x.Workers.Length == 5 && x.Queued == options.Tasks && x.Leader == "worker-1");
-            await client.setDataAsync(root + "/control", Coordination.Bytes(new { paused = false, eligible = new[] { "worker-1", "worker-2" } }));
+            await ZkOperations.SetAsync(client, root + "/control", Coordination.Bytes(new { paused = false, eligible = new[] { "worker-1", "worker-2" } }), ct);
             await WaitFor("processing", _ => events.Any(e => e.Source == "worker-1" && e.Event == "claimed") && events.Any(e => e.Source == "worker-2" && e.Event == "claimed"));
             foreach (var id in new[] { "worker-1", "worker-2" })
             {
@@ -101,7 +101,7 @@ public static class Experiment
                 process.Kill(entireProcessTree: true); await process.WaitForExitAsync(ct); processes.Remove(id);
                 Log("controller", "processKilled", $"Killed {id}, PID {process.Id}; ZooKeeper will expire its session, not delete it immediately.");
             }
-            await client.setDataAsync(root + "/control", Coordination.Bytes(new { paused = false }));
+            await ZkOperations.SetAsync(client, root + "/control", Coordination.Bytes(new { paused = false }), ct);
             var afterLoss = await WaitFor("after-loss", x => x.Workers.Length == 3 && x.Leader == "worker-3");
             await Task.Delay(450, ct);
             var restartedId = "worker-" + options.RestartWorker;
