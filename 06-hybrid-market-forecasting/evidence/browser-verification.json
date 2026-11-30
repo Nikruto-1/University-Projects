@@ -1,7 +1,7 @@
 {
   "passed": true,
   "origin": "http://127.0.0.1:5090",
-  "backendChecks": 40,
+  "backendChecks": 43,
   "records": 10000,
   "maximumRecordsBackendVerified": 50000,
   "train": 5987,
@@ -12,6 +12,7 @@
   "independentlyReconstructedAllModelPredictions": true,
   "independentlyVerifiedMetrics": true,
   "independentlyVerifiedFeesAndAllEquityPoints": true,
+  "gaAbsoluteImprovementShown": true,
   "validationThresholdBruteForce": true,
   "exampleProtocols": 2,
   "exampleHybrids": 3,

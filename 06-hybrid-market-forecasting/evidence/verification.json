@@ -1,5 +1,5 @@
 {
-  "passed": 40,
+  "passed": 43,
   "failed": 0,
   "checks": [
     {
@@ -16,6 +16,18 @@
     },
     {
       "name": "complete nine-column CSV roundtrip",
+      "passed": true
+    },
+    {
+      "name": "gzip upload preserves every CSV byte",
+      "passed": true
+    },
+    {
+      "name": "decompressed size is bounded",
+      "passed": true
+    },
+    {
+      "name": "malformed compressed upload is rejected",
       "passed": true
     },
     {
