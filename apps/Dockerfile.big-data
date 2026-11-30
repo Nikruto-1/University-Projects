@@ -31,6 +31,9 @@ RUN dotnet run --project retail-category-analytics -c Release -- verify --output
 RUN dotnet run --project iot-sensor-analytics -c Release -- verify --output /sensor-evidence/verification.json
 RUN dotnet run --project loan-portfolio-etl -c Release -- verify --output /portfolio-evidence/verification.json
 RUN dotnet publish movie-interest-neighbors/InterestNeighbors.csproj -c Release -r linux-x64 --self-contained false -p:PortfolioEmbedded=true -p:HubEmbedded=true -p:RetailEmbedded=true -p:CoordinationEmbedded=true -p:TradeEmbedded=true -o /publish
+# The published-host HTTP verification starts every endpoint module, so its
+# startup data must already be present before the final runtime stage.
+RUN cp -R trade-visual-analytics/data /publish/trade-data && cp -R trade-visual-analytics/wwwroot /publish/trade-wwwroot
 WORKDIR /src/movie-interest-neighbors
 RUN dotnet /publish/InterestNeighbors.dll prepare --data /dataset
 RUN dotnet /publish/InterestNeighbors.dll --verify --data /dataset --output /evidence/verification.json
@@ -49,8 +52,6 @@ COPY --from=build /src/iot-sensor-analytics/wwwroot ./sensor-wwwroot
 COPY --from=build /coordination-evidence ./coordination-evidence
 COPY --from=build /src/cluster-coordination/wwwroot ./coordination-wwwroot
 COPY --from=build /trade-evidence ./trade-evidence
-COPY --from=build /src/trade-visual-analytics/wwwroot ./trade-wwwroot
-COPY --from=build /src/trade-visual-analytics/data ./trade-data
 COPY --from=build /retail-evidence ./retail-evidence
 COPY --from=build /src/retail-category-analytics/wwwroot ./retail-wwwroot
 ENV ASPNETCORE_URLS=http://0.0.0.0:80
