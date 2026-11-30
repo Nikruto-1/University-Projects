@@ -1,668 +1,776 @@
-/* Add completed projects here; each project belongs to an existing course id. */
 window.PORTAL_DATA = {
-  repositoryUrl: "https://github.com/Nikruto-1/University-Projects",
-  courses: [
+  "repositoryUrl": "https://github.com/Nikruto-1/University-Projects",
+  "courses": [
     {
-      id: "computational-technologies",
-      title: {
-        en: "Computational Technologies",
-        uk: "Обчислювальні технології"
+      "id": "computational-technologies",
+      "title": {
+        "en": "Computational Technologies",
+        "uk": "Обчислювальні технології"
       },
-      shortTitle: {
-        en: "Computational Technologies",
-        uk: "Обчислювальні технології"
+      "shortTitle": {
+        "en": "Computational Technologies",
+        "uk": "Обчислювальні технології"
       },
-      description: {
-        en: "Explore optimization methods through working applications, algorithms, and practical computational problems.",
-        uk: "Методи оптимізації, реалізовані алгоритми та практичні обчислювальні задачі у власних застосунках."
+      "description": {
+        "en": "Explore optimization methods through working applications, algorithms, and practical computational problems.",
+        "uk": "Методи оптимізації, реалізовані алгоритми та практичні обчислювальні задачі у власних застосунках."
       },
-      category: { en: "Optimization & algorithms", uk: "Оптимізація та алгоритми" },
-      icon: "cpu",
-      color: "teal",
-      branchUrl: "https://github.com/Nikruto-1/University-Projects/tree/computational-technologies"
+      "category": {
+        "en": "Optimization & algorithms",
+        "uk": "Оптимізація та алгоритми"
+      },
+      "icon": "cpu",
+      "color": "teal",
+      "branchUrl": "https://github.com/Nikruto-1/University-Projects/tree/computational-technologies"
     },
     {
-      id: "recommendation-systems",
-      title: {
-        en: "Algorithms and Technologies for Building Recommendation Systems",
-        uk: "Алгоритми та технології побудови рекомендаційних систем"
+      "id": "recommendation-systems",
+      "title": {
+        "en": "Algorithms and Technologies for Building Recommendation Systems",
+        "uk": "Алгоритми та технології побудови рекомендаційних систем"
       },
-      shortTitle: { en: "Recommendation Systems", uk: "Рекомендаційні системи" },
-      description: {
-        en: "A dedicated space for practical projects in recommendation algorithms and personalized information systems.",
-        uk: "Окремий простір для практичних проєктів із рекомендаційних алгоритмів та персоналізованих інформаційних систем."
+      "shortTitle": {
+        "en": "Recommendation Systems",
+        "uk": "Рекомендаційні системи"
       },
-      category: { en: "Personalization & discovery", uk: "Персоналізація та рекомендації" },
-      icon: "nodes",
-      color: "violet",
-      branchUrl: "https://github.com/Nikruto-1/University-Projects/tree/recommendation-systems"
+      "description": {
+        "en": "A dedicated space for practical projects in recommendation algorithms and personalized information systems.",
+        "uk": "Окремий простір для практичних проєктів із рекомендаційних алгоритмів та персоналізованих інформаційних систем."
+      },
+      "category": {
+        "en": "Personalization & discovery",
+        "uk": "Персоналізація та рекомендації"
+      },
+      "icon": "nodes",
+      "color": "violet",
+      "branchUrl": "https://github.com/Nikruto-1/University-Projects/tree/recommendation-systems"
     },
     {
-      id: "big-data-processing",
-      title: {
-        en: "Methods and Information Technologies for Big Data Processing",
-        uk: "Методи та інформаційні технології обробки великих даних"
+      "id": "big-data-processing",
+      "title": {
+        "en": "Methods and Information Technologies for Big Data Processing",
+        "uk": "Методи та інформаційні технології обробки великих даних"
       },
-      shortTitle: { en: "Big Data Processing", uk: "Обробка великих даних" },
-      description: {
-        en: "A dedicated space for practical projects in processing, analyzing, and organizing large datasets.",
-        uk: "Окремий простір для практичних проєктів з обробки, аналізу та організації великих наборів даних."
+      "shortTitle": {
+        "en": "Big Data Processing",
+        "uk": "Обробка великих даних"
       },
-      category: { en: "Data & computation", uk: "Дані та обчислення" },
-      icon: "database",
-      color: "amber",
-      branchUrl: "https://github.com/Nikruto-1/University-Projects/tree/big-data-processing"
+      "description": {
+        "en": "A dedicated space for practical projects in processing, analyzing, and organizing large datasets.",
+        "uk": "Окремий простір для практичних проєктів з обробки, аналізу та організації великих наборів даних."
+      },
+      "category": {
+        "en": "Data & computation",
+        "uk": "Дані та обчислення"
+      },
+      "icon": "database",
+      "color": "amber",
+      "branchUrl": "https://github.com/Nikruto-1/University-Projects/tree/big-data-processing"
     }
   ],
-  projects: [
-{
-  "id": "module-01-iot-sensor-analytics",
-  "number": "M1",
-  "courseId": "big-data-processing",
-  "applicationName": "Sensor Scope",
-  "title": {
-    "en": "IoT Sensor Analytics",
-    "uk": "Аналіз IoT-сенсорів"
-  },
-  "description": {
-    "en": "Clean telemetry, average UTC intervals, measure Pearson correlation, identify persistent breaches and explore a C# MapReduce example.",
-    "uk": "Очищення телеметрії, середні за інтервалами UTC, кореляція Пірсона, систематичні перевищення та приклад MapReduce на C#."
-  },
-  "assignment": {
-    "variant": 9,
-    "topic": {
-      "en": "IoT sensor measurements and big-data analytics",
-      "uk": "Обробка сенсорних вимірювань та аналітика великих даних"
-    },
-    "goal": {
-      "en": "Complete theory questions 9, 24, 39 and 54 and implement IoT variant 9.",
-      "uk": "Виконати теоретичні питання 9, 24, 39, 54 і практичний варіант 9 про IoT-сенсори."
-    },
-    "statement": {
-      "en": "Create sensor_id, temperature, humidity, pressure and timestamp data. Clean erroneous measurements, average time intervals, calculate temperature–humidity correlation, identify systematically out-of-bound sensors and save the results as Parquet. The teacher permits C#/.NET equivalents. DuckDB SQL is used on one node; Spark and Hadoop are not executed.",
-      "uk": "Створити набір даних із полями sensor_id, temperature, humidity, pressure, timestamp. Очистити помилкові вимірювання, усереднити значення за часовими інтервалами, обчислити кореляцію температури й вологості, визначити сенсори із систематичними перевищеннями та зберегти результати в Parquet. За дозволом викладача використано C#/.NET і DuckDB SQL на одному вузлі; Spark та Hadoop не запускаються."
-    },
-    "inputs": {
-      "en": "Synthetic seed-9 CSV or an uploaded file; °C, %, hPa and explicit UTC timestamps. Configure windows, operating bounds, minimum readings and persistent-breach criteria.",
-      "uk": "Синтетичний CSV seed=9 або власний файл; °C, %, hPa та часові позначки з явним зміщенням UTC. Налаштуйте інтервали, робочі межі, мінімум вимірювань і критерій систематичності."
-    },
-    "theory": [
-      {
-        "number": 9,
-        "question": {
-          "en": "Clustering software for big data",
-          "uk": "Програмні продукти кластерного аналізу великих даних"
+  "projects": [
+    {
+      "id": "04-retail-category-analytics",
+      "number": "04",
+      "courseId": "big-data-processing",
+      "applicationName": "Retail Lens",
+      "title": {
+        "en": "Retail Category Analytics",
+        "uk": "Агрегація продажів за категоріями"
+      },
+      "description": {
+        "en": "A retail analytics pipeline in C#: clean CSV and catalog JSON, write date-partitioned Parquet, join products, aggregate categories and verify daily replacement.",
+        "uk": "Роздрібний C#-конвеєр: очищення CSV та JSON-каталогу, денні Parquet-партиції, JOIN товарів, статистика категорій і перевірка заміни дня."
+      },
+      "assignment": {
+        "variant": 9,
+        "topic": {
+          "en": "Aggregation of large data with Hive",
+          "uk": "Агрегація великих даних на базі Hive"
+        },
+        "goal": {
+          "en": "Reproduce the retail example and implement category statistics through a product-catalog JOIN.",
+          "uk": "Виконати приклад роздрібної аналітики та отримати статистику категорій через об’єднання з каталогом товарів."
+        },
+        "statement": {
+          "en": "Add a product catalog table (product_id, category, name). Join sales and the catalog to obtain sales statistics by category. Also reproduce and document the general retail pipeline. The teacher permits C#/.NET technology equivalents: DuckDB SQL and real Parquet/ZSTD are used on one node; Apache Hive and HDFS are not running.",
+          "uk": "Додати у Hive таблицю з каталогом товарів (product_id, category, name). Реалізувати запит з об’єднанням таблиць продажів і каталогу для отримання статистики продажів за категоріями. Також виконати й задокументувати загальний приклад роздрібної аналітики. За дозволом викладача використано аналоги на C#/.NET: DuckDB SQL і справжній Parquet/ZSTD на одному вузлі; Hive та HDFS не запускаються."
+        },
+        "inputs": {
+          "en": "CSV transactions and a JSON product catalog; reproducible seed-9 example or uploaded files. Date/store filters and optional complete daily replacement snapshots.",
+          "uk": "CSV-транзакції та JSON-каталог; відтворюваний приклад seed 9 або власні файли. Фільтри дат і магазину та необов’язковий повний знімок оновлення дня."
         }
       },
-      {
-        "number": 24,
-        "question": {
-          "en": "Practical big-data analytics methods",
-          "uk": "Практичні методи аналітики великих даних"
-        }
+      "technologies": [
+        "C#",
+        ".NET 10",
+        "ASP.NET Core",
+        "DuckDB SQL",
+        "Parquet/ZSTD",
+        "JavaScript"
+      ],
+      "algorithms": [
+        "SQL JOIN + GROUP BY",
+        "COUNT DISTINCT",
+        "Window aggregation",
+        "Idempotent partition replacement"
+      ],
+      "features": {
+        "en": [
+          "Category revenue, units, distinct receipts and customers through a real SQL JOIN.",
+          "Daily/store/product totals, top products and a seven-row moving average.",
+          "Data cleaning, complete daily replacement, four reconciliation checks and 29 automated tests.",
+          "English/Ukrainian interface, source uploads and CSV/Parquet/JSON/SQL download."
+        ],
+        "uk": [
+          "Виручка, одиниці, унікальні чеки й покупці категорій через справжній SQL JOIN.",
+          "Денні підсумки магазинів і товарів, топ товарів та ковзне середнє за сімома рядками.",
+          "Очищення, заміна денного знімка, чотири звірки й 29 автоматичних перевірок.",
+          "Інтерфейс EN/UK, власні джерела й завантаження CSV, Parquet, JSON та SQL."
+        ]
       },
-      {
-        "number": 39,
-        "question": {
-          "en": "Advanced analytics methods",
-          "uk": "Складні методи аналітики великих обсягів даних"
-        }
+      "status": "completed",
+      "appPath": "/apps/retail-category-analytics/",
+      "sourceUrl": "https://github.com/Nikruto-1/University-Projects/tree/big-data-processing/04-retail-category-analytics",
+      "readmeUrl": "https://github.com/Nikruto-1/University-Projects/blob/big-data-processing/04-retail-category-analytics/IMPLEMENTATION.md",
+      "reportUrl": "https://github.com/Nikruto-1/University-Projects/raw/refs/heads/big-data-processing/reports/04-retail-category-analytics/Big_Data_04_Kosmachevskyi.docx",
+      "runCommand": "dotnet run --project 04-retail-category-analytics -c Release -- serve",
+      "launchNote": {
+        "en": "Requires .NET SDK 10. The standalone app opens at http://127.0.0.1:5068/apps/retail-category-analytics/.",
+        "uk": "Потрібен .NET SDK 10. Самостійний застосунок відкривається за адресою http://127.0.0.1:5068/apps/retail-category-analytics/."
       },
-      {
-        "number": 54,
-        "question": {
-          "en": "MapReduce and word-frequency counting",
-          "uk": "MapReduce та підрахунок частоти слів"
-        }
+      "visualKind": "retail",
+      "modelTitle": {
+        "en": "Sales meet their categories.",
+        "uk": "Продажі та їхні категорії."
+      },
+      "stats": {
+        "categories": 4,
+        "stores": 3,
+        "datePartitions": 30
+      },
+      "createdAt": "2026-11-30"
+    },
+    {
+      "id": "module-01-iot-sensor-analytics",
+      "number": "M1",
+      "courseId": "big-data-processing",
+      "applicationName": "Sensor Scope",
+      "title": {
+        "en": "IoT Sensor Analytics",
+        "uk": "Аналіз IoT-сенсорів"
+      },
+      "description": {
+        "en": "Clean telemetry, average UTC intervals, measure Pearson correlation, identify persistent breaches and explore a C# MapReduce example.",
+        "uk": "Очищення телеметрії, середні за інтервалами UTC, кореляція Пірсона, систематичні перевищення та приклад MapReduce на C#."
+      },
+      "assignment": {
+        "variant": 9,
+        "topic": {
+          "en": "IoT sensor measurements and big-data analytics",
+          "uk": "Обробка сенсорних вимірювань та аналітика великих даних"
+        },
+        "goal": {
+          "en": "Complete theory questions 9, 24, 39 and 54 and implement IoT variant 9.",
+          "uk": "Виконати теоретичні питання 9, 24, 39, 54 і практичний варіант 9 про IoT-сенсори."
+        },
+        "statement": {
+          "en": "Create sensor_id, temperature, humidity, pressure and timestamp data. Clean erroneous measurements, average time intervals, calculate temperature–humidity correlation, identify systematically out-of-bound sensors and save the results as Parquet. The teacher permits C#/.NET equivalents. DuckDB SQL is used on one node; Spark and Hadoop are not executed.",
+          "uk": "Створити набір даних із полями sensor_id, temperature, humidity, pressure, timestamp. Очистити помилкові вимірювання, усереднити значення за часовими інтервалами, обчислити кореляцію температури й вологості, визначити сенсори із систематичними перевищеннями та зберегти результати в Parquet. За дозволом викладача використано C#/.NET і DuckDB SQL на одному вузлі; Spark та Hadoop не запускаються."
+        },
+        "inputs": {
+          "en": "Synthetic seed-9 CSV or an uploaded file; °C, %, hPa and explicit UTC timestamps. Configure windows, operating bounds, minimum readings and persistent-breach criteria.",
+          "uk": "Синтетичний CSV seed=9 або власний файл; °C, %, hPa та часові позначки з явним зміщенням UTC. Налаштуйте інтервали, робочі межі, мінімум вимірювань і критерій систематичності."
+        },
+        "theory": [
+          {
+            "number": 9,
+            "question": {
+              "en": "Clustering software for big data",
+              "uk": "Програмні продукти кластерного аналізу великих даних"
+            }
+          },
+          {
+            "number": 24,
+            "question": {
+              "en": "Practical big-data analytics methods",
+              "uk": "Практичні методи аналітики великих даних"
+            }
+          },
+          {
+            "number": 39,
+            "question": {
+              "en": "Advanced analytics methods",
+              "uk": "Складні методи аналітики великих обсягів даних"
+            }
+          },
+          {
+            "number": 54,
+            "question": {
+              "en": "MapReduce and word-frequency counting",
+              "uk": "MapReduce та підрахунок частоти слів"
+            }
+          }
+        ]
+      },
+      "technologies": [
+        "C#",
+        ".NET 10",
+        "ASP.NET Core",
+        "DuckDB SQL",
+        "Parquet",
+        "Parallel.For",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "algorithms": [
+        "Time-window aggregation",
+        "Pearson correlation",
+        "Threshold analysis",
+        "MapReduce"
+      ],
+      "state": "online",
+      "appPath": "/apps/iot-sensor-analytics/",
+      "sourceUrl": "https://github.com/Nikruto-1/University-Projects/tree/big-data-processing/module-01-iot-sensor-analytics",
+      "readmeUrl": "https://github.com/Nikruto-1/University-Projects/blob/big-data-processing/module-01-iot-sensor-analytics/IMPLEMENTATION.md",
+      "runCommand": "cd module-01-iot-sensor-analytics\ndotnet run -- serve",
+      "launchNote": {
+        "en": "Requires .NET SDK 10. Open http://localhost:5067/apps/iot-sensor-analytics/.",
+        "uk": "Потрібен .NET SDK 10. Відкрийте http://localhost:5067/apps/iot-sensor-analytics/."
+      },
+      "visualKind": "sensors",
+      "stats": {},
+      "modelTitle": {
+        "en": "Readings, intervals and sensor health.",
+        "uk": "Вимірювання, інтервали та стан сенсорів."
+      },
+      "modelCaption": {
+        "en": "C# validation, SQL analytics and full Parquet outputs, with an independent MapReduce demonstration.",
+        "uk": "Перевірка C#, SQL-аналітика та повні результати Parquet з окремим прикладом MapReduce."
+      },
+      "features": {
+        "en": [
+          "Analyze synthetic or uploaded sensor CSV.",
+          "Keep operational breaches while removing erroneous values.",
+          "Inspect UTC interval means, Pearson r and systematic-breach rules.",
+          "Download three actual Parquet tables and run word-frequency MapReduce."
+        ],
+        "uk": [
+          "Аналізуйте синтетичний або власний CSV сенсорів.",
+          "Зберігайте робочі перевищення й відхиляйте помилкові значення.",
+          "Досліджуйте часові середні UTC, Pearson r і правило систематичності.",
+          "Завантажуйте три справжні Parquet-таблиці та виконуйте MapReduce для слів."
+        ]
       }
-    ]
-  },
-  "technologies": [
-    "C#",
-    ".NET 10",
-    "ASP.NET Core",
-    "DuckDB SQL",
-    "Parquet",
-    "Parallel.For",
-    "HTML",
-    "CSS",
-    "JavaScript"
-  ],
-  "algorithms": [
-    "Time-window aggregation",
-    "Pearson correlation",
-    "Threshold analysis",
-    "MapReduce"
-  ],
-  "state": "online",
-  "appPath": "/apps/iot-sensor-analytics/",
-  "sourceUrl": "https://github.com/Nikruto-1/University-Projects/tree/big-data-processing/module-01-iot-sensor-analytics",
-  "readmeUrl": "https://github.com/Nikruto-1/University-Projects/blob/big-data-processing/module-01-iot-sensor-analytics/README.md",
-  "runCommand": "cd module-01-iot-sensor-analytics\ndotnet run -- serve",
-  "launchNote": {
-    "en": "Requires .NET SDK 10. Open http://localhost:5067/apps/iot-sensor-analytics/.",
-    "uk": "Потрібен .NET SDK 10. Відкрийте http://localhost:5067/apps/iot-sensor-analytics/."
-  },
-  "visualKind": "sensors",
-  "stats": {},
-  "modelTitle": {
-    "en": "Readings, intervals and sensor health.",
-    "uk": "Вимірювання, інтервали та стан сенсорів."
-  },
-  "modelCaption": {
-    "en": "C# validation, SQL analytics and full Parquet outputs, with an independent MapReduce demonstration.",
-    "uk": "Перевірка C#, SQL-аналітика та повні результати Parquet з окремим прикладом MapReduce."
-  },
-  "features": {
-    "en": [
-      "Analyze synthetic or uploaded sensor CSV.",
-      "Keep operational breaches while removing erroneous values.",
-      "Inspect UTC interval means, Pearson r and systematic-breach rules.",
-      "Download three actual Parquet tables and run word-frequency MapReduce."
-    ],
-    "uk": [
-      "Аналізуйте синтетичний або власний CSV сенсорів.",
-      "Зберігайте робочі перевищення й відхиляйте помилкові значення.",
-      "Досліджуйте часові середні UTC, Pearson r і правило систематичності.",
-      "Завантажуйте три справжні Parquet-таблиці та виконуйте MapReduce для слів."
-    ]
-  }
-},
-{
-  "id": "03-loan-portfolio-etl",
-  "number": "03",
-  "courseId": "big-data-processing",
-  "applicationName": "Portfolio Flow",
-  "title": {
-    "en": "Consumer Loan ETL",
-    "uk": "ETL аналіз споживчих кредитів"
-  },
-  "description": {
-    "en": "Turn five JSON sources into a clean credit portfolio, inspect overdue debt and risk, and query a genuine Parquet summary.",
-    "uk": "Перетворюйте п’ять JSON-джерел на кредитний портфель, аналізуйте прострочення й ризик та виконуйте запити до справжнього Parquet."
-  },
-  "assignment": {
-    "variant": 9,
-    "topic": {
-      "en": "Apache Spark for ETL tasks",
-      "uk": "Застосування Apache Spark для вирішення завдань ETL"
     },
-    "goal": {
-      "en": "Build a reproducible ETL pipeline for consumer loan analytics.",
-      "uk": "Побудувати відтворюваний ETL-конвеєр для аналізу споживчих кредитів."
+    {
+      "id": "03-loan-portfolio-etl",
+      "number": "03",
+      "courseId": "big-data-processing",
+      "applicationName": "Portfolio Flow",
+      "title": {
+        "en": "Consumer Loan ETL",
+        "uk": "ETL аналіз споживчих кредитів"
+      },
+      "description": {
+        "en": "Turn five JSON sources into a clean credit portfolio, inspect overdue debt and risk, and query a genuine Parquet summary.",
+        "uk": "Перетворюйте п’ять JSON-джерел на кредитний портфель, аналізуйте прострочення й ризик та виконуйте запити до справжнього Parquet."
+      },
+      "assignment": {
+        "variant": 9,
+        "topic": {
+          "en": "Apache Spark for ETL tasks",
+          "uk": "Застосування Apache Spark для вирішення завдань ETL"
+        },
+        "goal": {
+          "en": "Build a reproducible ETL pipeline for consumer loan analytics.",
+          "uk": "Побудувати відтворюваний ETL-конвеєр для аналізу споживчих кредитів."
+        },
+        "statement": {
+          "en": "Build clients, loans, payments, credit_history and regions tables. Load JSON, clean missing solvency values, compute average loan term, overdue amount and risk rating. Save loan_portfolio_summary in Parquet optimized for OLAP. The teacher permits C#/.NET equivalents: this implementation uses DuckDB SQL on one node.",
+          "uk": "Варіант 9. Побудувати базу з таблицями clients, loans, payments, credit_history, regions. Здійснити завантаження даних з JSON-файлів, очистити пропущені значення щодо платоспроможності клієнтів. У процесі трансформації обчислити середній термін кредиту, суму прострочених платежів і рейтинг ризику. Зберегти результат у таблицю loan_portfolio_summary, оптимізувавши її у форматі Parquet для швидких OLAP-запитів. За дозволом викладача використано C#/.NET та DuckDB SQL — аналог на одному вузлі."
+        },
+        "inputs": {
+          "en": "Five JSON arrays. A deterministic synthetic seed-9 dataset is included; users can upload their own files. Amounts are UAH. Risk is an educational heuristic, not a trained lending model. Spark/PostgreSQL are not executed.",
+          "uk": "П’ять JSON-масивів. Доступний синтетичний приклад seed=9 і завантаження власних файлів. Суми у гривнях. Ризик — навчальна евристика, а не навчена кредитна модель. Apache Spark і PostgreSQL не запускаються."
+        },
+        "theory": []
+      },
+      "technologies": [
+        "C#",
+        ".NET 10",
+        "ASP.NET Core",
+        "DuckDB SQL",
+        "Parquet",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "algorithms": [
+        "ETL",
+        "Median imputation",
+        "SQL joins",
+        "Risk scoring",
+        "OLAP"
+      ],
+      "state": "online",
+      "sourceUrl": "https://github.com/Nikruto-1/University-Projects/tree/big-data-processing/03-loan-portfolio-etl",
+      "readmeUrl": "https://github.com/Nikruto-1/University-Projects/blob/big-data-processing/03-loan-portfolio-etl/IMPLEMENTATION.md",
+      "runCommand": "cd 03-loan-portfolio-etl\ndotnet run -- serve",
+      "launchNote": {
+        "en": "Requires .NET SDK 10. Open http://localhost:5065/apps/loan-portfolio-etl/. Demo data is generated in C#.",
+        "uk": "Потрібен .NET SDK 10. Відкрийте http://localhost:5065/apps/loan-portfolio-etl/. Приклад генерується на C#."
+      },
+      "visualKind": "portfolio",
+      "stats": {},
+      "modelTitle": {
+        "en": "Five sources. One clear portfolio.",
+        "uk": "П’ять джерел та зрозумілий портфель."
+      },
+      "modelCaption": {
+        "en": "JSON validation, relational SQL transforms and a compressed Parquet summary.",
+        "uk": "Перевірка JSON, реляційні SQL-перетворення та стиснений підсумок Parquet."
+      },
+      "features": {
+        "en": [
+          "Run the complete JSON → SQL → Parquet pipeline.",
+          "Inspect imputed values, rejected rows and source SHA-256 hashes.",
+          "Explore per-region summaries and individual loan risk.",
+          "Query Parquet with SQL and download the full database and result ZIP."
+        ],
+        "uk": [
+          "Виконуйте повний конвеєр JSON → SQL → Parquet.",
+          "Перевіряйте імпутацію, відхилені рядки та SHA-256 джерел.",
+          "Аналізуйте регіональний підсумок і ризик окремих кредитів.",
+          "Виконуйте SQL до Parquet та зберігайте базу й повний ZIP."
+        ]
+      },
+      "status": "completed",
+      "verificationChecks": 12,
+      "reportUrl": "https://github.com/Nikruto-1/University-Projects/raw/refs/heads/big-data-processing/reports/03-loan-portfolio-etl/Big_Data_03_Kosmachevskyi.docx",
+      "verificationUrl": "https://github.com/Nikruto-1/University-Projects/blob/big-data-processing/reports/03-loan-portfolio-etl/verification.json",
+      "appPath": "/apps/loan-portfolio-etl/"
     },
-    "statement": {
-      "en": "Build clients, loans, payments, credit_history and regions tables. Load JSON, clean missing solvency values, compute average loan term, overdue amount and risk rating. Save loan_portfolio_summary in Parquet optimized for OLAP. The teacher permits C#/.NET equivalents: this implementation uses DuckDB SQL on one node.",
-      "uk": "Варіант 9. Побудувати базу з таблицями clients, loans, payments, credit_history, regions. Здійснити завантаження даних з JSON-файлів, очистити пропущені значення щодо платоспроможності клієнтів. У процесі трансформації обчислити середній термін кредиту, суму прострочених платежів і рейтинг ризику. Зберегти результат у таблицю loan_portfolio_summary, оптимізувавши її у форматі Parquet для швидких OLAP-запитів. За дозволом викладача використано C#/.NET та DuckDB SQL — аналог на одному вузлі."
+    {
+      "id": "02-movie-interest-neighbors",
+      "number": "02",
+      "courseId": "big-data-processing",
+      "applicationName": "Interest Atlas",
+      "title": {
+        "en": "Movie Interest Neighbors",
+        "uk": "Спільні інтереси користувачів MovieLens"
+      },
+      "assignment": {
+        "variant": 9,
+        "topic": {
+          "en": "Apache Spark and the MapReduce model",
+          "uk": "Робота з Apache Spark та моделлю MapReduce"
+        },
+        "goal": {
+          "en": "Explore MapReduce and data-parallel processing by finding users with common movie interests.",
+          "uk": "Дослідити MapReduce та паралельну обробку даних на задачі пошуку користувачів зі спільними вподобаннями."
+        },
+        "statement": {
+          "en": "Variant 9: use MovieLens 100K to find users with common interests. Form top-K neighborhoods using liked-movie sets and Jaccard similarity. Implement inverted movie-user pair aggregation and a self-join approach. Study sensitivity to rating and minimum-common-movie thresholds, and compare execution times for different partition counts. The teacher permits a custom stack: this implementation uses C# MapReduce and PLINQ as a local analogue of Spark.",
+          "uk": "Варіант 9 — виявлення спільних інтересів користувачів через аналіз співпереглядів на основі рейтингових даних MovieLens 100K. Сформувати топ-K сусідів за множинами вподобаних фільмів та коефіцієнтом Жаккара; виконати інвертування пар фільм–користувач, підрахунок перетинів і нормування, а також self-join з агрегацією. Дослідити вплив порогу рейтингу, мінімальної кількості спільних фільмів та числа партицій. За дозволом викладача реалізацію виконано на C#: явний MapReduce і PLINQ як локальний аналог Spark."
+        },
+        "inputs": {
+          "en": "Official MovieLens 100K: 100,000 ratings, 943 users and 1,682 movies, verified by SHA-256. A liked movie has rating ≥ r. Choose user, r, minimum common movies, K and logical partition count. Both independent engines must agree on all pair intersections and all top-K lists. Structural coverage and neighborhood stability do not measure held-out prediction accuracy.",
+          "uk": "Офіційний MovieLens 100K: 100 000 оцінок, 943 користувачі та 1 682 фільми з перевіркою SHA-256. Уподобаний фільм має оцінку ≥ r. Задайте користувача, r, мінімальний перетин, K та число логічних партицій. Дві незалежні реалізації повинні збігатися для всіх перетинів і списків топ-K. Покриття та стійкість списків не є точністю прогнозу на відкладених даних."
+        },
+        "theory": [
+          {
+            "number": 1,
+            "question": {
+              "en": "How do shuffle and wide transformations differ?",
+              "uk": "У чому полягає концептуальна різниця між операціями shuffle у MapReduce та wide transformations у Spark і чому неправильне управління цими етапами призводить до деградації продуктивності"
+            }
+          },
+          {
+            "number": 2,
+            "question": {
+              "en": "How does lineage support recovery?",
+              "uk": "Як Spark забезпечує відновлення обчислень при збоях на відміну від Hadoop MapReduce та яку роль у цьому відіграє lineage"
+            }
+          },
+          {
+            "number": 3,
+            "question": {
+              "en": "Why prefer reduceByKey to groupByKey for aggregation?",
+              "uk": "Чому використання groupByKey у Spark вважається небажаним у більшості сценаріїв на користь reduceByKey і які саме витрати пам’яті за цим стоять"
+            }
+          },
+          {
+            "number": 4,
+            "question": {
+              "en": "How do persist and cache differ?",
+              "uk": "Чим відрізняється persist від cache у Spark і як вибір рівня збереження (memory only чи memory and disk) впливає на продуктивність повторних обчислень"
+            }
+          },
+          {
+            "number": 5,
+            "question": {
+              "en": "Why is Spark useful for iterative algorithms?",
+              "uk": "Чому MapReduce складно адаптувати для ітеративних алгоритмів машинного навчання на кшталт PageRank або k-means та як Spark вирішує цю проблему"
+            }
+          },
+          {
+            "number": 6,
+            "question": {
+              "en": "What are the driver and executors responsible for?",
+              "uk": "У чому полягає різниця між драйвер процесом та екзек’юторами у Spark і що станеться, якщо драйвер перевантажений або завершується помилкою"
+            }
+          },
+          {
+            "number": 7,
+            "question": {
+              "en": "How does Catalyst optimize SQL queries?",
+              "uk": "Як Spark SQL виконує оптимізацію запитів за допомогою Catalyst Optimizer і чим такий підхід відрізняється від класичного rule-based оптимізатора у MapReduce Hive"
+            }
+          },
+          {
+            "number": 8,
+            "question": {
+              "en": "When should broadcast variables and joins be used?",
+              "uk": "У яких сценаріях використання Broadcast змінних у Spark справді виправдане та що станеться, якщо замінити broadcast join на стандартний shuffle join"
+            }
+          },
+          {
+            "number": 9,
+            "question": {
+              "en": "How do RDD and DataFrame fault tolerance relate?",
+              "uk": "Чим відрізняється fault tolerance у RDD і DataFrame та як Spark приймає рішення які саме дані тримати в пам’яті а які реконструювати"
+            }
+          },
+          {
+            "number": 10,
+            "question": {
+              "en": "When can MapReduce be a better fit?",
+              "uk": "Поясни ситуацію коли MapReduce може виявитись виграшнішим за Spark попри загальне визнання переваг Spark і наведи реальний або гіпотетичний сценарій"
+            }
+          }
+        ]
+      },
+      "description": {
+        "en": "Explore Jaccard neighborhoods, inspect shared movies, compare C# MapReduce with PLINQ and run threshold and partition experiments.",
+        "uk": "Досліджуйте сусідів за Жаккаром, переглядайте спільні фільми, порівнюйте C# MapReduce з PLINQ та запускайте експерименти з порогами й партиціями."
+      },
+      "technologies": [
+        "C#",
+        ".NET 10",
+        "ASP.NET Core",
+        "PLINQ",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "algorithms": [
+        "MapReduce",
+        "Self-join",
+        "Jaccard similarity",
+        "Top-K"
+      ],
+      "state": "online",
+      "sourceUrl": "https://github.com/Nikruto-1/University-Projects/tree/big-data-processing/02-movie-interest-neighbors",
+      "readmeUrl": "https://github.com/Nikruto-1/University-Projects/blob/big-data-processing/02-movie-interest-neighbors/IMPLEMENTATION.md",
+      "runCommand": "cd 02-movie-interest-neighbors\ndotnet run -- prepare --data ./data\ndotnet run -- serve --data ./data",
+      "launchNote": {
+        "en": "Requires .NET SDK 10. The prepare command downloads and verifies official MovieLens 100K. Open http://localhost:5064/apps/movie-interest-neighbors/.",
+        "uk": "Потрібен .NET SDK 10. Команда prepare завантажує й перевіряє офіційний MovieLens 100K. Відкрийте http://localhost:5064/apps/movie-interest-neighbors/."
+      },
+      "visualKind": "interests",
+      "stats": {},
+      "modelTitle": {
+        "en": "Shared movies. Closer interests.",
+        "uk": "Спільні фільми та інтереси."
+      },
+      "modelCaption": {
+        "en": "An illustration of a user neighborhood. Actual Jaccard scores and top-K lists are computed in the application.",
+        "uk": "Ілюстрація сусідства користувача. Фактичні коефіцієнти Жаккара й топ-K обчислюються в застосунку."
+      },
+      "features": {
+        "en": [
+          "Choose thresholds and form top-K lists for all users.",
+          "Inspect actual shared movies and export CSV or JSON.",
+          "Compare nine threshold settings and four partition counts.",
+          "Read the assignment, .NET implementation scope and ten Spark answers."
+        ],
+        "uk": [
+          "Налаштовуйте пороги й формуйте топ-K для всіх користувачів.",
+          "Переглядайте спільні фільми та експортуйте CSV чи JSON.",
+          "Порівнюйте дев’ять комбінацій порогів і чотири кількості партицій.",
+          "Читайте умову, межі реалізації на .NET та десять відповідей про Spark."
+        ]
+      },
+      "status": "completed",
+      "verificationChecks": 10,
+      "reportUrl": "https://github.com/Nikruto-1/University-Projects/raw/refs/heads/big-data-processing/reports/02-movie-interest-neighbors/Big_Data_02_Kosmachevskyi.docx",
+      "verificationUrl": "https://github.com/Nikruto-1/University-Projects/blob/big-data-processing/reports/02-movie-interest-neighbors/verification.json",
+      "appPath": "/apps/movie-interest-neighbors/"
     },
-    "inputs": {
-      "en": "Five JSON arrays. A deterministic synthetic seed-9 dataset is included; users can upload their own files. Amounts are UAH. Risk is an educational heuristic, not a trained lending model. Spark/PostgreSQL are not executed.",
-      "uk": "П’ять JSON-масивів. Доступний синтетичний приклад seed=9 і завантаження власних файлів. Суми у гривнях. Ризик — навчальна евристика, а не навчена кредитна модель. Apache Spark і PostgreSQL не запускаються."
+    {
+      "id": "01-hdfs-batch-processing",
+      "number": "01",
+      "courseId": "big-data-processing",
+      "applicationName": "HDFS Batch Studio",
+      "title": {
+        "en": "HDFS Batch Processing",
+        "uk": "Пакетна обробка файлів у HDFS"
+      },
+      "assignment": {
+        "variant": 9,
+        "topic": {
+          "en": "Working with Big Data in HDFS",
+          "uk": "Робота з Big Data у HDFS"
+        },
+        "goal": {
+          "en": "Learn HDFS storage and file operations, then integrate batch MapReduce processing.",
+          "uk": "Ознайомитися з HDFS і набути практичних навичок роботи з файлами та пакетною обробкою MapReduce."
+        },
+        "statement": {
+          "en": "Variant 9: implement batch file processing in HDFS with MapReduce and integrate it into the application. The teacher permits C#: the application, mapper and reducer are implemented in C#; Apache Hadoop provides the real HDFS and Hadoop Streaming framework. Include the base upload, read, count, write and directory-listing workflow, a step-by-step protocol and answers to all ten control questions.",
+          "uk": "Реалізувати задачу пакетної обробки файлів у HDFS з використанням MapReduce та інтегрувати її в існуючий Java-застосунок. За дозволом викладача реалізацію виконано на C#: застосунок, mapper і reducer написані мовою C#, а справжні HDFS та Hadoop Streaming надає Apache Hadoop. Також виконано базовий цикл завантаження, читання, підрахунку рядків, запису результату й перегляду каталогу. Потрібні покроковий протокол та відповіді на десять контрольних питань."
+        },
+        "inputs": {
+          "en": "Edit 1–12 UTF-8 text files, each up to 64 KiB, and run the batch. The private teaching runtime uses one NameNode, one DataNode, replication 1 and the local MapReduce runner. C# mappers emit one record per line; C# reducers aggregate by relative file path. Empty files are retained with zero lines. The interface reports actual HDFS files and Hadoop job counters. Storage is temporary and tied to the runtime instance.",
+          "uk": "Задайте від 1 до 12 UTF-8 текстових файлів розміром до 64 KiB кожен і запустіть пакетну обробку. Навчальне середовище містить справжні NameNode та DataNode, реплікацію 1 і локальний рушій MapReduce. C# mapper створює запис для кожного рядка, C# reducer підсумовує за відносним шляхом файла. Порожні файли зберігаються з нульовою кількістю рядків. Інтерфейс показує фактичні файли HDFS та лічильники Hadoop. Сховище тимчасове й належить поточному екземпляру."
+        },
+        "theory": [
+          {
+            "number": 1,
+            "question": {
+              "en": "What is HDFS and what role does it play in the Hadoop ecosystem?",
+              "uk": "Що таке HDFS та яку роль він відіграє в екосистемі Hadoop?"
+            }
+          },
+          {
+            "number": 2,
+            "question": {
+              "en": "What are the main HDFS architecture components and their functions?",
+              "uk": "Які основні компоненти входять до архітектури HDFS та які функції вони виконують?"
+            }
+          },
+          {
+            "number": 3,
+            "question": {
+              "en": "Why does HDFS split files into blocks and what are the benefits?",
+              "uk": "Чому файли у HDFS поділяються на блоки та які переваги це забезпечує?"
+            }
+          },
+          {
+            "number": 4,
+            "question": {
+              "en": "How does a NameNode differ from a Secondary NameNode?",
+              "uk": "У чому полягає відмінність між NameNode та Secondary NameNode?"
+            }
+          },
+          {
+            "number": 5,
+            "question": {
+              "en": "Which read and write operations are available in HDFS?",
+              "uk": "Які основні операції читання та запису можна виконувати у файловій системі HDFS?"
+            }
+          },
+          {
+            "number": 6,
+            "question": {
+              "en": "How does HDFS protect data when nodes fail?",
+              "uk": "Як HDFS забезпечує відмовостійкість та збереження даних при виході з ладу вузлів?"
+            }
+          },
+          {
+            "number": 7,
+            "question": {
+              "en": "Which authentication and data access controls does HDFS provide?",
+              "uk": "Які механізми автентифікації та контролю доступу до даних передбачені в HDFS?"
+            }
+          },
+          {
+            "number": 8,
+            "question": {
+              "en": "How do local filesystems and HDFS differ for big data processing?",
+              "uk": "Які є відмінності між локальною файловою системою та HDFS у контексті обробки великих даних?"
+            }
+          },
+          {
+            "number": 9,
+            "question": {
+              "en": "How is HDFS scaled and why is horizontal scaling important?",
+              "uk": "Як здійснюється масштабування HDFS та яке значення має горизонтальне масштабування?"
+            }
+          },
+          {
+            "number": 10,
+            "question": {
+              "en": "How can a Java application interact with HDFS and what are practical examples?",
+              "uk": "Яким чином Java-застосунок може взаємодіяти з HDFS і які приклади практичного використання цього підходу можна навести?"
+            }
+          }
+        ]
+      },
+      "description": {
+        "en": "Upload text batches to real HDFS and count lines using C# Hadoop Streaming mappers and reducers. Inspect output files, checksums, directories and job counters.",
+        "uk": "Завантажуйте пакети текстових файлів у справжню HDFS і підраховуйте рядки через C# mapper та reducer у Hadoop Streaming. Переглядайте вихідні файли, контрольні суми, каталоги й лічильники задачі."
+      },
+      "technologies": [
+        "C#",
+        "ASP.NET Core 8",
+        "HDFS 3.3.6",
+        "Hadoop Streaming",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "algorithms": [
+        "WebHDFS",
+        "MapReduce",
+        "C# mapper / reducer",
+        "SHA-256"
+      ],
+      "state": "online",
+      "sourceUrl": "https://github.com/Nikruto-1/University-Projects/tree/big-data-processing/01-hdfs-batch-processing",
+      "readmeUrl": "https://github.com/Nikruto-1/University-Projects/blob/big-data-processing/01-hdfs-batch-processing/IMPLEMENTATION.md",
+      "runCommand": "cd 01-hdfs-batch-processing\ndocker build -t hdfs-batch-processing .\ndocker run --rm -p 5063:80 hdfs-batch-processing",
+      "launchNote": {
+        "en": "Use Docker with Linux containers. The image includes .NET 8 and Apache Hadoop runtime dependencies. Open http://localhost:5063/apps/hdfs-batch-processing/.",
+        "uk": "Потрібен Docker із Linux-контейнерами. Образ містить .NET 8 та залежності Apache Hadoop. Відкрийте http://localhost:5063/apps/hdfs-batch-processing/."
+      },
+      "visualKind": "hdfs",
+      "stats": {},
+      "modelTitle": {
+        "en": "Files in. Counted in HDFS.",
+        "uk": "Файли та результати у HDFS."
+      },
+      "modelCaption": {
+        "en": "Pipeline illustration. Actual file contents and MapReduce counters are computed by Apache Hadoop with C# Streaming processes.",
+        "uk": "Ілюстрація конвеєра. Фактичні результати й лічильники MapReduce обчислює Apache Hadoop із C# Streaming-процесами."
+      },
+      "features": {
+        "en": [
+          "Edit and upload UTF-8 files through WebHDFS.",
+          "Run real Hadoop Streaming with C# mapper and reducer.",
+          "Inspect counts, checksums, output files and HDFS directory entries.",
+          "Review the assignment, actual runtime mode and all ten control answers."
+        ],
+        "uk": [
+          "Редагуйте та завантажуйте UTF-8 файли через WebHDFS.",
+          "Запускайте справжній Hadoop Streaming із C# mapper та reducer.",
+          "Переглядайте кількість рядків, SHA-256, результати й записи каталогів HDFS.",
+          "Читайте умову, параметри навчального середовища та відповіді на десять контрольних питань."
+        ]
+      },
+      "status": "completed",
+      "verificationChecks": 13,
+      "reportUrl": "https://github.com/Nikruto-1/University-Projects/raw/refs/heads/big-data-processing/reports/01-hdfs-batch-processing/Big_Data_01_Kosmachevskyi.docx",
+      "verificationUrl": "https://github.com/Nikruto-1/University-Projects/blob/big-data-processing/reports/01-hdfs-batch-processing/verification.json",
+      "appPath": "/apps/hdfs-batch-processing/"
     },
-    "theory": []
-  },
-  "technologies": [
-    "C#",
-    ".NET 10",
-    "ASP.NET Core",
-    "DuckDB SQL",
-    "Parquet",
-    "HTML",
-    "CSS",
-    "JavaScript"
-  ],
-  "algorithms": [
-    "ETL",
-    "Median imputation",
-    "SQL joins",
-    "Risk scoring",
-    "OLAP"
-  ],
-  "state": "online",
-  "appPath": "/apps/loan-portfolio-etl/",
-  "sourceUrl": "https://github.com/Nikruto-1/University-Projects/tree/big-data-processing/03-loan-portfolio-etl",
-  "readmeUrl": "https://github.com/Nikruto-1/University-Projects/blob/big-data-processing/03-loan-portfolio-etl/README.md",
-  "runCommand": "cd 03-loan-portfolio-etl\ndotnet run -- serve",
-  "launchNote": {
-    "en": "Requires .NET SDK 10. Open http://localhost:5065/apps/loan-portfolio-etl/. Demo data is generated in C#.",
-    "uk": "Потрібен .NET SDK 10. Відкрийте http://localhost:5065/apps/loan-portfolio-etl/. Приклад генерується на C#."
-  },
-  "visualKind": "portfolio",
-  "stats": {},
-  "modelTitle": {
-    "en": "Five sources. One clear portfolio.",
-    "uk": "П’ять джерел та зрозумілий портфель."
-  },
-  "modelCaption": {
-    "en": "JSON validation, relational SQL transforms and a compressed Parquet summary.",
-    "uk": "Перевірка JSON, реляційні SQL-перетворення та стиснений підсумок Parquet."
-  },
-  "features": {
-    "en": [
-      "Run the complete JSON → SQL → Parquet pipeline.",
-      "Inspect imputed values, rejected rows and source SHA-256 hashes.",
-      "Explore per-region summaries and individual loan risk.",
-      "Query Parquet with SQL and download the full database and result ZIP."
-    ],
-    "uk": [
-      "Виконуйте повний конвеєр JSON → SQL → Parquet.",
-      "Перевіряйте імпутацію, відхилені рядки та SHA-256 джерел.",
-      "Аналізуйте регіональний підсумок і ризик окремих кредитів.",
-      "Виконуйте SQL до Parquet та зберігайте базу й повний ZIP."
-    ]
-  }
-},
-{
-  "id": "02-movie-interest-neighbors",
-  "number": "02",
-  "courseId": "big-data-processing",
-  "applicationName": "Interest Atlas",
-  "title": {
-    "en": "Movie Interest Neighbors",
-    "uk": "Спільні інтереси користувачів MovieLens"
-  },
-  "assignment": {
-    "variant": 9,
-    "topic": {
-      "en": "Apache Spark and the MapReduce model",
-      "uk": "Робота з Apache Spark та моделлю MapReduce"
-    },
-    "goal": {
-      "en": "Explore MapReduce and data-parallel processing by finding users with common movie interests.",
-      "uk": "Дослідити MapReduce та паралельну обробку даних на задачі пошуку користувачів зі спільними вподобаннями."
-    },
-    "statement": {
-      "en": "Variant 9: use MovieLens 100K to find users with common interests. Form top-K neighborhoods using liked-movie sets and Jaccard similarity. Implement inverted movie-user pair aggregation and a self-join approach. Study sensitivity to rating and minimum-common-movie thresholds, and compare execution times for different partition counts. The teacher permits a custom stack: this implementation uses C# MapReduce and PLINQ as a local analogue of Spark.",
-      "uk": "Варіант 9 — виявлення спільних інтересів користувачів через аналіз співпереглядів на основі рейтингових даних MovieLens 100K. Сформувати топ-K сусідів за множинами вподобаних фільмів та коефіцієнтом Жаккара; виконати інвертування пар фільм–користувач, підрахунок перетинів і нормування, а також self-join з агрегацією. Дослідити вплив порогу рейтингу, мінімальної кількості спільних фільмів та числа партицій. За дозволом викладача реалізацію виконано на C#: явний MapReduce і PLINQ як локальний аналог Spark."
-    },
-    "inputs": {
-      "en": "Official MovieLens 100K: 100,000 ratings, 943 users and 1,682 movies, verified by SHA-256. A liked movie has rating ≥ r. Choose user, r, minimum common movies, K and logical partition count. Both independent engines must agree on all pair intersections and all top-K lists. Structural coverage and neighborhood stability do not measure held-out prediction accuracy.",
-      "uk": "Офіційний MovieLens 100K: 100 000 оцінок, 943 користувачі та 1 682 фільми з перевіркою SHA-256. Уподобаний фільм має оцінку ≥ r. Задайте користувача, r, мінімальний перетин, K та число логічних партицій. Дві незалежні реалізації повинні збігатися для всіх перетинів і списків топ-K. Покриття та стійкість списків не є точністю прогнозу на відкладених даних."
-    },
-    "theory": [
-      {
-        "number": 1,
-        "question": {
-          "en": "How do shuffle and wide transformations differ?",
-          "uk": "У чому полягає концептуальна різниця між операціями shuffle у MapReduce та wide transformations у Spark і чому неправильне управління цими етапами призводить до деградації продуктивності"
+    {
+      "id": "module-01-ebook-recommendations",
+      "number": "M01",
+      "kind": "module",
+      "courseId": "recommendation-systems",
+      "title": {
+        "en": "E-book Recommendations",
+        "uk": "Рекомендації електронних книг"
+      },
+      "applicationName": "Genre Atlas",
+      "assignment": {
+        "variant": 9,
+        "topic": {
+          "en": "Module 1 — E-book Recommendation System",
+          "uk": "Модульний контроль №1 — рекомендаційна система електронних книг"
+        },
+        "goal": {
+          "en": "Recommend unread e-books using similar readers and genre-based book clustering.",
+          "uk": "Рекомендувати непрочитані електронні книги на основі схожих читачів та кластеризації книг за жанрами."
+        },
+        "statement": {
+          "en": "Develop a system that recommends e-books from user preferences. Use collaborative filtering and cluster books by genre. Collect or generate read-book data and user ratings. Use user-based collaborative filtering to recommend books read by similar users. Implement genre clustering to improve recommendations. A console interface is permitted. Answer theoretical questions 9, 19 and 29.",
+          "uk": "Розробіть систему, яка рекомендуватиме електронні книги користувачам на основі їхніх вподобань. Використайте колаборативну фільтрацію та кластеризацію книг за жанрами. Зберіть або згенеруйте дані про прочитані книги та рейтинги від користувачів. Використайте колаборативну фільтрацію для рекомендацій книг, які читають схожі користувачі. Реалізуйте кластеризацію книг за жанрами для покращення рекомендацій. Консольний інтерфейс дозволено. Дайте відповіді на теоретичні питання 9, 19 і 29."
+        },
+        "theory": [
+          {
+            "number": 9,
+            "question": {
+              "en": "What is the essence of SVD (Singular Value Decomposition) for recommendation systems?",
+              "uk": "У чому суть алгоритму SVD (Singular Value Decomposition) для рекомендаційних систем?"
+            }
+          },
+          {
+            "number": 19,
+            "question": {
+              "en": "How can graphs be used in recommendation systems?",
+              "uk": "Як можна використовувати графи в рекомендаційних системах?"
+            }
+          },
+          {
+            "number": 29,
+            "question": {
+              "en": "Describe the procedure for calculating cosine similarity in a recommendation system.",
+              "uk": "Опишіть процедуру розрахунку cosine similarity для рекомендаційної системи."
+            }
+          }
+        ],
+        "inputs": {
+          "en": "A reproducible synthetic teaching dataset contains fictional books, genre tags and user ratings on a 1–5 scale. It is generated for this assignment, as allowed by the handout. User-based CF estimates ratings; KMeans clusters genre vectors. The blend weight controls the contribution of genre-cluster preferences. Evaluation compares CF, the combined ranking and a popularity baseline on the same held-out interactions.",
+          "uk": "Відтворюваний змодельований навчальний набір містить вигадані книги, жанрові теги та оцінки користувачів за шкалою 1–5. Дані згенеровано для цієї задачі, як дозволяє умова. User-based CF прогнозує оцінки; KMeans кластеризує жанрові вектори. Вага змішування визначає внесок жанрових уподобань. Оцінювання порівнює CF, комбіноване ранжування та базову популярність на однакових відкладених взаємодіях."
         }
       },
-      {
-        "number": 2,
-        "question": {
-          "en": "How does lineage support recovery?",
-          "uk": "Як Spark забезпечує відновлення обчислень при збоях на відміну від Hadoop MapReduce та яку роль у цьому відіграє lineage"
-        }
+      "description": {
+        "en": "Discover e-books through similar readers and genre clusters. Inspect the neighbors, adjust the blend, edit ratings and compare held-out Precision@K and Recall@K.",
+        "uk": "Знаходьте електронні книги через схожих читачів і жанрові кластери. Переглядайте сусідів, змінюйте вагу змішування, редагуйте оцінки та порівнюйте контрольні Precision@K і Recall@K."
       },
-      {
-        "number": 3,
-        "question": {
-          "en": "Why prefer reduceByKey to groupByKey for aggregation?",
-          "uk": "Чому використання groupByKey у Spark вважається небажаним у більшості сценаріїв на користь reduceByKey і які саме витрати пам’яті за цим стоять"
-        }
+      "technologies": [
+        "Python",
+        "Flask",
+        "NumPy",
+        "scikit-learn",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "algorithms": [
+        "User-based collaborative filtering",
+        "Cosine similarity",
+        "KMeans genre clustering",
+        "Precision@K / Recall@K"
+      ],
+      "state": "online",
+      "appPath": "/apps/ebook-recommendations/",
+      "sourceUrl": "https://github.com/Nikruto-1/University-Projects/tree/recommendation-systems/module-01-ebook-recommendations",
+      "readmeUrl": "https://github.com/Nikruto-1/University-Projects/blob/recommendation-systems/module-01-ebook-recommendations/IMPLEMENTATION.md",
+      "runCommand": "cd module-01-ebook-recommendations\npython -m venv .venv\n.venv\\Scripts\\python -m pip install -r requirements.txt\n.venv\\Scripts\\python src/cli.py\n.venv\\Scripts\\python src/app.py --port 5062",
+      "launchNote": {
+        "en": "Run these commands in PowerShell. Requires Git and Python 3.12. The console and web interface share one calculation engine.",
+        "uk": "Виконайте ці команди у PowerShell. Потрібні Git та Python 3.12. Консоль та вебінтерфейс використовують спільне обчислювальне ядро."
       },
-      {
-        "number": 4,
-        "question": {
-          "en": "How do persist and cache differ?",
-          "uk": "Чим відрізняється persist від cache у Spark і як вибір рівня збереження (memory only чи memory and disk) впливає на продуктивність повторних обчислень"
-        }
+      "visualKind": "ebookgenres",
+      "stats": {},
+      "modelTitle": {
+        "en": "Similar readers. Genre-aware discovery.",
+        "uk": "Схожі читачі та жанрові вподобання."
       },
-      {
-        "number": 5,
-        "question": {
-          "en": "Why is Spark useful for iterative algorithms?",
-          "uk": "Чому MapReduce складно адаптувати для ітеративних алгоритмів машинного навчання на кшталт PageRank або k-means та як Spark вирішує цю проблему"
-        }
+      "modelCaption": {
+        "en": "Algorithm illustration. Actual neighbors, genre clusters and measured ranking quality are calculated in the application.",
+        "uk": "Ілюстрація алгоритму. Фактичні сусіди, жанрові кластери та контрольна якість ранжування обчислюються в застосунку."
       },
-      {
-        "number": 6,
-        "question": {
-          "en": "What are the driver and executors responsible for?",
-          "uk": "У чому полягає різниця між драйвер процесом та екзек’юторами у Spark і що станеться, якщо драйвер перевантажений або завершується помилкою"
-        }
-      },
-      {
-        "number": 7,
-        "question": {
-          "en": "How does Catalyst optimize SQL queries?",
-          "uk": "Як Spark SQL виконує оптимізацію запитів за допомогою Catalyst Optimizer і чим такий підхід відрізняється від класичного rule-based оптимізатора у MapReduce Hive"
-        }
-      },
-      {
-        "number": 8,
-        "question": {
-          "en": "When should broadcast variables and joins be used?",
-          "uk": "У яких сценаріях використання Broadcast змінних у Spark справді виправдане та що станеться, якщо замінити broadcast join на стандартний shuffle join"
-        }
-      },
-      {
-        "number": 9,
-        "question": {
-          "en": "How do RDD and DataFrame fault tolerance relate?",
-          "uk": "Чим відрізняється fault tolerance у RDD і DataFrame та як Spark приймає рішення які саме дані тримати в пам’яті а які реконструювати"
-        }
-      },
-      {
-        "number": 10,
-        "question": {
-          "en": "When can MapReduce be a better fit?",
-          "uk": "Поясни ситуацію коли MapReduce може виявитись виграшнішим за Spark попри загальне визнання переваг Spark і наведи реальний або гіпотетичний сценарій"
-        }
+      "features": {
+        "en": [
+          "Recommend unread e-books using similar readers.",
+          "Cluster multi-label genre vectors with KMeans and inspect each cluster.",
+          "Adjust the CF and cluster blend; edit the input ratings.",
+          "Compare Precision@K and Recall@K on held-out data and export the result."
+        ],
+        "uk": [
+          "Рекомендуйте непрочитані електронні книги за оцінками схожих читачів.",
+          "Кластеризуйте жанрові вектори KMeans і переглядайте склад кластерів.",
+          "Змінюйте вагу CF та жанрових уподобань і редагуйте вхідні оцінки.",
+          "Порівнюйте Precision@K і Recall@K на відкладених даних та експортуйте результат."
+        ]
       }
-    ]
-  },
-  "description": {
-    "en": "Explore Jaccard neighborhoods, inspect shared movies, compare C# MapReduce with PLINQ and run threshold and partition experiments.",
-    "uk": "Досліджуйте сусідів за Жаккаром, переглядайте спільні фільми, порівнюйте C# MapReduce з PLINQ та запускайте експерименти з порогами й партиціями."
-  },
-  "technologies": [
-    "C#",
-    ".NET 10",
-    "ASP.NET Core",
-    "PLINQ",
-    "HTML",
-    "CSS",
-    "JavaScript"
-  ],
-  "algorithms": [
-    "MapReduce",
-    "Self-join",
-    "Jaccard similarity",
-    "Top-K"
-  ],
-  "state": "online",
-  "appPath": "/apps/movie-interest-neighbors/",
-  "sourceUrl": "https://github.com/Nikruto-1/University-Projects/tree/big-data-processing/02-movie-interest-neighbors",
-  "readmeUrl": "https://github.com/Nikruto-1/University-Projects/blob/big-data-processing/02-movie-interest-neighbors/README.md",
-  "runCommand": "cd 02-movie-interest-neighbors\ndotnet run -- prepare --data ./data\ndotnet run -- serve --data ./data",
-  "launchNote": {
-    "en": "Requires .NET SDK 10. The prepare command downloads and verifies official MovieLens 100K. Open http://localhost:5064/apps/movie-interest-neighbors/.",
-    "uk": "Потрібен .NET SDK 10. Команда prepare завантажує й перевіряє офіційний MovieLens 100K. Відкрийте http://localhost:5064/apps/movie-interest-neighbors/."
-  },
-  "visualKind": "interests",
-  "stats": {},
-  "modelTitle": {
-    "en": "Shared movies. Closer interests.",
-    "uk": "Спільні фільми та інтереси."
-  },
-  "modelCaption": {
-    "en": "An illustration of a user neighborhood. Actual Jaccard scores and top-K lists are computed in the application.",
-    "uk": "Ілюстрація сусідства користувача. Фактичні коефіцієнти Жаккара й топ-K обчислюються в застосунку."
-  },
-  "features": {
-    "en": [
-      "Choose thresholds and form top-K lists for all users.",
-      "Inspect actual shared movies and export CSV or JSON.",
-      "Compare nine threshold settings and four partition counts.",
-      "Read the assignment, .NET implementation scope and ten Spark answers."
-    ],
-    "uk": [
-      "Налаштовуйте пороги й формуйте топ-K для всіх користувачів.",
-      "Переглядайте спільні фільми та експортуйте CSV чи JSON.",
-      "Порівнюйте дев’ять комбінацій порогів і чотири кількості партицій.",
-      "Читайте умову, межі реалізації на .NET та десять відповідей про Spark."
-    ]
-  }
-},
-{
-  "id": "01-hdfs-batch-processing",
-  "number": "01",
-  "courseId": "big-data-processing",
-  "applicationName": "HDFS Batch Studio",
-  "title": {
-    "en": "HDFS Batch Processing",
-    "uk": "Пакетна обробка файлів у HDFS"
-  },
-  "assignment": {
-    "variant": 9,
-    "topic": {
-      "en": "Working with Big Data in HDFS",
-      "uk": "Робота з Big Data у HDFS"
     },
-    "goal": {
-      "en": "Learn HDFS storage and file operations, then integrate batch MapReduce processing.",
-      "uk": "Ознайомитися з HDFS і набути практичних навичок роботи з файлами та пакетною обробкою MapReduce."
-    },
-    "statement": {
-      "en": "Variant 9: implement batch file processing in HDFS with MapReduce and integrate it into the application. The teacher permits C#: the application, mapper and reducer are implemented in C#; Apache Hadoop provides the real HDFS and Hadoop Streaming framework. Include the base upload, read, count, write and directory-listing workflow, a step-by-step protocol and answers to all ten control questions.",
-      "uk": "Реалізувати задачу пакетної обробки файлів у HDFS з використанням MapReduce та інтегрувати її в існуючий Java-застосунок. За дозволом викладача реалізацію виконано на C#: застосунок, mapper і reducer написані мовою C#, а справжні HDFS та Hadoop Streaming надає Apache Hadoop. Також виконано базовий цикл завантаження, читання, підрахунку рядків, запису результату й перегляду каталогу. Потрібні покроковий протокол та відповіді на десять контрольних питань."
-    },
-    "inputs": {
-      "en": "Edit 1–12 UTF-8 text files, each up to 64 KiB, and run the batch. The private teaching runtime uses one NameNode, one DataNode, replication 1 and the local MapReduce runner. C# mappers emit one record per line; C# reducers aggregate by relative file path. Empty files are retained with zero lines. The interface reports actual HDFS files and Hadoop job counters. Storage is temporary and tied to the runtime instance.",
-      "uk": "Задайте від 1 до 12 UTF-8 текстових файлів розміром до 64 KiB кожен і запустіть пакетну обробку. Навчальне середовище містить справжні NameNode та DataNode, реплікацію 1 і локальний рушій MapReduce. C# mapper створює запис для кожного рядка, C# reducer підсумовує за відносним шляхом файла. Порожні файли зберігаються з нульовою кількістю рядків. Інтерфейс показує фактичні файли HDFS та лічильники Hadoop. Сховище тимчасове й належить поточному екземпляру."
-    },
-    "theory": [
-      {
-        "number": 1,
-        "question": {
-          "en": "What is HDFS and what role does it play in the Hadoop ecosystem?",
-          "uk": "Що таке HDFS та яку роль він відіграє в екосистемі Hadoop?"
-        }
-      },
-      {
-        "number": 2,
-        "question": {
-          "en": "What are the main HDFS architecture components and their functions?",
-          "uk": "Які основні компоненти входять до архітектури HDFS та які функції вони виконують?"
-        }
-      },
-      {
-        "number": 3,
-        "question": {
-          "en": "Why does HDFS split files into blocks and what are the benefits?",
-          "uk": "Чому файли у HDFS поділяються на блоки та які переваги це забезпечує?"
-        }
-      },
-      {
-        "number": 4,
-        "question": {
-          "en": "How does a NameNode differ from a Secondary NameNode?",
-          "uk": "У чому полягає відмінність між NameNode та Secondary NameNode?"
-        }
-      },
-      {
-        "number": 5,
-        "question": {
-          "en": "Which read and write operations are available in HDFS?",
-          "uk": "Які основні операції читання та запису можна виконувати у файловій системі HDFS?"
-        }
-      },
-      {
-        "number": 6,
-        "question": {
-          "en": "How does HDFS protect data when nodes fail?",
-          "uk": "Як HDFS забезпечує відмовостійкість та збереження даних при виході з ладу вузлів?"
-        }
-      },
-      {
-        "number": 7,
-        "question": {
-          "en": "Which authentication and data access controls does HDFS provide?",
-          "uk": "Які механізми автентифікації та контролю доступу до даних передбачені в HDFS?"
-        }
-      },
-      {
-        "number": 8,
-        "question": {
-          "en": "How do local filesystems and HDFS differ for big data processing?",
-          "uk": "Які є відмінності між локальною файловою системою та HDFS у контексті обробки великих даних?"
-        }
-      },
-      {
-        "number": 9,
-        "question": {
-          "en": "How is HDFS scaled and why is horizontal scaling important?",
-          "uk": "Як здійснюється масштабування HDFS та яке значення має горизонтальне масштабування?"
-        }
-      },
-      {
-        "number": 10,
-        "question": {
-          "en": "How can a Java application interact with HDFS and what are practical examples?",
-          "uk": "Яким чином Java-застосунок може взаємодіяти з HDFS і які приклади практичного використання цього підходу можна навести?"
-        }
-      }
-    ]
-  },
-  "description": {
-    "en": "Upload text batches to real HDFS and count lines using C# Hadoop Streaming mappers and reducers. Inspect output files, checksums, directories and job counters.",
-    "uk": "Завантажуйте пакети текстових файлів у справжню HDFS і підраховуйте рядки через C# mapper та reducer у Hadoop Streaming. Переглядайте вихідні файли, контрольні суми, каталоги й лічильники задачі."
-  },
-  "technologies": [
-    "C#",
-    "ASP.NET Core 8",
-    "HDFS 3.3.6",
-    "Hadoop Streaming",
-    "HTML",
-    "CSS",
-    "JavaScript"
-  ],
-  "algorithms": [
-    "WebHDFS",
-    "MapReduce",
-    "C# mapper / reducer",
-    "SHA-256"
-  ],
-  "state": "online",
-  "appPath": "/apps/hdfs-batch-processing/",
-  "sourceUrl": "https://github.com/Nikruto-1/University-Projects/tree/big-data-processing/01-hdfs-batch-processing",
-  "readmeUrl": "https://github.com/Nikruto-1/University-Projects/blob/big-data-processing/01-hdfs-batch-processing/README.md",
-  "runCommand": "cd 01-hdfs-batch-processing\ndocker build -t hdfs-batch-processing .\ndocker run --rm -p 5063:80 hdfs-batch-processing",
-  "launchNote": {
-    "en": "Use Docker with Linux containers. The image includes .NET 8 and Apache Hadoop runtime dependencies. Open http://localhost:5063/apps/hdfs-batch-processing/.",
-    "uk": "Потрібен Docker із Linux-контейнерами. Образ містить .NET 8 та залежності Apache Hadoop. Відкрийте http://localhost:5063/apps/hdfs-batch-processing/."
-  },
-  "visualKind": "hdfs",
-  "stats": {},
-  "modelTitle": {
-    "en": "Files in. Counted in HDFS.",
-    "uk": "Файли та результати у HDFS."
-  },
-  "modelCaption": {
-    "en": "Pipeline illustration. Actual file contents and MapReduce counters are computed by Apache Hadoop with C# Streaming processes.",
-    "uk": "Ілюстрація конвеєра. Фактичні результати й лічильники MapReduce обчислює Apache Hadoop із C# Streaming-процесами."
-  },
-  "features": {
-    "en": [
-      "Edit and upload UTF-8 files through WebHDFS.",
-      "Run real Hadoop Streaming with C# mapper and reducer.",
-      "Inspect counts, checksums, output files and HDFS directory entries.",
-      "Review the assignment, actual runtime mode and all ten control answers."
-    ],
-    "uk": [
-      "Редагуйте та завантажуйте UTF-8 файли через WebHDFS.",
-      "Запускайте справжній Hadoop Streaming із C# mapper та reducer.",
-      "Переглядайте кількість рядків, SHA-256, результати й записи каталогів HDFS.",
-      "Читайте умову, параметри навчального середовища та відповіді на десять контрольних питань."
-    ]
-  }
-},
-{
-  "id": "module-01-ebook-recommendations",
-  "number": "M01",
-  "kind": "module",
-  "courseId": "recommendation-systems",
-  "title": {
-    "en": "E-book Recommendations",
-    "uk": "Рекомендації електронних книг"
-  },
-  "applicationName": "Genre Atlas",
-  "assignment": {
-    "variant": 9,
-    "topic": {
-      "en": "Module 1 — E-book Recommendation System",
-      "uk": "Модульний контроль №1 — рекомендаційна система електронних книг"
-    },
-    "goal": {
-      "en": "Recommend unread e-books using similar readers and genre-based book clustering.",
-      "uk": "Рекомендувати непрочитані електронні книги на основі схожих читачів та кластеризації книг за жанрами."
-    },
-    "statement": {
-      "en": "Develop a system that recommends e-books from user preferences. Use collaborative filtering and cluster books by genre. Collect or generate read-book data and user ratings. Use user-based collaborative filtering to recommend books read by similar users. Implement genre clustering to improve recommendations. A console interface is permitted. Answer theoretical questions 9, 19 and 29.",
-      "uk": "Розробіть систему, яка рекомендуватиме електронні книги користувачам на основі їхніх вподобань. Використайте колаборативну фільтрацію та кластеризацію книг за жанрами. Зберіть або згенеруйте дані про прочитані книги та рейтинги від користувачів. Використайте колаборативну фільтрацію для рекомендацій книг, які читають схожі користувачі. Реалізуйте кластеризацію книг за жанрами для покращення рекомендацій. Консольний інтерфейс дозволено. Дайте відповіді на теоретичні питання 9, 19 і 29."
-    },
-    "theory": [
-      {
-        "number": 9,
-        "question": {
-          "en": "What is the essence of SVD (Singular Value Decomposition) for recommendation systems?",
-          "uk": "У чому суть алгоритму SVD (Singular Value Decomposition) для рекомендаційних систем?"
-        }
-      },
-      {
-        "number": 19,
-        "question": {
-          "en": "How can graphs be used in recommendation systems?",
-          "uk": "Як можна використовувати графи в рекомендаційних системах?"
-        }
-      },
-      {
-        "number": 29,
-        "question": {
-          "en": "Describe the procedure for calculating cosine similarity in a recommendation system.",
-          "uk": "Опишіть процедуру розрахунку cosine similarity для рекомендаційної системи."
-        }
-      }
-    ],
-    "inputs": {
-      "en": "A reproducible synthetic teaching dataset contains fictional books, genre tags and user ratings on a 1–5 scale. It is generated for this assignment, as allowed by the handout. User-based CF estimates ratings; KMeans clusters genre vectors. The blend weight controls the contribution of genre-cluster preferences. Evaluation compares CF, the combined ranking and a popularity baseline on the same held-out interactions.",
-      "uk": "Відтворюваний змодельований навчальний набір містить вигадані книги, жанрові теги та оцінки користувачів за шкалою 1–5. Дані згенеровано для цієї задачі, як дозволяє умова. User-based CF прогнозує оцінки; KMeans кластеризує жанрові вектори. Вага змішування визначає внесок жанрових уподобань. Оцінювання порівнює CF, комбіноване ранжування та базову популярність на однакових відкладених взаємодіях."
-    }
-  },
-  "description": {
-    "en": "Discover e-books through similar readers and genre clusters. Inspect the neighbors, adjust the blend, edit ratings and compare held-out Precision@K and Recall@K.",
-    "uk": "Знаходьте електронні книги через схожих читачів і жанрові кластери. Переглядайте сусідів, змінюйте вагу змішування, редагуйте оцінки та порівнюйте контрольні Precision@K і Recall@K."
-  },
-  "technologies": [
-    "Python",
-    "Flask",
-    "NumPy",
-    "scikit-learn",
-    "HTML",
-    "CSS",
-    "JavaScript"
-  ],
-  "algorithms": [
-    "User-based collaborative filtering",
-    "Cosine similarity",
-    "KMeans genre clustering",
-    "Precision@K / Recall@K"
-  ],
-  "state": "online",
-  "appPath": "/apps/ebook-recommendations/",
-  "sourceUrl": "https://github.com/Nikruto-1/University-Projects/tree/recommendation-systems/module-01-ebook-recommendations",
-  "readmeUrl": "https://github.com/Nikruto-1/University-Projects/blob/recommendation-systems/module-01-ebook-recommendations/README.md",
-  "runCommand": "cd module-01-ebook-recommendations\npython -m venv .venv\n.venv\\Scripts\\python -m pip install -r requirements.txt\n.venv\\Scripts\\python src/cli.py\n.venv\\Scripts\\python src/app.py --port 5062",
-  "launchNote": {
-    "en": "Run these commands in PowerShell. Requires Git and Python 3.12. The console and web interface share one calculation engine.",
-    "uk": "Виконайте ці команди у PowerShell. Потрібні Git та Python 3.12. Консоль та вебінтерфейс використовують спільне обчислювальне ядро."
-  },
-  "visualKind": "ebookgenres",
-  "stats": {},
-  "modelTitle": {
-    "en": "Similar readers. Genre-aware discovery.",
-    "uk": "Схожі читачі та жанрові вподобання."
-  },
-  "modelCaption": {
-    "en": "Algorithm illustration. Actual neighbors, genre clusters and measured ranking quality are calculated in the application.",
-    "uk": "Ілюстрація алгоритму. Фактичні сусіди, жанрові кластери та контрольна якість ранжування обчислюються в застосунку."
-  },
-  "features": {
-    "en": [
-      "Recommend unread e-books using similar readers.",
-      "Cluster multi-label genre vectors with KMeans and inspect each cluster.",
-      "Adjust the CF and cluster blend; edit the input ratings.",
-      "Compare Precision@K and Recall@K on held-out data and export the result."
-    ],
-    "uk": [
-      "Рекомендуйте непрочитані електронні книги за оцінками схожих читачів.",
-      "Кластеризуйте жанрові вектори KMeans і переглядайте склад кластерів.",
-      "Змінюйте вагу CF та жанрових уподобань і редагуйте вхідні оцінки.",
-      "Порівнюйте Precision@K і Recall@K на відкладених даних та експортуйте результат."
-    ]
-  }
-},
     {
       "id": "03-svd-book-recommendations",
       "number": "03",
@@ -750,7 +858,7 @@ window.PORTAL_DATA = {
       "state": "online",
       "appPath": "/apps/svd-book-recommendations/",
       "sourceUrl": "https://github.com/Nikruto-1/University-Projects/tree/recommendation-systems/03-svd-book-recommendations",
-      "readmeUrl": "https://github.com/Nikruto-1/University-Projects/blob/recommendation-systems/03-svd-book-recommendations/README.md",
+      "readmeUrl": "https://github.com/Nikruto-1/University-Projects/blob/recommendation-systems/03-svd-book-recommendations/IMPLEMENTATION.md",
       "runCommand": "cd 03-svd-book-recommendations\npython -m venv .venv\n.venv\\Scripts\\python -m pip install -r requirements.txt\n.venv\\Scripts\\python src/app.py --port 5061",
       "launchNote": {
         "en": "Run these commands in PowerShell. Requires Git and Python 3.12.",
@@ -847,7 +955,10 @@ window.PORTAL_DATA = {
         ]
       },
       "applicationName": "Chapterwise",
-      "launchNote": {"en": "Run these commands in PowerShell. Requires Git and Python 3.12.", "uk": "Виконайте ці команди у PowerShell. Потрібні Git та Python 3.12."},
+      "launchNote": {
+        "en": "Run these commands in PowerShell. Requires Git and Python 3.12.",
+        "uk": "Виконайте ці команди у PowerShell. Потрібні Git та Python 3.12."
+      },
       "description": {
         "en": "Discover books through readers with similar ratings or through similar books. Inspect inputs, edit similarity matrices, and compare both collaborative filtering methods using held-out predictions and RMSE. Includes separate MovieLens examples.",
         "uk": "Знаходьте книжки за оцінками схожих читачів або за схожістю книжок. Переглядайте дані, редагуйте матриці схожості та порівнюйте обидва методи колаборативної фільтрації за відкладеними прогнозами й RMSE. Доступні окремі приклади MovieLens."
@@ -871,7 +982,7 @@ window.PORTAL_DATA = {
       "state": "online",
       "appPath": "/apps/book-collaborative-filtering/",
       "sourceUrl": "https://github.com/Nikruto-1/University-Projects/tree/recommendation-systems/02-book-collaborative-filtering",
-      "readmeUrl": "https://github.com/Nikruto-1/University-Projects/blob/recommendation-systems/02-book-collaborative-filtering/README.md",
+      "readmeUrl": "https://github.com/Nikruto-1/University-Projects/blob/recommendation-systems/02-book-collaborative-filtering/IMPLEMENTATION.md",
       "runCommand": "cd 02-book-collaborative-filtering\npython -m venv .venv\n.venv\\Scripts\\python -m pip install -r requirements.txt\n.venv\\Scripts\\python src/app.py --port 5060",
       "visualKind": "books",
       "stats": {
@@ -901,101 +1012,219 @@ window.PORTAL_DATA = {
       }
     },
     {
-      id: "01-programming-recommendations",
-      number: "01",
-      courseId: "recommendation-systems",
-      title: { en: "C# Learning Roadmaps", uk: "Навчальні маршрути C#" },
-      assignment: {
-        topic: { en: "Developing a Recommendation System Concept", uk: "Розробка концепції рекомендаційної системи" },
-        goal: { en: "Study the main characteristics, capabilities, and use of recommendation systems.", uk: "Вивчення основних характеристик, можливостей та використання рекомендаційних систем." },
-        statement: {
-          en: "Study the supplied material. Choose a recommendation domain based on personal hobbies or research interests. Describe the system's purpose, design its structure, and formalize its use through four UML diagrams: use case, class, components, and sequence. Define at least five product or service types and five user types, and construct a preference matrix. Describe the usage logic and mathematical formalization of the proposed algorithms. Prepare a report and answer the control questions.",
-          uk: "Ознайомитися з матеріалами роботи. Довільним чином обрати тематику рекомендаційної системи за власними хобі чи науковими інтересами. Описати призначення рекомендаційної системи, спроєктувати її структуру та формалізувати процеси її використання шляхом створення 4 UML-діаграм: use case, class, components, sequence. Сформувати не менш як 5 типів товарів/послуг та 5 типів користувачів і побудувати для них матрицю переваг. Описати логіку використання та математичну формалізацію пропонованих алгоритмів. Оформити звіт і відповісти на контрольні питання."
+      "id": "01-programming-recommendations",
+      "number": "01",
+      "courseId": "recommendation-systems",
+      "title": {
+        "en": "C# Learning Roadmaps",
+        "uk": "Навчальні маршрути C#"
+      },
+      "assignment": {
+        "topic": {
+          "en": "Developing a Recommendation System Concept",
+          "uk": "Розробка концепції рекомендаційної системи"
         },
-        inputs: {
-          en: "Chosen domain: personalized C# learning roadmaps for web, desktop, cybersecurity, mobile development, machine learning, and DevOps. Matrix P (7 × 6) contains explicit interests in specializations; separate matrix R (7 × 13) illustrates ratings of individual learning blocks, with unknown values left empty. These are educational examples. The knowledge-based prototype combines interest matching with smoothed popularity and checks roadmap prerequisites. This assignment has no individual variants.",
-          uk: "Обрана область — персоналізовані навчальні маршрути C# для вебу, desktop, кібербезпеки, мобільної розробки, машинного навчання та DevOps. Матриця P (7 × 6) містить явні інтереси до напрямів; окрема матриця R (7 × 13) ілюструє оцінки конкретних навчальних блоків, із пропусками для невідомих значень. Це навчальні приклади. Прототип на основі знань поєднує відповідність інтересам зі згладженою популярністю та перевіряє передумови маршруту. У цій роботі немає індивідуальних варіантів."
+        "goal": {
+          "en": "Study the main characteristics, capabilities, and use of recommendation systems.",
+          "uk": "Вивчення основних характеристик, можливостей та використання рекомендаційних систем."
         },
-        theory: [
-          { number: 1, question: { en: "List the characteristics used to describe recommendation systems.", uk: "Наведіть список характеристик для опису рекомендаційних систем." } },
-          { number: 2, question: { en: "Give examples and approaches to building a preference matrix.", uk: "Приклади та підходи побудови матриці переваг." } },
-          { number: 3, question: { en: "List and describe model-related problems of recommendation systems.", uk: "Наведіть та опишіть модельні проблеми рекомендаційних систем." } },
-          { number: 4, question: { en: "List and describe infrastructure problems of recommendation systems.", uk: "Наведіть та опишіть інфраструктурні проблеми рекомендаційних систем." } },
-          { number: 5, question: { en: "Describe popular recommendation systems in the modern world.", uk: "Охарактеризуйте популярні існуючі рекомендаційні системи в сучасному світі." } }
+        "statement": {
+          "en": "Study the supplied material. Choose a recommendation domain based on personal hobbies or research interests. Describe the system's purpose, design its structure, and formalize its use through four UML diagrams: use case, class, components, and sequence. Define at least five product or service types and five user types, and construct a preference matrix. Describe the usage logic and mathematical formalization of the proposed algorithms. Prepare a report and answer the control questions.",
+          "uk": "Ознайомитися з матеріалами роботи. Довільним чином обрати тематику рекомендаційної системи за власними хобі чи науковими інтересами. Описати призначення рекомендаційної системи, спроєктувати її структуру та формалізувати процеси її використання шляхом створення 4 UML-діаграм: use case, class, components, sequence. Сформувати не менш як 5 типів товарів/послуг та 5 типів користувачів і побудувати для них матрицю переваг. Описати логіку використання та математичну формалізацію пропонованих алгоритмів. Оформити звіт і відповісти на контрольні питання."
+        },
+        "inputs": {
+          "en": "Chosen domain: personalized C# learning roadmaps for web, desktop, cybersecurity, mobile development, machine learning, and DevOps. Matrix P (7 × 6) contains explicit interests in specializations; separate matrix R (7 × 13) illustrates ratings of individual learning blocks, with unknown values left empty. These are educational examples. The knowledge-based prototype combines interest matching with smoothed popularity and checks roadmap prerequisites. This assignment has no individual variants.",
+          "uk": "Обрана область — персоналізовані навчальні маршрути C# для вебу, desktop, кібербезпеки, мобільної розробки, машинного навчання та DevOps. Матриця P (7 × 6) містить явні інтереси до напрямів; окрема матриця R (7 × 13) ілюструє оцінки конкретних навчальних блоків, із пропусками для невідомих значень. Це навчальні приклади. Прототип на основі знань поєднує відповідність інтересам зі згладженою популярністю та перевіряє передумови маршруту. У цій роботі немає індивідуальних варіантів."
+        },
+        "theory": [
+          {
+            "number": 1,
+            "question": {
+              "en": "List the characteristics used to describe recommendation systems.",
+              "uk": "Наведіть список характеристик для опису рекомендаційних систем."
+            }
+          },
+          {
+            "number": 2,
+            "question": {
+              "en": "Give examples and approaches to building a preference matrix.",
+              "uk": "Приклади та підходи побудови матриці переваг."
+            }
+          },
+          {
+            "number": 3,
+            "question": {
+              "en": "List and describe model-related problems of recommendation systems.",
+              "uk": "Наведіть та опишіть модельні проблеми рекомендаційних систем."
+            }
+          },
+          {
+            "number": 4,
+            "question": {
+              "en": "List and describe infrastructure problems of recommendation systems.",
+              "uk": "Наведіть та опишіть інфраструктурні проблеми рекомендаційних систем."
+            }
+          },
+          {
+            "number": 5,
+            "question": {
+              "en": "Describe popular recommendation systems in the modern world.",
+              "uk": "Охарактеризуйте популярні існуючі рекомендаційні системи в сучасному світі."
+            }
+          }
         ]
       },
-      applicationName: "TechDiscovery",
-      description: { en: "Choose a C# specialization and follow a learning roadmap from shared foundations to a practical project. The C# service checks prerequisites, computes progress and the next step, and explains recommendations based on an editable preference matrix. Includes six roadmaps and four UML diagrams.", uk: "Оберіть спеціалізацію C# і пройдіть навчальний маршрут від спільної бази до практичного проєкту. Сервіс C# перевіряє передумови, обчислює прогрес і наступний крок та пояснює рекомендації за редагованою матрицею переваг. Доступні шість маршрутів і чотири UML-діаграми." },
-      technologies: ["C#", "ASP.NET Core 8", "HTML", "CSS", "JavaScript", "UML"],
-      algorithms: ["Interest-Based Utility", "Smoothed Popularity", "Blended Scoring", "Prerequisite-Based Sequencing"],
-      state: "online",
-      appPath: "/apps/programming-recommendations/",
-      sourceUrl: "https://github.com/Nikruto-1/University-Projects/tree/recommendation-systems/01-programming-recommendations",
-      readmeUrl: "https://github.com/Nikruto-1/University-Projects/blob/recommendation-systems/01-programming-recommendations/README.md",
-      runCommand: "dotnet run --project 01-programming-recommendations/src/TechDiscovery/TechDiscovery.csproj --urls http://localhost:5059",
-      visualKind: "recommendations",
-      modelTitle: { en: "One C# foundation. Six directions.", uk: "Спільна база C#. Шість напрямів." },
-      modelCaption: { en: "Seven profiles × six specializations. Topics unlock when their prerequisites are complete.", uk: "Сім профілів × шість спеціалізацій. Теми відкриваються після опрацювання передумов." },
-      stats: { profiles: 7, categories: 6, resources: 13 },
-      features: {
-        en: ["Explore six C# roadmaps with shared foundations, dependencies, and official learning links.", "Track completed topics and find the next available step; progress is saved in this browser.", "Edit 42 category-interest values in P, inspect the separate example user–item ratings R, and compare three transparent scoring modes.", "Explore cold start, export JSON/CSV, and inspect the concept, mathematical model, and four UML diagrams."],
-        uk: ["Переглядайте шість навчальних маршрутів C# зі спільною базою, залежностями й офіційними посиланнями.", "Позначайте опрацьовані теми й знаходьте наступний доступний крок; прогрес зберігається в цьому браузері.", "Редагуйте 42 значення інтересів P, переглядайте окремий приклад оцінок користувач–матеріал R і порівнюйте три прозорі режими ранжування.", "Досліджуйте холодний старт, експортуйте JSON/CSV і переглядайте концепцію, математичну модель та чотири UML-діаграми."]
+      "applicationName": "TechDiscovery",
+      "description": {
+        "en": "Choose a C# specialization and follow a learning roadmap from shared foundations to a practical project. The C# service checks prerequisites, computes progress and the next step, and explains recommendations based on an editable preference matrix. Includes six roadmaps and four UML diagrams.",
+        "uk": "Оберіть спеціалізацію C# і пройдіть навчальний маршрут від спільної бази до практичного проєкту. Сервіс C# перевіряє передумови, обчислює прогрес і наступний крок та пояснює рекомендації за редагованою матрицею переваг. Доступні шість маршрутів і чотири UML-діаграми."
+      },
+      "technologies": [
+        "C#",
+        "ASP.NET Core 8",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "UML"
+      ],
+      "algorithms": [
+        "Interest-Based Utility",
+        "Smoothed Popularity",
+        "Blended Scoring",
+        "Prerequisite-Based Sequencing"
+      ],
+      "state": "online",
+      "appPath": "/apps/programming-recommendations/",
+      "sourceUrl": "https://github.com/Nikruto-1/University-Projects/tree/recommendation-systems/01-programming-recommendations",
+      "readmeUrl": "https://github.com/Nikruto-1/University-Projects/blob/recommendation-systems/01-programming-recommendations/IMPLEMENTATION.md",
+      "runCommand": "dotnet run --project 01-programming-recommendations/src/TechDiscovery/TechDiscovery.csproj --urls http://localhost:5059",
+      "visualKind": "recommendations",
+      "modelTitle": {
+        "en": "One C# foundation. Six directions.",
+        "uk": "Спільна база C#. Шість напрямів."
+      },
+      "modelCaption": {
+        "en": "Seven profiles × six specializations. Topics unlock when their prerequisites are complete.",
+        "uk": "Сім профілів × шість спеціалізацій. Теми відкриваються після опрацювання передумов."
+      },
+      "stats": {
+        "profiles": 7,
+        "categories": 6,
+        "resources": 13
+      },
+      "features": {
+        "en": [
+          "Explore six C# roadmaps with shared foundations, dependencies, and official learning links.",
+          "Track completed topics and find the next available step; progress is saved in this browser.",
+          "Edit 42 category-interest values in P, inspect the separate example user–item ratings R, and compare three transparent scoring modes.",
+          "Explore cold start, export JSON/CSV, and inspect the concept, mathematical model, and four UML diagrams."
+        ],
+        "uk": [
+          "Переглядайте шість навчальних маршрутів C# зі спільною базою, залежностями й офіційними посиланнями.",
+          "Позначайте опрацьовані теми й знаходьте наступний доступний крок; прогрес зберігається в цьому браузері.",
+          "Редагуйте 42 значення інтересів P, переглядайте окремий приклад оцінок користувач–матеріал R і порівнюйте три прозорі режими ранжування.",
+          "Досліджуйте холодний старт, експортуйте JSON/CSV і переглядайте концепцію, математичну модель та чотири UML-діаграми."
+        ]
       }
     },
     {
-      id: "module-01-bee-production",
-      number: "M01",
-      kind: "module",
-      courseId: "computational-technologies",
-      title: { en: "Module 1 · Bee Production Optimization", uk: "Модуль 1 · Бджолина оптимізація виробництва" },
-      assignment: {
-        variant: 9,
-        topic: { en: "Computational Intelligence · Module 1", uk: "Обчислювальний інтелект · Модуль №1" },
-        goal: {
-          en: "Complete variant 9: theoretical questions 9, 24, 39 and 54, and the ninth practical task on maximizing production profit with an Artificial Bee Colony.",
-          uk: "Виконати варіант 9: теоретичні питання 9, 24, 39 і 54 та дев’яте практичне завдання з максимізації виробничого прибутку бджолиним алгоритмом."
+      "id": "module-01-bee-production",
+      "number": "M01",
+      "kind": "module",
+      "courseId": "computational-technologies",
+      "title": {
+        "en": "Module 1 · Bee Production Optimization",
+        "uk": "Модуль 1 · Бджолина оптимізація виробництва"
+      },
+      "assignment": {
+        "variant": 9,
+        "topic": {
+          "en": "Computational Intelligence · Module 1",
+          "uk": "Обчислювальний інтелект · Модуль №1"
         },
-        statement: {
-          en: "Develop a console program that simulates the behavior of a bee swarm while optimizing a production process. The optimization objective is a function modeling profit as a function of the amount of resources used and equipment operating time. The program must model three types of individuals that exchange information about the solutions found and gradually search for the global maximum profit. The report should include code describing position updates, examples of runs with different resource amounts, and screenshots showing the stages of algorithm convergence. Execution time must be measured in a series of experiments with different numbers of generations, followed by conclusions about the effectiveness of swarm methods in economic planning problems.",
-          uk: "Розробити консольну програму, яка імітує поведінку пчолиного рою під час оптимізації виробничого процесу. Об’єктом оптимізації є функція, що моделює прибуток залежно від кількості використаних ресурсів і часу роботи обладнання. Програма повинна моделювати три типи особин, які обмінюються інформацією про знайдені розв’язки, та поступово шукати глобальний максимум прибутку. У звіті слід подати код, що описує оновлення позицій особин, приклади запусків із різними обсягами ресурсів, а також скріншоти, які показують етапи збіжності алгоритму. Часові витрати необхідно виміряти під час виконання серії експериментів із різною кількістю поколінь, після чого зробити висновки щодо ефективності використання ройових методів у задачах економічного планування."
+        "goal": {
+          "en": "Complete variant 9: theoretical questions 9, 24, 39 and 54, and the ninth practical task on maximizing production profit with an Artificial Bee Colony.",
+          "uk": "Виконати варіант 9: теоретичні питання 9, 24, 39 і 54 та дев’яте практичне завдання з максимізації виробничого прибутку бджолиним алгоритмом."
         },
-        inputs: {
-          en: "Explicit educational model assumptions, since the assignment supplies no numeric function: maximize P(r,t) = 10r + 40t + 0.4rt − 0.1r² − 4t² − C, with 10 ≤ r ≤ R and 1 ≤ t ≤ T. Defaults: R = 100 resource units, T = 16 hours, C = 100 cost units. Profit is in arbitrary units. Sources N represent N employed and N onlooker bees; scouts replace abandoned sources. Generations are full ABC cycles. The console and web application share the same C# algorithm; the independent reference is calculated outside the timed search.",
-          uk: "Явні припущення навчальної моделі, оскільки умова не задає числової функції: максимізувати P(r,t) = 10r + 40t + 0.4rt − 0.1r² − 4t² − C, де 10 ≤ r ≤ R і 1 ≤ t ≤ T. Типово R = 100 одиниць ресурсу, T = 16 годин, C = 100 одиниць витрат. Прибуток — в умовних одиницях. N джерел відповідають N працівницям і N спостерігачам; розвідниці замінюють покинуті джерела. Покоління — повні цикли ABC. Консольний і вебзастосунок використовують спільний алгоритм C#; незалежний контрольний максимум обчислюється поза вимірюваним пошуком."
+        "statement": {
+          "en": "Develop a console program that simulates the behavior of a bee swarm while optimizing a production process. The optimization objective is a function modeling profit as a function of the amount of resources used and equipment operating time. The program must model three types of individuals that exchange information about the solutions found and gradually search for the global maximum profit. The report should include code describing position updates, examples of runs with different resource amounts, and screenshots showing the stages of algorithm convergence. Execution time must be measured in a series of experiments with different numbers of generations, followed by conclusions about the effectiveness of swarm methods in economic planning problems.",
+          "uk": "Розробити консольну програму, яка імітує поведінку пчолиного рою під час оптимізації виробничого процесу. Об’єктом оптимізації є функція, що моделює прибуток залежно від кількості використаних ресурсів і часу роботи обладнання. Програма повинна моделювати три типи особин, які обмінюються інформацією про знайдені розв’язки, та поступово шукати глобальний максимум прибутку. У звіті слід подати код, що описує оновлення позицій особин, приклади запусків із різними обсягами ресурсів, а також скріншоти, які показують етапи збіжності алгоритму. Часові витрати необхідно виміряти під час виконання серії експериментів із різною кількістю поколінь, після чого зробити висновки щодо ефективності використання ройових методів у задачах економічного планування."
         },
-        theory: [
-          { number: 9, question: { en: "Specifics of applying ant algorithms to computational intelligence problems.", uk: "Специфіка застосування мурашиних алгоритмів для вирішення задач ОІ" } },
-          { number: 24, question: { en: "Features of using evolutionary programming in control problems.", uk: "Особливості використання еволюційного програмування в задачах управління" } },
-          { number: 39, question: { en: "What is the ant colony algorithm (ACO) for routing problems? Describe the role of pheromones and heuristics.", uk: "Що таке мурашиний алгоритм (ACO) для задач маршрутизації? Опишіть роль феромонів і евристики." }, code: "prob = (pheromone[i,j]**a) * (eta[i,j]**b)\nprob /= prob.sum()" },
-          { number: 54, question: { en: "What is gradient boosting, and how is the model updated at each iteration?", uk: "Що таке градієнтний бустинг і як оновлюється модель на кожній ітерації?" }, code: "residuals = y - F_prev(x)\ntree = fit_tree(x, residuals)\nF = F_prev + lr * tree.predict(x)" }
+        "inputs": {
+          "en": "Explicit educational model assumptions, since the assignment supplies no numeric function: maximize P(r,t) = 10r + 40t + 0.4rt − 0.1r² − 4t² − C, with 10 ≤ r ≤ R and 1 ≤ t ≤ T. Defaults: R = 100 resource units, T = 16 hours, C = 100 cost units. Profit is in arbitrary units. Sources N represent N employed and N onlooker bees; scouts replace abandoned sources. Generations are full ABC cycles. The console and web application share the same C# algorithm; the independent reference is calculated outside the timed search.",
+          "uk": "Явні припущення навчальної моделі, оскільки умова не задає числової функції: максимізувати P(r,t) = 10r + 40t + 0.4rt − 0.1r² − 4t² − C, де 10 ≤ r ≤ R і 1 ≤ t ≤ T. Типово R = 100 одиниць ресурсу, T = 16 годин, C = 100 одиниць витрат. Прибуток — в умовних одиницях. N джерел відповідають N працівницям і N спостерігачам; розвідниці замінюють покинуті джерела. Покоління — повні цикли ABC. Консольний і вебзастосунок використовують спільний алгоритм C#; незалежний контрольний максимум обчислюється поза вимірюваним пошуком."
+        },
+        "theory": [
+          {
+            "number": 9,
+            "question": {
+              "en": "Specifics of applying ant algorithms to computational intelligence problems.",
+              "uk": "Специфіка застосування мурашиних алгоритмів для вирішення задач ОІ"
+            }
+          },
+          {
+            "number": 24,
+            "question": {
+              "en": "Features of using evolutionary programming in control problems.",
+              "uk": "Особливості використання еволюційного програмування в задачах управління"
+            }
+          },
+          {
+            "number": 39,
+            "question": {
+              "en": "What is the ant colony algorithm (ACO) for routing problems? Describe the role of pheromones and heuristics.",
+              "uk": "Що таке мурашиний алгоритм (ACO) для задач маршрутизації? Опишіть роль феромонів і евристики."
+            },
+            "code": "prob = (pheromone[i,j]**a) * (eta[i,j]**b)\nprob /= prob.sum()"
+          },
+          {
+            "number": 54,
+            "question": {
+              "en": "What is gradient boosting, and how is the model updated at each iteration?",
+              "uk": "Що таке градієнтний бустинг і як оновлюється модель на кожній ітерації?"
+            },
+            "code": "residuals = y - F_prev(x)\ntree = fit_tree(x, residuals)\nF = F_prev + lr * tree.predict(x)"
+          }
         ]
       },
-      applicationName: "BeeProduction",
-      description: {
-        en: "Maximize production profit with an Artificial Bee Colony using the same C# core as the original console program. Configure the search, inspect convergence and the profit landscape, and compare repeated experiments with an independent constrained reference.",
-        uk: "Максимізуйте прибуток виробництва за допомогою Artificial Bee Colony зі спільним ядром C# оригінальної консольної програми. Налаштовуйте пошук, досліджуйте збіжність і поверхню прибутку та порівнюйте повторні експерименти з незалежним контрольним максимумом з урахуванням меж."
+      "applicationName": "BeeProduction",
+      "description": {
+        "en": "Maximize production profit with an Artificial Bee Colony using the same C# core as the original console program. Configure the search, inspect convergence and the profit landscape, and compare repeated experiments with an independent constrained reference.",
+        "uk": "Максимізуйте прибуток виробництва за допомогою Artificial Bee Colony зі спільним ядром C# оригінальної консольної програми. Налаштовуйте пошук, досліджуйте збіжність і поверхню прибутку та порівнюйте повторні експерименти з незалежним контрольним максимумом з урахуванням меж."
       },
-      technologies: ["C#", "ASP.NET Core 8", "HTML", "CSS", "JavaScript", "SVG"],
-      algorithms: ["Artificial Bee Colony (ABC)"],
-      state: "online",
-      appPath: "/apps/bee-production/",
-      sourceUrl: "https://github.com/Nikruto-1/University-Projects/tree/computational-technologies/module-01-bee-production",
-      readmeUrl: "https://github.com/Nikruto-1/University-Projects/blob/computational-technologies/module-01-bee-production/README.md",
-      runCommand: "dotnet run --project module-01-bee-production/src/BeeProductionWeb --urls http://localhost:5058",
-      visualKind: "beeproduction",
-      modelTitle: { en: "Resources. Time. A better production plan.", uk: "Ресурси. Час. Кращий виробничий план." },
-      modelCaption: {
-        en: "Illustration of the assumed profit model · default reference r = 66.67, t = 8.33, P = 400 · not a measured ABC run.",
-        uk: "Ілюстрація прийнятої моделі прибутку · типовий контрольний максимум r = 66.67, t = 8.33, P = 400 · не результат запуску ABC."
+      "technologies": [
+        "C#",
+        "ASP.NET Core 8",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "SVG"
+      ],
+      "algorithms": [
+        "Artificial Bee Colony (ABC)"
+      ],
+      "state": "online",
+      "appPath": "/apps/bee-production/",
+      "sourceUrl": "https://github.com/Nikruto-1/University-Projects/tree/computational-technologies/module-01-bee-production",
+      "readmeUrl": "https://github.com/Nikruto-1/University-Projects/blob/computational-technologies/module-01-bee-production/IMPLEMENTATION.md",
+      "runCommand": "dotnet run --project module-01-bee-production/src/BeeProductionWeb --urls http://localhost:5058",
+      "visualKind": "beeproduction",
+      "modelTitle": {
+        "en": "Resources. Time. A better production plan.",
+        "uk": "Ресурси. Час. Кращий виробничий план."
       },
-      features: {
-        en: [
+      "modelCaption": {
+        "en": "Illustration of the assumed profit model · default reference r = 66.67, t = 8.33, P = 400 · not a measured ABC run.",
+        "uk": "Ілюстрація прийнятої моделі прибутку · типовий контрольний максимум r = 66.67, t = 8.33, P = 400 · не результат запуску ABC."
+      },
+      "features": {
+        "en": [
           "Set resource and equipment-time bounds, fixed cost, sources, cycles, abandonment limit, and a reproducible seed.",
           "Explore employed, onlooker, and scout roles, best and mean profit history, a profit heatmap, and an independent constrained reference.",
           "Compare resource caps and cycle counts across repeated seeds, with summary statistics, measured execution times, and JSON/CSV exports.",
           "Read the original four theory questions for variant 9 and their explanations alongside the working practical implementation."
         ],
-        uk: [
+        "uk": [
           "Задавайте межі ресурсу й часу обладнання, постійні витрати, кількість джерел і циклів, поріг застою та відтворюваний seed.",
           "Досліджуйте ролі працівниць, спостерігачів і розвідниць, історію найкращого та середнього прибутку, теплову карту й незалежний контрольний максимум з урахуванням меж.",
           "Порівнюйте запаси ресурсу й кількості циклів за повторними seed, зі зведеною статистикою, виміряним часом виконання та експортом JSON/CSV.",
@@ -1004,52 +1233,72 @@ window.PORTAL_DATA = {
       }
     },
     {
-      id: "03-ant-colony-pavilion",
-      number: "03",
-      courseId: "computational-technologies",
-      title: { en: "Ant Colony Pavilion Planning", uk: "Мурашині алгоритми у павільйоні" },
-      assignment: {
-        variant: 9,
-        topic: {
-          en: "Development and Deployment of Ant Algorithms",
-          uk: "Особливості розробки та впровадження мурашиних алгоритмів"
+      "id": "03-ant-colony-pavilion",
+      "number": "03",
+      "courseId": "computational-technologies",
+      "title": {
+        "en": "Ant Colony Pavilion Planning",
+        "uk": "Мурашині алгоритми у павільйоні"
+      },
+      "assignment": {
+        "variant": 9,
+        "topic": {
+          "en": "Development and Deployment of Ant Algorithms",
+          "uk": "Особливості розробки та впровадження мурашиних алгоритмів"
         },
-        goal: {
-          en: "Study software implementation of ant algorithms and gain practical skills in deploying them to find optimal solutions.",
-          uk: "Вивчення особливостей програмної реалізації та набуття навичок впровадження мурашиних алгоритмів для пошуку оптимальних рішень."
+        "goal": {
+          "en": "Study software implementation of ant algorithms and gain practical skills in deploying them to find optimal solutions.",
+          "uk": "Вивчення особливостей програмної реалізації та набуття навичок впровадження мурашиних алгоритмів для пошуку оптимальних рішень."
         },
-        statement: {
-          en: "Optimize the placement of mobile retail equipment in an exhibition pavilion. Use an ant algorithm to minimize travel distance between service points. Compare final solution quality, differences between repeated runs, and memory use. Visualize spatial layouts with the sequence of movements.",
-          uk: "Дев’яте завдання стосується оптимізації розміщення пересувного торгового обладнання у виставковому павільйоні. Мурашиний алгоритм використовується для мінімізації відстані пересування між точками обслуговування. Порівняння зосереджене на якості остаточного розв’язку, різниці між повторними запусками та використанні пам’яті. Візуалізація відображає просторові схеми з послідовністю пересувань."
+        "statement": {
+          "en": "Optimize the placement of mobile retail equipment in an exhibition pavilion. Use an ant algorithm to minimize travel distance between service points. Compare final solution quality, differences between repeated runs, and memory use. Visualize spatial layouts with the sequence of movements.",
+          "uk": "Дев’яте завдання стосується оптимізації розміщення пересувного торгового обладнання у виставковому павільйоні. Мурашиний алгоритм використовується для мінімізації відстані пересування між точками обслуговування. Порівняння зосереджене на якості остаточного розв’язку, різниці між повторними запусками та використанні пам’яті. Візуалізація відображає просторові схеми з послідовністю пересувань."
         },
-        inputs: {
-          en: "Model assumptions: one mobile module visits fixed service points in a 100 × 70 m pavilion. The algorithms optimize the order of successive placements. Coordinates are illustrative and editable, distances are Euclidean, and returning to the start is optional. Compare Ant System and Max–Min Ant System from the practical example.",
-          uk: "Припущення моделі: один пересувний модуль послідовно розміщується у фіксованих точках обслуговування павільйону 100 × 70 м. Алгоритми оптимізують порядок цих розміщень. Координати умовні й редаговані, відстані евклідові; повернення до старту можна вимкнути. Порівнюються Ant System і Max–Min Ant System із практичного прикладу."
+        "inputs": {
+          "en": "Model assumptions: one mobile module visits fixed service points in a 100 × 70 m pavilion. The algorithms optimize the order of successive placements. Coordinates are illustrative and editable, distances are Euclidean, and returning to the start is optional. Compare Ant System and Max–Min Ant System from the practical example.",
+          "uk": "Припущення моделі: один пересувний модуль послідовно розміщується у фіксованих точках обслуговування павільйону 100 × 70 м. Алгоритми оптимізують порядок цих розміщень. Координати умовні й редаговані, відстані евклідові; повернення до старту можна вимкнути. Порівнюються Ant System і Max–Min Ant System із практичного прикладу."
         }
       },
-      applicationName: "Pavilion Routes",
-      description: {
-        en: "Plan a mobile retail module’s route through an exhibition pavilion with Ant System and Max–Min Ant System. Edit the layout, compare repeated runs, inspect pheromones, and measure managed allocations and working-array payload.",
-        uk: "Планування послідовності переміщень торгового модуля методами Ant System та Max–Min Ant System. Редагуйте схему павільйону, порівнюйте повторні запуски, переглядайте феромони й аналізуйте виділену керовану пам’ять та обсяг робочих масивів."
+      "applicationName": "Pavilion Routes",
+      "description": {
+        "en": "Plan a mobile retail module’s route through an exhibition pavilion with Ant System and Max–Min Ant System. Edit the layout, compare repeated runs, inspect pheromones, and measure managed allocations and working-array payload.",
+        "uk": "Планування послідовності переміщень торгового модуля методами Ant System та Max–Min Ant System. Редагуйте схему павільйону, порівнюйте повторні запуски, переглядайте феромони й аналізуйте виділену керовану пам’ять та обсяг робочих масивів."
       },
-      technologies: ["C#", "ASP.NET Core 8", "HTML", "CSS", "JavaScript", "SVG"],
-      algorithms: ["Ant System (AS)", "Max–Min Ant System (MMAS)"],
-      state: "online",
-      appPath: "/apps/ant-colony-pavilion/",
-      sourceUrl: "https://github.com/Nikruto-1/University-Projects/tree/computational-technologies/03-ant-colony-pavilion",
-      readmeUrl: "https://github.com/Nikruto-1/University-Projects/blob/computational-technologies/03-ant-colony-pavilion/README.md",
-      runCommand: "dotnet run --project 03-ant-colony-pavilion/src/PavilionPlanner/PavilionPlanner.csproj --urls http://localhost:5057",
-      visualKind: "pavilion",
-      modelTitle: { en: "One pavilion. A better sequence.", uk: "Павільйон. Краща послідовність." },
-      stats: { points: 12, methods: 2, trials: 10 },
-      features: {
-        en: [
+      "technologies": [
+        "C#",
+        "ASP.NET Core 8",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "SVG"
+      ],
+      "algorithms": [
+        "Ant System (AS)",
+        "Max–Min Ant System (MMAS)"
+      ],
+      "state": "online",
+      "appPath": "/apps/ant-colony-pavilion/",
+      "sourceUrl": "https://github.com/Nikruto-1/University-Projects/tree/computational-technologies/03-ant-colony-pavilion",
+      "readmeUrl": "https://github.com/Nikruto-1/University-Projects/blob/computational-technologies/03-ant-colony-pavilion/IMPLEMENTATION.md",
+      "runCommand": "dotnet run --project 03-ant-colony-pavilion/src/PavilionPlanner/PavilionPlanner.csproj --urls http://localhost:5057",
+      "visualKind": "pavilion",
+      "modelTitle": {
+        "en": "One pavilion. A better sequence.",
+        "uk": "Павільйон. Краща послідовність."
+      },
+      "stats": {
+        "points": 12,
+        "methods": 2,
+        "trials": 10
+      },
+      "features": {
+        "en": [
           "Run AS or MMAS with configurable ants, iterations, pheromone parameters, and a reproducible seed.",
           "Edit service-point coordinates, generate layouts of 3–40 points, and choose an open or closed route.",
           "Compare route quality, sample standard deviation, convergence, time, managed allocations, and estimated working-array bytes.",
           "View spatial routes, movement order, pheromone intensity, and an exact reference for layouts of up to 14 points."
         ],
-        uk: [
+        "uk": [
           "Запускайте AS або MMAS із власними кількістю мурах, ітерацій, параметрами феромону та відтворюваним seed.",
           "Редагуйте координати, створюйте схеми з 3–40 точок і обирайте відкритий або замкнений маршрут.",
           "Порівнюйте якість маршруту, вибіркове стандартне відхилення, збіжність, час, виділену керовану пам’ять та оцінку робочих масивів.",
@@ -1058,52 +1307,71 @@ window.PORTAL_DATA = {
       }
     },
     {
-      id: "02-genetic-game-strategies",
-      number: "02",
-      courseId: "computational-technologies",
-      title: { en: "Genetic Game Strategies", uk: "Генетичні ігрові стратегії" },
-      assignment: {
-        variant: 9,
-        topic: {
-          en: "Using Genetic Algorithms",
-          uk: "Специфіка використання генетичних алгоритмів"
+      "id": "02-genetic-game-strategies",
+      "number": "02",
+      "courseId": "computational-technologies",
+      "title": {
+        "en": "Genetic Game Strategies",
+        "uk": "Генетичні ігрові стратегії"
+      },
+      "assignment": {
+        "variant": 9,
+        "topic": {
+          "en": "Using Genetic Algorithms",
+          "uk": "Специфіка використання генетичних алгоритмів"
         },
-        goal: {
-          en: "Study the key capabilities of genetic algorithms and gain practical experience in using them to solve optimization problems.",
-          uk: "Вивчення ключових можливостей та отримання навичок використання генетичних алгоритмів для вирішення оптимізаційних завдань."
+        "goal": {
+          "en": "Study the key capabilities of genetic algorithms and gain practical experience in using them to solve optimization problems.",
+          "uk": "Вивчення ключових можливостей та отримання навичок використання генетичних алгоритмів для вирішення оптимізаційних завдань."
         },
-        statement: {
-          en: "Artificial intelligence for games. Apply a coevolutionary algorithm and a steady-state algorithm to model strategies in a multiplayer game. Compare the number of winning strategies, the ability to adapt to opponents’ actions, and the efficiency of computational resource use.",
-          uk: "Штучний інтелект для ігор. Необхідно застосувати коеволюційний алгоритм та алгоритм зі сталим станом для моделювання стратегій у багатокористувацькій грі. Порівняння здійснюється за кількістю виграшних стратегій, здатністю адаптуватися до дій суперників та ефективністю використання обчислювальних ресурсів."
+        "statement": {
+          "en": "Artificial intelligence for games. Apply a coevolutionary algorithm and a steady-state algorithm to model strategies in a multiplayer game. Compare the number of winning strategies, the ability to adapt to opponents’ actions, and the efficiency of computational resource use.",
+          "uk": "Штучний інтелект для ігор. Необхідно застосувати коеволюційний алгоритм та алгоритм зі сталим станом для моделювання стратегій у багатокористувацькій грі. Порівняння здійснюється за кількістю виграшних стратегій, здатністю адаптуватися до дій суперників та ефективністю використання обчислювальних ресурсів."
         },
-        inputs: {
-          en: "Model the game as a sequence of decisions with discrete actions from 0 to 4 for each agent. Use three opponent strategy templates: aggressive, defensive, and random. The numerical payoff matrix for pairwise interactions ranges from −10 to +10. Use up to five initial game configurations. Define five experimental scenarios with matches of 50 or 100 turns, and measure the win percentage and adaptation roughness.",
-          uk: "Формалізуйте гру як поступову послідовність рішень з дискретними діями від 0 до 4 для кожного агента. Надається набір стратегій противника три шаблони агресивна оборонна випадкова. Платіжна матриця для пар взаємодій числова з діапазоном від -10 до +10. Набір станів гри початковий до п’яти різних стартових конфігурацій. Для експериментів визначте п’ять сценаріїв довжини матчу 50 100 ходів і заміряйте відсоток виграшів і шорсткість адаптації."
+        "inputs": {
+          "en": "Model the game as a sequence of decisions with discrete actions from 0 to 4 for each agent. Use three opponent strategy templates: aggressive, defensive, and random. The numerical payoff matrix for pairwise interactions ranges from −10 to +10. Use up to five initial game configurations. Define five experimental scenarios with matches of 50 or 100 turns, and measure the win percentage and adaptation roughness.",
+          "uk": "Формалізуйте гру як поступову послідовність рішень з дискретними діями від 0 до 4 для кожного агента. Надається набір стратегій противника три шаблони агресивна оборонна випадкова. Платіжна матриця для пар взаємодій числова з діапазоном від -10 до +10. Набір станів гри початковий до п’яти різних стартових конфігурацій. Для експериментів визначте п’ять сценаріїв довжини матчу 50 100 ходів і заміряйте відсоток виграшів і шорсткість адаптації."
         }
       },
-      applicationName: "GeneticArena",
-      description: {
-        en: "Evolve reactive game strategies with competitive coevolution and a steady-state genetic algorithm. Configure the payoff matrix, run repeated experiments, inspect adaptation to changing opponents, and replay a match turn by turn.",
-        uk: "Еволюція реактивних ігрових стратегій за допомогою конкурентної коеволюції та генетичного алгоритму зі сталим станом. Налаштовуйте платіжну матрицю, порівнюйте повторні запуски, аналізуйте реакцію на зміну суперника та переглядайте матч покроково."
+      "applicationName": "GeneticArena",
+      "description": {
+        "en": "Evolve reactive game strategies with competitive coevolution and a steady-state genetic algorithm. Configure the payoff matrix, run repeated experiments, inspect adaptation to changing opponents, and replay a match turn by turn.",
+        "uk": "Еволюція реактивних ігрових стратегій за допомогою конкурентної коеволюції та генетичного алгоритму зі сталим станом. Налаштовуйте платіжну матрицю, порівнюйте повторні запуски, аналізуйте реакцію на зміну суперника та переглядайте матч покроково."
       },
-      technologies: ["C#", "ASP.NET Core 8", "HTML", "CSS", "JavaScript"],
-      algorithms: ["Competitive Coevolution", "Steady-State Genetic Algorithm"],
-      state: "online",
-      appPath: "/apps/genetic-game-strategies/",
-      sourceUrl: "https://github.com/Nikruto-1/University-Projects/tree/computational-technologies/02-genetic-game-strategies",
-      readmeUrl: "https://github.com/Nikruto-1/University-Projects/blob/computational-technologies/02-genetic-game-strategies/README.md",
-      runCommand: "dotnet run --project 02-genetic-game-strategies/src/GeneticArena/GeneticArena.csproj --urls http://localhost:5056",
-      visualKind: "game",
-      modelTitle: { en: "Evolving game strategies", uk: "Еволюція ігрових стратегій" },
-      stats: { actions: 5, scenarios: 5, methods: 2 },
-      features: {
-        en: [
+      "technologies": [
+        "C#",
+        "ASP.NET Core 8",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "algorithms": [
+        "Competitive Coevolution",
+        "Steady-State Genetic Algorithm"
+      ],
+      "state": "online",
+      "appPath": "/apps/genetic-game-strategies/",
+      "sourceUrl": "https://github.com/Nikruto-1/University-Projects/tree/computational-technologies/02-genetic-game-strategies",
+      "readmeUrl": "https://github.com/Nikruto-1/University-Projects/blob/computational-technologies/02-genetic-game-strategies/IMPLEMENTATION.md",
+      "runCommand": "dotnet run --project 02-genetic-game-strategies/src/GeneticArena/GeneticArena.csproj --urls http://localhost:5056",
+      "visualKind": "game",
+      "modelTitle": {
+        "en": "Evolving game strategies",
+        "uk": "Еволюція ігрових стратегій"
+      },
+      "stats": {
+        "actions": 5,
+        "scenarios": 5,
+        "methods": 2
+      },
+      "features": {
+        "en": [
           "Run competitive coevolution or steady-state evolution with configurable population, generations, mutation, crossover, and seed.",
           "Edit the 5 × 5 payoff matrix and evaluate against aggressive, defensive, and random opponent templates.",
           "Compare winning strategies, win rates, adaptation roughness, evaluation counts, simulated turns, and execution time.",
           "Inspect five scenarios of 50 or 100 turns, convergence and adaptation charts, and a turn-by-turn match replay."
         ],
-        uk: [
+        "uk": [
           "Запускайте конкурентну коеволюцію або еволюцію зі сталим станом із власними розміром популяції, поколіннями, мутацією, схрещуванням і seed.",
           "Редагуйте платіжну матрицю 5 × 5 і перевіряйте стратегії проти агресивного, оборонного та випадкового суперників.",
           "Порівнюйте виграшні стратегії, відсоток перемог, шорсткість адаптації, кількість оцінювань, змодельовані ходи та час виконання.",
@@ -1112,46 +1380,63 @@ window.PORTAL_DATA = {
       }
     },
     {
-      id: "01-swarm-intelligence",
-      number: "01",
-      courseId: "computational-technologies",
-      title: { en: "Swarm Intelligence", uk: "Ройовий інтелект" },
-      assignment: {
-        variant: 9,
-        topic: {
-          en: "Implementation Features of Swarm Intelligence Methods",
-          uk: "Особливості реалізації методів ройового інтелекту"
+      "id": "01-swarm-intelligence",
+      "number": "01",
+      "courseId": "computational-technologies",
+      "title": {
+        "en": "Swarm Intelligence",
+        "uk": "Ройовий інтелект"
+      },
+      "assignment": {
+        "variant": 9,
+        "topic": {
+          "en": "Implementation Features of Swarm Intelligence Methods",
+          "uk": "Особливості реалізації методів ройового інтелекту"
         },
-        goal: {
-          en: "Study the properties and purpose of swarm intelligence methods and gain practical experience in applying them.",
-          uk: "Вивчення властивостей, призначення та отримання навичок практичного застосування методів ройового інтелекту."
+        "goal": {
+          "en": "Study the properties and purpose of swarm intelligence methods and gain practical experience in applying them.",
+          "uk": "Вивчення властивостей, призначення та отримання навичок практичного застосування методів ройового інтелекту."
         },
-        statement: {
-          en: "Implement Particle Swarm Optimization, Artificial Bee Colony, and Cuckoo Search for optimal university class timetabling. Account for constraints on classrooms, time, and teacher availability. Compare timetable quality by the number of constraint violations. Conduct a series of experiments with different algorithm parameters and present the results in tables and charts.",
-          uk: "Реалізуйте алгоритм рою частинок, штучний бджолиний алгоритм та пошук зозулі для задачі оптимального планування розкладу занять в університеті. Врахуйте обмеження за аудиторіями, часом та зайнятістю викладачів. Порівняйте якість розкладів за кількістю порушень обмежень. Проведіть серію експериментів для різних параметрів алгоритмів і представте результати у вигляді таблиць та діаграм."
+        "statement": {
+          "en": "Implement Particle Swarm Optimization, Artificial Bee Colony, and Cuckoo Search for optimal university class timetabling. Account for constraints on classrooms, time, and teacher availability. Compare timetable quality by the number of constraint violations. Conduct a series of experiments with different algorithm parameters and present the results in tables and charts.",
+          "uk": "Реалізуйте алгоритм рою частинок, штучний бджолиний алгоритм та пошук зозулі для задачі оптимального планування розкладу занять в університеті. Врахуйте обмеження за аудиторіями, часом та зайнятістю викладачів. Порівняйте якість розкладів за кількістю порушень обмежень. Проведіть серію експериментів для різних параметрів алгоритмів і представте результати у вигляді таблиць та діаграм."
         }
       },
-      applicationName: "SwarmTimetable",
-      description: {
-        en: "A C# and ASP.NET Core 8 application that optimizes a university timetable with PSO, Artificial Bee Colony, and Cuckoo Search. Configure runs, compare results, and inspect scheduling conflicts.",
-        uk: "Застосунок на C# та ASP.NET Core 8 для оптимізації університетського розкладу методами PSO, Artificial Bee Colony та Cuckoo Search. Налаштовуйте запуски, порівнюйте результати та аналізуйте конфлікти розкладу."
+      "applicationName": "SwarmTimetable",
+      "description": {
+        "en": "A C# and ASP.NET Core 8 application that optimizes a university timetable with PSO, Artificial Bee Colony, and Cuckoo Search. Configure runs, compare results, and inspect scheduling conflicts.",
+        "uk": "Застосунок на C# та ASP.NET Core 8 для оптимізації університетського розкладу методами PSO, Artificial Bee Colony та Cuckoo Search. Налаштовуйте запуски, порівнюйте результати та аналізуйте конфлікти розкладу."
       },
-      technologies: ["C#", "ASP.NET Core 8", "HTML", "CSS", "JavaScript"],
-      algorithms: ["Particle Swarm Optimization (PSO)", "Artificial Bee Colony (ABC)", "Cuckoo Search"],
-      state: "online",
-      appPath: "/apps/swarm-intelligence/",
-      sourceUrl: "https://github.com/Nikruto-1/University-Projects/tree/computational-technologies/01-swarm-intelligence",
-      readmeUrl: "https://github.com/Nikruto-1/University-Projects/blob/computational-technologies/01-swarm-intelligence/README.md",
-      runCommand: "dotnet run --project 01-swarm-intelligence/src/SwarmTimetable/SwarmTimetable.csproj --urls http://localhost:5055",
-      stats: { lessons: 18, rooms: 3, slots: 9 },
-      features: {
-        en: [
+      "technologies": [
+        "C#",
+        "ASP.NET Core 8",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "algorithms": [
+        "Particle Swarm Optimization (PSO)",
+        "Artificial Bee Colony (ABC)",
+        "Cuckoo Search"
+      ],
+      "state": "online",
+      "appPath": "/apps/swarm-intelligence/",
+      "sourceUrl": "https://github.com/Nikruto-1/University-Projects/tree/computational-technologies/01-swarm-intelligence",
+      "readmeUrl": "https://github.com/Nikruto-1/University-Projects/blob/computational-technologies/01-swarm-intelligence/IMPLEMENTATION.md",
+      "runCommand": "dotnet run --project 01-swarm-intelligence/src/SwarmTimetable/SwarmTimetable.csproj --urls http://localhost:5055",
+      "stats": {
+        "lessons": 18,
+        "rooms": 3,
+        "slots": 9
+      },
+      "features": {
+        "en": [
           "Run PSO, ABC, or Cuckoo Search with configurable parameters and a reproducible random seed.",
           "View the generated timetable, filter by student group, and export it as CSV.",
           "Inspect room, teacher, and group conflicts, capacity limits, and unavailable time slots.",
           "Compare all three algorithms across repeated runs and inspect convergence charts."
         ],
-        uk: [
+        "uk": [
           "Запускайте PSO, ABC або Cuckoo Search із власними параметрами та відтворюваним seed.",
           "Переглядайте сформований розклад, фільтруйте його за групою та експортуйте в CSV.",
           "Аналізуйте конфлікти аудиторій, викладачів і груп, місткість та недоступні часові слоти.",

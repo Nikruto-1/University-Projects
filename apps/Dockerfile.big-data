@@ -3,6 +3,7 @@ WORKDIR /src
 COPY movie-interest-neighbors/InterestNeighbors.csproj movie-interest-neighbors/
 COPY loan-portfolio-etl/LoanPortfolioEtl.csproj loan-portfolio-etl/
 COPY iot-sensor-analytics/SensorAnalytics.csproj iot-sensor-analytics/
+COPY retail-category-analytics/RetailCategoryAnalytics.csproj retail-category-analytics/
 RUN dotnet restore movie-interest-neighbors/InterestNeighbors.csproj
 COPY movie-interest-neighbors/*.cs movie-interest-neighbors/
 COPY movie-interest-neighbors/wwwroot movie-interest-neighbors/wwwroot
@@ -10,9 +11,11 @@ COPY loan-portfolio-etl/*.cs loan-portfolio-etl/
 COPY loan-portfolio-etl/wwwroot loan-portfolio-etl/wwwroot
 COPY iot-sensor-analytics/*.cs iot-sensor-analytics/
 COPY iot-sensor-analytics/wwwroot iot-sensor-analytics/wwwroot
+COPY retail-category-analytics/ retail-category-analytics/
+RUN dotnet run --project retail-category-analytics -c Release -- verify --output /retail-evidence/verification.json
 RUN dotnet run --project iot-sensor-analytics -c Release -- verify --output /sensor-evidence/verification.json
 RUN dotnet run --project loan-portfolio-etl -c Release -- verify --output /portfolio-evidence/verification.json
-RUN dotnet publish movie-interest-neighbors/InterestNeighbors.csproj -c Release --no-restore -p:PortfolioEmbedded=true -p:HubEmbedded=true -o /publish
+RUN dotnet publish movie-interest-neighbors/InterestNeighbors.csproj -c Release -r linux-x64 --self-contained false -p:PortfolioEmbedded=true -p:HubEmbedded=true -p:RetailEmbedded=true -o /publish
 WORKDIR /src/movie-interest-neighbors
 RUN dotnet /publish/InterestNeighbors.dll prepare --data /dataset
 RUN dotnet /publish/InterestNeighbors.dll --verify --data /dataset --output /evidence/verification.json
@@ -25,6 +28,8 @@ COPY --from=build /portfolio-evidence ./portfolio-evidence
 COPY --from=build /src/loan-portfolio-etl/wwwroot ./portfolio-wwwroot
 COPY --from=build /sensor-evidence ./sensor-evidence
 COPY --from=build /src/iot-sensor-analytics/wwwroot ./sensor-wwwroot
+COPY --from=build /retail-evidence ./retail-evidence
+COPY --from=build /src/retail-category-analytics/wwwroot ./retail-wwwroot
 ENV ASPNETCORE_URLS=http://0.0.0.0:80
 ENV INTEREST_DATA_DIR=/app/data
 ENV INTEREST_PATH_BASE=/apps/movie-interest-neighbors

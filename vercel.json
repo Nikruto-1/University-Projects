@@ -58,6 +58,11 @@
   },
   "redirects": [
     {
+      "source": "/apps/retail-category-analytics",
+      "destination": "/apps/retail-category-analytics/",
+      "permanent": true
+    },
+    {
       "source": "/apps/iot-sensor-analytics",
       "destination": "/apps/iot-sensor-analytics/",
       "permanent": true
@@ -119,6 +124,12 @@
     }
   ],
   "rewrites": [
+    {
+      "source": "/apps/retail-category-analytics/(.*)",
+      "destination": {
+        "service": "interests"
+      }
+    },
     {
       "source": "/apps/iot-sensor-analytics/(.*)",
       "destination": {

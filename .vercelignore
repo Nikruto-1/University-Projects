@@ -14,3 +14,7 @@ README.md
 **/.venv/
 **/*.pyc
 **/tests/
+
+**/reports/
+**/*.docx
+**/*.doc

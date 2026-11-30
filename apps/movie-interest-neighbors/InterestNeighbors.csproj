@@ -9,4 +9,6 @@
   <ItemGroup Condition="Exists('../loan-portfolio-etl/LoanPortfolioEtl.csproj')"><ProjectReference Include="../loan-portfolio-etl/LoanPortfolioEtl.csproj" /></ItemGroup>
   <PropertyGroup Condition="Exists('../iot-sensor-analytics/SensorAnalytics.csproj')"><DefineConstants>$(DefineConstants);SENSOR_HOST</DefineConstants></PropertyGroup>
   <ItemGroup Condition="Exists('../iot-sensor-analytics/SensorAnalytics.csproj')"><ProjectReference Include="../iot-sensor-analytics/SensorAnalytics.csproj" /></ItemGroup>
+  <PropertyGroup Condition="Exists('../retail-category-analytics/RetailCategoryAnalytics.csproj')"><DefineConstants>$(DefineConstants);RETAIL_HOST</DefineConstants></PropertyGroup>
+  <ItemGroup Condition="Exists('../retail-category-analytics/RetailCategoryAnalytics.csproj')"><ProjectReference Include="../retail-category-analytics/RetailCategoryAnalytics.csproj" /></ItemGroup>
 </Project>

@@ -48,7 +48,7 @@
     },
     {
       "branch": "big-data-processing",
-      "commit": "6b3cd4b3bb49f7edae984e447b56ed9eb3e83b2b",
+      "commit": "6001a9566e770759efe69f61c30b5f3833bc8a20",
       "applications": [
         {
           "source": "01-hdfs-batch-processing",
@@ -65,18 +65,25 @@
         {
           "source": "module-01-iot-sensor-analytics",
           "destination": "apps/iot-sensor-analytics"
+        },
+        {
+          "source": "04-retail-category-analytics",
+          "destination": "apps/retail-category-analytics"
         }
       ]
     }
   ],
   "hostingOverrides": {
     "apps/movie-interest-neighbors/InterestNeighbors.csproj": {
-      "sha256": "409a13cef43b855685b1dcdd7702077484099930d38d87757cb8997c32b63a02",
-      "reason": "Спільний контейнер для трьох застосунків великих даних: умовні ProjectReference та маршрути LoanPortfolioEtl і SensorAnalytics. Обчислювальні модулі не змінені."
+      "sha256": "5dbbfe3626b9b0ff38091a8ebeaabc2d486267076f2d15631b2b9a3afb1e4948",
+      "reason": "Спільний .NET-контейнер для MovieLens, ETL кредитів, IoT і Retail Lens; додано ProjectReference та HTTP-маршрути роботи 04. Обчислювальні модулі предметних робіт не змінені."
     },
     "apps/movie-interest-neighbors/Program.cs": {
-      "sha256": "49853f8bd44ea74b2a685068f4aadabe6887c2cb5f5170fb1fa1a0e999e9a4fd",
-      "reason": "Спільний контейнер для трьох застосунків великих даних: умовні ProjectReference та маршрути LoanPortfolioEtl і SensorAnalytics. Обчислювальні модулі не змінені."
+      "sha256": "4be276a743db848f9f003f887d0d37a0831ace324da866a5c6005f3f5c92ae1f",
+      "reason": "Спільний .NET-контейнер для MovieLens, ETL кредитів, IoT і Retail Lens; додано ProjectReference та HTTP-маршрути роботи 04. Обчислювальні модулі предметних робіт не змінені."
     }
-  }
+  },
+  "hostingComponents": [
+    "apps/Dockerfile.big-data"
+  ]
 }

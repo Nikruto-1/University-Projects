@@ -51,6 +51,9 @@ public static class Program
 #if SENSOR_HOST
             SensorAnalytics.Program.MapEndpoints(app,"/apps/iot-sensor-analytics",Path.Combine(AppContext.BaseDirectory,"sensor-wwwroot"),Path.Combine(AppContext.BaseDirectory,"sensor-evidence"));
 #endif
+#if RETAIL_HOST
+            RetailCategoryAnalytics.Program.MapEndpoints(app,"/apps/retail-category-analytics",Path.Combine(AppContext.BaseDirectory,"retail-wwwroot"),Path.Combine(AppContext.BaseDirectory,"retail-evidence"));
+#endif
             var gate = new SemaphoreSlim(1, 1);
             async Task<T> Exclusive<T>(Func<T> operation, CancellationToken token)
             {
