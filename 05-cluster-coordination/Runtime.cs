@@ -25,7 +25,7 @@ public sealed class ZooKeeperRuntime : IAsyncDisposable
         var data = Path.Combine(directory, "data"); Directory.CreateDirectory(data);
         var config = $"tickTime=500\ndataDir={data.Replace('\\', '/')}\nclientPort={port}\nclientPortAddress=127.0.0.1\nminSessionTimeout=2000\nmaxSessionTimeout=6000\nadmin.enableServer=false\nmaxClientCnxns=40\nautopurge.snapRetainCount=3\nautopurge.purgeInterval=1\n";
         await File.WriteAllTextAsync(Path.Combine(directory, "zoo.cfg"), config, token);
-        var info = new ProcessStartInfo(java) { UseShellExecute = false, CreateNoWindow = true, RedirectStandardOutput = true, RedirectStandardError = true };
+        var info = new ProcessStartInfo(java) { UseShellExecute = false, CreateNoWindow = true, WorkingDirectory = directory, RedirectStandardOutput = true, RedirectStandardError = true };
         foreach (var arg in new[] { "-Xms32m", "-Xmx128m", "-Dzookeeper.admin.enableServer=false", "-Dzookeeper.nio.numSelectorThreads=1", "-Dzookeeper.nio.numWorkerThreads=2", "-Dzookeeper.jmx.log4j.disable=true", "-cp", Path.Combine(home, "conf") + Path.PathSeparator + Path.Combine(home, "lib", "*"), "org.apache.zookeeper.server.quorum.QuorumPeerMain", Path.Combine(directory, "zoo.cfg") }) info.ArgumentList.Add(arg);
         var process = Process.Start(info) ?? throw new InvalidOperationException("Unable to start ZooKeeper.");
         var runtime = new ZooKeeperRuntime(process, directory, "127.0.0.1:" + port, config);

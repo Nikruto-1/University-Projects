@@ -138,7 +138,6 @@ public static class Experiment
             var report = new RunReport(runId, options, "Apache ZooKeeper 3.9.7 (standalone)", "ZooKeeperNetEx 3.4.12.4", [5, 3, 4], snapshots.ToArray(), history, checks, Math.Round(timer.Elapsed.TotalSeconds, 3));
             var archive = Archive(report, runtime.Configuration);
             report = report with { ArchiveBase64 = Convert.ToBase64String(archive) };
-            await Publish(new { type = "result", data = report });
             return report;
         }
         finally

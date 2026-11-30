@@ -56,11 +56,13 @@ public static class Program
                 context.Response.ContentType = "application/x-ndjson; charset=utf-8";
                 context.Response.Headers.CacheControl = "no-store";
                 context.Response.Headers["X-Accel-Buffering"] = "no";
-                await Experiment.RunAsync(options, async value =>
+                var completed = await Experiment.RunAsync(options, async value =>
                 {
                     await context.Response.WriteAsync(JsonSerializer.Serialize(value, Coordination.Json) + "\n", context.RequestAborted);
                     await context.Response.Body.FlushAsync(context.RequestAborted);
                 }, context.RequestAborted);
+                await context.Response.WriteAsync(JsonSerializer.Serialize(new { type = "result", data = completed }, Coordination.Json) + "\n", context.RequestAborted);
+                await context.Response.Body.FlushAsync(context.RequestAborted);
             }
             catch (OperationCanceledException) when (context.RequestAborted.IsCancellationRequested) { }
             catch (Exception ex)
