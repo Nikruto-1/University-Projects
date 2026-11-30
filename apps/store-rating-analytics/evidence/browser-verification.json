@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "url": "http://127.0.0.1:5078/apps/store-rating-analytics/",
+  "records": 20000,
+  "englishDefault": true,
+  "ukrainian": true,
+  "sqlChecks": 4,
+  "backendChecks": 31,
+  "cubeRows": 533,
+  "storeProductFilter": true,
+  "zipBytes": 120192,
+  "mobile390": true,
+  "errors": []
+}

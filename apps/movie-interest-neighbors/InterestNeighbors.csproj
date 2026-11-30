@@ -15,4 +15,6 @@
   <ItemGroup Condition="Exists('../cluster-coordination/ClusterCoordination.csproj')"><ProjectReference Include="../cluster-coordination/ClusterCoordination.csproj" /></ItemGroup>
   <PropertyGroup Condition="Exists('../trade-visual-analytics/TradeVisualAnalytics.csproj')"><DefineConstants>$(DefineConstants);TRADE_HOST</DefineConstants></PropertyGroup>
   <ItemGroup Condition="Exists('../trade-visual-analytics/TradeVisualAnalytics.csproj')"><ProjectReference Include="../trade-visual-analytics/TradeVisualAnalytics.csproj" /></ItemGroup>
+  <PropertyGroup Condition="Exists('../store-rating-analytics/StoreRatingAnalytics.csproj')"><DefineConstants>$(DefineConstants);RATINGS_HOST</DefineConstants></PropertyGroup>
+  <ItemGroup Condition="Exists('../store-rating-analytics/StoreRatingAnalytics.csproj')"><ProjectReference Include="../store-rating-analytics/StoreRatingAnalytics.csproj" /></ItemGroup>
 </Project>

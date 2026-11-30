@@ -48,7 +48,7 @@
     },
     {
       "branch": "big-data-processing",
-      "commit": "f0c9fa7e302570095494f47bc6083569124da15f",
+      "commit": "f39537dd8488638eed6854f79dca985600aed0cb",
       "applications": [
         {
           "source": "01-hdfs-batch-processing",
@@ -77,18 +77,22 @@
         {
           "source": "06-trade-visual-analytics",
           "destination": "apps/trade-visual-analytics"
+        },
+        {
+          "source": "module-02-store-rating-analytics",
+          "destination": "apps/store-rating-analytics"
         }
       ]
     }
   ],
   "hostingOverrides": {
     "apps/movie-interest-neighbors/InterestNeighbors.csproj": {
-      "sha256": "b4c178ffa8f827ee11bb8cc6b3e425b06e7ee5ad050bda6dd0adc541cb3912e6",
-      "reason": "Спільний .NET-контейнер MovieLens, кредитного ETL, IoT, Retail Lens, Cluster Pulse та Trade Atlas; додано окремі маршрути й дані візуального аналізу торгівлі. Обчислювальні модулі попередніх робіт збережені."
+      "sha256": "6490a5912d2f6822b0285d059f6600e7b4c18449cace066302bf5b141dbf8290",
+      "reason": "Спільний .NET-контейнер семи застосунків даних; додано окремі маршрути Rating Scope для модуля 02. Обчислення попередніх робіт та ранній запуск ZooKeeper-worker збережені."
     },
     "apps/movie-interest-neighbors/Program.cs": {
-      "sha256": "14198d0e5442a3bdd3bd2298c675e3de2b0e1f313031e50148ea84c3225ee634",
-      "reason": "Спільний .NET-контейнер MovieLens, кредитного ETL, IoT, Retail Lens, Cluster Pulse та Trade Atlas; додано окремі маршрути й дані візуального аналізу торгівлі. Обчислювальні модулі попередніх робіт збережені."
+      "sha256": "1c2331375f5789f4ac5ff8a01228c2dc1dfe2524dfb9b2a105fb0f4c5aa9f920",
+      "reason": "Спільний .NET-контейнер семи застосунків даних; додано окремі маршрути Rating Scope для модуля 02. Обчислення попередніх робіт та ранній запуск ZooKeeper-worker збережені."
     }
   },
   "hostingComponents": [

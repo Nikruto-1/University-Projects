@@ -58,6 +58,11 @@
   },
   "redirects": [
     {
+      "source": "/apps/store-rating-analytics",
+      "destination": "/apps/store-rating-analytics/",
+      "permanent": true
+    },
+    {
       "source": "/apps/trade-visual-analytics",
       "destination": "/apps/trade-visual-analytics/",
       "permanent": true
@@ -134,6 +139,12 @@
     }
   ],
   "rewrites": [
+    {
+      "source": "/apps/store-rating-analytics/(.*)",
+      "destination": {
+        "service": "interests"
+      }
+    },
     {
       "source": "/apps/trade-visual-analytics/(.*)",
       "destination": {

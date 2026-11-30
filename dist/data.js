@@ -70,6 +70,92 @@ window.PORTAL_DATA = {
   ],
   "projects": [
     {
+      "id": "module-02-store-rating-analytics",
+      "number": "M02",
+      "courseId": "big-data-processing",
+      "applicationName": "Rating Scope",
+      "title": {
+        "en": "Store Rating MapReduce and OLAP",
+        "uk": "MapReduce та OLAP рейтингів магазинів"
+      },
+      "description": {
+        "en": "Generate 10,000–50,000 product ratings, compute store averages through MapReduce, and explore a SQL-verified OLAP cube.",
+        "uk": "Генерація 10 000–50 000 оцінок товарів, обчислення середніх магазинів через MapReduce та OLAP-куб зі звіркою SQL."
+      },
+      "assignment": {
+        "variant": 9,
+        "topic": {
+          "en": "Module 02: Big Data theory, MapReduce and OLAP",
+          "uk": "Модуль 02: теорія великих даних, MapReduce та OLAP"
+        },
+        "goal": {
+          "en": "Answer questions 9, 24, 39 and 54, implement variant 9 on a generated dataset of 10,000–50,000 records and integrate OLAP grouping.",
+          "uk": "Відповісти на питання 9, 24, 39 і 54, виконати варіант 9 на згенерованому наборі 10 000–50 000 записів та додати OLAP-групування."
+        },
+        "statement": {
+          "en": "Aggregate product ratings across stores and output each store’s average. Input: store_id, product_id, rating. The handout example gives ST01=4 and ST02=4. Instructor-approved C#/.NET replaces Python/mrjob/PySpark; explicit local map, combiner, shuffle and reduce stages preserve sums and counts. OLAP uses the supplied store/product dimensions. The 60 theory questions are allocated cyclically across 15 variants, following the previous modules.",
+          "uk": "Агрегувати рейтинги товарів за магазинами та вивести середнє. Вхід: store_id, product_id, rating. Приклад методички дає ST01=4 і ST02=4. Погоджений C#/.NET замінює Python/mrjob/PySpark; явні локальні map, combiner, shuffle та reduce зберігають суми й кількості. OLAP використовує наявні виміри магазину й товару. 60 теоретичних питань розподілено циклічно між 15 варіантами за попереднім принципом."
+        },
+        "inputs": {
+          "en": "Default: 20,000 synthetic observations, seed 9, 12 stores, 40 products. Supported: 10,000–50,000 valid records, 1–16 mapper/reducer partitions, store/product filters and CSV upload. The 1–5 scale is a documented assumption. Identical rows count separately.",
+          "uk": "Початково: 20 000 синтетичних спостережень, seed9, 12 магазинів, 40 товарів. Підтримано 10 000–50 000 коректних рядків, 1–16 партицій mapper/reducer, фільтри магазину/товару та CSV. Шкала 1–5 — явне припущення. Однакові рядки враховуються окремо."
+        }
+      },
+      "technologies": [
+        "C#",
+        ".NET 10",
+        "ASP.NET Core",
+        "Parallel.For",
+        "DuckDB SQL",
+        "SVG"
+      ],
+      "algorithms": [
+        "Local MapReduce",
+        "Stable hash shuffle",
+        "Weighted roll-up",
+        "SQL CUBE reconciliation"
+      ],
+      "features": {
+        "en": [
+          "Actual generated dataset and full CSV download.",
+          "Map, combiner, shuffle and reduce traces with observed partition counts.",
+          "Store/product OLAP levels, heatmap, slice/dice and null empty-slice mean.",
+          "Four SQL reconciliations, 31 checks, EN/UK, four theory answers and results ZIP."
+        ],
+        "uk": [
+          "Справжній згенерований набір і повний CSV для завантаження.",
+          "Протокол map, combiner, shuffle та reduce з фактичними кількостями партицій.",
+          "Рівні OLAP магазину/товару, матриця, slice/dice та null середній порожнього зрізу.",
+          "Чотири SQL-звірки, 31 перевірка, EN/UK, чотири теоретичні відповіді та ZIP."
+        ]
+      },
+      "status": "completed",
+      "appPath": "/apps/store-rating-analytics/",
+      "sourceUrl": "https://github.com/Nikruto-1/University-Projects/tree/big-data-processing/module-02-store-rating-analytics",
+      "readmeUrl": "https://github.com/Nikruto-1/University-Projects/blob/big-data-processing/module-02-store-rating-analytics/IMPLEMENTATION.md",
+      "reportUrl": "https://github.com/Nikruto-1/University-Projects/raw/refs/heads/big-data-processing/reports/module-02-store-rating-analytics/Big_Data_Module_02_Kosmachevskyi.docx",
+      "runCommand": "dotnet run --project module-02-store-rating-analytics -c Release -- serve",
+      "launchNote": {
+        "en": "Requires .NET SDK 10. Local: http://127.0.0.1:5076/apps/store-rating-analytics/. DuckDB is restored through NuGet. This is local parallel processing, not a Spark/Hadoop cluster.",
+        "uk": "Потрібен .NET SDK 10. Локально: http://127.0.0.1:5076/apps/store-rating-analytics/. DuckDB відновлюється через NuGet. Виконання локальне паралельне; кластера Spark/Hadoop немає."
+      },
+      "visualKind": "ratings",
+      "modelTitle": {
+        "en": "One rating. Every dimension.",
+        "uk": "Кожна оцінка. Усі виміри."
+      },
+      "modelCaption": {
+        "en": "MapReduce → sum/count → OLAP → independent SQL.",
+        "uk": "MapReduce → sum/count → OLAP → незалежний SQL."
+      },
+      "stats": {
+        "generatedRecords": 20000,
+        "olapLevels": 4,
+        "verificationChecks": 31
+      },
+      "createdAt": "2026-11-30"
+    },
+    {
       "id": "06-trade-visual-analytics",
       "number": "06",
       "courseId": "big-data-processing",
