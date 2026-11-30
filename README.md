@@ -8,7 +8,7 @@
 
 | Предмет | Гілка | Додано |
 | --- | --- | --- |
-| Обчислювальні технології | [computational-technologies](https://github.com/Nikruto-1/University-Projects/tree/computational-technologies) | Роботи 01–04 та модуль 01 |
+| Обчислювальні технології | [computational-technologies](https://github.com/Nikruto-1/University-Projects/tree/computational-technologies) | Роботи 01–05 та модуль 01 |
 | Алгоритми та технології побудови рекомендаційних систем | [recommendation-systems](https://github.com/Nikruto-1/University-Projects/tree/recommendation-systems) | Роботи 01–03 та модуль 01 |
 | Методи та інформаційні технології обробки великих даних | [big-data-processing](https://github.com/Nikruto-1/University-Projects/tree/big-data-processing) | Роботи 01–06 та модулі 01–02 |
 
@@ -22,9 +22,11 @@
 | 02 | [Еволюція ігрових стратегій](https://github.com/Nikruto-1/University-Projects/tree/computational-technologies/02-genetic-game-strategies) | C#, ASP.NET Core 8, коеволюція, steady-state GA | [Відкрити](https://masters-hub-nikruto.vercel.app/#/apps/02-genetic-game-strategies) |
 | 03 | [Маршрути пересувного обладнання в павільйоні](https://github.com/Nikruto-1/University-Projects/tree/computational-technologies/03-ant-colony-pavilion) | C#, ASP.NET Core 8, AS, MMAS | [Відкрити](https://masters-hub-nikruto.vercel.app/#/apps/03-ant-colony-pavilion) |
 | 04 | [Імітація відпалу для шляху робота](https://github.com/Nikruto-1/University-Projects/tree/computational-technologies/04-robot-path-annealing) | C#, .NET 10, SA, GA, SVG | [Відкрити](https://masters-hub-nikruto.vercel.app/#/apps/04-robot-path-annealing) |
+| 05 | [Імунні мережі для скорочення розмірності](https://github.com/Nikruto-1/University-Projects/tree/computational-technologies/05-immune-dimensionality) | C#, .NET 10, aiNet, Sammon, PCA | [Відкрити](https://masters-hub-nikruto.vercel.app/#/apps/05-immune-dimensionality) |
 | M01 | [Оптимізація прибутку виробництва](https://github.com/Nikruto-1/University-Projects/tree/computational-technologies/module-01-bee-production) | C#, .NET 8, консоль, ASP.NET Core, ABC | [Відкрити](https://masters-hub-nikruto.vercel.app/#/apps/module-01-bee-production) |
 
 Роботи 01 і 02 також містять відтворення практичних прикладів із методичок: [TSP — ACO / PSO / ABC](https://masters-hub-nikruto.vercel.app/apps/swarm-intelligence/examples.html) та [функція Растрігіна — Generational GA / Memetic GA](https://masters-hub-nikruto.vercel.app/apps/genetic-game-strategies/examples.html). Приклади доступні у вебінтерфейсі та як окремі консольні програми.
+
 
 
 ### Рекомендаційні системи
@@ -53,7 +55,7 @@
 
 ## Платформа
 
-[Master’s Hub](https://masters-hub-nikruto.vercel.app/) об’єднує умови завдань, сторінки дисциплін і 17 працюючих навчальних застосунків на одному домені. Повний код порталу та конфігурація публікації розміщені в [academic-portal](https://github.com/Nikruto-1/University-Projects/tree/academic-portal). Предметні гілки містять самостійні реалізації відповідних робіт.
+[Master’s Hub](https://masters-hub-nikruto.vercel.app/) об’єднує умови завдань, сторінки дисциплін і 18 працюючих навчальних застосунків на одному домені. Повний код порталу та конфігурація публікації розміщені в [academic-portal](https://github.com/Nikruto-1/University-Projects/tree/academic-portal). Предметні гілки містять самостійні реалізації відповідних робіт.
 
 ## Основні технології
 
