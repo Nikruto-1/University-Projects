@@ -70,6 +70,91 @@ window.PORTAL_DATA = {
   ],
   "projects": [
     {
+      "id": "05-immune-dimensionality",
+      "number": "05",
+      "courseId": "computational-technologies",
+      "applicationName": "Immune Lens",
+      "title": {
+        "en": "Immune Networks for Dimensionality Reduction",
+        "uk": "Імунні мережі для скорочення розмірності"
+      },
+      "description": {
+        "en": "Compare an aiNet–Sammon pipeline with PCA on 13-dimensional Wine data, study parameters and reproduce the immune fraud example.",
+        "uk": "Порівняння aiNet–Sammon із PCA на 13-вимірних даних Wine, дослідження параметрів і відтворення імунного прикладу шахрайства."
+      },
+      "assignment": {
+        "variant": 9,
+        "topic": {
+          "en": "Artificial immune network models",
+          "uk": "Моделі штучних імунних мереж"
+        },
+        "goal": {
+          "en": "Study the theory, reproduce the practical example, implement variant 9 and answer ten control questions.",
+          "uk": "Опрацювати теорію, відтворити практичний приклад, виконати варіант 9 і відповісти на десять контрольних питань."
+        },
+        "statement": {
+          "en": "Implement an aiNet model for dimensionality reduction and investigate differences in result quality compared with principal component analysis. The implementation separates aiNet prototype compression from an explicit nonlinear Sammon projection to two dimensions.",
+          "uk": "Імплементувати модель aiNet для скорочення розмірності даних та дослідити відмінність у якості результатів порівняно з методом головних компонент. У реалізації стискання прототипів aiNet відокремлено від явної нелінійної проєкції Саммона у два виміри."
+        },
+        "inputs": {
+          "en": "UCI Wine: 178 records and 13 numeric features; fixed 124/54 train/test split. Labels are used only for display. Scaling and model fitting use training data only. Three repeated seeds, nine parameter configurations and a separate literal NSA/CSA/AIN teaching example.",
+          "uk": "UCI Wine: 178 записів і 13 числових ознак; фіксований поділ 124/54 train/test. Класи використовуються лише для відображення. Масштабування й навчання — лише за train. Три seed, дев’ять конфігурацій параметрів і окремий буквальний навчальний приклад NSA/CSA/AIN."
+        }
+      },
+      "technologies": [
+        "C#",
+        ".NET 10",
+        "ASP.NET Core",
+        "JavaScript",
+        "SVG"
+      ],
+      "algorithms": [
+        "aiNet",
+        "Sammon mapping",
+        "PCA",
+        "NSA / CSA / AIN example"
+      ],
+      "features": {
+        "en": [
+          "Interactive 13→2 projections, selected samples and actual immune prototypes.",
+          "Holdout stress, trustworthiness, neighbour recall, repeated runs and timing.",
+          "Nine parameter configurations with SD, real learning histories, JSON / CSV exports.",
+          "Both handout scaling protocols, measured ROC and confusion matrices, 36 checks and ten answers."
+        ],
+        "uk": [
+          "Інтерактивні проєкції 13→2, вибір об’єктів і справжні імунні прототипи.",
+          "Stress, trustworthiness, повнота сусідів на test, повторні запуски й час.",
+          "Дев’ять конфігурацій із SD, фактичні історії навчання, JSON / CSV.",
+          "Два протоколи масштабування прикладу, виміряні ROC і матриці, 36 перевірок та десять відповідей."
+        ]
+      },
+      "status": "completed",
+      "appPath": "/apps/immune-dimensionality/",
+      "sourceUrl": "https://github.com/Nikruto-1/University-Projects/tree/computational-technologies/05-immune-dimensionality",
+      "readmeUrl": "https://github.com/Nikruto-1/University-Projects/blob/computational-technologies/05-immune-dimensionality/IMPLEMENTATION.md",
+      "reportUrl": "https://github.com/Nikruto-1/University-Projects/raw/refs/heads/computational-technologies/reports/05-immune-dimensionality/Report_05_Variant_09_Kosmachevskyi.docx",
+      "runCommand": "dotnet run --project 05-immune-dimensionality -c Release -- serve",
+      "launchNote": {
+        "en": "Requires .NET SDK 10. Local: http://127.0.0.1:5084/apps/immune-dimensionality/. All computations run in C#; Python is not needed.",
+        "uk": "Потрібен .NET SDK 10. Локально: http://127.0.0.1:5084/apps/immune-dimensionality/. Усі обчислення виконує C#; Python не потрібний."
+      },
+      "visualKind": "immune",
+      "modelTitle": {
+        "en": "From 13 features to a visible structure",
+        "uk": "Від 13 ознак до видимої структури"
+      },
+      "modelCaption": {
+        "en": "Immune prototypes, nonlinear mapping and an independent PCA reference.",
+        "uk": "Імунні прототипи, нелінійна проєкція та незалежний контроль PCA."
+      },
+      "stats": {
+        "inputDimensions": 13,
+        "outputDimensions": 2,
+        "verificationChecks": 36
+      },
+      "createdAt": "2026-11-30"
+    },
+    {
       "id": "04-robot-path-annealing",
       "number": "04",
       "courseId": "computational-technologies",

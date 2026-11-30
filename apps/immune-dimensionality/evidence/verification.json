@@ -1,0 +1,162 @@
+{
+  "passed": 36,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "source data digests",
+      "passed": true
+    },
+    {
+      "name": "178 rows and 13 numeric features",
+      "passed": true
+    },
+    {
+      "name": "124/54 disjoint fixed feature-only split",
+      "passed": true
+    },
+    {
+      "name": "class is not an input feature",
+      "passed": true
+    },
+    {
+      "name": "train centering and population variance",
+      "passed": true
+    },
+    {
+      "name": "constant feature scale is finite",
+      "passed": true
+    },
+    {
+      "name": "symmetric eigensolver known values",
+      "passed": true
+    },
+    {
+      "name": "eigenvectors orthonormal",
+      "passed": true
+    },
+    {
+      "name": "fixed split matches independent NumPy preparation",
+      "passed": true
+    },
+    {
+      "name": "PCA eigenvalue ratios match independent NumPy eigh",
+      "passed": true
+    },
+    {
+      "name": "PCA holdout distances match independent NumPy projection",
+      "passed": true
+    },
+    {
+      "name": "aligned stress matches independent NumPy",
+      "passed": true
+    },
+    {
+      "name": "trustworthiness matches independent NumPy ranks",
+      "passed": true
+    },
+    {
+      "name": "neighbour overlap matches independent NumPy ranks",
+      "passed": true
+    },
+    {
+      "name": "identical representation has perfect geometry",
+      "passed": true
+    },
+    {
+      "name": "stress removes uniform projection scale",
+      "passed": true
+    },
+    {
+      "name": "metric rejects invalid neighbour count",
+      "passed": true
+    },
+    {
+      "name": "immune memory respects actual resource cap",
+      "passed": true
+    },
+    {
+      "name": "pairwise suppression radius holds",
+      "passed": true
+    },
+    {
+      "name": "cloning and suppression genuinely execute",
+      "passed": true
+    },
+    {
+      "name": "same seed reproduces immune memory",
+      "passed": true
+    },
+    {
+      "name": "different seed changes immune memory",
+      "passed": true
+    },
+    {
+      "name": "Sammon optimizer decreases actual landmark loss",
+      "passed": true
+    },
+    {
+      "name": "held-out projection finite and two-dimensional",
+      "passed": true
+    },
+    {
+      "name": "query transformation does not refit landmarks",
+      "passed": true
+    },
+    {
+      "name": "query transform independent of other test rows",
+      "passed": true
+    },
+    {
+      "name": "landmark identity has exact embedded coordinate",
+      "passed": true
+    },
+    {
+      "name": "both methods produce all display coordinates with heldout metrics",
+      "passed": true
+    },
+    {
+      "name": "test statistic poisoning cannot change scaler or immune fit",
+      "passed": true
+    },
+    {
+      "name": "invalid settings rejected",
+      "passed": true
+    },
+    {
+      "name": "source fraud data counts and stratified split",
+      "passed": true
+    },
+    {
+      "name": "confusion counts and derived metrics",
+      "passed": true
+    },
+    {
+      "name": "ROC uses continuous scores and tie groups",
+      "passed": true
+    },
+    {
+      "name": "zero-positive predictions retain zero recall",
+      "passed": true
+    },
+    {
+      "name": "three source algorithms really execute on 300 test rows",
+      "passed": true
+    },
+    {
+      "name": "default example scaler is train-only",
+      "passed": true
+    }
+  ],
+  "pcaReference": {
+    "stress": 0.2716752759897965,
+    "distanceScale": 1.3045050955322668,
+    "trustworthiness": 0.9102254428341385,
+    "neighborRecall": 0.5333333333333333,
+    "neighbors": 5,
+    "evaluatedPoints": 54
+  },
+  "immuneCells": 32,
+  "initialSammonStress": 0.16403819057805755,
+  "finalSammonStress": 0.06744277391260303,
+  "scope": "Real C# aiNet/Sammon/PCA, independent NumPy PCA/metric oracle, no test-data fit, fixed-source three-algorithm example."
+}

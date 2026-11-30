@@ -58,6 +58,11 @@
   },
   "redirects": [
     {
+      "source": "/apps/immune-dimensionality",
+      "destination": "/apps/immune-dimensionality/",
+      "permanent": true
+    },
+    {
       "source": "/apps/robot-path-annealing",
       "destination": "/apps/robot-path-annealing/",
       "permanent": true
@@ -144,6 +149,12 @@
     }
   ],
   "rewrites": [
+    {
+      "source": "/apps/immune-dimensionality/(.*)",
+      "destination": {
+        "service": "interests"
+      }
+    },
     {
       "source": "/apps/robot-path-annealing/(.*)",
       "destination": {

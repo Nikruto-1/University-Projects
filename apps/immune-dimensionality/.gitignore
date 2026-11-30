@@ -1,0 +1,6 @@
+bin/
+obj/
+results/
+.env
+*.user
+*.suo

@@ -69,6 +69,9 @@ public static class Program
 #if ROBOT_HOST
             RobotPathAnnealing.Program.MapEndpoints(app,"/apps/robot-path-annealing",Path.Combine(AppContext.BaseDirectory,"robot-wwwroot"),Path.Combine(AppContext.BaseDirectory,"robot-evidence"));
 #endif
+#if IMMUNE_HOST
+            ImmuneProjection.Program.MapEndpoints(app,"/apps/immune-dimensionality",Path.Combine(AppContext.BaseDirectory,"immune-wwwroot"),Path.Combine(AppContext.BaseDirectory,"immune-data"),Path.Combine(AppContext.BaseDirectory,"immune-evidence"));
+#endif
             var gate = new SemaphoreSlim(1, 1);
             async Task<T> Exclusive<T>(Func<T> operation, CancellationToken token)
             {
