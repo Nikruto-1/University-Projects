@@ -58,6 +58,11 @@
   },
   "redirects": [
     {
+      "source": "/apps/trade-visual-analytics",
+      "destination": "/apps/trade-visual-analytics/",
+      "permanent": true
+    },
+    {
       "source": "/apps/cluster-coordination",
       "destination": "/apps/cluster-coordination/",
       "permanent": true
@@ -129,6 +134,12 @@
     }
   ],
   "rewrites": [
+    {
+      "source": "/apps/trade-visual-analytics/(.*)",
+      "destination": {
+        "service": "interests"
+      }
+    },
     {
       "source": "/apps/cluster-coordination/(.*)",
       "destination": {

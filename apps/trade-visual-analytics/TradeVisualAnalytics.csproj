@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework><Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup><Content Update="data/**;evidence/**" CopyToOutputDirectory="PreserveNewest" /></ItemGroup>
+  <PropertyGroup Condition="'$(TradeEmbedded)'=='true'"><StaticWebAssetsEnabled>false</StaticWebAssetsEnabled></PropertyGroup>
+  <ItemGroup Condition="'$(TradeEmbedded)'=='true'"><Content Remove="wwwroot/**;data/**;evidence/**" /></ItemGroup>
+</Project>

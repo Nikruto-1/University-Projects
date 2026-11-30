@@ -13,6 +13,7 @@ COPY loan-portfolio-etl/LoanPortfolioEtl.csproj loan-portfolio-etl/
 COPY iot-sensor-analytics/SensorAnalytics.csproj iot-sensor-analytics/
 COPY retail-category-analytics/RetailCategoryAnalytics.csproj retail-category-analytics/
 COPY cluster-coordination/ClusterCoordination.csproj cluster-coordination/
+COPY trade-visual-analytics/TradeVisualAnalytics.csproj trade-visual-analytics/
 RUN dotnet restore movie-interest-neighbors/InterestNeighbors.csproj
 COPY movie-interest-neighbors/*.cs movie-interest-neighbors/
 COPY movie-interest-neighbors/wwwroot movie-interest-neighbors/wwwroot
@@ -22,12 +23,14 @@ COPY iot-sensor-analytics/*.cs iot-sensor-analytics/
 COPY iot-sensor-analytics/wwwroot iot-sensor-analytics/wwwroot
 COPY retail-category-analytics/ retail-category-analytics/
 COPY cluster-coordination/ cluster-coordination/
+COPY trade-visual-analytics/ trade-visual-analytics/
+RUN dotnet run --project trade-visual-analytics -c Release -- verify --output /trade-evidence/verification.json
 RUN dotnet run --project cluster-coordination -c Release -- verify --output /coordination-evidence/verification.json
 RUN dotnet run --project cluster-coordination -c Release -- verify-recovery --output /coordination-evidence/ack-loss-verification.json
 RUN dotnet run --project retail-category-analytics -c Release -- verify --output /retail-evidence/verification.json
 RUN dotnet run --project iot-sensor-analytics -c Release -- verify --output /sensor-evidence/verification.json
 RUN dotnet run --project loan-portfolio-etl -c Release -- verify --output /portfolio-evidence/verification.json
-RUN dotnet publish movie-interest-neighbors/InterestNeighbors.csproj -c Release -r linux-x64 --self-contained false -p:PortfolioEmbedded=true -p:HubEmbedded=true -p:RetailEmbedded=true -p:CoordinationEmbedded=true -o /publish
+RUN dotnet publish movie-interest-neighbors/InterestNeighbors.csproj -c Release -r linux-x64 --self-contained false -p:PortfolioEmbedded=true -p:HubEmbedded=true -p:RetailEmbedded=true -p:CoordinationEmbedded=true -p:TradeEmbedded=true -o /publish
 WORKDIR /src/movie-interest-neighbors
 RUN dotnet /publish/InterestNeighbors.dll prepare --data /dataset
 RUN dotnet /publish/InterestNeighbors.dll --verify --data /dataset --output /evidence/verification.json
@@ -45,6 +48,9 @@ COPY --from=build /sensor-evidence ./sensor-evidence
 COPY --from=build /src/iot-sensor-analytics/wwwroot ./sensor-wwwroot
 COPY --from=build /coordination-evidence ./coordination-evidence
 COPY --from=build /src/cluster-coordination/wwwroot ./coordination-wwwroot
+COPY --from=build /trade-evidence ./trade-evidence
+COPY --from=build /src/trade-visual-analytics/wwwroot ./trade-wwwroot
+COPY --from=build /src/trade-visual-analytics/data ./trade-data
 COPY --from=build /retail-evidence ./retail-evidence
 COPY --from=build /src/retail-category-analytics/wwwroot ./retail-wwwroot
 ENV ASPNETCORE_URLS=http://0.0.0.0:80

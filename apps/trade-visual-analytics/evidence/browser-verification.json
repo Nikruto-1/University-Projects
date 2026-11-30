@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "url": "http://127.0.0.1:5074/apps/trade-visual-analytics/",
+  "backendChecks": 25,
+  "englishDefault": true,
+  "ukrainian": true,
+  "incomeFilter": true,
+  "emptyFilter": true,
+  "zoom": true,
+  "mobile390": true,
+  "errors": [],
+  "downloads": [
+    {
+      "chart": "comparison",
+      "name": "trade-atlas-comparison-2023-uk.png",
+      "bytes": 162788,
+      "width": 2000,
+      "height": 1040
+    },
+    {
+      "chart": "sankey",
+      "name": "trade-atlas-sankey-2023-uk.png",
+      "bytes": 908845,
+      "width": 2000,
+      "height": 1220
+    },
+    {
+      "chart": "sunburst",
+      "name": "trade-atlas-sunburst-2023-uk.png",
+      "bytes": 519458,
+      "width": 2000,
+      "height": 1220
+    }
+  ]
+}

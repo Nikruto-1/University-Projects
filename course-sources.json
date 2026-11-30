@@ -48,7 +48,7 @@
     },
     {
       "branch": "big-data-processing",
-      "commit": "cc2ec85032bbc42cd4d51fb77f5cf38e0aeacfb2",
+      "commit": "bfb19b2df2d3ecc0f3946bc064831c2de48f3376",
       "applications": [
         {
           "source": "01-hdfs-batch-processing",
@@ -73,18 +73,22 @@
         {
           "source": "05-cluster-coordination",
           "destination": "apps/cluster-coordination"
+        },
+        {
+          "source": "06-trade-visual-analytics",
+          "destination": "apps/trade-visual-analytics"
         }
       ]
     }
   ],
   "hostingOverrides": {
     "apps/movie-interest-neighbors/InterestNeighbors.csproj": {
-      "sha256": "400dd1b92fcf581a89c695cf0f84686079d53d31f0778317fade8595a5f97dbf",
-      "reason": "Спільний .NET-контейнер для MovieLens, ETL кредитів, IoT, Retail Lens і Cluster Pulse; додано маршрути ZooKeeper-сценарію та окремий режим дочірнього worker до завантаження MovieLens. Обчислювальні модулі попередніх робіт не змінені."
+      "sha256": "b4c178ffa8f827ee11bb8cc6b3e425b06e7ee5ad050bda6dd0adc541cb3912e6",
+      "reason": "Спільний .NET-контейнер MovieLens, кредитного ETL, IoT, Retail Lens, Cluster Pulse та Trade Atlas; додано окремі маршрути й дані візуального аналізу торгівлі. Обчислювальні модулі попередніх робіт збережені."
     },
     "apps/movie-interest-neighbors/Program.cs": {
-      "sha256": "51491e8731db9f3cfe0b22c7bf9e6112058a713e15fed056bbcb0c5bb1c3dd40",
-      "reason": "Спільний .NET-контейнер для MovieLens, ETL кредитів, IoT, Retail Lens і Cluster Pulse; додано маршрути ZooKeeper-сценарію та окремий режим дочірнього worker до завантаження MovieLens. Обчислювальні модулі попередніх робіт не змінені."
+      "sha256": "14198d0e5442a3bdd3bd2298c675e3de2b0e1f313031e50148ea84c3225ee634",
+      "reason": "Спільний .NET-контейнер MovieLens, кредитного ETL, IoT, Retail Lens, Cluster Pulse та Trade Atlas; додано окремі маршрути й дані візуального аналізу торгівлі. Обчислювальні модулі попередніх робіт збережені."
     }
   },
   "hostingComponents": [

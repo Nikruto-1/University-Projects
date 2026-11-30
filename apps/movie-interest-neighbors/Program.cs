@@ -60,6 +60,9 @@ public static class Program
 #if COORDINATION_HOST
             ClusterCoordination.Program.MapEndpoints(app,"/apps/cluster-coordination",Path.Combine(AppContext.BaseDirectory,"coordination-wwwroot"),Path.Combine(AppContext.BaseDirectory,"coordination-evidence"),"coordination-worker");
 #endif
+#if TRADE_HOST
+            TradeVisualAnalytics.Program.MapEndpoints(app,"/apps/trade-visual-analytics",Path.Combine(AppContext.BaseDirectory,"trade-wwwroot"),Path.Combine(AppContext.BaseDirectory,"trade-data"));
+#endif
             var gate = new SemaphoreSlim(1, 1);
             async Task<T> Exclusive<T>(Func<T> operation, CancellationToken token)
             {

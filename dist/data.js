@@ -70,6 +70,93 @@ window.PORTAL_DATA = {
   ],
   "projects": [
     {
+      "id": "06-trade-visual-analytics",
+      "number": "06",
+      "courseId": "big-data-processing",
+      "applicationName": "Trade Atlas",
+      "title": {
+        "en": "Visual Analysis of International Trade",
+        "uk": "Візуальний аналіз міжнародної торгівлі"
+      },
+      "description": {
+        "en": "Real World Bank indicators and bilateral WITS exports: country comparison, Sankey flows and a Sunburst hierarchy.",
+        "uk": "Справжні показники World Bank і двосторонній експорт WITS: порівняння країн, потоки Sankey та ієрархія Sunburst."
+      },
+      "assignment": {
+        "variant": 9,
+        "topic": {
+          "en": "Core aspects of visual big data analysis",
+          "uk": "Основні аспекти візуального аналізу великих даних"
+        },
+        "goal": {
+          "en": "Analyze international trade using an open dataset of more than 10,000 records, three visualizations, economic-group filters and PNG exports.",
+          "uk": "Дослідити міжнародну торгівлю на відкритому наборі понад 10 000 записів, побудувати три візуалізації, фільтри економічних груп та експорт PNG."
+        },
+        "statement": {
+          "en": "Variant 9: compare countries using Trade as percentage of GDP; build a Sankey diagram of merchandise flows according to available data and a Sunburst hierarchy from regions to trade types. Filter by selected economic groups and export each chart as PNG. Data processing is implemented in instructor-approved C#/.NET; interactive D3.js visualizations are retained.",
+          "uk": "Варіант 9: проаналізувати міжнародну торгівлю за Trade as percentage of GDP; виконати граф порівняння країн, Sankey товарних потоків відповідно до доступних даних та Sunburst від регіонів до типів торгівлі. Забезпечити фільтрацію вибраних економічних груп і експорт кожної діаграми в PNG. Обробку виконано на погодженому C#/.NET, інтерактивну D3.js-візуалізацію збережено."
+        },
+        "inputs": {
+          "en": "11,818 actual WDI country–year records (31,688 non-null values), 2,933 real bilateral WITS flows, a shared 2023 analysis slice. WITS covers 17 of 20 requested exporters; three unavailable reporters are documented. Income groups classify the snapshot date, not historical membership.",
+          "uk": "11 818 справжніх записів країна–рік WDI (31 688 непорожніх значень), 2 933 двосторонні потоки WITS; спільний зріз за 2023 рік. WITS охоплює 17 із 20 запитаних експортерів; три відсутні позначені. Групи доходів відповідають даті знімка, а не історичному складу."
+        }
+      },
+      "technologies": [
+        "C#",
+        ".NET 10",
+        "ASP.NET Core",
+        "D3.js",
+        "d3-sankey",
+        "World Bank WDI",
+        "WITS"
+      ],
+      "algorithms": [
+        "Income-group filtering",
+        "Conservative flow aggregation",
+        "Radial partition",
+        "SVG-to-PNG export"
+      ],
+      "features": {
+        "en": [
+          "Country comparison by goods-and-services trade / GDP, with values over 100% preserved.",
+          "Real reporter-to-partner merchandise exports, grouped without losing observed weights.",
+          "Region → economy → exports/imports Sunburst with interactive drill-down.",
+          "EN/UK, economic-group filters, source provenance, data tables, 25 checks and three PNG exports."
+        ],
+        "uk": [
+          "Порівняння торгівлі товарами й послугами / ВВП зі збереженням значень понад 100%.",
+          "Справжні товарні потоки експортер→партнер зі збереженням суми ваг після групування.",
+          "Sunburst регіон → економіка → експорт/імпорт з інтерактивною деталізацією.",
+          "EN/UK, фільтри доходів, походження даних, таблиці, 25 перевірок та три PNG-експорти."
+        ]
+      },
+      "status": "completed",
+      "appPath": "/apps/trade-visual-analytics/",
+      "sourceUrl": "https://github.com/Nikruto-1/University-Projects/tree/big-data-processing/06-trade-visual-analytics",
+      "readmeUrl": "https://github.com/Nikruto-1/University-Projects/blob/big-data-processing/06-trade-visual-analytics/IMPLEMENTATION.md",
+      "reportUrl": "https://github.com/Nikruto-1/University-Projects/raw/refs/heads/big-data-processing/reports/06-trade-visual-analytics/Big_Data_06_Kosmachevskyi.docx",
+      "runCommand": "dotnet run --project 06-trade-visual-analytics -c Release -- serve",
+      "launchNote": {
+        "en": "Requires .NET SDK 10. The real snapshot is included; no external API access is needed at runtime. Local: http://127.0.0.1:5072/apps/trade-visual-analytics/.",
+        "uk": "Потрібен .NET SDK 10. Справжній знімок даних включений; мережевий доступ до API при звичайній роботі не потрібен. Локально: http://127.0.0.1:5072/apps/trade-visual-analytics/."
+      },
+      "visualKind": "trade",
+      "modelTitle": {
+        "en": "Trade, in perspective.",
+        "uk": "Торгівля в деталях."
+      },
+      "modelCaption": {
+        "en": "Compare economies. Follow actual flows. Explore the hierarchy.",
+        "uk": "Порівняй економіки. Простеж реальні потоки. Досліди ієрархію."
+      },
+      "stats": {
+        "countryYearRecords": 11818,
+        "bilateralFlows": 2933,
+        "visualizations": 3
+      },
+      "createdAt": "2026-11-30"
+    },
+    {
       "id": "05-cluster-coordination",
       "number": "05",
       "courseId": "big-data-processing",
