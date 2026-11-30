@@ -10,7 +10,7 @@
 | --- | --- | --- |
 | Обчислювальні технології | [computational-technologies](https://github.com/Nikruto-1/University-Projects/tree/computational-technologies) | Роботи 01–03 та модуль 01 |
 | Алгоритми та технології побудови рекомендаційних систем | [recommendation-systems](https://github.com/Nikruto-1/University-Projects/tree/recommendation-systems) | Роботи 01–03 та модуль 01 |
-| Методи та інформаційні технології обробки великих даних | [big-data-processing](https://github.com/Nikruto-1/University-Projects/tree/big-data-processing) | Роботи 01–04 та модуль 01 |
+| Методи та інформаційні технології обробки великих даних | [big-data-processing](https://github.com/Nikruto-1/University-Projects/tree/big-data-processing) | Роботи 01–05 та модуль 01 |
 
 ## Виконані роботи
 
@@ -42,15 +42,16 @@
 | 02 | [Спільні інтереси користувачів MovieLens](https://github.com/Nikruto-1/University-Projects/tree/big-data-processing/02-movie-interest-neighbors) | C#, .NET 10, локальний MapReduce, PLINQ | [Відкрити](https://masters-hub-nikruto.vercel.app/#/apps/02-movie-interest-neighbors) |
 | 03 | [ETL аналіз споживчих кредитів](https://github.com/Nikruto-1/University-Projects/tree/big-data-processing/03-loan-portfolio-etl) | C#, .NET 10, DuckDB SQL, Parquet/ZSTD | [Відкрити](https://masters-hub-nikruto.vercel.app/#/apps/03-loan-portfolio-etl) |
 | 04 | [Агрегація продажів за категоріями](https://github.com/Nikruto-1/University-Projects/tree/big-data-processing/04-retail-category-analytics) | C#, .NET 10, DuckDB SQL, Parquet/ZSTD | [Відкрити](https://masters-hub-nikruto.vercel.app/#/apps/04-retail-category-analytics) |
+| 05 | [Координація кластера через ZooKeeper](https://github.com/Nikruto-1/University-Projects/tree/big-data-processing/05-cluster-coordination) | C#, .NET 10, Apache ZooKeeper, ZooKeeperNetEx | [Відкрити](https://masters-hub-nikruto.vercel.app/#/apps/05-cluster-coordination) |
 | M01 | [Аналіз IoT-сенсорів і MapReduce](https://github.com/Nikruto-1/University-Projects/tree/big-data-processing/module-01-iot-sensor-analytics) | C#, .NET 10, DuckDB SQL, Parquet, Parallel.For | [Відкрити](https://masters-hub-nikruto.vercel.app/#/apps/module-01-iot-sensor-analytics) |
 
 За дозволом викладача роботи з обробки великих даних виконані на C# із технологіями, що забезпечують потрібні функції. Режим виконання, модельні припущення, походження даних і обмеження описано в документації реалізації кожної роботи. HDFS використовує стандартні компоненти Hadoop; локальні DuckDB / PLINQ реалізації мають власні пояснення відповідності умові.
 
 ## Платформа
 
-[Master’s Hub](https://masters-hub-nikruto.vercel.app/) об’єднує умови завдань, сторінки дисциплін і 13 працюючих навчальних застосунків на одному домені. Повний код порталу та конфігурація публікації розміщені в [academic-portal](https://github.com/Nikruto-1/University-Projects/tree/academic-portal). Предметні гілки містять самостійні реалізації відповідних робіт.
+[Master’s Hub](https://masters-hub-nikruto.vercel.app/) об’єднує умови завдань, сторінки дисциплін і 14 працюючих навчальних застосунків на одному домені. Повний код порталу та конфігурація публікації розміщені в [academic-portal](https://github.com/Nikruto-1/University-Projects/tree/academic-portal). Предметні гілки містять самостійні реалізації відповідних робіт.
 
 ## Основні технології
 
-C#, .NET 8 і 10, ASP.NET Core, Python, Flask, NumPy, SciPy, pandas, scikit-learn, HTML, CSS та JavaScript. Для обробки даних використано Apache Hadoop / WebHDFS, PLINQ, DuckDB SQL і Parquet; сервіси платформи упаковано в Docker-контейнери.
+C#, .NET 8 і 10, ASP.NET Core, Python, Flask, NumPy, SciPy, pandas, scikit-learn, HTML, CSS та JavaScript. Для обробки даних використано Apache Hadoop / WebHDFS, PLINQ, DuckDB SQL, Parquet та Apache ZooKeeper; сервіси платформи упаковано в Docker-контейнери.
 [Звіти з обробки великих даних](https://github.com/Nikruto-1/University-Projects/tree/big-data-processing/reports) зберігаються разом із предметними матеріалами у приватному GitHub-репозиторії. Доступ до завантаження залежить від дозволів облікового запису.
