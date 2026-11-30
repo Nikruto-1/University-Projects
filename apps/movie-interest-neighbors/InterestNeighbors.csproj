@@ -17,4 +17,6 @@
   <ItemGroup Condition="Exists('../trade-visual-analytics/TradeVisualAnalytics.csproj')"><ProjectReference Include="../trade-visual-analytics/TradeVisualAnalytics.csproj" /></ItemGroup>
   <PropertyGroup Condition="Exists('../store-rating-analytics/StoreRatingAnalytics.csproj')"><DefineConstants>$(DefineConstants);RATINGS_HOST</DefineConstants></PropertyGroup>
   <ItemGroup Condition="Exists('../store-rating-analytics/StoreRatingAnalytics.csproj')"><ProjectReference Include="../store-rating-analytics/StoreRatingAnalytics.csproj" /></ItemGroup>
+  <PropertyGroup Condition="Exists('../robot-path-annealing/RobotPathAnnealing.csproj')"><DefineConstants>$(DefineConstants);ROBOT_HOST</DefineConstants></PropertyGroup>
+  <ItemGroup Condition="Exists('../robot-path-annealing/RobotPathAnnealing.csproj')"><ProjectReference Include="../robot-path-annealing/RobotPathAnnealing.csproj" /></ItemGroup>
 </Project>

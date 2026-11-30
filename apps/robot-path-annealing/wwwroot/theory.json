@@ -1,0 +1,112 @@
+[
+  {
+    "number": 1,
+    "uk": {
+      "question": "У чому полягає основна ідея алгоритму імітації відпалу та яке фізичне явище покладено в його основу",
+      "answer": "Імітація відпалу шукає мінімум цільової функції через випадкові локальні зміни стану. Фізична аналогія — охолодження нагрітого матеріалу з переходом до нижчої енергії. Прийняття деяких гірших станів дозволяє виходити з локальних мінімумів. У програмі стан — шість опорних 3D-точок, енергія — довжина зі штрафом близькості."
+    },
+    "en": {
+      "question": "What is the central idea of simulated annealing and its physical analogy?",
+      "answer": "SA explores local state changes while minimizing an objective. Its physical analogy is cooling a heated material toward a lower-energy state. Accepting some worse states can escape local minima. Here the state contains six interior 3D waypoints; energy combines length and a proximity penalty."
+    }
+  },
+  {
+    "number": 2,
+    "uk": {
+      "question": "Яку роль відіграє параметр температури в процесі пошуку оптимального розв’язку та як змінюється його значення під час роботи алгоритму",
+      "answer": "Температура визначає готовність приймати погіршення. За високої T дослідження ширше, за низької алгоритм переважно покращує поточний стан. Тут T(k)=max(10⁻⁹,T₀·αᵏ); k збільшується після K послідовних пропозицій. Пошук зупиняється за однаковим для методів бюджетом оцінювань, а не за нібито доведеним оптимумом."
+    },
+    "en": {
+      "question": "What does temperature control and how does it change during search?",
+      "answer": "Temperature controls willingness to accept deterioration. This program uses T(k)=max(10⁻⁹,T₀·αᵏ), changing k after K successive proposals. A fixed evaluation budget stops the run; it is not evidence of global optimality."
+    }
+  },
+  {
+    "number": 3,
+    "uk": {
+      "question": "Як визначається ймовірність прийняття гіршого рішення у класичному алгоритмі імітації відпалу та чому це важливо для уникнення локальних мінімумів",
+      "answer": "Для погіршення ΔE>0 використано p=exp(−ΔE/T), для ΔE≤0 — p=1. Перехід відбувається, якщо рівномірне випадкове число менше p. Це дає шанс подолати енергетичний бар’єр. Геометричні зіткнення є жорсткими обмеженнями: такі кандидати не приймаються навіть за високої температури."
+    },
+    "en": {
+      "question": "How is the probability of accepting a worse state calculated, and why is it useful?",
+      "answer": "For ΔE>0, acceptance is exp(−ΔE/T); for ΔE≤0 it is one. A uniform random draw decides a worse transition. Geometric collisions are hard constraints and are never accepted, regardless of temperature."
+    }
+  },
+  {
+    "number": 4,
+    "uk": {
+      "question": "Які типи задач найдоцільніше розв’язувати за допомогою методу імітації відпалу і чому саме він підходить для них",
+      "answer": "Метод підходить до комбінаторних, дискретних і негладких задач, де можна обчислити ціль та побудувати сусіда: маршрути, розклади, розміщення й підбір параметрів. Градієнт не потрібний. Важливі зв’язність доступного простору та вартість оцінювання. Фіксовані шість точок і локальні зміни звужують простір цієї навчальної моделі."
+    },
+    "en": {
+      "question": "Which classes of problems suit simulated annealing, and why?",
+      "answer": "SA can handle combinatorial, discrete and nonsmooth objectives with a usable neighbour operation: routing, scheduling, placement and parameter search. It needs no gradient. Connectivity and evaluation cost matter; this model restricts paths to six interior waypoints."
+    }
+  },
+  {
+    "number": 5,
+    "uk": {
+      "question": "У чому полягає різниця між експоненційним, лінійним і логарифмічним графіками охолодження та як вони впливають на збіжність алгоритму",
+      "answer": "Лінійне охолодження віднімає сталий крок, експоненційне множить T на α<1, логарифмічне спадає приблизно як C/log(k+c). Дуже швидке охолодження обмежує дослідження, дуже повільне витрачає бюджет на нестабільні переходи. Теоретичні гарантії потребують додаткових умов і нескінченного часу; скінченний експоненційний запуск їх не забезпечує."
+    },
+    "en": {
+      "question": "How do linear, exponential and logarithmic cooling schedules differ?",
+      "answer": "Linear cooling subtracts a constant; exponential cooling multiplies by α<1; logarithmic cooling decreases roughly as C/log(k+c). Fast cooling may freeze exploration, while slow cooling may consume the budget. Infinite-time convergence results require further conditions and do not apply as a finite-run guarantee."
+    }
+  },
+  {
+    "number": 6,
+    "uk": {
+      "question": "Які параметри найбільше впливають на якість і швидкість збіжності алгоритму імітації відпалу та як здійснюється їх налаштування",
+      "answer": "Найбільше впливають T₀, α, кількість переходів за температури, масштаб сусідньої зміни й бюджет. Спочатку обирають масштаб цілі та достатню частку прийнятих погіршень, потім порівнюють кілька значень за однаковими seed і бюджетом. У програмі окремо змінюються T₀, K, α, популяція та мутація GA; показано середні й вибіркове SD."
+    },
+    "en": {
+      "question": "Which parameters affect quality and convergence, and how should they be tuned?",
+      "answer": "Important settings are initial temperature, cooling, proposals per temperature, move scale and budget. Compare values using paired seeds and equal budgets. The study varies T₀, K, α, GA population and mutation separately, reporting means and sample standard deviations."
+    }
+  },
+  {
+    "number": 7,
+    "uk": {
+      "question": "У чому полягає основна відмінність алгоритму імітації відпалу від генетичного, мурашиного та алгоритму рою частинок",
+      "answer": "SA змінює один поточний стан і використовує температурний критерій. GA підтримує популяцію, відбір, схрещування та мутацію. ACO використовує феромонні сліди на переходах, PSO — швидкості та власні/групові найкращі положення частинок. Методичка дозволяє один попередній метод, тому порівняння реалізовано з GA."
+    },
+    "en": {
+      "question": "How does SA differ from genetic, ant-colony and particle-swarm algorithms?",
+      "answer": "SA updates one state using temperature. GA uses population, selection, crossover and mutation; ACO uses pheromone trails; PSO uses particle velocities and personal/group bests. The handout permits one comparator, so GA is implemented."
+    }
+  },
+  {
+    "number": 8,
+    "uk": {
+      "question": "Як можна оцінити ефективність роботи алгоритму імітації відпалу на практичних прикладах і які критерії використовуються для порівняння результатів",
+      "answer": "Оцінюють допустимість, довжину, ціль зі штрафом, мінімальний просвіт, зіткнення, оцінювання до заданої якості та виміряний час. Кілька seed дають середнє й розкид. Тут збіжність — перший вхід у 1% від кінцевої найкращої цілі запуску. Дейкстра точний на окремій сітці; це не доказ неперервного оптимуму."
+    },
+    "en": {
+      "question": "How can practical effectiveness be measured and compared?",
+      "answer": "Measure feasibility, length, penalized objective, clearance, collisions, evaluations to a quality threshold and actual wall time across repeated seeds. Here convergence means first reaching within 1% of the eventual best objective. Dijkstra is exact only on the separate reference lattice."
+    }
+  },
+  {
+    "number": 9,
+    "uk": {
+      "question": "Які переваги й обмеження має адаптивна модифікація алгоритму імітації відпалу порівняно з класичним варіантом",
+      "answer": "Адаптація може змінювати темп охолодження або відновлювати температуру за статистикою прийняття чи стагнацією. Вона додає параметри й не гарантує покращення. У наданому прикладі T/=2 після patience>200 фактично прискорює охолодження. Цю операцію відтворено буквально й відокремлено від неточного пояснення про сповільнення."
+    },
+    "en": {
+      "question": "What are the benefits and limitations of adaptive annealing?",
+      "answer": "Adaptive methods may react to acceptance rates or stagnation, at the cost of more parameters. They are not automatically superior. In this handout, T/=2 after stagnation accelerates cooling; it does not implement the slower cooling described in the prose."
+    }
+  },
+  {
+    "number": 10,
+    "uk": {
+      "question": "Як можна комбінувати алгоритм імітації відпалу з іншими методами обчислювального інтелекту для покращення точності та стабільності розв’язків",
+      "answer": "SA можна застосувати до початкового рішення іншого методу або як локальне покращення особин GA; можливі кілька незалежних стартів. Порівняння має враховувати додаткові оцінювання й час гібриду. У цій роботі SA та GA запускаються окремо зі спільним конструктивним коридором; гібридний алгоритм не заявляється."
+    },
+    "en": {
+      "question": "How can SA be combined with other computational-intelligence methods?",
+      "answer": "SA can refine a constructive solution or GA individuals, and multiple starts can explore different regions. Count the hybrid’s extra evaluations and time. This project compares separate SA and GA runs sharing a constructive initial corridor; no hybrid is claimed."
+    }
+  }
+]

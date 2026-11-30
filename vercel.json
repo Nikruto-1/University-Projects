@@ -58,6 +58,11 @@
   },
   "redirects": [
     {
+      "source": "/apps/robot-path-annealing",
+      "destination": "/apps/robot-path-annealing/",
+      "permanent": true
+    },
+    {
       "source": "/apps/store-rating-analytics",
       "destination": "/apps/store-rating-analytics/",
       "permanent": true
@@ -139,6 +144,12 @@
     }
   ],
   "rewrites": [
+    {
+      "source": "/apps/robot-path-annealing/(.*)",
+      "destination": {
+        "service": "interests"
+      }
+    },
     {
       "source": "/apps/store-rating-analytics/(.*)",
       "destination": {

@@ -4,7 +4,7 @@
   "courses": [
     {
       "branch": "computational-technologies",
-      "commit": "e00cdef2c60a186f6b27d020b57876450af52728",
+      "commit": "5a84e43879f35349840555ad9c943c4836764da1",
       "applications": [
         {
           "source": "01-swarm-intelligence/src/SwarmTimetable",
@@ -21,6 +21,10 @@
         {
           "source": "module-01-bee-production",
           "destination": "apps/bee-production"
+        },
+        {
+          "source": "04-robot-path-annealing",
+          "destination": "apps/robot-path-annealing"
         }
       ]
     },
@@ -87,12 +91,12 @@
   ],
   "hostingOverrides": {
     "apps/movie-interest-neighbors/InterestNeighbors.csproj": {
-      "sha256": "6490a5912d2f6822b0285d059f6600e7b4c18449cace066302bf5b141dbf8290",
-      "reason": "Спільний .NET-контейнер семи застосунків даних; додано окремі маршрути Rating Scope для модуля 02. Обчислення попередніх робіт та ранній запуск ZooKeeper-worker збережені."
+      "sha256": "a7aea79e8e0f8572449bc29ca9dc0382fe7441dac379b03b84ddc80f6c6bc56d",
+      "reason": "Спільний .NET-контейнер восьми застосунків; додано окремі маршрути Anneal Route. Алгоритми попередніх робіт та ранній запуск ZooKeeper-worker збережені."
     },
     "apps/movie-interest-neighbors/Program.cs": {
-      "sha256": "1c2331375f5789f4ac5ff8a01228c2dc1dfe2524dfb9b2a105fb0f4c5aa9f920",
-      "reason": "Спільний .NET-контейнер семи застосунків даних; додано окремі маршрути Rating Scope для модуля 02. Обчислення попередніх робіт та ранній запуск ZooKeeper-worker збережені."
+      "sha256": "256de3e579b221fdf95f3d54638bc555bc003a23181efa394d62b51f76d29599",
+      "reason": "Спільний .NET-контейнер восьми застосунків; додано окремі маршрути Anneal Route. Алгоритми попередніх робіт та ранній запуск ZooKeeper-worker збережені."
     }
   },
   "hostingComponents": [

@@ -66,6 +66,9 @@ public static class Program
 #if RATINGS_HOST
             StoreRatingAnalytics.Program.MapEndpoints(app,"/apps/store-rating-analytics",Path.Combine(AppContext.BaseDirectory,"rating-wwwroot"),Path.Combine(AppContext.BaseDirectory,"rating-evidence"));
 #endif
+#if ROBOT_HOST
+            RobotPathAnnealing.Program.MapEndpoints(app,"/apps/robot-path-annealing",Path.Combine(AppContext.BaseDirectory,"robot-wwwroot"),Path.Combine(AppContext.BaseDirectory,"robot-evidence"));
+#endif
             var gate = new SemaphoreSlim(1, 1);
             async Task<T> Exclusive<T>(Func<T> operation, CancellationToken token)
             {

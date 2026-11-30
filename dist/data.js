@@ -70,6 +70,91 @@ window.PORTAL_DATA = {
   ],
   "projects": [
     {
+      "id": "04-robot-path-annealing",
+      "number": "04",
+      "courseId": "computational-technologies",
+      "applicationName": "Anneal Route",
+      "title": {
+        "en": "Simulated Annealing for Robot Paths",
+        "uk": "Імітація відпалу для шляху робота"
+      },
+      "description": {
+        "en": "Plan a safe route in 3D, compare annealing with a genetic algorithm, and investigate search parameters.",
+        "uk": "Безпечний шлях у 3D, порівняння імітації відпалу з генетичним алгоритмом і дослідження параметрів пошуку."
+      },
+      "assignment": {
+        "variant": 9,
+        "topic": {
+          "en": "Simulated annealing in computational intelligence",
+          "uk": "Алгоритм імітації відпалу в обчислювальному інтелекті"
+        },
+        "goal": {
+          "en": "Reproduce the ten-city example, implement variant 9 and answer all ten control questions.",
+          "uk": "Відтворити приклад десяти міст, виконати варіант 9 та відповісти на всі десять контрольних питань."
+        },
+        "statement": {
+          "en": "Optimize a robot’s path in a multidimensional environment with fixed obstacles, a defined start and destination, trajectory constraints and obstacle-proximity penalties. Compare route quality, convergence and collisions and study initial temperature, neighbour sampling and agent settings. The handout explicitly permits one earlier comparator, so this project uses GA alongside SA.",
+          "uk": "Оптимізувати шлях робота в багатовимірному середовищі з фіксованими перешкодами, початком і фінішем, обмеженнями траєкторій та штрафами за близькість до перешкод. Порівняти якість, збіжність і зіткнення, дослідити початкову температуру, вибірку сусідів і параметри агентів. Методичка прямо дозволяє один попередній алгоритм, тому SA порівнюється з GA."
+        },
+        "inputs": {
+          "en": "3D workspace 20 × 14 × 8; start (1,1,1), goal (19,13,7), three boxes and six interior waypoints. Default: seed 9, 3,000 evaluations × 5 runs per method. Cuboid robot and geometry are explicit modelling assumptions; no dynamics or global continuous optimum is claimed.",
+          "uk": "Простір 3D 20 × 14 × 8; початок (1,1,1), фініш (19,13,7), три коробки й шість внутрішніх точок. Початково: seed9, 3000 оцінювань × 5 запусків методу. Кубічний робот і геометрія — явні припущення; фізична динаміка й глобальний неперервний оптимум не заявляються."
+        }
+      },
+      "technologies": [
+        "C#",
+        ".NET 10",
+        "ASP.NET Core",
+        "JavaScript",
+        "SVG"
+      ],
+      "algorithms": [
+        "Simulated Annealing",
+        "Genetic Algorithm",
+        "Dijkstra grid reference",
+        "Held–Karp TSP"
+      ],
+      "features": {
+        "en": [
+          "Whole-segment 3D collision checks with robot-volume expansion.",
+          "SA / GA routes, clearance, measured repeated runs and evaluation-based convergence.",
+          "15 parameter configurations, three paired seeds per value, CSV / JSON export.",
+          "Literal classic/adaptive TSP reproduction, 41 checks and ten control answers."
+        ],
+        "uk": [
+          "Перевірка цілих 3D-відрізків із розширенням перешкод за розміром робота.",
+          "Маршрути SA / GA, просвіт, виміряні повтори та збіжність за оцінюваннями.",
+          "15 конфігурацій параметрів, три парні seed на значення, CSV / JSON.",
+          "Буквальне відтворення класичного/адаптивного TSP, 41 перевірка й десять відповідей."
+        ]
+      },
+      "status": "completed",
+      "appPath": "/apps/robot-path-annealing/",
+      "sourceUrl": "https://github.com/Nikruto-1/University-Projects/tree/computational-technologies/04-robot-path-annealing",
+      "readmeUrl": "https://github.com/Nikruto-1/University-Projects/blob/computational-technologies/04-robot-path-annealing/IMPLEMENTATION.md",
+      "reportUrl": "https://github.com/Nikruto-1/University-Projects/raw/refs/heads/computational-technologies/reports/04-robot-path-annealing/Report_04_Variant_09_Kosmachevskyi.docx",
+      "runCommand": "dotnet run --project 04-robot-path-annealing -c Release -- serve",
+      "launchNote": {
+        "en": "Requires .NET SDK 10. Local: http://127.0.0.1:5080/apps/robot-path-annealing/. Server computes both algorithms; no Python runtime is needed.",
+        "uk": "Потрібен .NET SDK 10. Локально: http://127.0.0.1:5080/apps/robot-path-annealing/. Обидва алгоритми обчислює сервер; Python не потрібний."
+      },
+      "visualKind": "annealing",
+      "modelTitle": {
+        "en": "Safe paths through 3D obstacles",
+        "uk": "Безпечні шляхи серед 3D-перешкод"
+      },
+      "modelCaption": {
+        "en": "Temperature, geometry and measured search dynamics.",
+        "uk": "Температура, геометрія та виміряна динаміка пошуку."
+      },
+      "stats": {
+        "dimensions": 3,
+        "searchMethods": 2,
+        "verificationChecks": 41
+      },
+      "createdAt": "2026-11-30"
+    },
+    {
       "id": "module-02-store-rating-analytics",
       "number": "M02",
       "courseId": "big-data-processing",

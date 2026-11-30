@@ -15,6 +15,7 @@ COPY retail-category-analytics/RetailCategoryAnalytics.csproj retail-category-an
 COPY cluster-coordination/ClusterCoordination.csproj cluster-coordination/
 COPY trade-visual-analytics/TradeVisualAnalytics.csproj trade-visual-analytics/
 COPY store-rating-analytics/StoreRatingAnalytics.csproj store-rating-analytics/
+COPY robot-path-annealing/RobotPathAnnealing.csproj robot-path-annealing/
 RUN dotnet restore movie-interest-neighbors/InterestNeighbors.csproj
 COPY movie-interest-neighbors/*.cs movie-interest-neighbors/
 COPY movie-interest-neighbors/wwwroot movie-interest-neighbors/wwwroot
@@ -26,6 +27,8 @@ COPY retail-category-analytics/ retail-category-analytics/
 COPY cluster-coordination/ cluster-coordination/
 COPY trade-visual-analytics/ trade-visual-analytics/
 COPY store-rating-analytics/ store-rating-analytics/
+COPY robot-path-annealing/ robot-path-annealing/
+RUN dotnet run --project robot-path-annealing -c Release -- verify --output /robot-evidence/verification.json
 RUN dotnet run --project store-rating-analytics -c Release -- verify --output /rating-evidence/verification.json
 RUN dotnet run --project trade-visual-analytics -c Release -- verify --output /trade-evidence/verification.json
 RUN dotnet run --project cluster-coordination -c Release -- verify --output /coordination-evidence/verification.json
@@ -33,7 +36,7 @@ RUN dotnet run --project cluster-coordination -c Release -- verify-recovery --ou
 RUN dotnet run --project retail-category-analytics -c Release -- verify --output /retail-evidence/verification.json
 RUN dotnet run --project iot-sensor-analytics -c Release -- verify --output /sensor-evidence/verification.json
 RUN dotnet run --project loan-portfolio-etl -c Release -- verify --output /portfolio-evidence/verification.json
-RUN dotnet publish movie-interest-neighbors/InterestNeighbors.csproj -c Release -r linux-x64 --self-contained false -p:PortfolioEmbedded=true -p:HubEmbedded=true -p:RetailEmbedded=true -p:CoordinationEmbedded=true -p:TradeEmbedded=true -p:RatingsEmbedded=true -o /publish
+RUN dotnet publish movie-interest-neighbors/InterestNeighbors.csproj -c Release -r linux-x64 --self-contained false -p:PortfolioEmbedded=true -p:HubEmbedded=true -p:RetailEmbedded=true -p:CoordinationEmbedded=true -p:TradeEmbedded=true -p:RatingsEmbedded=true -p:RobotEmbedded=true -o /publish
 # The published-host HTTP verification starts every endpoint module, so its
 # startup data must already be present before the final runtime stage.
 RUN cp -R trade-visual-analytics/data /publish/trade-data && cp -R trade-visual-analytics/wwwroot /publish/trade-wwwroot
@@ -59,6 +62,8 @@ COPY --from=build /rating-evidence ./rating-evidence
 COPY --from=build /src/store-rating-analytics/wwwroot ./rating-wwwroot
 COPY --from=build /retail-evidence ./retail-evidence
 COPY --from=build /src/retail-category-analytics/wwwroot ./retail-wwwroot
+COPY --from=build /robot-evidence ./robot-evidence
+COPY --from=build /src/robot-path-annealing/wwwroot ./robot-wwwroot
 ENV ASPNETCORE_URLS=http://0.0.0.0:80
 ENV INTEREST_DATA_DIR=/app/data
 ENV INTEREST_PATH_BASE=/apps/movie-interest-neighbors
