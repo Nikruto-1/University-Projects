@@ -1,0 +1,40 @@
+{
+  "dataset": "Retailrocket recommender system dataset",
+  "author": "Retail Rocket / Roman Zykov",
+  "url": "https://www.kaggle.com/datasets/retailrocket/ecommerce-dataset",
+  "version": 2,
+  "license": "CC BY-NC-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "sourceFile": "events.csv",
+  "sourceSha256": "3745aa83238b1e6d44d8fda209807899f420084398f94ddf745f3cbcfecbf9e7",
+  "sourceBytes": 94237913,
+  "sourceRows": 2756101,
+  "sliceSha256": "6ae4cccb6c783a671f12ab673c3e2894ddf96a14ccc5a2ad5150722d1c87dd75",
+  "sliceGzipSha256": "173864cc88164711c7442a62e0446387f1dd3e0be72d7e8fef78ae7bda49f60e",
+  "sliceBytes": 511693,
+  "gzipBytes": 122881,
+  "sliceRows": 14699,
+  "users": 600,
+  "items": 268,
+  "trainEnd": 1438387200000,
+  "validationEnd": 1439596800000,
+  "testEnd": 1441065600000,
+  "cutoffsUtc": [
+    "2015-08-01",
+    "2015-08-15",
+    "2015-09-01"
+  ],
+  "selection": "Top300 items by pre-August event count, then top600 visitors with at least3 distinct selected items before August; deterministic count DESC / ID ASC. Keep only their events before September1. Cohort and catalogue selection use TRAIN ONLY. This is an active-user/popular-item slice, not an unbiased full-dataset benchmark. The retained visitor cohort has268 products observed in training; only those receive model factors.",
+  "modifications": "Filtered rows, sorted by timestamp and stable tie keys, lossless deterministic gzip. Event columns and source values preserved. Runtime removes exact full-row duplicates only. No item properties, prices or product names invented.",
+  "events": {
+    "view": 12945,
+    "addtocart": 1097,
+    "transaction": 657
+  },
+  "periodRows": [
+    13965,
+    410,
+    324
+  ],
+  "selectedTrainingItemLimit": 300
+}

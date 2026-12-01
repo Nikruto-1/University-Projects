@@ -58,6 +58,11 @@
   },
   "redirects": [
     {
+      "source": "/apps/retail-behavior",
+      "destination": "/apps/retail-behavior/",
+      "permanent": true
+    },
+    {
       "source": "/apps/logistics-routing",
       "destination": "/apps/logistics-routing/",
       "permanent": true
@@ -159,6 +164,12 @@
     }
   ],
   "rewrites": [
+    {
+      "source": "/apps/retail-behavior/(.*)",
+      "destination": {
+        "service": "interests"
+      }
+    },
     {
       "source": "/apps/logistics-routing/(.*)",
       "destination": {

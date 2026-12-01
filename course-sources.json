@@ -42,7 +42,7 @@
     },
     {
       "branch": "recommendation-systems",
-      "commit": "25f69ba495aa6fe156c2746667d6d79d4b99858a",
+      "commit": "84f8b317c7cfb43438e887b8c1109180955d4228",
       "applications": [
         {
           "source": "01-programming-recommendations/src/TechDiscovery",
@@ -59,6 +59,10 @@
         {
           "source": "module-01-ebook-recommendations",
           "destination": "apps/ebook-recommendations"
+        },
+        {
+          "source": "04-retail-behavior-recommendations",
+          "destination": "apps/retail-behavior"
         }
       ]
     },
@@ -103,12 +107,12 @@
   ],
   "hostingOverrides": {
     "apps/movie-interest-neighbors/InterestNeighbors.csproj": {
-      "sha256": "9c0617e209d33a2d6bdb8fa9cb7bea707417ab1e3eb9cfe01681028464605daa",
-      "reason": "Спільний .NET-контейнер одинадцяти застосунків; додано Cargo Compass. Попередні алгоритми, ранній ZooKeeper-worker і ліміт16 МБ збережено."
+      "sha256": "217c53679105977d48e99c0d6b2ae9a7431c03da973ffbda1dba5679a16d6a0d",
+      "reason": "Спільний .NET-контейнер дванадцяти застосунків; додано Signal Shelf. Попередні алгоритми, ранній ZooKeeper-worker і ліміт16 МБ збережено."
     },
     "apps/movie-interest-neighbors/Program.cs": {
-      "sha256": "f4c1101990a30a64dcf9e9057bec71809ec0ae8914e780ed7670e81eab593b5c",
-      "reason": "Спільний .NET-контейнер одинадцяти застосунків; додано Cargo Compass. Попередні алгоритми, ранній ZooKeeper-worker і ліміт16 МБ збережено."
+      "sha256": "876e012a823f8a3592c2fff6fdfaf91cc060a86767535b171dd24505f0f767c5",
+      "reason": "Спільний .NET-контейнер дванадцяти застосунків; додано Signal Shelf. Попередні алгоритми, ранній ZooKeeper-worker і ліміт16 МБ збережено."
     }
   },
   "hostingComponents": [

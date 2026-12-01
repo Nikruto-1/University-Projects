@@ -11,7 +11,7 @@ repo = args.source_repo or root
 manifest = json.loads((root / 'course-sources.json').read_text(encoding='utf-8'))
 def git(*a): return subprocess.check_output(['git','-C',str(repo),*a],stderr=subprocess.PIPE)
 def normalized(b): return b.replace(b'\r\n',b'\n').rstrip()+b'\n'
-runtime_ext = {'.cs','.csproj','.py','.js','.css','.html','.json','.svg','.txt','.xml','.csv','.tsv','.sql'}
+runtime_ext = {'.cs','.csproj','.py','.js','.css','.html','.json','.svg','.txt','.xml','.csv','.tsv','.sql','.gz'}
 excluded = {'tests','scripts','assets','examples','bin','obj','__pycache__','.venv','target'}
 errors, checked, overrides = [], 0, set()
 for course in manifest['courses']:
@@ -33,8 +33,10 @@ for course in manifest['courses']:
             path = root / dest
             matched += 1
             if not path.is_file(): errors.append('Missing '+dest); continue
-            expected = normalized(git('show',sha+':'+name))
-            actual = normalized(path.read_bytes())
+            source_bytes = git('show',sha+':'+name)
+            local_bytes = path.read_bytes()
+            expected = source_bytes if rel.suffix.lower() == '.gz' else normalized(source_bytes)
+            actual = local_bytes if rel.suffix.lower() == '.gz' else normalized(local_bytes)
             override = manifest['hostingOverrides'].get(dest)
             if override:
                 overrides.add(dest)

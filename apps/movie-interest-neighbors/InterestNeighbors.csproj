@@ -25,4 +25,6 @@
   <ItemGroup Condition="Exists('../hybrid-market-forecasting/HybridMarketForecast.csproj')"><ProjectReference Include="../hybrid-market-forecasting/HybridMarketForecast.csproj" /></ItemGroup>
   <PropertyGroup Condition="Exists('../logistics-routing/LogisticsRouting.csproj')"><DefineConstants>$(DefineConstants);LOGISTICS_HOST</DefineConstants></PropertyGroup>
   <ItemGroup Condition="Exists('../logistics-routing/LogisticsRouting.csproj')"><ProjectReference Include="../logistics-routing/LogisticsRouting.csproj" /></ItemGroup>
+  <PropertyGroup Condition="Exists('../retail-behavior/RetailBehavior.csproj')"><DefineConstants>$(DefineConstants);BEHAVIOR_HOST</DefineConstants></PropertyGroup>
+  <ItemGroup Condition="Exists('../retail-behavior/RetailBehavior.csproj')"><ProjectReference Include="../retail-behavior/RetailBehavior.csproj" /></ItemGroup>
 </Project>

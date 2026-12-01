@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "backendChecks": 44,
+  "independentlyReconstructedUserMetrics": 75,
+  "methods": 3,
+  "fullCandidateCatalogue": 268,
+  "alsObjective": 17195.966121543082,
+  "maxItemNormalEquationResidual": 2.99716296308964e-14,
+  "sourceExamples": 32,
+  "literalSyntaxErrors": 7,
+  "questions": 5,
+  "realDatasetSha256": "6ae4cccb6c783a671f12ab673c3e2894ddf96a14ccc5a2ad5150722d1c87dd75",
+  "datasetGzipBytes": 122881,
+  "heldOutUsers": 25,
+  "validationTrials": 5,
+  "actualNeuralExample": true,
+  "simulatedSessionUpdates": true,
+  "coldStartThenPersonalised": true,
+  "offlineEvaluationUnchanged": true,
+  "configurationIsolation": true,
+  "jsonRoundTrip": true,
+  "invalidRequestsRejected": true,
+  "languages": [
+    "en",
+    "uk"
+  ],
+  "mobileWidth": 390,
+  "noOverflowAllFiveTabs": true,
+  "javascriptErrors": []
+}

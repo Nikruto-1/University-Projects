@@ -70,6 +70,90 @@ window.PORTAL_DATA = {
   ],
   "projects": [
     {
+      "id": "04-retail-behavior-recommendations",
+      "number": "04",
+      "courseId": "recommendation-systems",
+      "applicationName": "Signal Shelf",
+      "title": {
+        "en": "Retail Behaviour Recommendations",
+        "uk": "Рекомендації за поведінкою покупців"
+      },
+      "description": {
+        "en": "Learn from real Retailrocket events, compare implicit ALS, user cosine and popularity, then simulate a new visit.",
+        "uk": "Навчання на реальних подіях Retailrocket, порівняння implicit ALS, user cosine й популярності та симуляція візиту."
+      },
+      "assignment": {
+        "topic": {
+          "en": "Behaviour analysis and machine-learning recommendations",
+          "uk": "Аналіз поведінки та рекомендації з машинним навчанням"
+        },
+        "goal": {
+          "en": "Verify all32 examples, choose a retail Kaggle dataset, build a working web application and answer all five questions.",
+          "uk": "Перевірити всі 32 приклади, обрати retail-датасет Kaggle, створити робочий вебзастосунок і відповісти на всі п’ять питань."
+        },
+        "statement": {
+          "en": "Study and check the supplied examples with screenshots and text, select a retail recommender dataset from Kaggle, integrate it into a web application and prepare the report. There is no individual variant.",
+          "uk": "Ознайомитися з матеріалами, перевірити приклади зі скріншотами й текстом, обрати торговельний датасет Kaggle, інтегрувати рекомендаційну систему у вебзастосунок та оформити звіт. Індивідуальних варіантів немає."
+        },
+        "inputs": {
+          "en": "Real Retailrocket v2 events, train-only cohort selection, explicit licence and checksums. Temporal train/validation/test,268 products and25 eligible holdout visitors; a small active-user/popular-item slice. ASP.NET Core is the allowed C# counterpart to Flask/Django.",
+          "uk": "Реальні події Retailrocket v2, відбір за train, ліцензія та SHA. Часовий train/validation/test, 268 товарів і 25 придатних тестових відвідувачів; малий зріз активних користувачів і популярних товарів. ASP.NET Core — дозволений C#-аналог Flask/Django."
+        }
+      },
+      "technologies": [
+        "C#",
+        ".NET 10",
+        "ASP.NET Core",
+        "Implicit ALS",
+        "JavaScript",
+        "SVG"
+      ],
+      "algorithms": [
+        "Confidence-weighted ALS",
+        "User cosine CF",
+        "Distinct-visitor popularity"
+      ],
+      "features": {
+        "en": [
+          "14,699 real events packaged in only123KB, with full provenance.",
+          "Actual learning and validation tuning; full-catalogue future holdout metrics.",
+          "Product IDs, simulated session actions and cold-start handling.",
+          "Behaviour segments, sessions, matrix, all32 examples and five answers;44checks."
+        ],
+        "uk": [
+          "14 699 реальних подій лише у 123 КБ з повним походженням.",
+          "Справжнє навчання й validation-добір, test-метрики повного каталогу.",
+          "Товарні ID, симуляція сесійних дій і холодний старт.",
+          "Сегменти, сесії, матриця, всі 32 приклади та п’ять відповідей; 44 перевірки."
+        ]
+      },
+      "status": "completed",
+      "appPath": "/apps/retail-behavior/",
+      "sourceUrl": "https://github.com/Nikruto-1/University-Projects/tree/recommendation-systems/04-retail-behavior-recommendations",
+      "readmeUrl": "https://github.com/Nikruto-1/University-Projects/blob/recommendation-systems/04-retail-behavior-recommendations/IMPLEMENTATION.md",
+      "reportUrl": "https://github.com/Nikruto-1/University-Projects/raw/refs/heads/recommendation-systems/reports/04-retail-behavior-recommendations/Recommendation_04_Kosmachevskyi.docx",
+      "runCommand": "dotnet run --project 04-retail-behavior-recommendations -c Release -- serve",
+      "launchNote": {
+        "en": "Requires .NET SDK10. Local http://127.0.0.1:5096/apps/retail-behavior/. The verified123KB slice is included.",
+        "uk": "Потрібен .NET SDK 10. Локально http://127.0.0.1:5096/apps/retail-behavior/. Перевірений зріз 123 КБ входить у проєкт."
+      },
+      "visualKind": "behavior",
+      "modelTitle": {
+        "en": "From an action to a useful shelf",
+        "uk": "Від дії до персональної полиці"
+      },
+      "modelCaption": {
+        "en": "A learned implicit profile, evaluated on separate future events.",
+        "uk": "Навчений неявний профіль з оцінюванням на окремих майбутніх подіях."
+      },
+      "stats": {
+        "dataRows": 14699,
+        "products": 268,
+        "verificationChecks": 44
+      },
+      "createdAt": "2026-12-01"
+    },
+    {
       "id": "module02-logistics-routing",
       "number": "M02",
       "courseId": "computational-technologies",
