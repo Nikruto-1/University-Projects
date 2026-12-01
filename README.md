@@ -8,7 +8,7 @@
 
 | Предмет | Гілка | Додано |
 | --- | --- | --- |
-| Обчислювальні технології | [computational-technologies](https://github.com/Nikruto-1/University-Projects/tree/computational-technologies) | Роботи 01–06 та модуль 01 |
+| Обчислювальні технології | [computational-technologies](https://github.com/Nikruto-1/University-Projects/tree/computational-technologies) | Роботи 01–06 та модулі 01–02 |
 | Алгоритми та технології побудови рекомендаційних систем | [recommendation-systems](https://github.com/Nikruto-1/University-Projects/tree/recommendation-systems) | Роботи 01–03 та модуль 01 |
 | Методи та інформаційні технології обробки великих даних | [big-data-processing](https://github.com/Nikruto-1/University-Projects/tree/big-data-processing) | Роботи 01–06 та модулі 01–02 |
 
@@ -25,6 +25,7 @@
 | 05 | [Імунні мережі для скорочення розмірності](https://github.com/Nikruto-1/University-Projects/tree/computational-technologies/05-immune-dimensionality) | C#, .NET 10, aiNet, Sammon, PCA | [Відкрити](https://masters-hub-nikruto.vercel.app/#/apps/05-immune-dimensionality) |
 | 06 | [Гібридне прогнозування фінансових ринків](https://github.com/Nikruto-1/University-Projects/tree/computational-technologies/06-hybrid-market-forecasting) | C#, .NET 10, GA, MLP, polynomial ridge | [Відкрити](https://masters-hub-nikruto.vercel.app/#/apps/06-hybrid-market-forecasting) |
 | M01 | [Оптимізація прибутку виробництва](https://github.com/Nikruto-1/University-Projects/tree/computational-technologies/module-01-bee-production) | C#, .NET 8, консоль, ASP.NET Core, ABC | [Відкрити](https://masters-hub-nikruto.vercel.app/#/apps/module-01-bee-production) |
+| M02 | [Оптимізація логістичних маршрутів](https://github.com/Nikruto-1/University-Projects/tree/computational-technologies/module02-logistics-routing) | C#, .NET 10, DuckDB, ACO, DE, Mamdani | [Відкрити](https://masters-hub-nikruto.vercel.app/#/apps/module02-logistics-routing) |
 
 Роботи 01 і 02 також містять відтворення практичних прикладів із методичок: [TSP — ACO / PSO / ABC](https://masters-hub-nikruto.vercel.app/apps/swarm-intelligence/examples.html) та [функція Растрігіна — Generational GA / Memetic GA](https://masters-hub-nikruto.vercel.app/apps/genetic-game-strategies/examples.html). Приклади доступні у вебінтерфейсі та як окремі консольні програми.
 
@@ -57,7 +58,7 @@
 
 ## Платформа
 
-[Master’s Hub](https://masters-hub-nikruto.vercel.app/) об’єднує умови завдань, сторінки дисциплін і 19 працюючих навчальних застосунків на одному домені. Повний код порталу та конфігурація публікації розміщені в [academic-portal](https://github.com/Nikruto-1/University-Projects/tree/academic-portal). Предметні гілки містять самостійні реалізації відповідних робіт.
+[Master’s Hub](https://masters-hub-nikruto.vercel.app/) об’єднує умови завдань, сторінки дисциплін і 20 працюючих навчальних застосунків на одному домені. Повний код порталу та конфігурація публікації розміщені в [academic-portal](https://github.com/Nikruto-1/University-Projects/tree/academic-portal). Предметні гілки містять самостійні реалізації відповідних робіт.
 
 ## Основні технології
 
