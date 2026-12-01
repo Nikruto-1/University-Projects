@@ -4,7 +4,7 @@
   "courses": [
     {
       "branch": "computational-technologies",
-      "commit": "296759ff056a2ebe340578c75e7f6db317b29f43",
+      "commit": "46c54c06faf2f6eb8b25fd1afb33ba7f03532a79",
       "applications": [
         {
           "source": "01-swarm-intelligence/src/SwarmTimetable",
@@ -33,6 +33,10 @@
         {
           "source": "06-hybrid-market-forecasting",
           "destination": "apps/hybrid-market-forecasting"
+        },
+        {
+          "source": "module02-logistics-routing",
+          "destination": "apps/logistics-routing"
         }
       ]
     },
@@ -99,12 +103,12 @@
   ],
   "hostingOverrides": {
     "apps/movie-interest-neighbors/InterestNeighbors.csproj": {
-      "sha256": "da35ee1f8ba3b2292c362910676172ee1d26a2febb60ea0aa7e33e33ba9fb21f",
-      "reason": "Спільний .NET-контейнер десяти застосунків; додано Market Weave та ліміт16 МБ для повного CSV50 000 рядків. Алгоритми попередніх робіт та ранній запуск ZooKeeper-worker збережені."
+      "sha256": "9c0617e209d33a2d6bdb8fa9cb7bea707417ab1e3eb9cfe01681028464605daa",
+      "reason": "Спільний .NET-контейнер одинадцяти застосунків; додано Cargo Compass. Попередні алгоритми, ранній ZooKeeper-worker і ліміт16 МБ збережено."
     },
     "apps/movie-interest-neighbors/Program.cs": {
-      "sha256": "501e05f7f8f2114c24b89299685d31772d5ce3b2a7fd15e29f5301df2bac7848",
-      "reason": "Спільний .NET-контейнер десяти застосунків; додано Market Weave та ліміт16 МБ для повного CSV50 000 рядків. Алгоритми попередніх робіт та ранній запуск ZooKeeper-worker збережені."
+      "sha256": "f4c1101990a30a64dcf9e9057bec71809ec0ae8914e780ed7670e81eab593b5c",
+      "reason": "Спільний .NET-контейнер одинадцяти застосунків; додано Cargo Compass. Попередні алгоритми, ранній ZooKeeper-worker і ліміт16 МБ збережено."
     }
   },
   "hostingComponents": [

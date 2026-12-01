@@ -23,4 +23,6 @@
   <ItemGroup Condition="Exists('../immune-dimensionality/ImmuneProjection.csproj')"><ProjectReference Include="../immune-dimensionality/ImmuneProjection.csproj" /></ItemGroup>
   <PropertyGroup Condition="Exists('../hybrid-market-forecasting/HybridMarketForecast.csproj')"><DefineConstants>$(DefineConstants);MARKET_HOST</DefineConstants></PropertyGroup>
   <ItemGroup Condition="Exists('../hybrid-market-forecasting/HybridMarketForecast.csproj')"><ProjectReference Include="../hybrid-market-forecasting/HybridMarketForecast.csproj" /></ItemGroup>
+  <PropertyGroup Condition="Exists('../logistics-routing/LogisticsRouting.csproj')"><DefineConstants>$(DefineConstants);LOGISTICS_HOST</DefineConstants></PropertyGroup>
+  <ItemGroup Condition="Exists('../logistics-routing/LogisticsRouting.csproj')"><ProjectReference Include="../logistics-routing/LogisticsRouting.csproj" /></ItemGroup>
 </Project>

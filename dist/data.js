@@ -70,6 +70,92 @@ window.PORTAL_DATA = {
   ],
   "projects": [
     {
+      "id": "module02-logistics-routing",
+      "number": "M02",
+      "courseId": "computational-technologies",
+      "applicationName": "Cargo Compass",
+      "title": {
+        "en": "Logistics Route Optimisation",
+        "uk": "Оптимізація логістичних маршрутів"
+      },
+      "description": {
+        "en": "Compare ACO, differential evolution and a fuzzy route evaluator against an exact constrained-routing reference.",
+        "uk": "Порівняння ACO, диференційної еволюції та нечіткого оцінювача з точним еталоном маршрутизації."
+      },
+      "assignment": {
+        "variant": 9,
+        "topic": {
+          "en": "Module 2 · Logistics routing",
+          "uk": "Модуль 2 · Логістична маршрутизація"
+        },
+        "goal": {
+          "en": "Answer questions 9, 24, 39, 54 and implement practical task 9 as a C# console program, with an interactive web view.",
+          "uk": "Відповісти на питання 9, 24, 39, 54 та виконати практичну задачу 9 консольною програмою C# із вебінтерфейсом."
+        },
+        "statement": {
+          "en": "A database stores delivery points, warehouse coordinates, distances, cargo quantities and time constraints. Implement ant colony optimisation, differential evolution and a fuzzy route-complexity evaluator respecting delivery priorities. Compare search speed and deviation from minimum transportation costs.",
+          "uk": "База даних містить пункти доставки, координати складів, відстані, обсяги вантажу та часові обмеження. Реалізувати мурашиний алгоритм, диференційну еволюцію й нечіткий оцінювач складності маршруту з урахуванням пріоритетів; порівняти швидкість пошуку та точність досягнення мінімальних витрат."
+        },
+        "inputs": {
+          "en": "Actual DuckDB, two fixed vehicles, 4–9 synthetic deliveries, hard capacities and time windows. Exact enumeration supplies a reference; ACO and DE have equal candidate budgets. The supplied Module 2 file has a Module 1 heading inside.",
+          "uk": "Справжня DuckDB, два фіксовані автомобілі, 4–9 синтетичних доставок, жорсткі місткості й часові вікна. Повний перебір дає еталон; ACO та DE мають рівні бюджети кандидатів. Наданий файл модуля 2 всередині підписано як модуль 1."
+        }
+      },
+      "technologies": [
+        "C#",
+        ".NET 10",
+        "ASP.NET Core",
+        "DuckDB",
+        "JavaScript",
+        "SVG"
+      ],
+      "algorithms": [
+        "Ant Colony Optimisation",
+        "DE/rand/1/bin",
+        "Mamdani fuzzy inference",
+        "Exact enumeration"
+      ],
+      "features": {
+        "en": [
+          "Real SQL tables and downloadable DuckDB database.",
+          "Change fleet capacity, traffic, time windows, priorities and search budgets.",
+          "Exact optimality gap, repeated-seed summary, route map and delivery schedule.",
+          "Mamdani rule activations, honest infeasibility, 43 checks and four theory answers."
+        ],
+        "uk": [
+          "Справжні SQL-таблиці й завантаження бази DuckDB.",
+          "Налаштування місткості, трафіку, вікон, пріоритетів та бюджетів пошуку.",
+          "Точний розрив від оптимуму, повторні seeds, карта маршрутів і графік доставок.",
+          "Активації правил Мамдані, явна недопустимість, 43 перевірки й чотири теоретичні відповіді."
+        ]
+      },
+      "status": "completed",
+      "appPath": "/apps/logistics-routing/",
+      "sourceUrl": "https://github.com/Nikruto-1/University-Projects/tree/computational-technologies/module02-logistics-routing",
+      "readmeUrl": "https://github.com/Nikruto-1/University-Projects/blob/computational-technologies/module02-logistics-routing/IMPLEMENTATION.md",
+      "reportUrl": "https://github.com/Nikruto-1/University-Projects/raw/refs/heads/computational-technologies/reports/module02-logistics-routing/Computational_Module_02_Variant_09_Kosmachevskyi.docx",
+      "runCommand": "dotnet run --project module02-logistics-routing -c Release -- serve",
+      "launchNote": {
+        "en": "Requires .NET SDK 10. Local: http://127.0.0.1:5092/apps/logistics-routing/. All optimisation and SQL run in C#.",
+        "uk": "Потрібен .NET SDK 10. Локально: http://127.0.0.1:5092/apps/logistics-routing/. Оптимізація та SQL виконуються на C#."
+      },
+      "visualKind": "logistics",
+      "modelTitle": {
+        "en": "A dispatch plan you can verify",
+        "uk": "План доставок, який можна перевірити"
+      },
+      "modelCaption": {
+        "en": "Two depots, hard limits and a measured gap to the exact minimum.",
+        "uk": "Два склади, жорсткі межі та виміряний розрив від точного мінімуму."
+      },
+      "stats": {
+        "warehouses": 2,
+        "deliveries": 9,
+        "verificationChecks": 43
+      },
+      "createdAt": "2026-12-01"
+    },
+    {
       "id": "06-hybrid-market-forecasting",
       "number": "06",
       "courseId": "computational-technologies",

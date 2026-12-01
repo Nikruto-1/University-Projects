@@ -58,6 +58,11 @@
   },
   "redirects": [
     {
+      "source": "/apps/logistics-routing",
+      "destination": "/apps/logistics-routing/",
+      "permanent": true
+    },
+    {
       "source": "/apps/hybrid-market-forecasting",
       "destination": "/apps/hybrid-market-forecasting/",
       "permanent": true
@@ -154,6 +159,12 @@
     }
   ],
   "rewrites": [
+    {
+      "source": "/apps/logistics-routing/(.*)",
+      "destination": {
+        "service": "interests"
+      }
+    },
     {
       "source": "/apps/hybrid-market-forecasting/(.*)",
       "destination": {

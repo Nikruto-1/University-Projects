@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "backendChecks": 43,
+  "fullPermutations": 362880,
+  "allSplits": true,
+  "reconstructedRoutes": 18,
+  "exactCost": 324.85143647737624,
+  "fuzzyCentroids": true,
+  "questions": 4,
+  "actualDatabaseDownload": true,
+  "databaseBytes": 2109440,
+  "downloadRoundTrip": true,
+  "invalidRequestRejected": true,
+  "infeasibleStateHonest": true,
+  "languages": [
+    "en",
+    "uk"
+  ],
+  "mobileWidth": 390,
+  "noHorizontalOverflow": true,
+  "javascriptErrors": []
+}

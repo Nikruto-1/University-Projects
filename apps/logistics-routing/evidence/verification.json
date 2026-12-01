@@ -1,0 +1,180 @@
+{
+  "passed": true,
+  "checks": 43,
+  "items": [
+    {
+      "name": "Actual SQL loads two warehouses and nine deliveries",
+      "passed": true
+    },
+    {
+      "name": "Complete SQL distance matrix",
+      "passed": true
+    },
+    {
+      "name": "SQL derived Euclidean distance",
+      "passed": true
+    },
+    {
+      "name": "Time uses 0.55 km per minute",
+      "passed": true
+    },
+    {
+      "name": "Hand-computed single route cost and return",
+      "passed": true
+    },
+    {
+      "name": "Service included in route time",
+      "passed": true
+    },
+    {
+      "name": "Empty vehicle has zero fixed cost",
+      "passed": true
+    },
+    {
+      "name": "Early arrival waits until ready time",
+      "passed": true
+    },
+    {
+      "name": "Time window violation is never presented as feasible",
+      "passed": true
+    },
+    {
+      "name": "Cargo capacity is hard",
+      "passed": true
+    },
+    {
+      "name": "Warehouse return deadline is hard",
+      "passed": true
+    },
+    {
+      "name": "Duplicate delivery permutation rejected",
+      "passed": true
+    },
+    {
+      "name": "NaN configuration rejected",
+      "passed": true
+    },
+    {
+      "name": "Unbounded record count rejected",
+      "passed": true
+    },
+    {
+      "name": "Incomplete matrix rejected",
+      "passed": true
+    },
+    {
+      "name": "Full exact reference is feasible",
+      "passed": true
+    },
+    {
+      "name": "Exact delivers every ID once",
+      "passed": true
+    },
+    {
+      "name": "Exact costs equal component sum",
+      "passed": true
+    },
+    {
+      "name": "Exact subset enumeration matches all four-customer permutations and splits",
+      "passed": true
+    },
+    {
+      "name": "Exact proves infeasibility when total cargo exceeds fleet capacity",
+      "passed": true
+    },
+    {
+      "name": "Random keys stable tie handling",
+      "passed": true
+    },
+    {
+      "name": "DE donors distinct and exclude target",
+      "passed": true
+    },
+    {
+      "name": "Triangular membership peak and boundaries",
+      "passed": true
+    },
+    {
+      "name": "Mamdani difficulty responds to adverse inputs",
+      "passed": true
+    },
+    {
+      "name": "Centroid independently reconstructs aggregate",
+      "passed": true
+    },
+    {
+      "name": "Fuzzy rules cover input grid without NaN",
+      "passed": true
+    },
+    {
+      "name": "ACO deterministic solution for a fixed seed",
+      "passed": true
+    },
+    {
+      "name": "ACO cannot outperform proven optimum",
+      "passed": true
+    },
+    {
+      "name": "ACO visits all customers exactly once",
+      "passed": true
+    },
+    {
+      "name": "ACO best-so-far history retains feasibility",
+      "passed": true
+    },
+    {
+      "name": "ACO equal complete-candidate budget",
+      "passed": true
+    },
+    {
+      "name": "DE deterministic solution for a fixed seed",
+      "passed": true
+    },
+    {
+      "name": "DE cannot outperform proven optimum",
+      "passed": true
+    },
+    {
+      "name": "DE visits all customers exactly once",
+      "passed": true
+    },
+    {
+      "name": "DE best-so-far history retains feasibility",
+      "passed": true
+    },
+    {
+      "name": "DE equal complete-candidate budget",
+      "passed": true
+    },
+    {
+      "name": "Fuzzy greedy deterministic solution for a fixed seed",
+      "passed": true
+    },
+    {
+      "name": "Fuzzy greedy cannot outperform proven optimum",
+      "passed": true
+    },
+    {
+      "name": "Fuzzy greedy visits all customers exactly once",
+      "passed": true
+    },
+    {
+      "name": "Fuzzy greedy best-so-far history retains feasibility",
+      "passed": true
+    },
+    {
+      "name": "Infeasible search has no invented optimality gap",
+      "passed": true
+    },
+    {
+      "name": "Persistent DuckDB round trip",
+      "passed": true
+    },
+    {
+      "name": "Existing database never overwritten",
+      "passed": true
+    }
+  ],
+  "exactCost": 324.85143647737624,
+  "exactPrefixes": 5622
+}

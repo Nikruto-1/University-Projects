@@ -1,0 +1,46 @@
+[
+  {
+    "number": 9,
+    "uk": {
+      "question": "Які ключові концепції лежать в основі гібридних інтелектуальних систем, що поєднують нейромережеві, нечіткі та еволюційні компоненти?",
+      "answer": "Гібридна інтелектуальна система поєднує компоненти з різними ролями. Нейромережа навчає числові залежності, нечітка система представляє правила й градації належності, еволюційний алгоритм добирає структуру або параметри. Можливі послідовне передавання результатів, паралельне агрегування та ієрархічне керування. Треба визначити спільну ціль, інтерфейси й протокол перевірки; просте поєднання не гарантує кращого узагальнення. У цій практичній частині ACO та DE незалежно шукають маршрути, а Мамдані оцінює їхню складність. Нейромережа умовою варіанта 9 не вимагається."
+    },
+    "en": {
+      "question": "What are the key concepts of hybrid intelligent systems combining neural, fuzzy and evolutionary components?",
+      "answer": "Components have distinct roles: neural networks learn numerical relations, fuzzy systems encode graded rules, and evolutionary methods select parameters or structures. Integration can be sequential, parallel or hierarchical. A shared objective, interfaces and an evaluation protocol are essential; combination alone does not ensure better generalisation. Here ACO and DE search independently and Mamdani evaluates route difficulty. A neural network is not required by practical variant 9."
+    }
+  },
+  {
+    "number": 24,
+    "uk": {
+      "question": "Як поєднання еволюційних алгоритмів і глибоких нейронних мереж може покращити здатність системи до глобального пошуку оптимальних рішень?",
+      "answer": "Еволюційний зовнішній пошук може кодувати архітектуру, гіперпараметри або ваги глибокої мережі. Кожний кандидат проходить навчання чи оцінювання; селекція, варіація та збереження різноманіття досліджують кілька областей простору. Локальний градієнтний метод може додатково навчати ваги. Перевага полягає у пошуку дискретних і негладких рішень без вимоги диференційовності зовнішньої цілі. Обмеження — велика вартість оцінювання, шум і ризик перенавчання на validation. Потрібні незалежний test, однакові бюджети й кілька запусків. Скінченна популяція не дає загальної гарантії глобального оптимуму. У поточній практичній задачі глибокі мережі не використовуються."
+    },
+    "en": {
+      "question": "How can combining evolutionary algorithms with deep neural networks improve global exploration?",
+      "answer": "An outer evolutionary search can encode architecture, hyperparameters or weights, with training or evaluation inside each candidate. Selection, variation and diversity explore multiple regions; a gradient method may refine weights locally. This supports discrete and nondifferentiable choices but costs many evaluations, can overfit validation and has no general finite-budget global-optimum guarantee. Independent tests, equal budgets and repeated seeds are necessary. Deep networks are not used in this routing implementation."
+    }
+  },
+  {
+    "number": 39,
+    "uk": {
+      "question": "Які обмежувальні умови (constraints) часто виникають в оптимізаційних задачах і які підходи (penalty methods, barrier methods, repair strategies) застосовуються для їх урахування?",
+      "answer": "Обмеження бувають рівностями, нерівностями, межами змінних і комбінаторними вимогами. Штраф додає ціну порушення до цілі, бар’єр ускладнює наближення до межі допустимої області зсередини, repair перетворює кандидата на допустимий. Штрафний коефіцієнт може спотворити компроміс, бар’єр потребує придатного старту, repair може зміщувати пошук. Альтернатива — допустимість перед ціллю: допустимий маршрут завжди кращий за недопустимий, серед допустимих мінімізуються витрати, серед недопустимих спочатку сума перевищень. Тут контролюються одноразова доставка, місткість, початок обслуговування у вікні та повернення до кінця зміни. Нечітка придатність не скасовує жорсткі обмеження."
+    },
+    "en": {
+      "question": "Which constraints occur in optimisation, and how do penalties, barriers and repairs handle them?",
+      "answer": "Constraints include equalities, inequalities, bounds and combinatorial conditions. Penalties add violation costs, interior barriers discourage approaching the feasible boundary, and repairs transform candidates. Penalty scales may distort trade-offs, barriers need suitable interior points, and repairs can bias exploration. This implementation ranks feasibility first, then cost for feasible plans or total violation followed by cost for infeasible plans. Every delivery is visited once, cargo fits, service starts within its window, and each vehicle returns before shift end. A fuzzy score cannot override a hard violation."
+    }
+  },
+  {
+    "number": 54,
+    "uk": {
+      "question": "У який спосіб можна реалізувати алгоритм рою частинок (PSO) у Python, використовуючи NumPy та обчислення над векторами швидкостей і позицій?",
+      "answer": "Для PSO у NumPy зберігають позиції X, швидкості V і персональні найкращі P як масиви розміру N×d; глобально найкраща G має довжину d. На ітерації генерують незалежні R1,R2 такого самого розміру й обчислюють V=wV+c1R1⊙(P−X)+c2R2⊙(G−X), X=X+V. Broadcasting поширює G на частинки, а векторизована ціль повертає N значень. Після оброблення меж оновлюють P і G лише за реально оціненими позиціями; глобальний best треба копіювати, щоб уникнути зміни через спільний масив. Контролюють seed, NaN, критерій зупинки та обмеження. Повертають найкращу оцінену позицію, а не неоцінений останній крок. Це відповідь на теоретичне питання про Python; практичний варіант 9 використовує C# та диференційну еволюцію, а не PSO."
+    },
+    "en": {
+      "question": "How can PSO be implemented in Python using NumPy vector operations?",
+      "answer": "Store positions X, velocities V and personal bests P as N by d arrays; global best G is a d-vector. Draw independent R1 and R2 arrays and update V=wV+c1R1*(P-X)+c2R2*(G-X), then X=X+V. Broadcasting shares G across particles and a vectorised objective returns N fitness values. Apply a documented boundary policy and update bests only after evaluation, copying G to avoid aliasing. Control seed, nonfinite values, constraints and stopping. Return the best evaluated point. This answers the Python theory question; practical variant 9 uses C# and differential evolution, not PSO."
+    }
+  }
+]

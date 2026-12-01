@@ -75,6 +75,9 @@ public static class Program
 #if MARKET_HOST
             HybridMarketForecast.Program.MapEndpoints(app,"/apps/hybrid-market-forecasting",Path.Combine(AppContext.BaseDirectory,"market-wwwroot"),Path.Combine(AppContext.BaseDirectory,"market-data"),Path.Combine(AppContext.BaseDirectory,"market-evidence"));
 #endif
+#if LOGISTICS_HOST
+            LogisticsRouting.Program.MapEndpoints(app,"/apps/logistics-routing",Path.Combine(AppContext.BaseDirectory,"logistics-wwwroot"),Path.Combine(AppContext.BaseDirectory,"logistics-data"),Path.Combine(AppContext.BaseDirectory,"logistics-evidence"));
+#endif
             var gate = new SemaphoreSlim(1, 1);
             async Task<T> Exclusive<T>(Func<T> operation, CancellationToken token)
             {

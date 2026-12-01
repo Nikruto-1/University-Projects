@@ -11,7 +11,7 @@ repo = args.source_repo or root
 manifest = json.loads((root / 'course-sources.json').read_text(encoding='utf-8'))
 def git(*a): return subprocess.check_output(['git','-C',str(repo),*a],stderr=subprocess.PIPE)
 def normalized(b): return b.replace(b'\r\n',b'\n').rstrip()+b'\n'
-runtime_ext = {'.cs','.csproj','.py','.js','.css','.html','.json','.svg','.txt','.xml','.csv','.tsv'}
+runtime_ext = {'.cs','.csproj','.py','.js','.css','.html','.json','.svg','.txt','.xml','.csv','.tsv','.sql'}
 excluded = {'tests','scripts','assets','examples','bin','obj','__pycache__','.venv','target'}
 errors, checked, overrides = [], 0, set()
 for course in manifest['courses']:
