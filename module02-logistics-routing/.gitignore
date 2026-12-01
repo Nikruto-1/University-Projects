@@ -1,0 +1,7 @@
+bin/
+obj/
+results/
+*.duckdb
+*.wal
+.vs/
+.env
