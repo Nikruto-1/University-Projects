@@ -1,0 +1,23 @@
+{
+  "origin": "Author-designed synthetic project data from work01, not real learner observations.",
+  "firstProject": "01-programming-recommendations",
+  "sourceBranch": "recommendation-systems",
+  "sourceCommit": "27ead2996b8ea28f2362b1eaaa523df2b6906703",
+  "sourceFiles": {
+    "ResourceCatalog.cs": "a93fa8741a38cfc728c198add9c74b5421aae44df09e8ba61a708fc3e2b4fdae",
+    "RoadmapCatalog.cs": "40b8a8d949ea482265b617faa8e7d3bf4ae1e7f44cdaf322e48416e3972715a2",
+    "Models.cs": "599317df12c904a1299c81e0d203a95db8635ba3f101e1fee3e1dc30d48266e5"
+  },
+  "profiles": 7,
+  "categories": 6,
+  "resources": 13,
+  "observedRatings": 33,
+  "unknownRatings": 58,
+  "ratingScale": [
+    1,
+    5
+  ],
+  "csvSha256": "f8c1d85a166e673744c35397e2b6ba1d295a1a024411eb48633aa18c5aa1fe83",
+  "snapshotSha256": "19e2b8e7531551cb51884c0b0e5337314d740b756c4788cc7f648e3055bfb780",
+  "changes": "Serialized original IDs, preferences, weights,33 observed ratings and original roadmap nodes without invented learners or ratings; normalized CSV; missing values stay unknown."
+}

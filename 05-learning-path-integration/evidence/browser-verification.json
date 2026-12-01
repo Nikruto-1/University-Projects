@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "backendChecks": 37,
+  "independentPredictions": 28,
+  "independentValidationTrials": 9,
+  "independentCoefficientCount": 7,
+  "normalEquationResidual": 2.2239154962022667e-15,
+  "sourceObservations": 33,
+  "split": [
+    19,
+    7,
+    7
+  ],
+  "frozenTestPredictions": 28,
+  "notebookExecutedCells": 9,
+  "notebookSvgOutputs": 1,
+  "notebookMatchesCli": true,
+  "notebookSha256": "b9daf7fe7dd36fe3cfb68ee94323df430fa0dcb7070ce1c6212634f8b3fcfa5c",
+  "originalProjectPreserved": true,
+  "customProfile": true,
+  "staleResponseRejected": true,
+  "csvUploadAndRestore": true,
+  "sourceUnchanged": true,
+  "jsonRoundTrips": true,
+  "invalidRequestsRejected": true,
+  "configurationIsolation": true,
+  "languages": [
+    "en",
+    "uk"
+  ],
+  "mobileWidth": 390,
+  "noOverflowAllFiveTabs": true,
+  "javascriptErrors": []
+}

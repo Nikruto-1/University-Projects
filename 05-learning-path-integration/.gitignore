@@ -1,0 +1,9 @@
+bin/
+obj/
+results/
+.venv/
+.ipynb_checkpoints/
+.vs/
+*.user
+__pycache__/
+.env

@@ -1,0 +1,6 @@
+**/bin
+**/obj
+results
+.venv
+.ipynb_checkpoints
+.git
