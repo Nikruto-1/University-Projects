@@ -1,0 +1,516 @@
+{
+  "training": {
+    "options": {
+      "seed": 9
+    },
+    "dataFingerprint": "f8c1d85a166e673744c35397e2b6ba1d295a1a024411eb48633aa18c5aa1fe83",
+    "users": 7,
+    "items": 13,
+    "categories": 6,
+    "observations": 33,
+    "split": {
+      "train": [
+        {
+          "userId": "beginner",
+          "itemId": "mlnet-pipelines",
+          "value": 2
+        },
+        {
+          "userId": "beginner",
+          "itemId": "aspnet-apis",
+          "value": 4
+        },
+        {
+          "userId": "beginner",
+          "itemId": "wpf-interfaces",
+          "value": 3
+        },
+        {
+          "userId": "web-developer",
+          "itemId": "secure-coding",
+          "value": 4
+        },
+        {
+          "userId": "web-developer",
+          "itemId": "web-data",
+          "value": 5
+        },
+        {
+          "userId": "web-developer",
+          "itemId": "csharp-foundations",
+          "value": 4
+        },
+        {
+          "userId": "desktop-developer",
+          "itemId": "maui-interfaces",
+          "value": 3
+        },
+        {
+          "userId": "desktop-developer",
+          "itemId": "wpf-interfaces",
+          "value": 5
+        },
+        {
+          "userId": "security-engineer",
+          "itemId": "aspnet-apis",
+          "value": 4
+        },
+        {
+          "userId": "security-engineer",
+          "itemId": "identity-protection",
+          "value": 5
+        },
+        {
+          "userId": "security-engineer",
+          "itemId": "csharp-foundations",
+          "value": 4
+        },
+        {
+          "userId": "mobile-developer",
+          "itemId": "csharp-foundations",
+          "value": 4
+        },
+        {
+          "userId": "mobile-developer",
+          "itemId": "wpf-interfaces",
+          "value": 2
+        },
+        {
+          "userId": "mobile-developer",
+          "itemId": "mobile-data",
+          "value": 5
+        },
+        {
+          "userId": "ml-engineer",
+          "itemId": "ml-serving",
+          "value": 5
+        },
+        {
+          "userId": "ml-engineer",
+          "itemId": "dotnet-containers",
+          "value": 3
+        },
+        {
+          "userId": "devops-engineer",
+          "itemId": "csharp-foundations",
+          "value": 4
+        },
+        {
+          "userId": "devops-engineer",
+          "itemId": "dotnet-containers",
+          "value": 5
+        },
+        {
+          "userId": "devops-engineer",
+          "itemId": "delivery-observability",
+          "value": 5
+        }
+      ],
+      "validation": [
+        {
+          "userId": "beginner",
+          "itemId": "maui-interfaces",
+          "value": 2
+        },
+        {
+          "userId": "web-developer",
+          "itemId": "aspnet-apis",
+          "value": 5
+        },
+        {
+          "userId": "desktop-developer",
+          "itemId": "csharp-foundations",
+          "value": 4
+        },
+        {
+          "userId": "security-engineer",
+          "itemId": "delivery-observability",
+          "value": 4
+        },
+        {
+          "userId": "mobile-developer",
+          "itemId": "maui-interfaces",
+          "value": 5
+        },
+        {
+          "userId": "ml-engineer",
+          "itemId": "mlnet-pipelines",
+          "value": 5
+        },
+        {
+          "userId": "devops-engineer",
+          "itemId": "web-data",
+          "value": 4
+        }
+      ],
+      "test": [
+        {
+          "userId": "beginner",
+          "itemId": "csharp-foundations",
+          "value": 5
+        },
+        {
+          "userId": "web-developer",
+          "itemId": "dotnet-containers",
+          "value": 4
+        },
+        {
+          "userId": "desktop-developer",
+          "itemId": "desktop-mvvm",
+          "value": 5
+        },
+        {
+          "userId": "security-engineer",
+          "itemId": "secure-coding",
+          "value": 5
+        },
+        {
+          "userId": "mobile-developer",
+          "itemId": "desktop-mvvm",
+          "value": 3
+        },
+        {
+          "userId": "ml-engineer",
+          "itemId": "csharp-foundations",
+          "value": 4
+        },
+        {
+          "userId": "devops-engineer",
+          "itemId": "secure-coding",
+          "value": 4
+        }
+      ]
+    },
+    "trials": [
+      {
+        "lambda": 0.001,
+        "trainMse": 0.2469605255429506,
+        "validationMse": 0.6760766905117465,
+        "validationMae": 0.7479591779030984,
+        "coefficientNorm": 46.97999136266014
+      },
+      {
+        "lambda": 0.01,
+        "trainMse": 0.37884831926602525,
+        "validationMse": 0.5840201899551494,
+        "validationMae": 0.6223301475244823,
+        "coefficientNorm": 16.157596288436693
+      },
+      {
+        "lambda": 0.1,
+        "trainMse": 0.7684874215695081,
+        "validationMse": 0.9069821765874891,
+        "validationMae": 0.7431424473565176,
+        "coefficientNorm": 0.7924416486818373
+      },
+      {
+        "lambda": 1,
+        "trainMse": 0.9227800079571938,
+        "validationMse": 0.9893779421818791,
+        "validationMae": 0.7204029363032797,
+        "coefficientNorm": 0.012096453388422492
+      }
+    ],
+    "blendTrials": [
+      {
+        "learnedWeight": 0,
+        "validationMse": 0.5714285714285715
+      },
+      {
+        "learnedWeight": 0.25,
+        "validationMse": 0.4448772694177639
+      },
+      {
+        "learnedWeight": 0.5,
+        "validationMse": 0.40479210516859104
+      },
+      {
+        "learnedWeight": 0.75,
+        "validationMse": 0.4511730786810527
+      },
+      {
+        "learnedWeight": 1,
+        "validationMse": 0.5840201899551494
+      }
+    ],
+    "chosenLambda": 0.01,
+    "chosenLearnedWeight": 0.5,
+    "model": {
+      "lambda": 0.01,
+      "coefficients": [
+        3.0571879247094578,
+        1.8462503983161538,
+        1.1242183405698059,
+        1.4029571583119866,
+        1.6633661833355255,
+        1.654114399396568,
+        1.819837082202519
+      ],
+      "trainingRows": 26,
+      "dataFingerprint": "f8c1d85a166e673744c35397e2b6ba1d295a1a024411eb48633aa18c5aa1fe83"
+    },
+    "test": [
+      {
+        "method": "Global mean",
+        "count": 7,
+        "mse": 0.550929839391378,
+        "rmse": 0.7422464815621411,
+        "mae": 0.5769230769230769,
+        "clippedMse": 0.550929839391378,
+        "clippedRmse": 0.7422464815621411,
+        "clippedMae": 0.5769230769230769,
+        "predictions": [
+          {
+            "userId": "beginner",
+            "itemId": "csharp-foundations",
+            "actual": 5,
+            "raw": 4.038461538461538,
+            "clipped": 4.038461538461538
+          },
+          {
+            "userId": "web-developer",
+            "itemId": "dotnet-containers",
+            "actual": 4,
+            "raw": 4.038461538461538,
+            "clipped": 4.038461538461538
+          },
+          {
+            "userId": "desktop-developer",
+            "itemId": "desktop-mvvm",
+            "actual": 5,
+            "raw": 4.038461538461538,
+            "clipped": 4.038461538461538
+          },
+          {
+            "userId": "security-engineer",
+            "itemId": "secure-coding",
+            "actual": 5,
+            "raw": 4.038461538461538,
+            "clipped": 4.038461538461538
+          },
+          {
+            "userId": "mobile-developer",
+            "itemId": "desktop-mvvm",
+            "actual": 3,
+            "raw": 4.038461538461538,
+            "clipped": 4.038461538461538
+          },
+          {
+            "userId": "ml-engineer",
+            "itemId": "csharp-foundations",
+            "actual": 4,
+            "raw": 4.038461538461538,
+            "clipped": 4.038461538461538
+          },
+          {
+            "userId": "devops-engineer",
+            "itemId": "secure-coding",
+            "actual": 4,
+            "raw": 4.038461538461538,
+            "clipped": 4.038461538461538
+          }
+        ]
+      },
+      {
+        "method": "Content baseline",
+        "count": 7,
+        "mse": 1.4166666666666667,
+        "rmse": 1.1902380714238083,
+        "mae": 0.9285714285714286,
+        "clippedMse": 1.4166666666666667,
+        "clippedRmse": 1.1902380714238083,
+        "clippedMae": 0.9285714285714286,
+        "predictions": [
+          {
+            "userId": "beginner",
+            "itemId": "csharp-foundations",
+            "actual": 5,
+            "raw": 2.8333333333333335,
+            "clipped": 2.8333333333333335
+          },
+          {
+            "userId": "web-developer",
+            "itemId": "dotnet-containers",
+            "actual": 4,
+            "raw": 3.6666666666666665,
+            "clipped": 3.6666666666666665
+          },
+          {
+            "userId": "desktop-developer",
+            "itemId": "desktop-mvvm",
+            "actual": 5,
+            "raw": 3.6666666666666665,
+            "clipped": 3.6666666666666665
+          },
+          {
+            "userId": "security-engineer",
+            "itemId": "secure-coding",
+            "actual": 5,
+            "raw": 4.333333333333333,
+            "clipped": 4.333333333333333
+          },
+          {
+            "userId": "mobile-developer",
+            "itemId": "desktop-mvvm",
+            "actual": 3,
+            "raw": 3,
+            "clipped": 3
+          },
+          {
+            "userId": "ml-engineer",
+            "itemId": "csharp-foundations",
+            "actual": 4,
+            "raw": 2.333333333333333,
+            "clipped": 2.333333333333333
+          },
+          {
+            "userId": "devops-engineer",
+            "itemId": "secure-coding",
+            "actual": 4,
+            "raw": 3.6666666666666665,
+            "clipped": 3.6666666666666665
+          }
+        ]
+      },
+      {
+        "method": "Ridge regression",
+        "count": 7,
+        "mse": 0.6095835313218002,
+        "rmse": 0.780758305317209,
+        "mae": 0.6653230926474493,
+        "clippedMse": 0.6095835313218002,
+        "clippedRmse": 0.780758305317209,
+        "clippedMae": 0.6653230926474493,
+        "predictions": [
+          {
+            "userId": "beginner",
+            "itemId": "csharp-foundations",
+            "actual": 5,
+            "raw": 3.7895491853745744,
+            "clipped": 3.7895491853745744
+          },
+          {
+            "userId": "web-developer",
+            "itemId": "dotnet-containers",
+            "actual": 4,
+            "raw": 4.279217084882349,
+            "clipped": 4.279217084882349
+          },
+          {
+            "userId": "desktop-developer",
+            "itemId": "desktop-mvvm",
+            "actual": 5,
+            "raw": 3.8066668184226615,
+            "clipped": 3.8066668184226615
+          },
+          {
+            "userId": "security-engineer",
+            "itemId": "secure-coding",
+            "actual": 5,
+            "raw": 4.300201096636807,
+            "clipped": 4.300201096636807
+          },
+          {
+            "userId": "mobile-developer",
+            "itemId": "desktop-mvvm",
+            "actual": 3,
+            "raw": 3.799013042582934,
+            "clipped": 3.799013042582934
+          },
+          {
+            "userId": "ml-engineer",
+            "itemId": "csharp-foundations",
+            "actual": 4,
+            "raw": 3.590926282083905,
+            "clipped": 3.590926282083905
+          },
+          {
+            "userId": "devops-engineer",
+            "itemId": "secure-coding",
+            "actual": 4,
+            "raw": 4.06637490358481,
+            "clipped": 4.06637490358481
+          }
+        ]
+      },
+      {
+        "method": "Validated blend",
+        "count": 7,
+        "mse": 0.881339631145077,
+        "rmse": 0.9387969062289655,
+        "mae": 0.747576976542702,
+        "clippedMse": 0.881339631145077,
+        "clippedRmse": 0.9387969062289655,
+        "clippedMae": 0.747576976542702,
+        "predictions": [
+          {
+            "userId": "beginner",
+            "itemId": "csharp-foundations",
+            "actual": 5,
+            "raw": 3.3114412593539537,
+            "clipped": 3.3114412593539537
+          },
+          {
+            "userId": "web-developer",
+            "itemId": "dotnet-containers",
+            "actual": 4,
+            "raw": 3.9729418757745076,
+            "clipped": 3.9729418757745076
+          },
+          {
+            "userId": "desktop-developer",
+            "itemId": "desktop-mvvm",
+            "actual": 5,
+            "raw": 3.736666742544664,
+            "clipped": 3.736666742544664
+          },
+          {
+            "userId": "security-engineer",
+            "itemId": "secure-coding",
+            "actual": 5,
+            "raw": 4.31676721498507,
+            "clipped": 4.31676721498507
+          },
+          {
+            "userId": "mobile-developer",
+            "itemId": "desktop-mvvm",
+            "actual": 3,
+            "raw": 3.399506521291467,
+            "clipped": 3.399506521291467
+          },
+          {
+            "userId": "ml-engineer",
+            "itemId": "csharp-foundations",
+            "actual": 4,
+            "raw": 2.962129807708619,
+            "clipped": 2.962129807708619
+          },
+          {
+            "userId": "devops-engineer",
+            "itemId": "secure-coding",
+            "actual": 4,
+            "raw": 3.866520785125738,
+            "clipped": 3.866520785125738
+          }
+        ]
+      }
+    ],
+    "finalTrainingMse": 0.41716909108585093,
+    "unseenTrainingItems": 1,
+    "scope": "Author-designed project data from work01;7 held-out ratings, not real learner outcomes. Split is seeded per-profile, not chronological. Null ratings remain unknown."
+  },
+  "notebook": {
+    "passed": true,
+    "kernel": ".NET Interactive C#",
+    "kernelVersion": "1.0.707101",
+    "codeCells": 9,
+    "executedCells": 9,
+    "errors": [],
+    "svgOutputs": 1,
+    "backendChecks": 37,
+    "matchesCliExactly": true,
+    "notebookSha256": "b9daf7fe7dd36fe3cfb68ee94323df430fa0dcb7070ce1c6212634f8b3fcfa5c",
+    "seconds": 6.671,
+    "canonicalLineEndings": "LF, preserved code and actual execution outputs"
+  }
+}

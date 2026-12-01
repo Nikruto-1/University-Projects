@@ -1,0 +1,154 @@
+{
+  "passed": true,
+  "checks": 37,
+  "items": [
+    {
+      "name": "Original concept:7 profiles,6 categories,13 learning blocks",
+      "passed": true
+    },
+    {
+      "name": "Only33 observed explicit ratings, missing values stay unknown",
+      "passed": true
+    },
+    {
+      "name": "CSV round trip preserves complete observed values",
+      "passed": true
+    },
+    {
+      "name": "Fractional labels retain full precision in model cache fingerprints",
+      "passed": true
+    },
+    {
+      "name": "CSV rejects unknown identifiers",
+      "passed": true
+    },
+    {
+      "name": "CSV rejects ratings outside1\u20135",
+      "passed": true
+    },
+    {
+      "name": "CSV rejects duplicate pairs",
+      "passed": true
+    },
+    {
+      "name": "CSV rejects incomplete profile splits",
+      "passed": true
+    },
+    {
+      "name": "Split sizes19 train,7 validation,7 test",
+      "passed": true
+    },
+    {
+      "name": "Train/validation/test pairs are disjoint",
+      "passed": true
+    },
+    {
+      "name": "Every profile has independent validation and test ratings",
+      "passed": true
+    },
+    {
+      "name": "Seeded split independent of input row order",
+      "passed": true
+    },
+    {
+      "name": "Different seed changes held-out pairs",
+      "passed": true
+    },
+    {
+      "name": "Content feature identity matches first-project formula",
+      "passed": true
+    },
+    {
+      "name": "Cholesky matches manual2\u00D72 solution",
+      "passed": true
+    },
+    {
+      "name": "Non-positive-definite system is rejected",
+      "passed": true
+    },
+    {
+      "name": "Validation chooses best raw MSE, no test selection",
+      "passed": true
+    },
+    {
+      "name": "Blend weight uses validation only",
+      "passed": true
+    },
+    {
+      "name": "Final model refits train plus validation26 rows",
+      "passed": true
+    },
+    {
+      "name": "All7 final normal equations hold",
+      "passed": true
+    },
+    {
+      "name": "Regularisation shrinks non-intercept coefficient norm",
+      "passed": true
+    },
+    {
+      "name": "Changing all test labels leaves selected parameters unchanged",
+      "passed": true
+    },
+    {
+      "name": "Changing all test labels leaves trained coefficients unchanged",
+      "passed": true
+    },
+    {
+      "name": "Manual raw MSE2.5/MAE1.5 and clipped MSE1",
+      "passed": true
+    },
+    {
+      "name": "Four models evaluated on the same7 frozen ratings",
+      "passed": true
+    },
+    {
+      "name": "Saved JSON model reproduces actual predictions",
+      "passed": true
+    },
+    {
+      "name": "Previously rated training and validation items excluded",
+      "passed": true
+    },
+    {
+      "name": "Each recommendation has an exact additive explanation",
+      "passed": true
+    },
+    {
+      "name": "Scores clip to1\u20135 but raw scores remain available",
+      "passed": true
+    },
+    {
+      "name": "Equal scores ordered by stable resource ID",
+      "passed": true
+    },
+    {
+      "name": "New preference-only profile works without fabricated ratings",
+      "passed": true
+    },
+    {
+      "name": "Invalid interest vector is rejected",
+      "passed": true
+    },
+    {
+      "name": "Unknown exclusion and duplicate exclusions rejected",
+      "passed": true
+    },
+    {
+      "name": "Unsupported method and TopK rejected",
+      "passed": true
+    },
+    {
+      "name": "Out-of-range split seed rejected",
+      "passed": true
+    },
+    {
+      "name": "First-project six roadmap tracks preserve valid prerequisites",
+      "passed": true
+    },
+    {
+      "name": "Every resource track links to an original roadmap",
+      "passed": true
+    }
+  ]
+}

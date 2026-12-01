@@ -1,0 +1,29 @@
+{
+  "project": "05-learning-path-integration",
+  "variant": null,
+  "status": "completed-verified",
+  "author": "Микола Космачевський",
+  "report": "Recommendation_05_Kosmachevskyi.docx",
+  "reportSha256": "7a78bf0528d564efffd3066634f3e988aab7024205818a4e7c8938b6030d3e20",
+  "pages": 13,
+  "figures": 5,
+  "tables": 7,
+  "theoryQuestions": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "notebookExecutedCells": 9,
+  "notebookSha256": "b9daf7fe7dd36fe3cfb68ee94323df430fa0dcb7070ce1c6212634f8b3fcfa5c",
+  "backendChecks": 37,
+  "sourceCommit": "3f2636a73bba4a1a07efbc371a1a8196b2901bb3",
+  "portalCommit": "97d0dd10cf1f1ba9cf048cf4deb77d5621156a6d",
+  "applicationUrl": "https://masters-hub-nikruto.vercel.app/#/apps/05-learning-path-integration",
+  "independentPredictions": 28,
+  "independentValidationTrials": 9,
+  "dataset": "Original work01 synthetic33ratings,7profiles,6categories,13blocks;19/7/7split;finalrefit26;not real learner outcomes.",
+  "reportAccess": "Private GitHub permissions apply; all report files excluded from Vercel.",
+  "verifiedAt": "2026-12-01T13:35:42.994445+00:00"
+}

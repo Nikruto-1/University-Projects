@@ -1,0 +1,219 @@
+{
+  "application": {
+    "passed": true,
+    "backendChecks": 37,
+    "independentPredictions": 28,
+    "independentValidationTrials": 9,
+    "independentCoefficientCount": 7,
+    "normalEquationResidual": 2.2239154962022667e-15,
+    "sourceObservations": 33,
+    "split": [
+      19,
+      7,
+      7
+    ],
+    "frozenTestPredictions": 28,
+    "notebookExecutedCells": 9,
+    "notebookSvgOutputs": 1,
+    "notebookMatchesCli": true,
+    "notebookSha256": "b9daf7fe7dd36fe3cfb68ee94323df430fa0dcb7070ce1c6212634f8b3fcfa5c",
+    "originalProjectPreserved": true,
+    "customProfile": true,
+    "staleResponseRejected": true,
+    "csvUploadAndRestore": true,
+    "sourceUnchanged": true,
+    "jsonRoundTrips": true,
+    "invalidRequestsRejected": true,
+    "configurationIsolation": true,
+    "languages": [
+      "en",
+      "uk"
+    ],
+    "mobileWidth": 390,
+    "noOverflowAllFiveTabs": true,
+    "javascriptErrors": []
+  },
+  "portal": {
+    "passed": true,
+    "origin": "https://masters-hub-nikruto.vercel.app",
+    "activeProjects": 22,
+    "recommendationProjects": 6,
+    "reportLink": "https://github.com/Nikruto-1/University-Projects/raw/refs/heads/recommendation-systems/reports/05-learning-path-integration/Recommendation_05_Kosmachevskyi.docx",
+    "pathwayEmbedded": true,
+    "priorClusterCompleted": 10,
+    "priorClusterActive": 4,
+    "errors": []
+  },
+  "shared": {
+    "passed": true,
+    "origin": "https://masters-hub-nikruto.vercel.app",
+    "activePages": 22,
+    "pages": [
+      {
+        "id": "05-learning-path-integration",
+        "status": 200
+      },
+      {
+        "id": "04-retail-behavior-recommendations",
+        "status": 200
+      },
+      {
+        "id": "module02-logistics-routing",
+        "status": 200
+      },
+      {
+        "id": "06-hybrid-market-forecasting",
+        "status": 200
+      },
+      {
+        "id": "05-immune-dimensionality",
+        "status": 200
+      },
+      {
+        "id": "04-robot-path-annealing",
+        "status": 200
+      },
+      {
+        "id": "module-02-store-rating-analytics",
+        "status": 200
+      },
+      {
+        "id": "06-trade-visual-analytics",
+        "status": 200
+      },
+      {
+        "id": "05-cluster-coordination",
+        "status": 200
+      },
+      {
+        "id": "04-retail-category-analytics",
+        "status": 200
+      },
+      {
+        "id": "module-01-iot-sensor-analytics",
+        "status": 200
+      },
+      {
+        "id": "03-loan-portfolio-etl",
+        "status": 200
+      },
+      {
+        "id": "02-movie-interest-neighbors",
+        "status": 200
+      },
+      {
+        "id": "01-hdfs-batch-processing",
+        "status": 200
+      },
+      {
+        "id": "module-01-ebook-recommendations",
+        "status": 200
+      },
+      {
+        "id": "03-svd-book-recommendations",
+        "status": 200
+      },
+      {
+        "id": "02-book-collaborative-filtering",
+        "status": 200
+      },
+      {
+        "id": "01-programming-recommendations",
+        "status": 200
+      },
+      {
+        "id": "module-01-bee-production",
+        "status": 200
+      },
+      {
+        "id": "03-ant-colony-pavilion",
+        "status": 200
+      },
+      {
+        "id": "02-genetic-game-strategies",
+        "status": 200
+      },
+      {
+        "id": "01-swarm-intelligence",
+        "status": 200
+      }
+    ],
+    "checks": [
+      {
+        "app": "movie-interest-neighbors",
+        "equal": true,
+        "digest": "b08f9f580572e5147141b9f271e7492f28621e08eb7fed6cf8fd2a654f090957"
+      },
+      {
+        "app": "loan-portfolio-etl",
+        "completed": true,
+        "zip": true
+      },
+      {
+        "app": "iot-sensor-analytics",
+        "completed": true,
+        "zip": true
+      },
+      {
+        "app": "retail-category-analytics",
+        "completed": true,
+        "zip": true
+      },
+      {
+        "app": "cluster-coordination",
+        "health": true
+      },
+      {
+        "app": "trade-visual-analytics",
+        "checks": 25
+      },
+      {
+        "app": "store-rating-analytics",
+        "records": 20000,
+        "sqlChecks": 4,
+        "backendChecks": 31,
+        "zip": true
+      },
+      {
+        "app": "robot-path-annealing",
+        "checks": 41,
+        "safeRoutes": 2,
+        "evaluations": 500
+      },
+      {
+        "app": "immune-dimensionality",
+        "checks": 36,
+        "records": 178,
+        "inputDimensions": 13,
+        "outputDimensions": 2
+      },
+      {
+        "app": "hybrid-market-forecasting",
+        "checks": 43,
+        "records": 10000,
+        "forecastMethods": 3,
+        "holdoutRows": 1997
+      },
+      {
+        "app": "logistics-routing",
+        "checks": 43,
+        "methods": 3,
+        "deliveries": 9
+      },
+      {
+        "app": "retail-behavior",
+        "checks": 44,
+        "sourceExamples": 32,
+        "methods": 3,
+        "events": 14694
+      },
+      {
+        "app": "learning-paths",
+        "checks": 37,
+        "notebookExecutedCells": 9,
+        "observations": 33,
+        "methods": 4
+      }
+    ]
+  }
+}
