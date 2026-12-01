@@ -1,0 +1,27 @@
+{
+  "project": "04-retail-behavior-recommendations",
+  "variant": null,
+  "status": "completed-verified",
+  "author": "Микола Космачевський",
+  "report": "Recommendation_04_Kosmachevskyi.docx",
+  "reportSha256": "3f4fda28f69fa2bfc1dd10fa43f798747da7df4bf1b78f667d08450c47d4244a",
+  "pages": 14,
+  "figures": 5,
+  "theoryQuestions": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "sourceExamples": 32,
+  "literalSyntaxErrors": 7,
+  "backendChecks": 44,
+  "sourceCommit": "d0534ea084d186787710a44815195256382501ac",
+  "portalCommit": "51f997f698df9b0f6765ad118b534b1e4737c452",
+  "applicationUrl": "https://masters-hub-nikruto.vercel.app/#/apps/04-retail-behavior-recommendations",
+  "independentUserMetrics": 75,
+  "dataset": "Retailrocket v2, train-selected active/popular slice; 14699 input events,14694 clean,600 users,268 train catalogue items; CC BY-NC-SA4.0",
+  "reportAccess": "Private GitHub permissions apply; all report files excluded from Vercel.",
+  "verifiedAt": "2026-12-01T09:25:03.584613+00:00"
+}
