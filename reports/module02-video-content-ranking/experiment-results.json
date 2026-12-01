@@ -1,0 +1,3323 @@
+{
+  "original": {
+    "queryId": "Q1",
+    "queryText": "пояснення основ роботи нейронних мереж простими словами",
+    "queryOrigin": "assignment",
+    "fingerprint": "8f573897b5e933e06685a2d3da7dd6778b36ec513140ea59596889f51c16e865",
+    "options": {
+      "queryId": "Q1",
+      "queryText": null,
+      "k1": 1.2,
+      "b": 0.75,
+      "iterations": 200,
+      "grades": null,
+      "embedding": null
+    },
+    "methods": [
+      {
+        "method": "BM25",
+        "available": true,
+        "unavailableReason": null,
+        "ranking": [
+          {
+            "rank": 1,
+            "id": "V2",
+            "text": "Просте пояснення того, як працюють нейронні мережі.",
+            "score": 1.3386735624554669,
+            "grade": 3,
+            "terms": [
+              {
+                "term": "пояснення",
+                "documentFrequency": 1,
+                "termFrequency": 1,
+                "idf": 1.3862943611198906,
+                "contribution": 1.3386735624554669
+              },
+              {
+                "term": "основ",
+                "documentFrequency": 0,
+                "termFrequency": 0,
+                "idf": 2.4849066497880004,
+                "contribution": 0
+              },
+              {
+                "term": "роботи",
+                "documentFrequency": 0,
+                "termFrequency": 0,
+                "idf": 2.4849066497880004,
+                "contribution": 0
+              },
+              {
+                "term": "нейронних",
+                "documentFrequency": 0,
+                "termFrequency": 0,
+                "idf": 2.4849066497880004,
+                "contribution": 0
+              },
+              {
+                "term": "мереж",
+                "documentFrequency": 0,
+                "termFrequency": 0,
+                "idf": 2.4849066497880004,
+                "contribution": 0
+              },
+              {
+                "term": "простими",
+                "documentFrequency": 0,
+                "termFrequency": 0,
+                "idf": 2.4849066497880004,
+                "contribution": 0
+              },
+              {
+                "term": "словами",
+                "documentFrequency": 0,
+                "termFrequency": 0,
+                "idf": 2.4849066497880004,
+                "contribution": 0
+              }
+            ],
+            "matches": null
+          },
+          {
+            "rank": 2,
+            "id": "V1",
+            "text": "Огляд історії машинного навчання.",
+            "score": 0,
+            "grade": 1,
+            "terms": [
+              {
+                "term": "пояснення",
+                "documentFrequency": 1,
+                "termFrequency": 0,
+                "idf": 1.3862943611198906,
+                "contribution": 0
+              },
+              {
+                "term": "основ",
+                "documentFrequency": 0,
+                "termFrequency": 0,
+                "idf": 2.4849066497880004,
+                "contribution": 0
+              },
+              {
+                "term": "роботи",
+                "documentFrequency": 0,
+                "termFrequency": 0,
+                "idf": 2.4849066497880004,
+                "contribution": 0
+              },
+              {
+                "term": "нейронних",
+                "documentFrequency": 0,
+                "termFrequency": 0,
+                "idf": 2.4849066497880004,
+                "contribution": 0
+              },
+              {
+                "term": "мереж",
+                "documentFrequency": 0,
+                "termFrequency": 0,
+                "idf": 2.4849066497880004,
+                "contribution": 0
+              },
+              {
+                "term": "простими",
+                "documentFrequency": 0,
+                "termFrequency": 0,
+                "idf": 2.4849066497880004,
+                "contribution": 0
+              },
+              {
+                "term": "словами",
+                "documentFrequency": 0,
+                "termFrequency": 0,
+                "idf": 2.4849066497880004,
+                "contribution": 0
+              }
+            ],
+            "matches": null
+          },
+          {
+            "rank": 3,
+            "id": "V3",
+            "text": "Поглиблений курс з оптимізації градієнтних методів.",
+            "score": 0,
+            "grade": 0,
+            "terms": [
+              {
+                "term": "пояснення",
+                "documentFrequency": 1,
+                "termFrequency": 0,
+                "idf": 1.3862943611198906,
+                "contribution": 0
+              },
+              {
+                "term": "основ",
+                "documentFrequency": 0,
+                "termFrequency": 0,
+                "idf": 2.4849066497880004,
+                "contribution": 0
+              },
+              {
+                "term": "роботи",
+                "documentFrequency": 0,
+                "termFrequency": 0,
+                "idf": 2.4849066497880004,
+                "contribution": 0
+              },
+              {
+                "term": "нейронних",
+                "documentFrequency": 0,
+                "termFrequency": 0,
+                "idf": 2.4849066497880004,
+                "contribution": 0
+              },
+              {
+                "term": "мереж",
+                "documentFrequency": 0,
+                "termFrequency": 0,
+                "idf": 2.4849066497880004,
+                "contribution": 0
+              },
+              {
+                "term": "простими",
+                "documentFrequency": 0,
+                "termFrequency": 0,
+                "idf": 2.4849066497880004,
+                "contribution": 0
+              },
+              {
+                "term": "словами",
+                "documentFrequency": 0,
+                "termFrequency": 0,
+                "idf": 2.4849066497880004,
+                "contribution": 0
+              }
+            ],
+            "matches": null
+          },
+          {
+            "rank": 4,
+            "id": "V4",
+            "text": "Як машинне навчання використовується в робототехніці.",
+            "score": 0,
+            "grade": 0,
+            "terms": [
+              {
+                "term": "пояснення",
+                "documentFrequency": 1,
+                "termFrequency": 0,
+                "idf": 1.3862943611198906,
+                "contribution": 0
+              },
+              {
+                "term": "основ",
+                "documentFrequency": 0,
+                "termFrequency": 0,
+                "idf": 2.4849066497880004,
+                "contribution": 0
+              },
+              {
+                "term": "роботи",
+                "documentFrequency": 0,
+                "termFrequency": 0,
+                "idf": 2.4849066497880004,
+                "contribution": 0
+              },
+              {
+                "term": "нейронних",
+                "documentFrequency": 0,
+                "termFrequency": 0,
+                "idf": 2.4849066497880004,
+                "contribution": 0
+              },
+              {
+                "term": "мереж",
+                "documentFrequency": 0,
+                "termFrequency": 0,
+                "idf": 2.4849066497880004,
+                "contribution": 0
+              },
+              {
+                "term": "простими",
+                "documentFrequency": 0,
+                "termFrequency": 0,
+                "idf": 2.4849066497880004,
+                "contribution": 0
+              },
+              {
+                "term": "словами",
+                "documentFrequency": 0,
+                "termFrequency": 0,
+                "idf": 2.4849066497880004,
+                "contribution": 0
+              }
+            ],
+            "matches": null
+          },
+          {
+            "rank": 5,
+            "id": "V5",
+            "text": "Базові алгоритми штучного інтелекту для початківців.",
+            "score": 0,
+            "grade": 1,
+            "terms": [
+              {
+                "term": "пояснення",
+                "documentFrequency": 1,
+                "termFrequency": 0,
+                "idf": 1.3862943611198906,
+                "contribution": 0
+              },
+              {
+                "term": "основ",
+                "documentFrequency": 0,
+                "termFrequency": 0,
+                "idf": 2.4849066497880004,
+                "contribution": 0
+              },
+              {
+                "term": "роботи",
+                "documentFrequency": 0,
+                "termFrequency": 0,
+                "idf": 2.4849066497880004,
+                "contribution": 0
+              },
+              {
+                "term": "нейронних",
+                "documentFrequency": 0,
+                "termFrequency": 0,
+                "idf": 2.4849066497880004,
+                "contribution": 0
+              },
+              {
+                "term": "мереж",
+                "documentFrequency": 0,
+                "termFrequency": 0,
+                "idf": 2.4849066497880004,
+                "contribution": 0
+              },
+              {
+                "term": "простими",
+                "documentFrequency": 0,
+                "termFrequency": 0,
+                "idf": 2.4849066497880004,
+                "contribution": 0
+              },
+              {
+                "term": "словами",
+                "documentFrequency": 0,
+                "termFrequency": 0,
+                "idf": 2.4849066497880004,
+                "contribution": 0
+              }
+            ],
+            "matches": null
+          }
+        ],
+        "metrics": {
+          "apAt10": 1,
+          "ndcgAt10": 0.9860843475230173,
+          "relevant": 1,
+          "retrieved": 5,
+          "cutoff": 10
+        },
+        "timing": {
+          "medianMicroseconds": 57,
+          "p95Microseconds": 86.2,
+          "meanMicroseconds": 161.98750000000004,
+          "iterations": 200,
+          "warmup": 20,
+          "scope": "Warm scoring with five fixed documents: query lexical tokenisation, BM25/FastText query mean or cached ColBERT MaxSim, and sorting. Document vectors/index and query ColBERT encoding are prepared beforehand. Excludes model encoding, download, file I/O, network, JSON and explanation generation; methods have different offline costs. Microbenchmarks on five documents are not production throughput estimates."
+        }
+      },
+      {
+        "method": "FastText",
+        "available": true,
+        "unavailableReason": null,
+        "ranking": [
+          {
+            "rank": 1,
+            "id": "V2",
+            "text": "Просте пояснення того, як працюють нейронні мережі.",
+            "score": 0.7169880704410375,
+            "grade": 3,
+            "terms": null,
+            "matches": null
+          },
+          {
+            "rank": 2,
+            "id": "V5",
+            "text": "Базові алгоритми штучного інтелекту для початківців.",
+            "score": 0.693929092206731,
+            "grade": 1,
+            "terms": null,
+            "matches": null
+          },
+          {
+            "rank": 3,
+            "id": "V3",
+            "text": "Поглиблений курс з оптимізації градієнтних методів.",
+            "score": 0.6192735885877606,
+            "grade": 0,
+            "terms": null,
+            "matches": null
+          },
+          {
+            "rank": 4,
+            "id": "V1",
+            "text": "Огляд історії машинного навчання.",
+            "score": 0.5868727971167024,
+            "grade": 1,
+            "terms": null,
+            "matches": null
+          },
+          {
+            "rank": 5,
+            "id": "V4",
+            "text": "Як машинне навчання використовується в робототехніці.",
+            "score": 0.5309327306681336,
+            "grade": 0,
+            "terms": null,
+            "matches": null
+          }
+        ],
+        "metrics": {
+          "apAt10": 1,
+          "ndcgAt10": 0.9914741064026341,
+          "relevant": 1,
+          "retrieved": 5,
+          "cutoff": 10
+        },
+        "timing": {
+          "medianMicroseconds": 376.2,
+          "p95Microseconds": 465.8,
+          "meanMicroseconds": 389.64899999999994,
+          "iterations": 200,
+          "warmup": 20,
+          "scope": "Warm scoring with five fixed documents: query lexical tokenisation, BM25/FastText query mean or cached ColBERT MaxSim, and sorting. Document vectors/index and query ColBERT encoding are prepared beforehand. Excludes model encoding, download, file I/O, network, JSON and explanation generation; methods have different offline costs. Microbenchmarks on five documents are not production throughput estimates."
+        }
+      },
+      {
+        "method": "ColBERT",
+        "available": true,
+        "unavailableReason": null,
+        "ranking": [
+          {
+            "rank": 1,
+            "id": "V2",
+            "text": "Просте пояснення того, як працюють нейронні мережі.",
+            "score": 7.858356642600855,
+            "grade": 3,
+            "terms": null,
+            "matches": [
+              {
+                "queryToken": "▁по",
+                "documentToken": "▁того",
+                "similarity": 0.6996484146802396
+              },
+              {
+                "queryToken": "яснення",
+                "documentToken": "яснення",
+                "similarity": 0.8137614022295615
+              },
+              {
+                "queryToken": "▁основ",
+                "documentToken": "яснення",
+                "similarity": 0.273733931498004
+              },
+              {
+                "queryToken": "▁роботи",
+                "documentToken": "▁працюють",
+                "similarity": 0.63094856935826
+              },
+              {
+                "queryToken": "▁ней",
+                "documentToken": "▁ней",
+                "similarity": 0.8434948781922523
+              },
+              {
+                "queryToken": "рон",
+                "documentToken": "рон",
+                "similarity": 0.8307899445145932
+              },
+              {
+                "queryToken": "них",
+                "documentToken": "ні",
+                "similarity": 0.8137420064624064
+              },
+              {
+                "queryToken": "▁мереж",
+                "documentToken": "▁мережі",
+                "similarity": 0.8264099275797605
+              },
+              {
+                "queryToken": "▁прости",
+                "documentToken": "▁Про",
+                "similarity": 0.8058889608126674
+              },
+              {
+                "queryToken": "ми",
+                "documentToken": "сте",
+                "similarity": 0.8003967053453469
+              },
+              {
+                "queryToken": "▁словами",
+                "documentToken": "▁Про",
+                "similarity": 0.5195419019277638
+              }
+            ]
+          },
+          {
+            "rank": 2,
+            "id": "V5",
+            "text": "Базові алгоритми штучного інтелекту для початківців.",
+            "score": 3.7826865051157306,
+            "grade": 1,
+            "terms": null,
+            "matches": [
+              {
+                "queryToken": "▁по",
+                "documentToken": "і",
+                "similarity": 0.44699426283412647
+              },
+              {
+                "queryToken": "яснення",
+                "documentToken": "і",
+                "similarity": 0.31429826570457875
+              },
+              {
+                "queryToken": "▁основ",
+                "documentToken": "▁Ба",
+                "similarity": 0.5301143163215255
+              },
+              {
+                "queryToken": "▁роботи",
+                "documentToken": "и",
+                "similarity": 0.2990541043674622
+              },
+              {
+                "queryToken": "▁ней",
+                "documentToken": "▁інтелекту",
+                "similarity": 0.2760555839994273
+              },
+              {
+                "queryToken": "рон",
+                "documentToken": "▁інтелекту",
+                "similarity": 0.3709100439944441
+              },
+              {
+                "queryToken": "них",
+                "documentToken": "чного",
+                "similarity": 0.49240169052744687
+              },
+              {
+                "queryToken": "▁мереж",
+                "documentToken": "▁інтелекту",
+                "similarity": 0.20611376948726104
+              },
+              {
+                "queryToken": "▁прости",
+                "documentToken": "▁для",
+                "similarity": 0.1730929530071483
+              },
+              {
+                "queryToken": "ми",
+                "documentToken": "▁для",
+                "similarity": 0.4276574416964588
+              },
+              {
+                "queryToken": "▁словами",
+                "documentToken": "▁для",
+                "similarity": 0.2459940731758513
+              }
+            ]
+          },
+          {
+            "rank": 3,
+            "id": "V4",
+            "text": "Як машинне навчання використовується в робототехніці.",
+            "score": 3.6575065317922553,
+            "grade": 0,
+            "terms": null,
+            "matches": [
+              {
+                "queryToken": "▁по",
+                "documentToken": "▁Як",
+                "similarity": 0.4533589088112848
+              },
+              {
+                "queryToken": "яснення",
+                "documentToken": "▁Як",
+                "similarity": 0.31506516209963004
+              },
+              {
+                "queryToken": "▁основ",
+                "documentToken": "використовується",
+                "similarity": 0.14739495241597203
+              },
+              {
+                "queryToken": "▁роботи",
+                "documentToken": "ці",
+                "similarity": 0.4623003338472091
+              },
+              {
+                "queryToken": "▁ней",
+                "documentToken": "▁машин",
+                "similarity": 0.3310601752190171
+              },
+              {
+                "queryToken": "рон",
+                "documentToken": "не",
+                "similarity": 0.4245719260040603
+              },
+              {
+                "queryToken": "них",
+                "documentToken": "ні",
+                "similarity": 0.5397086073001556
+              },
+              {
+                "queryToken": "▁мереж",
+                "documentToken": "не",
+                "similarity": 0.26019297607448233
+              },
+              {
+                "queryToken": "▁прости",
+                "documentToken": "▁Як",
+                "similarity": 0.07634275202089817
+              },
+              {
+                "queryToken": "ми",
+                "documentToken": "▁Як",
+                "similarity": 0.4026833197281401
+              },
+              {
+                "queryToken": "▁словами",
+                "documentToken": "▁Як",
+                "similarity": 0.24482741827140536
+              }
+            ]
+          },
+          {
+            "rank": 4,
+            "id": "V1",
+            "text": "Огляд історії машинного навчання.",
+            "score": 3.1817975832622434,
+            "grade": 1,
+            "terms": null,
+            "matches": [
+              {
+                "queryToken": "▁по",
+                "documentToken": "▁О",
+                "similarity": 0.41229108471793635
+              },
+              {
+                "queryToken": "яснення",
+                "documentToken": "▁О",
+                "similarity": 0.3732256173861392
+              },
+              {
+                "queryToken": "▁основ",
+                "documentToken": "д",
+                "similarity": 0.22024686892476353
+              },
+              {
+                "queryToken": "▁роботи",
+                "documentToken": "ного",
+                "similarity": 0.3916154771263547
+              },
+              {
+                "queryToken": "▁ней",
+                "documentToken": "▁машин",
+                "similarity": 0.371863859821207
+              },
+              {
+                "queryToken": "рон",
+                "documentToken": "▁машин",
+                "similarity": 0.3963816112693975
+              },
+              {
+                "queryToken": "них",
+                "documentToken": "ного",
+                "similarity": 0.4546174519759027
+              },
+              {
+                "queryToken": "▁мереж",
+                "documentToken": "ного",
+                "similarity": 0.2700493924269587
+              },
+              {
+                "queryToken": "▁прости",
+                "documentToken": "ного",
+                "similarity": 0.00012727158742514036
+              },
+              {
+                "queryToken": "ми",
+                "documentToken": "ного",
+                "similarity": 0.2111499496407544
+              },
+              {
+                "queryToken": "▁словами",
+                "documentToken": "▁навчання",
+                "similarity": 0.08022899838540469
+              }
+            ]
+          },
+          {
+            "rank": 5,
+            "id": "V3",
+            "text": "Поглиблений курс з оптимізації градієнтних методів.",
+            "score": 3.112016414239544,
+            "grade": 0,
+            "terms": null,
+            "matches": [
+              {
+                "queryToken": "▁по",
+                "documentToken": "ний",
+                "similarity": 0.37302051452817314
+              },
+              {
+                "queryToken": "яснення",
+                "documentToken": "бле",
+                "similarity": 0.2835315414311638
+              },
+              {
+                "queryToken": "▁основ",
+                "documentToken": "ний",
+                "similarity": 0.17795077127464623
+              },
+              {
+                "queryToken": "▁роботи",
+                "documentToken": "ний",
+                "similarity": 0.3193474942481688
+              },
+              {
+                "queryToken": "▁ней",
+                "documentToken": "і",
+                "similarity": 0.2165828144398746
+              },
+              {
+                "queryToken": "рон",
+                "documentToken": "єнт",
+                "similarity": 0.3265085905737606
+              },
+              {
+                "queryToken": "них",
+                "documentToken": "них",
+                "similarity": 0.44724487310189853
+              },
+              {
+                "queryToken": "▁мереж",
+                "documentToken": "єнт",
+                "similarity": 0.23659528750248734
+              },
+              {
+                "queryToken": "▁прости",
+                "documentToken": "▁оптим",
+                "similarity": 0.23961593248265628
+              },
+              {
+                "queryToken": "ми",
+                "documentToken": "▁оптим",
+                "similarity": 0.29502410553639735
+              },
+              {
+                "queryToken": "▁словами",
+                "documentToken": "▁оптим",
+                "similarity": 0.1965944891203175
+              }
+            ]
+          }
+        ],
+        "metrics": {
+          "apAt10": 1,
+          "ndcgAt10": 0.9914741064026341,
+          "relevant": 1,
+          "retrieved": 5,
+          "cutoff": 10
+        },
+        "timing": {
+          "medianMicroseconds": 9912.2,
+          "p95Microseconds": 10574.6,
+          "meanMicroseconds": 10105.132,
+          "iterations": 200,
+          "warmup": 20,
+          "scope": "Warm scoring with five fixed documents: query lexical tokenisation, BM25/FastText query mean or cached ColBERT MaxSim, and sorting. Document vectors/index and query ColBERT encoding are prepared beforehand. Excludes model encoding, download, file I/O, network, JSON and explanation generation; methods have different offline costs. Microbenchmarks on five documents are not production throughput estimates."
+        }
+      }
+    ],
+    "evaluation": [
+      {
+        "queryId": "Q1",
+        "origin": "assignment",
+        "methods": [
+          {
+            "method": "BM25",
+            "available": true,
+            "unavailableReason": null,
+            "ranking": [
+              {
+                "rank": 1,
+                "id": "V2",
+                "text": "Просте пояснення того, як працюють нейронні мережі.",
+                "score": 1.3386735624554669,
+                "grade": 3,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 2,
+                "id": "V1",
+                "text": "Огляд історії машинного навчання.",
+                "score": 0,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 3,
+                "id": "V3",
+                "text": "Поглиблений курс з оптимізації градієнтних методів.",
+                "score": 0,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 4,
+                "id": "V4",
+                "text": "Як машинне навчання використовується в робототехніці.",
+                "score": 0,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 5,
+                "id": "V5",
+                "text": "Базові алгоритми штучного інтелекту для початківців.",
+                "score": 0,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              }
+            ],
+            "metrics": {
+              "apAt10": 1,
+              "ndcgAt10": 0.9860843475230173,
+              "relevant": 1,
+              "retrieved": 5,
+              "cutoff": 10
+            },
+            "timing": null
+          },
+          {
+            "method": "FastText",
+            "available": true,
+            "unavailableReason": null,
+            "ranking": [
+              {
+                "rank": 1,
+                "id": "V2",
+                "text": "Просте пояснення того, як працюють нейронні мережі.",
+                "score": 0.7169880704410375,
+                "grade": 3,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 2,
+                "id": "V5",
+                "text": "Базові алгоритми штучного інтелекту для початківців.",
+                "score": 0.693929092206731,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 3,
+                "id": "V3",
+                "text": "Поглиблений курс з оптимізації градієнтних методів.",
+                "score": 0.6192735885877606,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 4,
+                "id": "V1",
+                "text": "Огляд історії машинного навчання.",
+                "score": 0.5868727971167024,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 5,
+                "id": "V4",
+                "text": "Як машинне навчання використовується в робототехніці.",
+                "score": 0.5309327306681336,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              }
+            ],
+            "metrics": {
+              "apAt10": 1,
+              "ndcgAt10": 0.9914741064026341,
+              "relevant": 1,
+              "retrieved": 5,
+              "cutoff": 10
+            },
+            "timing": null
+          },
+          {
+            "method": "ColBERT",
+            "available": true,
+            "unavailableReason": null,
+            "ranking": [
+              {
+                "rank": 1,
+                "id": "V2",
+                "text": "Просте пояснення того, як працюють нейронні мережі.",
+                "score": 7.858356642600855,
+                "grade": 3,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 2,
+                "id": "V5",
+                "text": "Базові алгоритми штучного інтелекту для початківців.",
+                "score": 3.7826865051157306,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 3,
+                "id": "V4",
+                "text": "Як машинне навчання використовується в робототехніці.",
+                "score": 3.6575065317922553,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 4,
+                "id": "V1",
+                "text": "Огляд історії машинного навчання.",
+                "score": 3.1817975832622434,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 5,
+                "id": "V3",
+                "text": "Поглиблений курс з оптимізації градієнтних методів.",
+                "score": 3.112016414239544,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              }
+            ],
+            "metrics": {
+              "apAt10": 1,
+              "ndcgAt10": 0.9914741064026341,
+              "relevant": 1,
+              "retrieved": 5,
+              "cutoff": 10
+            },
+            "timing": null
+          }
+        ]
+      },
+      {
+        "queryId": "Q2",
+        "origin": "author-created supplemental query",
+        "methods": [
+          {
+            "method": "BM25",
+            "available": true,
+            "unavailableReason": null,
+            "ranking": [
+              {
+                "rank": 1,
+                "id": "V1",
+                "text": "Огляд історії машинного навчання.",
+                "score": 2.3892528764670944,
+                "grade": 3,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 2,
+                "id": "V4",
+                "text": "Як машинне навчання використовується в робототехніці.",
+                "score": 0.9248166620064163,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 3,
+                "id": "V2",
+                "text": "Просте пояснення того, як працюють нейронні мережі.",
+                "score": 0,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 4,
+                "id": "V3",
+                "text": "Поглиблений курс з оптимізації градієнтних методів.",
+                "score": 0,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 5,
+                "id": "V5",
+                "text": "Базові алгоритми штучного інтелекту для початківців.",
+                "score": 0,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              }
+            ],
+            "metrics": {
+              "apAt10": 1,
+              "ndcgAt10": 0.9948813634680624,
+              "relevant": 1,
+              "retrieved": 5,
+              "cutoff": 10
+            },
+            "timing": null
+          },
+          {
+            "method": "FastText",
+            "available": true,
+            "unavailableReason": null,
+            "ranking": [
+              {
+                "rank": 1,
+                "id": "V1",
+                "text": "Огляд історії машинного навчання.",
+                "score": 0.7849186223303195,
+                "grade": 3,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 2,
+                "id": "V4",
+                "text": "Як машинне навчання використовується в робототехніці.",
+                "score": 0.7187536774873282,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 3,
+                "id": "V5",
+                "text": "Базові алгоритми штучного інтелекту для початківців.",
+                "score": 0.6783973041121873,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 4,
+                "id": "V3",
+                "text": "Поглиблений курс з оптимізації градієнтних методів.",
+                "score": 0.574896426679418,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 5,
+                "id": "V2",
+                "text": "Просте пояснення того, як працюють нейронні мережі.",
+                "score": 0.5517286257666749,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              }
+            ],
+            "metrics": {
+              "apAt10": 1,
+              "ndcgAt10": 0.9948813634680624,
+              "relevant": 1,
+              "retrieved": 5,
+              "cutoff": 10
+            },
+            "timing": null
+          },
+          {
+            "method": "ColBERT",
+            "available": true,
+            "unavailableReason": null,
+            "ranking": [
+              {
+                "rank": 1,
+                "id": "V1",
+                "text": "Огляд історії машинного навчання.",
+                "score": 4.012133454926428,
+                "grade": 3,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 2,
+                "id": "V4",
+                "text": "Як машинне навчання використовується в робототехніці.",
+                "score": 2.9608165737958885,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 3,
+                "id": "V3",
+                "text": "Поглиблений курс з оптимізації градієнтних методів.",
+                "score": 1.8573486207306567,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 4,
+                "id": "V5",
+                "text": "Базові алгоритми штучного інтелекту для початківців.",
+                "score": 1.8447433870964012,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 5,
+                "id": "V2",
+                "text": "Просте пояснення того, як працюють нейронні мережі.",
+                "score": 1.2396031432367904,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              }
+            ],
+            "metrics": {
+              "apAt10": 1,
+              "ndcgAt10": 0.986784349963445,
+              "relevant": 1,
+              "retrieved": 5,
+              "cutoff": 10
+            },
+            "timing": null
+          }
+        ]
+      },
+      {
+        "queryId": "Q3",
+        "origin": "author-created supplemental query",
+        "methods": [
+          {
+            "method": "BM25",
+            "available": true,
+            "unavailableReason": null,
+            "ranking": [
+              {
+                "rank": 1,
+                "id": "V3",
+                "text": "Поглиблений курс з оптимізації градієнтних методів.",
+                "score": 1.3386735624554669,
+                "grade": 3,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 2,
+                "id": "V1",
+                "text": "Огляд історії машинного навчання.",
+                "score": 0,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 3,
+                "id": "V2",
+                "text": "Просте пояснення того, як працюють нейронні мережі.",
+                "score": 0,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 4,
+                "id": "V4",
+                "text": "Як машинне навчання використовується в робототехніці.",
+                "score": 0,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 5,
+                "id": "V5",
+                "text": "Базові алгоритми штучного інтелекту для початківців.",
+                "score": 0,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              }
+            ],
+            "metrics": {
+              "apAt10": 1,
+              "ndcgAt10": 0.9828422279067397,
+              "relevant": 1,
+              "retrieved": 5,
+              "cutoff": 10
+            },
+            "timing": null
+          },
+          {
+            "method": "FastText",
+            "available": true,
+            "unavailableReason": null,
+            "ranking": [
+              {
+                "rank": 1,
+                "id": "V3",
+                "text": "Поглиблений курс з оптимізації градієнтних методів.",
+                "score": 0.6930593889611538,
+                "grade": 3,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 2,
+                "id": "V5",
+                "text": "Базові алгоритми штучного інтелекту для початківців.",
+                "score": 0.6437141540888391,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 3,
+                "id": "V2",
+                "text": "Просте пояснення того, як працюють нейронні мережі.",
+                "score": 0.580620566915986,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 4,
+                "id": "V1",
+                "text": "Огляд історії машинного навчання.",
+                "score": 0.5353101561675481,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 5,
+                "id": "V4",
+                "text": "Як машинне навчання використовується в робототехніці.",
+                "score": 0.5085815989438289,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              }
+            ],
+            "metrics": {
+              "apAt10": 1,
+              "ndcgAt10": 0.9828422279067397,
+              "relevant": 1,
+              "retrieved": 5,
+              "cutoff": 10
+            },
+            "timing": null
+          },
+          {
+            "method": "ColBERT",
+            "available": true,
+            "unavailableReason": null,
+            "ranking": [
+              {
+                "rank": 1,
+                "id": "V3",
+                "text": "Поглиблений курс з оптимізації градієнтних методів.",
+                "score": 10.518757832991247,
+                "grade": 3,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 2,
+                "id": "V5",
+                "text": "Базові алгоритми штучного інтелекту для початківців.",
+                "score": 5.627075398375907,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 3,
+                "id": "V4",
+                "text": "Як машинне навчання використовується в робототехніці.",
+                "score": 5.30111119098065,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 4,
+                "id": "V1",
+                "text": "Огляд історії машинного навчання.",
+                "score": 5.265286418828222,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 5,
+                "id": "V2",
+                "text": "Просте пояснення того, як працюють нейронні мережі.",
+                "score": 4.002055935223178,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              }
+            ],
+            "metrics": {
+              "apAt10": 1,
+              "ndcgAt10": 0.9680147827042069,
+              "relevant": 1,
+              "retrieved": 5,
+              "cutoff": 10
+            },
+            "timing": null
+          }
+        ]
+      },
+      {
+        "queryId": "Q4",
+        "origin": "author-created supplemental query",
+        "methods": [
+          {
+            "method": "BM25",
+            "available": true,
+            "unavailableReason": null,
+            "ranking": [
+              {
+                "rank": 1,
+                "id": "V4",
+                "text": "Як машинне навчання використовується в робототехніці.",
+                "score": 3.853689090927772,
+                "grade": 3,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 2,
+                "id": "V1",
+                "text": "Огляд історії машинного навчання.",
+                "score": 0.9248166620064163,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 3,
+                "id": "V2",
+                "text": "Просте пояснення того, як працюють нейронні мережі.",
+                "score": 0,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 4,
+                "id": "V3",
+                "text": "Поглиблений курс з оптимізації градієнтних методів.",
+                "score": 0,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 5,
+                "id": "V5",
+                "text": "Базові алгоритми штучного інтелекту для початківців.",
+                "score": 0,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              }
+            ],
+            "metrics": {
+              "apAt10": 1,
+              "ndcgAt10": 1,
+              "relevant": 1,
+              "retrieved": 5,
+              "cutoff": 10
+            },
+            "timing": null
+          },
+          {
+            "method": "FastText",
+            "available": true,
+            "unavailableReason": null,
+            "ranking": [
+              {
+                "rank": 1,
+                "id": "V4",
+                "text": "Як машинне навчання використовується в робототехніці.",
+                "score": 0.9839017948995138,
+                "grade": 3,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 2,
+                "id": "V5",
+                "text": "Базові алгоритми штучного інтелекту для початківців.",
+                "score": 0.6436317301290337,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 3,
+                "id": "V1",
+                "text": "Огляд історії машинного навчання.",
+                "score": 0.6223151393838589,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 4,
+                "id": "V2",
+                "text": "Просте пояснення того, як працюють нейронні мережі.",
+                "score": 0.5830330592400288,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 5,
+                "id": "V3",
+                "text": "Поглиблений курс з оптимізації градієнтних методів.",
+                "score": 0.516734138568861,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              }
+            ],
+            "metrics": {
+              "apAt10": 1,
+              "ndcgAt10": 0.9753714271839448,
+              "relevant": 1,
+              "retrieved": 5,
+              "cutoff": 10
+            },
+            "timing": null
+          },
+          {
+            "method": "ColBERT",
+            "available": true,
+            "unavailableReason": null,
+            "ranking": [
+              {
+                "rank": 1,
+                "id": "V4",
+                "text": "Як машинне навчання використовується в робототехніці.",
+                "score": 8.542369700876556,
+                "grade": 3,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 2,
+                "id": "V1",
+                "text": "Огляд історії машинного навчання.",
+                "score": 6.813750682409811,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 3,
+                "id": "V3",
+                "text": "Поглиблений курс з оптимізації градієнтних методів.",
+                "score": 5.161462626209776,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 4,
+                "id": "V5",
+                "text": "Базові алгоритми штучного інтелекту для початківців.",
+                "score": 5.119540601461108,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 5,
+                "id": "V2",
+                "text": "Просте пояснення того, як працюють нейронні мережі.",
+                "score": 3.998450938690722,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              }
+            ],
+            "metrics": {
+              "apAt10": 1,
+              "ndcgAt10": 0.9860843475230173,
+              "relevant": 1,
+              "retrieved": 5,
+              "cutoff": 10
+            },
+            "timing": null
+          }
+        ]
+      },
+      {
+        "queryId": "Q5",
+        "origin": "author-created supplemental query",
+        "methods": [
+          {
+            "method": "BM25",
+            "available": true,
+            "unavailableReason": null,
+            "ranking": [
+              {
+                "rank": 1,
+                "id": "V5",
+                "text": "Базові алгоритми штучного інтелекту для початківців.",
+                "score": 6.693367812277335,
+                "grade": 3,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 2,
+                "id": "V1",
+                "text": "Огляд історії машинного навчання.",
+                "score": 0,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 3,
+                "id": "V2",
+                "text": "Просте пояснення того, як працюють нейронні мережі.",
+                "score": 0,
+                "grade": 2,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 4,
+                "id": "V3",
+                "text": "Поглиблений курс з оптимізації градієнтних методів.",
+                "score": 0,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 5,
+                "id": "V4",
+                "text": "Як машинне навчання використовується в робототехніці.",
+                "score": 0,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              }
+            ],
+            "metrics": {
+              "apAt10": 0.8333333333333333,
+              "ndcgAt10": 0.9721212198129313,
+              "relevant": 2,
+              "retrieved": 5,
+              "cutoff": 10
+            },
+            "timing": null
+          },
+          {
+            "method": "FastText",
+            "available": true,
+            "unavailableReason": null,
+            "ranking": [
+              {
+                "rank": 1,
+                "id": "V5",
+                "text": "Базові алгоритми штучного інтелекту для початківців.",
+                "score": 1,
+                "grade": 3,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 2,
+                "id": "V2",
+                "text": "Просте пояснення того, як працюють нейронні мережі.",
+                "score": 0.7176074300676606,
+                "grade": 2,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 3,
+                "id": "V4",
+                "text": "Як машинне навчання використовується в робототехніці.",
+                "score": 0.6545497415715785,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 4,
+                "id": "V3",
+                "text": "Поглиблений курс з оптимізації градієнтних методів.",
+                "score": 0.6022095231956217,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 5,
+                "id": "V1",
+                "text": "Огляд історії машинного навчання.",
+                "score": 0.599871565529347,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              }
+            ],
+            "metrics": {
+              "apAt10": 1,
+              "ndcgAt10": 0.9879538239787089,
+              "relevant": 2,
+              "retrieved": 5,
+              "cutoff": 10
+            },
+            "timing": null
+          },
+          {
+            "method": "ColBERT",
+            "available": true,
+            "unavailableReason": null,
+            "ranking": [
+              {
+                "rank": 1,
+                "id": "V5",
+                "text": "Базові алгоритми штучного інтелекту для початківців.",
+                "score": 10.216304190094217,
+                "grade": 3,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 2,
+                "id": "V3",
+                "text": "Поглиблений курс з оптимізації градієнтних методів.",
+                "score": 5.1718766720689375,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 3,
+                "id": "V1",
+                "text": "Огляд історії машинного навчання.",
+                "score": 4.8609024393794655,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 4,
+                "id": "V4",
+                "text": "Як машинне навчання використовується в робототехніці.",
+                "score": 4.847031620400465,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 5,
+                "id": "V2",
+                "text": "Просте пояснення того, як працюють нейронні мережі.",
+                "score": 4.206871228952782,
+                "grade": 2,
+                "terms": null,
+                "matches": null
+              }
+            ],
+            "metrics": {
+              "apAt10": 0.7,
+              "ndcgAt10": 0.9220433016555235,
+              "relevant": 2,
+              "retrieved": 5,
+              "cutoff": 10
+            },
+            "timing": null
+          }
+        ]
+      }
+    ],
+    "macroMetrics": [
+      {
+        "method": "BM25",
+        "mapAt10": 0.9666666666666666,
+        "ndcgAt10": 0.98718583174215,
+        "queryCount": 5,
+        "scope": "Q1 original plus four explicitly author-created supplemental probes; frozen manual judgments; not a representative benchmark."
+      },
+      {
+        "method": "FastText",
+        "mapAt10": 1,
+        "ndcgAt10": 0.9865045897880179,
+        "queryCount": 5,
+        "scope": "Q1 original plus four explicitly author-created supplemental probes; frozen manual judgments; not a representative benchmark."
+      },
+      {
+        "method": "ColBERT",
+        "mapAt10": 0.9400000000000001,
+        "ndcgAt10": 0.9708801776497653,
+        "queryCount": 5,
+        "scope": "Q1 original plus four explicitly author-created supplemental probes; frozen manual judgments; not a representative benchmark."
+      }
+    ],
+    "queryCoverage": {
+      "known": [
+        "пояснення",
+        "основ",
+        "роботи",
+        "нейронних",
+        "мереж",
+        "простими",
+        "словами"
+      ],
+      "missing": [],
+      "total": 7,
+      "ratio": 1
+    },
+    "corpus": {
+      "documents": [
+        {
+          "id": "V1",
+          "text": "Огляд історії машинного навчання."
+        },
+        {
+          "id": "V2",
+          "text": "Просте пояснення того, як працюють нейронні мережі."
+        },
+        {
+          "id": "V3",
+          "text": "Поглиблений курс з оптимізації градієнтних методів."
+        },
+        {
+          "id": "V4",
+          "text": "Як машинне навчання використовується в робототехніці."
+        },
+        {
+          "id": "V5",
+          "text": "Базові алгоритми штучного інтелекту для початківців."
+        }
+      ],
+      "tokenLengths": [
+        4,
+        5,
+        5,
+        4,
+        5
+      ],
+      "averageTokenLength": 4.6,
+      "stopWords": [
+        "в",
+        "для",
+        "з",
+        "і",
+        "й",
+        "та",
+        "того",
+        "як"
+      ]
+    },
+    "judgmentProtocol": "Author-declared judgments, not supplied by the handout:3 direct match,2 useful match,1 tangential,0 irrelevant; binary relevance>=2. Frozen before embedding generation and not used for model training. Original required evaluation is Q1 on5 source documents; Q2–Q5 are supplemental interactive probes, not new assignments or a representative benchmark.",
+    "benchmarkScope": "Warm scoring with five fixed documents: query lexical tokenisation, BM25/FastText query mean or cached ColBERT MaxSim, and sorting. Document vectors/index and query ColBERT encoding are prepared beforehand. Excludes model encoding, download, file I/O, network, JSON and explanation generation; methods have different offline costs. Microbenchmarks on five documents are not production throughput estimates."
+  },
+  "uploadedQuery": {
+    "queryId": "custom",
+    "queryText": "просте пояснення нейронних мереж",
+    "queryOrigin": "user-defined; no teacher judgments",
+    "fingerprint": "8f573897b5e933e06685a2d3da7dd6778b36ec513140ea59596889f51c16e865:32d8ac099191f806efb4ad496750be2b2e1b8a99e48b4b4eb80de0f548db4974",
+    "options": {
+      "queryId": "Q1",
+      "queryText": "просте пояснення нейронних мереж",
+      "k1": 1.2,
+      "b": 0.75,
+      "iterations": 200,
+      "grades": null,
+      "embedding": null
+    },
+    "methods": [
+      {
+        "method": "BM25",
+        "available": true,
+        "unavailableReason": null,
+        "ranking": [
+          {
+            "rank": 1,
+            "id": "V2",
+            "text": "Просте пояснення того, як працюють нейронні мережі.",
+            "score": 2.6773471249109337,
+            "grade": null,
+            "terms": [
+              {
+                "term": "просте",
+                "documentFrequency": 1,
+                "termFrequency": 1,
+                "idf": 1.3862943611198906,
+                "contribution": 1.3386735624554669
+              },
+              {
+                "term": "пояснення",
+                "documentFrequency": 1,
+                "termFrequency": 1,
+                "idf": 1.3862943611198906,
+                "contribution": 1.3386735624554669
+              },
+              {
+                "term": "нейронних",
+                "documentFrequency": 0,
+                "termFrequency": 0,
+                "idf": 2.4849066497880004,
+                "contribution": 0
+              },
+              {
+                "term": "мереж",
+                "documentFrequency": 0,
+                "termFrequency": 0,
+                "idf": 2.4849066497880004,
+                "contribution": 0
+              }
+            ],
+            "matches": null
+          },
+          {
+            "rank": 2,
+            "id": "V1",
+            "text": "Огляд історії машинного навчання.",
+            "score": 0,
+            "grade": null,
+            "terms": [
+              {
+                "term": "просте",
+                "documentFrequency": 1,
+                "termFrequency": 0,
+                "idf": 1.3862943611198906,
+                "contribution": 0
+              },
+              {
+                "term": "пояснення",
+                "documentFrequency": 1,
+                "termFrequency": 0,
+                "idf": 1.3862943611198906,
+                "contribution": 0
+              },
+              {
+                "term": "нейронних",
+                "documentFrequency": 0,
+                "termFrequency": 0,
+                "idf": 2.4849066497880004,
+                "contribution": 0
+              },
+              {
+                "term": "мереж",
+                "documentFrequency": 0,
+                "termFrequency": 0,
+                "idf": 2.4849066497880004,
+                "contribution": 0
+              }
+            ],
+            "matches": null
+          },
+          {
+            "rank": 3,
+            "id": "V3",
+            "text": "Поглиблений курс з оптимізації градієнтних методів.",
+            "score": 0,
+            "grade": null,
+            "terms": [
+              {
+                "term": "просте",
+                "documentFrequency": 1,
+                "termFrequency": 0,
+                "idf": 1.3862943611198906,
+                "contribution": 0
+              },
+              {
+                "term": "пояснення",
+                "documentFrequency": 1,
+                "termFrequency": 0,
+                "idf": 1.3862943611198906,
+                "contribution": 0
+              },
+              {
+                "term": "нейронних",
+                "documentFrequency": 0,
+                "termFrequency": 0,
+                "idf": 2.4849066497880004,
+                "contribution": 0
+              },
+              {
+                "term": "мереж",
+                "documentFrequency": 0,
+                "termFrequency": 0,
+                "idf": 2.4849066497880004,
+                "contribution": 0
+              }
+            ],
+            "matches": null
+          },
+          {
+            "rank": 4,
+            "id": "V4",
+            "text": "Як машинне навчання використовується в робототехніці.",
+            "score": 0,
+            "grade": null,
+            "terms": [
+              {
+                "term": "просте",
+                "documentFrequency": 1,
+                "termFrequency": 0,
+                "idf": 1.3862943611198906,
+                "contribution": 0
+              },
+              {
+                "term": "пояснення",
+                "documentFrequency": 1,
+                "termFrequency": 0,
+                "idf": 1.3862943611198906,
+                "contribution": 0
+              },
+              {
+                "term": "нейронних",
+                "documentFrequency": 0,
+                "termFrequency": 0,
+                "idf": 2.4849066497880004,
+                "contribution": 0
+              },
+              {
+                "term": "мереж",
+                "documentFrequency": 0,
+                "termFrequency": 0,
+                "idf": 2.4849066497880004,
+                "contribution": 0
+              }
+            ],
+            "matches": null
+          },
+          {
+            "rank": 5,
+            "id": "V5",
+            "text": "Базові алгоритми штучного інтелекту для початківців.",
+            "score": 0,
+            "grade": null,
+            "terms": [
+              {
+                "term": "просте",
+                "documentFrequency": 1,
+                "termFrequency": 0,
+                "idf": 1.3862943611198906,
+                "contribution": 0
+              },
+              {
+                "term": "пояснення",
+                "documentFrequency": 1,
+                "termFrequency": 0,
+                "idf": 1.3862943611198906,
+                "contribution": 0
+              },
+              {
+                "term": "нейронних",
+                "documentFrequency": 0,
+                "termFrequency": 0,
+                "idf": 2.4849066497880004,
+                "contribution": 0
+              },
+              {
+                "term": "мереж",
+                "documentFrequency": 0,
+                "termFrequency": 0,
+                "idf": 2.4849066497880004,
+                "contribution": 0
+              }
+            ],
+            "matches": null
+          }
+        ],
+        "metrics": null,
+        "timing": {
+          "medianMicroseconds": 39.3,
+          "p95Microseconds": 61.6,
+          "meanMicroseconds": 46.51149999999998,
+          "iterations": 200,
+          "warmup": 20,
+          "scope": "Warm scoring with five fixed documents: query lexical tokenisation, BM25/FastText query mean or cached ColBERT MaxSim, and sorting. Document vectors/index and query ColBERT encoding are prepared beforehand. Excludes model encoding, download, file I/O, network, JSON and explanation generation; methods have different offline costs. Microbenchmarks on five documents are not production throughput estimates."
+        }
+      },
+      {
+        "method": "FastText",
+        "available": true,
+        "unavailableReason": null,
+        "ranking": [
+          {
+            "rank": 1,
+            "id": "V2",
+            "text": "Просте пояснення того, як працюють нейронні мережі.",
+            "score": 0.8348880943685941,
+            "grade": null,
+            "terms": null,
+            "matches": null
+          },
+          {
+            "rank": 2,
+            "id": "V5",
+            "text": "Базові алгоритми штучного інтелекту для початківців.",
+            "score": 0.6407863911296445,
+            "grade": null,
+            "terms": null,
+            "matches": null
+          },
+          {
+            "rank": 3,
+            "id": "V4",
+            "text": "Як машинне навчання використовується в робототехніці.",
+            "score": 0.5709480779814109,
+            "grade": null,
+            "terms": null,
+            "matches": null
+          },
+          {
+            "rank": 4,
+            "id": "V3",
+            "text": "Поглиблений курс з оптимізації градієнтних методів.",
+            "score": 0.5365416681188596,
+            "grade": null,
+            "terms": null,
+            "matches": null
+          },
+          {
+            "rank": 5,
+            "id": "V1",
+            "text": "Огляд історії машинного навчання.",
+            "score": 0.5294405418160681,
+            "grade": null,
+            "terms": null,
+            "matches": null
+          }
+        ],
+        "metrics": null,
+        "timing": {
+          "medianMicroseconds": 383,
+          "p95Microseconds": 517.1,
+          "meanMicroseconds": 403.20950000000016,
+          "iterations": 200,
+          "warmup": 20,
+          "scope": "Warm scoring with five fixed documents: query lexical tokenisation, BM25/FastText query mean or cached ColBERT MaxSim, and sorting. Document vectors/index and query ColBERT encoding are prepared beforehand. Excludes model encoding, download, file I/O, network, JSON and explanation generation; methods have different offline costs. Microbenchmarks on five documents are not production throughput estimates."
+        }
+      },
+      {
+        "method": "ColBERT",
+        "available": true,
+        "unavailableReason": null,
+        "ranking": [
+          {
+            "rank": 1,
+            "id": "V2",
+            "text": "Просте пояснення того, як працюють нейронні мережі.",
+            "score": 6.746816230625949,
+            "grade": null,
+            "terms": null,
+            "matches": [
+              {
+                "queryToken": "▁прос",
+                "documentToken": "▁Про",
+                "similarity": 0.8648439156688801
+              },
+              {
+                "queryToken": "те",
+                "documentToken": "сте",
+                "similarity": 0.854850806489361
+              },
+              {
+                "queryToken": "▁по",
+                "documentToken": "яснення",
+                "similarity": 0.8159959423722957
+              },
+              {
+                "queryToken": "яснення",
+                "documentToken": "яснення",
+                "similarity": 0.8417056360239102
+              },
+              {
+                "queryToken": "▁ней",
+                "documentToken": "▁ней",
+                "similarity": 0.8679533899546
+              },
+              {
+                "queryToken": "рон",
+                "documentToken": "рон",
+                "similarity": 0.8591418074469149
+              },
+              {
+                "queryToken": "них",
+                "documentToken": "ні",
+                "similarity": 0.8180157215181701
+              },
+              {
+                "queryToken": "▁мереж",
+                "documentToken": "▁мережі",
+                "similarity": 0.8243090111518173
+              }
+            ]
+          },
+          {
+            "rank": 2,
+            "id": "V4",
+            "text": "Як машинне навчання використовується в робототехніці.",
+            "score": 2.644192098861546,
+            "grade": null,
+            "terms": null,
+            "matches": [
+              {
+                "queryToken": "▁прос",
+                "documentToken": "▁Як",
+                "similarity": 0.10690489913616977
+              },
+              {
+                "queryToken": "те",
+                "documentToken": "▁Як",
+                "similarity": 0.3704541686488371
+              },
+              {
+                "queryToken": "▁по",
+                "documentToken": "▁Як",
+                "similarity": 0.37972650225227955
+              },
+              {
+                "queryToken": "яснення",
+                "documentToken": "▁Як",
+                "similarity": 0.28542987474483345
+              },
+              {
+                "queryToken": "▁ней",
+                "documentToken": "▁машин",
+                "similarity": 0.3364583738328146
+              },
+              {
+                "queryToken": "рон",
+                "documentToken": "не",
+                "similarity": 0.4488338636549424
+              },
+              {
+                "queryToken": "них",
+                "documentToken": "ні",
+                "similarity": 0.49002946123131086
+              },
+              {
+                "queryToken": "▁мереж",
+                "documentToken": "не",
+                "similarity": 0.226354955360358
+              }
+            ]
+          },
+          {
+            "rank": 3,
+            "id": "V5",
+            "text": "Базові алгоритми штучного інтелекту для початківців.",
+            "score": 2.564221347175176,
+            "grade": null,
+            "terms": null,
+            "matches": [
+              {
+                "queryToken": "▁прос",
+                "documentToken": "▁для",
+                "similarity": 0.18526282397094052
+              },
+              {
+                "queryToken": "те",
+                "documentToken": "▁для",
+                "similarity": 0.39590135977325985
+              },
+              {
+                "queryToken": "▁по",
+                "documentToken": "и",
+                "similarity": 0.33148417910805406
+              },
+              {
+                "queryToken": "яснення",
+                "documentToken": "и",
+                "similarity": 0.2989499165572319
+              },
+              {
+                "queryToken": "▁ней",
+                "documentToken": "▁інтелекту",
+                "similarity": 0.30388885205281085
+              },
+              {
+                "queryToken": "рон",
+                "documentToken": "▁інтелекту",
+                "similarity": 0.37659342608734
+              },
+              {
+                "queryToken": "них",
+                "documentToken": "чного",
+                "similarity": 0.4601187287393634
+              },
+              {
+                "queryToken": "▁мереж",
+                "documentToken": "▁алгоритм",
+                "similarity": 0.21202206088617528
+              }
+            ]
+          },
+          {
+            "rank": 4,
+            "id": "V1",
+            "text": "Огляд історії машинного навчання.",
+            "score": 2.4554088465644583,
+            "grade": null,
+            "terms": null,
+            "matches": [
+              {
+                "queryToken": "▁прос",
+                "documentToken": "▁машин",
+                "similarity": 0.015900130393293035
+              },
+              {
+                "queryToken": "те",
+                "documentToken": "▁О",
+                "similarity": 0.21986128786034057
+              },
+              {
+                "queryToken": "▁по",
+                "documentToken": "▁О",
+                "similarity": 0.3897553733181114
+              },
+              {
+                "queryToken": "яснення",
+                "documentToken": "▁О",
+                "similarity": 0.33456724509947783
+              },
+              {
+                "queryToken": "▁ней",
+                "documentToken": "▁машин",
+                "similarity": 0.39431801736613503
+              },
+              {
+                "queryToken": "рон",
+                "documentToken": "▁машин",
+                "similarity": 0.4208091494176059
+              },
+              {
+                "queryToken": "них",
+                "documentToken": "ного",
+                "similarity": 0.4437762943853238
+              },
+              {
+                "queryToken": "▁мереж",
+                "documentToken": "ного",
+                "similarity": 0.2364213487241707
+              }
+            ]
+          },
+          {
+            "rank": 5,
+            "id": "V3",
+            "text": "Поглиблений курс з оптимізації градієнтних методів.",
+            "score": 2.2293174232012722,
+            "grade": null,
+            "terms": null,
+            "matches": [
+              {
+                "queryToken": "▁прос",
+                "documentToken": "▁оптим",
+                "similarity": 0.21187267720007866
+              },
+              {
+                "queryToken": "те",
+                "documentToken": "▁оптим",
+                "similarity": 0.29438943173996124
+              },
+              {
+                "queryToken": "▁по",
+                "documentToken": "▁По",
+                "similarity": 0.3369033125012434
+              },
+              {
+                "queryToken": "яснення",
+                "documentToken": "бле",
+                "similarity": 0.24715778536594732
+              },
+              {
+                "queryToken": "▁ней",
+                "documentToken": "і",
+                "similarity": 0.18962005409121813
+              },
+              {
+                "queryToken": "рон",
+                "documentToken": "єнт",
+                "similarity": 0.3080023021549266
+              },
+              {
+                "queryToken": "них",
+                "documentToken": "них",
+                "similarity": 0.42669277950092727
+              },
+              {
+                "queryToken": "▁мереж",
+                "documentToken": "них",
+                "similarity": 0.21467908064696986
+              }
+            ]
+          }
+        ],
+        "metrics": null,
+        "timing": {
+          "medianMicroseconds": 7528.7,
+          "p95Microseconds": 11702.6,
+          "meanMicroseconds": 7078.007499999999,
+          "iterations": 200,
+          "warmup": 20,
+          "scope": "Warm scoring with five fixed documents: query lexical tokenisation, BM25/FastText query mean or cached ColBERT MaxSim, and sorting. Document vectors/index and query ColBERT encoding are prepared beforehand. Excludes model encoding, download, file I/O, network, JSON and explanation generation; methods have different offline costs. Microbenchmarks on five documents are not production throughput estimates."
+        }
+      }
+    ],
+    "evaluation": [
+      {
+        "queryId": "Q1",
+        "origin": "assignment",
+        "methods": [
+          {
+            "method": "BM25",
+            "available": true,
+            "unavailableReason": null,
+            "ranking": [
+              {
+                "rank": 1,
+                "id": "V2",
+                "text": "Просте пояснення того, як працюють нейронні мережі.",
+                "score": 1.3386735624554669,
+                "grade": 3,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 2,
+                "id": "V1",
+                "text": "Огляд історії машинного навчання.",
+                "score": 0,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 3,
+                "id": "V3",
+                "text": "Поглиблений курс з оптимізації градієнтних методів.",
+                "score": 0,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 4,
+                "id": "V4",
+                "text": "Як машинне навчання використовується в робототехніці.",
+                "score": 0,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 5,
+                "id": "V5",
+                "text": "Базові алгоритми штучного інтелекту для початківців.",
+                "score": 0,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              }
+            ],
+            "metrics": {
+              "apAt10": 1,
+              "ndcgAt10": 0.9860843475230173,
+              "relevant": 1,
+              "retrieved": 5,
+              "cutoff": 10
+            },
+            "timing": null
+          },
+          {
+            "method": "FastText",
+            "available": true,
+            "unavailableReason": null,
+            "ranking": [
+              {
+                "rank": 1,
+                "id": "V2",
+                "text": "Просте пояснення того, як працюють нейронні мережі.",
+                "score": 0.7169880704410375,
+                "grade": 3,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 2,
+                "id": "V5",
+                "text": "Базові алгоритми штучного інтелекту для початківців.",
+                "score": 0.693929092206731,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 3,
+                "id": "V3",
+                "text": "Поглиблений курс з оптимізації градієнтних методів.",
+                "score": 0.6192735885877606,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 4,
+                "id": "V1",
+                "text": "Огляд історії машинного навчання.",
+                "score": 0.5868727971167024,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 5,
+                "id": "V4",
+                "text": "Як машинне навчання використовується в робототехніці.",
+                "score": 0.5309327306681336,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              }
+            ],
+            "metrics": {
+              "apAt10": 1,
+              "ndcgAt10": 0.9914741064026341,
+              "relevant": 1,
+              "retrieved": 5,
+              "cutoff": 10
+            },
+            "timing": null
+          },
+          {
+            "method": "ColBERT",
+            "available": true,
+            "unavailableReason": null,
+            "ranking": [
+              {
+                "rank": 1,
+                "id": "V2",
+                "text": "Просте пояснення того, як працюють нейронні мережі.",
+                "score": 7.858356642600855,
+                "grade": 3,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 2,
+                "id": "V5",
+                "text": "Базові алгоритми штучного інтелекту для початківців.",
+                "score": 3.7826865051157306,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 3,
+                "id": "V4",
+                "text": "Як машинне навчання використовується в робототехніці.",
+                "score": 3.6575065317922553,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 4,
+                "id": "V1",
+                "text": "Огляд історії машинного навчання.",
+                "score": 3.1817975832622434,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 5,
+                "id": "V3",
+                "text": "Поглиблений курс з оптимізації градієнтних методів.",
+                "score": 3.112016414239544,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              }
+            ],
+            "metrics": {
+              "apAt10": 1,
+              "ndcgAt10": 0.9914741064026341,
+              "relevant": 1,
+              "retrieved": 5,
+              "cutoff": 10
+            },
+            "timing": null
+          }
+        ]
+      },
+      {
+        "queryId": "Q2",
+        "origin": "author-created supplemental query",
+        "methods": [
+          {
+            "method": "BM25",
+            "available": true,
+            "unavailableReason": null,
+            "ranking": [
+              {
+                "rank": 1,
+                "id": "V1",
+                "text": "Огляд історії машинного навчання.",
+                "score": 2.3892528764670944,
+                "grade": 3,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 2,
+                "id": "V4",
+                "text": "Як машинне навчання використовується в робототехніці.",
+                "score": 0.9248166620064163,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 3,
+                "id": "V2",
+                "text": "Просте пояснення того, як працюють нейронні мережі.",
+                "score": 0,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 4,
+                "id": "V3",
+                "text": "Поглиблений курс з оптимізації градієнтних методів.",
+                "score": 0,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 5,
+                "id": "V5",
+                "text": "Базові алгоритми штучного інтелекту для початківців.",
+                "score": 0,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              }
+            ],
+            "metrics": {
+              "apAt10": 1,
+              "ndcgAt10": 0.9948813634680624,
+              "relevant": 1,
+              "retrieved": 5,
+              "cutoff": 10
+            },
+            "timing": null
+          },
+          {
+            "method": "FastText",
+            "available": true,
+            "unavailableReason": null,
+            "ranking": [
+              {
+                "rank": 1,
+                "id": "V1",
+                "text": "Огляд історії машинного навчання.",
+                "score": 0.7849186223303195,
+                "grade": 3,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 2,
+                "id": "V4",
+                "text": "Як машинне навчання використовується в робототехніці.",
+                "score": 0.7187536774873282,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 3,
+                "id": "V5",
+                "text": "Базові алгоритми штучного інтелекту для початківців.",
+                "score": 0.6783973041121873,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 4,
+                "id": "V3",
+                "text": "Поглиблений курс з оптимізації градієнтних методів.",
+                "score": 0.574896426679418,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 5,
+                "id": "V2",
+                "text": "Просте пояснення того, як працюють нейронні мережі.",
+                "score": 0.5517286257666749,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              }
+            ],
+            "metrics": {
+              "apAt10": 1,
+              "ndcgAt10": 0.9948813634680624,
+              "relevant": 1,
+              "retrieved": 5,
+              "cutoff": 10
+            },
+            "timing": null
+          },
+          {
+            "method": "ColBERT",
+            "available": true,
+            "unavailableReason": null,
+            "ranking": [
+              {
+                "rank": 1,
+                "id": "V1",
+                "text": "Огляд історії машинного навчання.",
+                "score": 4.012133454926428,
+                "grade": 3,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 2,
+                "id": "V4",
+                "text": "Як машинне навчання використовується в робототехніці.",
+                "score": 2.9608165737958885,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 3,
+                "id": "V3",
+                "text": "Поглиблений курс з оптимізації градієнтних методів.",
+                "score": 1.8573486207306567,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 4,
+                "id": "V5",
+                "text": "Базові алгоритми штучного інтелекту для початківців.",
+                "score": 1.8447433870964012,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 5,
+                "id": "V2",
+                "text": "Просте пояснення того, як працюють нейронні мережі.",
+                "score": 1.2396031432367904,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              }
+            ],
+            "metrics": {
+              "apAt10": 1,
+              "ndcgAt10": 0.986784349963445,
+              "relevant": 1,
+              "retrieved": 5,
+              "cutoff": 10
+            },
+            "timing": null
+          }
+        ]
+      },
+      {
+        "queryId": "Q3",
+        "origin": "author-created supplemental query",
+        "methods": [
+          {
+            "method": "BM25",
+            "available": true,
+            "unavailableReason": null,
+            "ranking": [
+              {
+                "rank": 1,
+                "id": "V3",
+                "text": "Поглиблений курс з оптимізації градієнтних методів.",
+                "score": 1.3386735624554669,
+                "grade": 3,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 2,
+                "id": "V1",
+                "text": "Огляд історії машинного навчання.",
+                "score": 0,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 3,
+                "id": "V2",
+                "text": "Просте пояснення того, як працюють нейронні мережі.",
+                "score": 0,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 4,
+                "id": "V4",
+                "text": "Як машинне навчання використовується в робототехніці.",
+                "score": 0,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 5,
+                "id": "V5",
+                "text": "Базові алгоритми штучного інтелекту для початківців.",
+                "score": 0,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              }
+            ],
+            "metrics": {
+              "apAt10": 1,
+              "ndcgAt10": 0.9828422279067397,
+              "relevant": 1,
+              "retrieved": 5,
+              "cutoff": 10
+            },
+            "timing": null
+          },
+          {
+            "method": "FastText",
+            "available": true,
+            "unavailableReason": null,
+            "ranking": [
+              {
+                "rank": 1,
+                "id": "V3",
+                "text": "Поглиблений курс з оптимізації градієнтних методів.",
+                "score": 0.6930593889611538,
+                "grade": 3,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 2,
+                "id": "V5",
+                "text": "Базові алгоритми штучного інтелекту для початківців.",
+                "score": 0.6437141540888391,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 3,
+                "id": "V2",
+                "text": "Просте пояснення того, як працюють нейронні мережі.",
+                "score": 0.580620566915986,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 4,
+                "id": "V1",
+                "text": "Огляд історії машинного навчання.",
+                "score": 0.5353101561675481,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 5,
+                "id": "V4",
+                "text": "Як машинне навчання використовується в робототехніці.",
+                "score": 0.5085815989438289,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              }
+            ],
+            "metrics": {
+              "apAt10": 1,
+              "ndcgAt10": 0.9828422279067397,
+              "relevant": 1,
+              "retrieved": 5,
+              "cutoff": 10
+            },
+            "timing": null
+          },
+          {
+            "method": "ColBERT",
+            "available": true,
+            "unavailableReason": null,
+            "ranking": [
+              {
+                "rank": 1,
+                "id": "V3",
+                "text": "Поглиблений курс з оптимізації градієнтних методів.",
+                "score": 10.518757832991247,
+                "grade": 3,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 2,
+                "id": "V5",
+                "text": "Базові алгоритми штучного інтелекту для початківців.",
+                "score": 5.627075398375907,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 3,
+                "id": "V4",
+                "text": "Як машинне навчання використовується в робототехніці.",
+                "score": 5.30111119098065,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 4,
+                "id": "V1",
+                "text": "Огляд історії машинного навчання.",
+                "score": 5.265286418828222,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 5,
+                "id": "V2",
+                "text": "Просте пояснення того, як працюють нейронні мережі.",
+                "score": 4.002055935223178,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              }
+            ],
+            "metrics": {
+              "apAt10": 1,
+              "ndcgAt10": 0.9680147827042069,
+              "relevant": 1,
+              "retrieved": 5,
+              "cutoff": 10
+            },
+            "timing": null
+          }
+        ]
+      },
+      {
+        "queryId": "Q4",
+        "origin": "author-created supplemental query",
+        "methods": [
+          {
+            "method": "BM25",
+            "available": true,
+            "unavailableReason": null,
+            "ranking": [
+              {
+                "rank": 1,
+                "id": "V4",
+                "text": "Як машинне навчання використовується в робототехніці.",
+                "score": 3.853689090927772,
+                "grade": 3,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 2,
+                "id": "V1",
+                "text": "Огляд історії машинного навчання.",
+                "score": 0.9248166620064163,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 3,
+                "id": "V2",
+                "text": "Просте пояснення того, як працюють нейронні мережі.",
+                "score": 0,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 4,
+                "id": "V3",
+                "text": "Поглиблений курс з оптимізації градієнтних методів.",
+                "score": 0,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 5,
+                "id": "V5",
+                "text": "Базові алгоритми штучного інтелекту для початківців.",
+                "score": 0,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              }
+            ],
+            "metrics": {
+              "apAt10": 1,
+              "ndcgAt10": 1,
+              "relevant": 1,
+              "retrieved": 5,
+              "cutoff": 10
+            },
+            "timing": null
+          },
+          {
+            "method": "FastText",
+            "available": true,
+            "unavailableReason": null,
+            "ranking": [
+              {
+                "rank": 1,
+                "id": "V4",
+                "text": "Як машинне навчання використовується в робототехніці.",
+                "score": 0.9839017948995138,
+                "grade": 3,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 2,
+                "id": "V5",
+                "text": "Базові алгоритми штучного інтелекту для початківців.",
+                "score": 0.6436317301290337,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 3,
+                "id": "V1",
+                "text": "Огляд історії машинного навчання.",
+                "score": 0.6223151393838589,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 4,
+                "id": "V2",
+                "text": "Просте пояснення того, як працюють нейронні мережі.",
+                "score": 0.5830330592400288,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 5,
+                "id": "V3",
+                "text": "Поглиблений курс з оптимізації градієнтних методів.",
+                "score": 0.516734138568861,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              }
+            ],
+            "metrics": {
+              "apAt10": 1,
+              "ndcgAt10": 0.9753714271839448,
+              "relevant": 1,
+              "retrieved": 5,
+              "cutoff": 10
+            },
+            "timing": null
+          },
+          {
+            "method": "ColBERT",
+            "available": true,
+            "unavailableReason": null,
+            "ranking": [
+              {
+                "rank": 1,
+                "id": "V4",
+                "text": "Як машинне навчання використовується в робототехніці.",
+                "score": 8.542369700876556,
+                "grade": 3,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 2,
+                "id": "V1",
+                "text": "Огляд історії машинного навчання.",
+                "score": 6.813750682409811,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 3,
+                "id": "V3",
+                "text": "Поглиблений курс з оптимізації градієнтних методів.",
+                "score": 5.161462626209776,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 4,
+                "id": "V5",
+                "text": "Базові алгоритми штучного інтелекту для початківців.",
+                "score": 5.119540601461108,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 5,
+                "id": "V2",
+                "text": "Просте пояснення того, як працюють нейронні мережі.",
+                "score": 3.998450938690722,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              }
+            ],
+            "metrics": {
+              "apAt10": 1,
+              "ndcgAt10": 0.9860843475230173,
+              "relevant": 1,
+              "retrieved": 5,
+              "cutoff": 10
+            },
+            "timing": null
+          }
+        ]
+      },
+      {
+        "queryId": "Q5",
+        "origin": "author-created supplemental query",
+        "methods": [
+          {
+            "method": "BM25",
+            "available": true,
+            "unavailableReason": null,
+            "ranking": [
+              {
+                "rank": 1,
+                "id": "V5",
+                "text": "Базові алгоритми штучного інтелекту для початківців.",
+                "score": 6.693367812277335,
+                "grade": 3,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 2,
+                "id": "V1",
+                "text": "Огляд історії машинного навчання.",
+                "score": 0,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 3,
+                "id": "V2",
+                "text": "Просте пояснення того, як працюють нейронні мережі.",
+                "score": 0,
+                "grade": 2,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 4,
+                "id": "V3",
+                "text": "Поглиблений курс з оптимізації градієнтних методів.",
+                "score": 0,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 5,
+                "id": "V4",
+                "text": "Як машинне навчання використовується в робототехніці.",
+                "score": 0,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              }
+            ],
+            "metrics": {
+              "apAt10": 0.8333333333333333,
+              "ndcgAt10": 0.9721212198129313,
+              "relevant": 2,
+              "retrieved": 5,
+              "cutoff": 10
+            },
+            "timing": null
+          },
+          {
+            "method": "FastText",
+            "available": true,
+            "unavailableReason": null,
+            "ranking": [
+              {
+                "rank": 1,
+                "id": "V5",
+                "text": "Базові алгоритми штучного інтелекту для початківців.",
+                "score": 1,
+                "grade": 3,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 2,
+                "id": "V2",
+                "text": "Просте пояснення того, як працюють нейронні мережі.",
+                "score": 0.7176074300676606,
+                "grade": 2,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 3,
+                "id": "V4",
+                "text": "Як машинне навчання використовується в робототехніці.",
+                "score": 0.6545497415715785,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 4,
+                "id": "V3",
+                "text": "Поглиблений курс з оптимізації градієнтних методів.",
+                "score": 0.6022095231956217,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 5,
+                "id": "V1",
+                "text": "Огляд історії машинного навчання.",
+                "score": 0.599871565529347,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              }
+            ],
+            "metrics": {
+              "apAt10": 1,
+              "ndcgAt10": 0.9879538239787089,
+              "relevant": 2,
+              "retrieved": 5,
+              "cutoff": 10
+            },
+            "timing": null
+          },
+          {
+            "method": "ColBERT",
+            "available": true,
+            "unavailableReason": null,
+            "ranking": [
+              {
+                "rank": 1,
+                "id": "V5",
+                "text": "Базові алгоритми штучного інтелекту для початківців.",
+                "score": 10.216304190094217,
+                "grade": 3,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 2,
+                "id": "V3",
+                "text": "Поглиблений курс з оптимізації градієнтних методів.",
+                "score": 5.1718766720689375,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 3,
+                "id": "V1",
+                "text": "Огляд історії машинного навчання.",
+                "score": 4.8609024393794655,
+                "grade": 1,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 4,
+                "id": "V4",
+                "text": "Як машинне навчання використовується в робототехніці.",
+                "score": 4.847031620400465,
+                "grade": 0,
+                "terms": null,
+                "matches": null
+              },
+              {
+                "rank": 5,
+                "id": "V2",
+                "text": "Просте пояснення того, як працюють нейронні мережі.",
+                "score": 4.206871228952782,
+                "grade": 2,
+                "terms": null,
+                "matches": null
+              }
+            ],
+            "metrics": {
+              "apAt10": 0.7,
+              "ndcgAt10": 0.9220433016555235,
+              "relevant": 2,
+              "retrieved": 5,
+              "cutoff": 10
+            },
+            "timing": null
+          }
+        ]
+      }
+    ],
+    "macroMetrics": [
+      {
+        "method": "BM25",
+        "mapAt10": 0.9666666666666666,
+        "ndcgAt10": 0.98718583174215,
+        "queryCount": 5,
+        "scope": "Q1 original plus four explicitly author-created supplemental probes; frozen manual judgments; not a representative benchmark."
+      },
+      {
+        "method": "FastText",
+        "mapAt10": 1,
+        "ndcgAt10": 0.9865045897880179,
+        "queryCount": 5,
+        "scope": "Q1 original plus four explicitly author-created supplemental probes; frozen manual judgments; not a representative benchmark."
+      },
+      {
+        "method": "ColBERT",
+        "mapAt10": 0.9400000000000001,
+        "ndcgAt10": 0.9708801776497653,
+        "queryCount": 5,
+        "scope": "Q1 original plus four explicitly author-created supplemental probes; frozen manual judgments; not a representative benchmark."
+      }
+    ],
+    "queryCoverage": {
+      "known": [
+        "просте",
+        "пояснення",
+        "нейронних",
+        "мереж"
+      ],
+      "missing": [],
+      "total": 4,
+      "ratio": 1
+    },
+    "corpus": {
+      "documents": [
+        {
+          "id": "V1",
+          "text": "Огляд історії машинного навчання."
+        },
+        {
+          "id": "V2",
+          "text": "Просте пояснення того, як працюють нейронні мережі."
+        },
+        {
+          "id": "V3",
+          "text": "Поглиблений курс з оптимізації градієнтних методів."
+        },
+        {
+          "id": "V4",
+          "text": "Як машинне навчання використовується в робототехніці."
+        },
+        {
+          "id": "V5",
+          "text": "Базові алгоритми штучного інтелекту для початківців."
+        }
+      ],
+      "tokenLengths": [
+        4,
+        5,
+        5,
+        4,
+        5
+      ],
+      "averageTokenLength": 4.6,
+      "stopWords": [
+        "в",
+        "для",
+        "з",
+        "і",
+        "й",
+        "та",
+        "того",
+        "як"
+      ]
+    },
+    "judgmentProtocol": "Author-declared judgments, not supplied by the handout:3 direct match,2 useful match,1 tangential,0 irrelevant; binary relevance>=2. Frozen before embedding generation and not used for model training. Original required evaluation is Q1 on5 source documents; Q2–Q5 are supplemental interactive probes, not new assignments or a representative benchmark.",
+    "benchmarkScope": "Warm scoring with five fixed documents: query lexical tokenisation, BM25/FastText query mean or cached ColBERT MaxSim, and sorting. Document vectors/index and query ColBERT encoding are prepared beforehand. Excludes model encoding, download, file I/O, network, JSON and explanation generation; methods have different offline costs. Microbenchmarks on five documents are not production throughput estimates."
+  }
+}

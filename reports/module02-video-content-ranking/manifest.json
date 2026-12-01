@@ -1,0 +1,27 @@
+{
+  "project": "module02-video-content-ranking",
+  "variant": 9,
+  "status": "completed-verified",
+  "author": "Микола Космачевський",
+  "report": "Recommendation_Module02_Kosmachevskyi.docx",
+  "reportSha256": "59459c06545ff12d9812aaab817348e2ef700b88aee51725487b776d84db24b9",
+  "pages": 14,
+  "figures": 5,
+  "tables": 5,
+  "theoryQuestions": [
+    9,
+    19,
+    29,
+    39
+  ],
+  "theoryAllocation": "Ten-step scheme as module01; the handout itself does not map theory numbers to variants.",
+  "backendChecks": 47,
+  "sourceCommit": "d638a7401208865ac838238f8fc443dd980d09bf",
+  "portalCommit": "8ff5b1a6f39039b6ea198b56d3a0c66c153d9b7b",
+  "applicationUrl": "https://masters-hub-nikruto.vercel.app/#/apps/module02-video-content-ranking",
+  "independentScores": 90,
+  "uploadedNewQueryVerified": true,
+  "dataset": "Five unchanged assignment videos, original queryQ1; four explicitly supplemental author queries; frozen manual qrels, not teacher-supplied. Genuine pretrained FastText300D and multilingual ColBERT128D token vectors. Offline model encoding excluded from warm-scoring benchmark.",
+  "reportAccess": "Private GitHub permissions apply; all report files excluded from Vercel.",
+  "verifiedAt": "2026-12-01T15:36:52.648555+00:00"
+}

@@ -1,0 +1,324 @@
+{
+  "application": {
+    "passed": true,
+    "base": "https://masters-hub-nikruto.vercel.app/apps/video-content-ranking/",
+    "backendChecks": 47,
+    "independentScores": 90,
+    "maxAbsoluteScoreError": 0,
+    "originalQuery": "Q1",
+    "sourceDocuments": 5,
+    "methods": 3,
+    "uploadedNewQuery": true,
+    "uploadBytes": 21597,
+    "invalidRequests": 8,
+    "exportJson": true,
+    "downloadQueryFile": true,
+    "manualJudgments": true,
+    "frozenMacroUnaffected": true,
+    "requestDataIsolation": true,
+    "mobileTabs": 5,
+    "languages": [
+      "en",
+      "uk"
+    ],
+    "errors": []
+  },
+  "portal": {
+    "passed": true,
+    "origin": "https://masters-hub-nikruto.vercel.app",
+    "activeProjects": 23,
+    "recommendationProjects": 7,
+    "reportLink": "https://github.com/Nikruto-1/University-Projects/raw/refs/heads/recommendation-systems/reports/module02-video-content-ranking/Recommendation_Module02_Kosmachevskyi.docx",
+    "videoRankingEmbedded": true,
+    "priorClusterCompleted": 10,
+    "priorClusterActive": 4,
+    "errors": []
+  },
+  "shared": {
+    "passed": true,
+    "origin": "https://masters-hub-nikruto.vercel.app",
+    "activePages": 23,
+    "pages": [
+      {
+        "id": "module02-video-content-ranking",
+        "status": 200
+      },
+      {
+        "id": "05-learning-path-integration",
+        "status": 200
+      },
+      {
+        "id": "04-retail-behavior-recommendations",
+        "status": 200
+      },
+      {
+        "id": "module02-logistics-routing",
+        "status": 200
+      },
+      {
+        "id": "06-hybrid-market-forecasting",
+        "status": 200
+      },
+      {
+        "id": "05-immune-dimensionality",
+        "status": 200
+      },
+      {
+        "id": "04-robot-path-annealing",
+        "status": 200
+      },
+      {
+        "id": "module-02-store-rating-analytics",
+        "status": 200
+      },
+      {
+        "id": "06-trade-visual-analytics",
+        "status": 200
+      },
+      {
+        "id": "05-cluster-coordination",
+        "status": 200
+      },
+      {
+        "id": "04-retail-category-analytics",
+        "status": 200
+      },
+      {
+        "id": "module-01-iot-sensor-analytics",
+        "status": 200
+      },
+      {
+        "id": "03-loan-portfolio-etl",
+        "status": 200
+      },
+      {
+        "id": "02-movie-interest-neighbors",
+        "status": 200
+      },
+      {
+        "id": "01-hdfs-batch-processing",
+        "status": 200
+      },
+      {
+        "id": "module-01-ebook-recommendations",
+        "status": 200
+      },
+      {
+        "id": "03-svd-book-recommendations",
+        "status": 200
+      },
+      {
+        "id": "02-book-collaborative-filtering",
+        "status": 200
+      },
+      {
+        "id": "01-programming-recommendations",
+        "status": 200
+      },
+      {
+        "id": "module-01-bee-production",
+        "status": 200
+      },
+      {
+        "id": "03-ant-colony-pavilion",
+        "status": 200
+      },
+      {
+        "id": "02-genetic-game-strategies",
+        "status": 200
+      },
+      {
+        "id": "01-swarm-intelligence",
+        "status": 200
+      }
+    ],
+    "checks": [
+      {
+        "app": "movie-interest-neighbors",
+        "equal": true,
+        "digest": "b08f9f580572e5147141b9f271e7492f28621e08eb7fed6cf8fd2a654f090957"
+      },
+      {
+        "app": "loan-portfolio-etl",
+        "completed": true,
+        "zip": true
+      },
+      {
+        "app": "iot-sensor-analytics",
+        "completed": true,
+        "zip": true
+      },
+      {
+        "app": "retail-category-analytics",
+        "completed": true,
+        "zip": true
+      },
+      {
+        "app": "cluster-coordination",
+        "health": true
+      },
+      {
+        "app": "trade-visual-analytics",
+        "checks": 25
+      },
+      {
+        "app": "store-rating-analytics",
+        "records": 20000,
+        "sqlChecks": 4,
+        "backendChecks": 31,
+        "zip": true
+      },
+      {
+        "app": "robot-path-annealing",
+        "checks": 41,
+        "safeRoutes": 2,
+        "evaluations": 500
+      },
+      {
+        "app": "immune-dimensionality",
+        "checks": 36,
+        "records": 178,
+        "inputDimensions": 13,
+        "outputDimensions": 2
+      },
+      {
+        "app": "hybrid-market-forecasting",
+        "checks": 43,
+        "records": 10000,
+        "forecastMethods": 3,
+        "holdoutRows": 1997
+      },
+      {
+        "app": "logistics-routing",
+        "checks": 43,
+        "methods": 3,
+        "deliveries": 9
+      },
+      {
+        "app": "retail-behavior",
+        "checks": 44,
+        "sourceExamples": 32,
+        "methods": 3,
+        "events": 14694
+      },
+      {
+        "app": "learning-paths",
+        "checks": 37,
+        "notebookExecutedCells": 9,
+        "observations": 33,
+        "methods": 4
+      },
+      {
+        "app": "video-content-ranking",
+        "checks": 47,
+        "methods": 3,
+        "documents": 5
+      }
+    ]
+  },
+  "reportQa": {
+    "reportSha256": "59459c06545ff12d9812aaab817348e2ef700b88aee51725487b776d84db24b9",
+    "pages": 14,
+    "tables": 5,
+    "figures": 5,
+    "questions": [
+      9,
+      19,
+      29,
+      39
+    ],
+    "backendChecks": 47,
+    "independentScores": 90,
+    "allPagesVisuallyInspected": true,
+    "templatePreserved": true,
+    "coverUnchangedOutsideDeclaredTextSlots": true,
+    "productionScreenshots": true,
+    "fidelityDiff": "D:\\Temp\\recommendation-module02-20261201\\report\\fidelity-reviewed\\summary.json",
+    "inspectedPages": [
+      {
+        "page": 1,
+        "image": "D:\\Temp\\recommendation-module02-20261201\\report\\fidelity-reviewed\\b_render\\page-1.png",
+        "sha256": "353f3a5d682fa201c7e732f849a01274793ae67c8a58b87f6ce7ac7285f78201",
+        "inspection": "Final page visually inspected; complete text/tables, genuine screenshots, native math, no clipping or overlap."
+      },
+      {
+        "page": 2,
+        "image": "D:\\Temp\\recommendation-module02-20261201\\report\\fidelity-reviewed\\b_render\\page-2.png",
+        "sha256": "5b5bbc8ea062de3d74c63d23600f20d0453017c22bada836b0163ef99e0552e0",
+        "inspection": "Final page visually inspected; complete text/tables, genuine screenshots, native math, no clipping or overlap."
+      },
+      {
+        "page": 3,
+        "image": "D:\\Temp\\recommendation-module02-20261201\\report\\fidelity-reviewed\\b_render\\page-3.png",
+        "sha256": "fc9bdfb6d53167534696c3022999f75c6b3d1ad4e63a68d9c88902b629336897",
+        "inspection": "Final page visually inspected; complete text/tables, genuine screenshots, native math, no clipping or overlap."
+      },
+      {
+        "page": 4,
+        "image": "D:\\Temp\\recommendation-module02-20261201\\report\\fidelity-reviewed\\b_render\\page-4.png",
+        "sha256": "0f59d8adb4522f5da29537b782634f065375428655de20afb999599de3387ecf",
+        "inspection": "Final page visually inspected; complete text/tables, genuine screenshots, native math, no clipping or overlap."
+      },
+      {
+        "page": 5,
+        "image": "D:\\Temp\\recommendation-module02-20261201\\report\\fidelity-reviewed\\b_render\\page-5.png",
+        "sha256": "fbf34c1d1af0453be3fee989766474a131eeb412da745c4ae01045ba3a52e881",
+        "inspection": "Final page visually inspected; complete text/tables, genuine screenshots, native math, no clipping or overlap."
+      },
+      {
+        "page": 6,
+        "image": "D:\\Temp\\recommendation-module02-20261201\\report\\fidelity-reviewed\\b_render\\page-6.png",
+        "sha256": "a5a2c6e041686ff84d04aaa15f0f31b31872872e566037c1ad7f84cf67539110",
+        "inspection": "Final page visually inspected; complete text/tables, genuine screenshots, native math, no clipping or overlap."
+      },
+      {
+        "page": 7,
+        "image": "D:\\Temp\\recommendation-module02-20261201\\report\\fidelity-reviewed\\b_render\\page-7.png",
+        "sha256": "99b05de63955bf0d361f8c7c9ac9d83956e0181b17d41a880dcc050336befdf4",
+        "inspection": "Final page visually inspected; complete text/tables, genuine screenshots, native math, no clipping or overlap."
+      },
+      {
+        "page": 8,
+        "image": "D:\\Temp\\recommendation-module02-20261201\\report\\fidelity-reviewed\\b_render\\page-8.png",
+        "sha256": "e31e6378f979a9fdcd5f0573f9aa378288dcd1172121141085433db3f493f7fb",
+        "inspection": "Final page visually inspected; complete text/tables, genuine screenshots, native math, no clipping or overlap."
+      },
+      {
+        "page": 9,
+        "image": "D:\\Temp\\recommendation-module02-20261201\\report\\fidelity-reviewed\\b_render\\page-9.png",
+        "sha256": "58b174adee62f48658220b20a469d07c2e9cc053cab054e81fd52dd5df3cd461",
+        "inspection": "Final page visually inspected; complete text/tables, genuine screenshots, native math, no clipping or overlap."
+      },
+      {
+        "page": 10,
+        "image": "D:\\Temp\\recommendation-module02-20261201\\report\\fidelity-reviewed\\b_render\\page-10.png",
+        "sha256": "db7231de309ebee4bb416419e02fcbc69fb80f18b161e91ff1a1978f8a79983d",
+        "inspection": "Final page visually inspected; complete text/tables, genuine screenshots, native math, no clipping or overlap."
+      },
+      {
+        "page": 11,
+        "image": "D:\\Temp\\recommendation-module02-20261201\\report\\fidelity-reviewed\\b_render\\page-11.png",
+        "sha256": "7e155e79351a01165426da8ede9a59df121a3c044eba92fe8810e7ac67237734",
+        "inspection": "Final page visually inspected; complete text/tables, genuine screenshots, native math, no clipping or overlap."
+      },
+      {
+        "page": 12,
+        "image": "D:\\Temp\\recommendation-module02-20261201\\report\\fidelity-reviewed\\b_render\\page-12.png",
+        "sha256": "87a41c0b5a7e9df813205986635cc7256b9e5337300e2bebe938ca2e8beebe8f",
+        "inspection": "Final page visually inspected; complete text/tables, genuine screenshots, native math, no clipping or overlap."
+      },
+      {
+        "page": 13,
+        "image": "D:\\Temp\\recommendation-module02-20261201\\report\\fidelity-reviewed\\b_render\\page-13.png",
+        "sha256": "8fa508e0c004e2fd9b565224c2bf81f85900a312b7901bcdce785dbe8d8f860e",
+        "inspection": "Final page visually inspected; complete text/tables, genuine screenshots, native math, no clipping or overlap."
+      },
+      {
+        "page": 14,
+        "image": "D:\\Temp\\recommendation-module02-20261201\\report\\fidelity-reviewed\\b_render\\page-14.png",
+        "sha256": "2469cb2d71527eead234df5a7b656aa8ca29a0c8fb5e2064391c15bdfd7724b4",
+        "inspection": "Final page visually inspected; complete text/tables, genuine screenshots, native math, no clipping or overlap."
+      }
+    ]
+  }
+}
