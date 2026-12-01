@@ -1,0 +1,508 @@
+{
+  "source": "Лаб 4.docx",
+  "snippets": 32,
+  "syntaxErrors": 7,
+  "method": "CPython ast.parse for30 Python blocks and node --check for2 embedded JavaScript blocks. Syntax validation is not runtime execution. Corrected C# functional demonstrations and actual web/ML pipeline are separate evidence.",
+  "items": [
+    {
+      "number": 1,
+      "title": "HTTP collection",
+      "paragraphs": [
+        16,
+        26
+      ],
+      "language": "python",
+      "syntaxValid": true,
+      "syntaxError": null,
+      "literalExecuted": false,
+      "coverageKey": "http",
+      "finding": "Placeholder URL; corrected local JSON fixture and HTTP error path.",
+      "source": "import requests\n# URL веб-сайту, з якого збираємо дані\nurl = 'https://example.com/user-behavior-data'\n# Відправляємо GET-запит на сайт та отримуємо дані\nresponse = requests.get(url)\n# Перевіряємо успішність запиту\nif response.status_code == 200:\n     user_data = response.json() # Передбачається, що дані надходять у форматі JSON\n     # Тут можна провести первинну обробку даних\nelse:\n     print('Помилка при отриманні даних')"
+    },
+    {
+      "number": 2,
+      "title": "Server logs",
+      "paragraphs": [
+        30,
+        42
+      ],
+      "language": "python",
+      "syntaxValid": false,
+      "syntaxError": {
+        "line": 9,
+        "message": "invalid syntax"
+      },
+      "literalExecuted": false,
+      "coverageKey": "logs",
+      "finding": "Translated for…in keyword; action regex must check a successful match.",
+      "source": "import re\n# Шлях до лог-файлу сервера\nlog_file_path = '/var/log/server.log'\n# Відкриваємо лог-файл та зчитуємо рядки\nwith open(log_file_path, 'r') as log_file:\n     log_data = log_file.readlines()\n# Приклад аналізу рядків лога та отримання потрібних даних\nuser_actions = []\nfor line в log_data:\n     if re.search(r'User (\\d+) performed action', line):\n         user_id = re.search(r'User (\\d+) performed action', line).group(1)\n         action = re.search(r'Action: (.+)', line).group(1)\n         user_actions.append((user_id, action))"
+    },
+    {
+      "number": 3,
+      "title": "Third-party API",
+      "paragraphs": [
+        46,
+        55
+      ],
+      "language": "python",
+      "syntaxValid": true,
+      "syntaxError": null,
+      "literalExecuted": false,
+      "coverageKey": "http",
+      "finding": "Placeholder API; actual HttpClient GET and JSON parsing fixture.",
+      "source": "import requests\n# URL API стороннього сервісу для отримання даних про поведінку користувачів\napi_url = 'https://example-api.com/user-behavior'\n# Надсилаємо запит до API та отримуємо дані\nresponse = requests.get(api_url)\nif response.status_code == 200:\n     user_behavior_data = response.json()\n     # Тут можна провести обробку даних та отримати необхідну інформацію\nelse:\n     print('Помилка при запиті до API')"
+    },
+    {
+      "number": 4,
+      "title": "Action aggregation",
+      "paragraphs": [
+        62,
+        69
+      ],
+      "language": "python",
+      "syntaxValid": true,
+      "syntaxError": null,
+      "literalExecuted": false,
+      "coverageKey": "aggregation",
+      "finding": "Ellipsis is not an event tuple; use explicit concrete records.",
+      "source": "from collections import defaultdict\n# Припустимо, у нас є список user_actions з даними про дії користувачів\nuser_actions = [('user1', 'click'), ('user2', 'like'), ('user1', 'purchase'), ...]\n# Створюємо словник для агрегації даних\nuser_data_aggregated = defaultdict(list)\n# Агрегуємо дані щодо користувачів\nfor user, action in user_actions:\n     user_data_aggregated[user].append(action)"
+    },
+    {
+      "number": 5,
+      "title": "Mean and deviation",
+      "paragraphs": [
+        73,
+        78
+      ],
+      "language": "python",
+      "syntaxValid": true,
+      "syntaxError": null,
+      "literalExecuted": false,
+      "coverageKey": "statistics",
+      "finding": "Ellipsis is not a purchase number; use four stated numeric values.",
+      "source": "import numpy as np\n# Припустимо, у нас є список покупок користувачів\npurchases = [10.5, 20.0, 15.75, 30.0, ...]\n# Обчислюємо середнє значення та стандартне відхилення\nmean_purchase = np.mean(purchases)\nstd_deviation = np.std(purchases)"
+    },
+    {
+      "number": 6,
+      "title": "Visit visualisation",
+      "paragraphs": [
+        82,
+        92
+      ],
+      "language": "python",
+      "syntaxValid": true,
+      "syntaxError": null,
+      "literalExecuted": false,
+      "coverageKey": "visits",
+      "finding": "Five real fixture points; drawn as SVG in the web examples panel.",
+      "source": "import matplotlib.pyplot as plt\n# Припустимо, у нас є дані про кількість відвідувань сайту у різні дні\ndays = ['Пн', 'Вт', 'Ср', 'Чт', 'Пт']\nvisits = [1200, 1400, 1100, 1500, 1300]\n# Будуємо графік\nplt.plot(days, visits, marker='o', linestyle='-', color='b')\nplt.xlabel('Дні тижня')\nplt.ylabel('Кількість відвідувань')\nplt.title('Кількість відвідувань сайту по днях тижня')\nplt.grid(True)\nplt.show()"
+    },
+    {
+      "number": 7,
+      "title": "Duplicate rows",
+      "paragraphs": [
+        97,
+        101
+      ],
+      "language": "python",
+      "syntaxValid": true,
+      "syntaxError": null,
+      "literalExecuted": false,
+      "coverageKey": "deduplication",
+      "finding": "Toy user/action dedup result reproduced; real events deduplicate full rows only.",
+      "source": "import pandas as pd\n# Припустимо, у нас є DataFrame з даними\ndf = pd.DataFrame({'user_id': [1, 2, 2, 3, 4], 'action': ['click', 'like', 'like', 'purchase', 'click']})\n# Видаляємо дублікати по стовпцях 'user_id' та 'action'\ndf_cleaned = df.drop_duplicates(subset=['user_id', 'action'])"
+    },
+    {
+      "number": 8,
+      "title": "Missing values",
+      "paragraphs": [
+        105,
+        111
+      ],
+      "language": "python",
+      "syntaxValid": false,
+      "syntaxError": {
+        "line": 5,
+        "message": "invalid syntax"
+      },
+      "literalExecuted": false,
+      "coverageKey": "imputation",
+      "finding": "Broken df[age]. line; corrected mean filling of a numeric example.",
+      "source": "import pandas as pd\n# Припустимо, у нас є DataFrame з пропущеними значеннями\ndf = pd.DataFrame({'user_id': [1, 2, 3, 4], 'age': [25, None, 30, 35]})\n# Заповнюємо пропущені значення середнім значенням\nmean_age = df['age'].\nmean()\ndf['age'].fillna(mean_age, inplace=True)"
+    },
+    {
+      "number": 9,
+      "title": "One-hot categories",
+      "paragraphs": [
+        115,
+        119
+      ],
+      "language": "python",
+      "syntaxValid": true,
+      "syntaxError": null,
+      "literalExecuted": false,
+      "coverageKey": "encoding",
+      "finding": "Reproduced explicit female/male indicator; real Retailrocket has no demographic fields.",
+      "source": "import pandas as pd\n# Припустимо, у нас є DataFrame з категоріальними даними\ndf = pd.DataFrame({'user_id': [1, 2, 3, 4], 'gender': ['male', 'female', 'male', 'female']})\n# Перетворимо стовпець 'gender' у числовий формат за допомогою кодування\ndf_encoded = pd.get_dummies(df, columns=['gender'], drop_first=True)"
+    },
+    {
+      "number": 10,
+      "title": "Interaction matrix",
+      "paragraphs": [
+        126,
+        134
+      ],
+      "language": "python",
+      "syntaxValid": false,
+      "syntaxError": {
+        "line": 3,
+        "message": "'[' was never closed"
+      },
+      "literalExecuted": false,
+      "coverageKey": "matrix",
+      "finding": "Unclosed np.array bracket; corrected4×5 ratings and binary matrix.",
+      "source": "import numpy as np\n# Припустимо, у нас є дані про рейтинги фільмів від користувачів\nratings = np.array([\n     [5, 4, 0, 0, 0],\n     [0, 0, 3, 4, 0],\n     [2, 0, 0, 0, 5],\n     [0, 0, 0, 4, 4]\n# Створюємо матрицю взаємодій (бінарну: 1 – взаємодія, 0 – відсутність взаємодії)\ninteraction_matrix = (ratings > 0).astype(int)"
+    },
+    {
+      "number": 11,
+      "title": "Logistic classifier",
+      "paragraphs": [
+        139,
+        150
+      ],
+      "language": "python",
+      "syntaxValid": true,
+      "syntaxError": null,
+      "literalExecuted": false,
+      "coverageKey": "logistic",
+      "finding": "Undefined features/labels; explicit small training fixture and held-out inputs.",
+      "source": "from sklearn.model_selection import train_test_split\nfrom sklearn.linear_model import LogisticRegression\n# Припустимо, у нас є дані про взаємодію користувачів з елементами\nX = features # Матриця ознак\ny = labels # Цільова змінна\n# Поділяємо дані на навчальний та тестовий набори\nX_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)\n# Створюємо модель (наприклад, логістичну регресію) та навчаємо її\nmodel = LogisticRegression()\nmodel.fit(X_train, y_train)\n# Робимо передбачення\ny_pred = model.predict(X_test)"
+    },
+    {
+      "number": 12,
+      "title": "Library imports",
+      "paragraphs": [
+        157,
+        163
+      ],
+      "language": "python",
+      "syntaxValid": true,
+      "syntaxError": null,
+      "literalExecuted": false,
+      "coverageKey": "runtime",
+      "finding": "Python package imports are examples; actual .NET runtime supplies the allowed equivalents.",
+      "source": "import pandas as pd\nimport numpy as np\nfrom sklearn.model_selection import train_test_split\nfrom sklearn.metrics import mean_squared_error\nfrom sklearn.neighbors import NearestNeighbors\nimport tensorflow as tf\nfrom tensorflow import keras"
+    },
+    {
+      "number": 13,
+      "title": "CSV joins",
+      "paragraphs": [
+        168,
+        173
+      ],
+      "language": "python",
+      "syntaxValid": true,
+      "syntaxError": null,
+      "literalExecuted": false,
+      "coverageKey": "joins",
+      "finding": "Missing external files; concrete fixture joins use ID dictionaries.",
+      "source": "# Завантаження даних із CSV файлу\ndata = pd.read_csv('user_interaction_data.csv')\n# Підготовка даних (приклад: об'єднання інформації про користувачів та елементи)\nuser_data = pd.read_csv('user_data.csv')\nitem_data = pd.read_csv('item_data.csv')\nmerged_data = pd.merge(data, user_data, on='user_id').merge(item_data, on='item_id')"
+    },
+    {
+      "number": 14,
+      "title": "Embedding model",
+      "paragraphs": [
+        178,
+        186
+      ],
+      "language": "python",
+      "syntaxValid": true,
+      "syntaxError": null,
+      "literalExecuted": false,
+      "coverageKey": "network",
+      "finding": "Undefined dimensions; supplied one-input architecture conflicts with two inputs in fit. Corrected C# two-input embedding/MLP demonstration.",
+      "source": "# Створення моделі нейронної мережі\nmodel = keras.Sequential([\n     keras.layers.Embedding(num_users, embedding_dim, input_length=user_item_matrix.shape[1]),\n     keras.layers.Flatten(),\n     keras.layers.Dense(16, activation='relu'),\n     keras.layers.Dense(1, activation='linear')\n])\n# Компіляція моделі\nmodel.compile(optimizer='adam', loss='mean_squared_error')"
+    },
+    {
+      "number": 15,
+      "title": "Training and evaluation",
+      "paragraphs": [
+        191,
+        199
+      ],
+      "language": "python",
+      "syntaxValid": false,
+      "syntaxError": {
+        "line": 5,
+        "message": "unmatched ')'"
+      },
+      "literalExecuted": false,
+      "coverageKey": "network",
+      "finding": "Extra closing parenthesis and incompatible model inputs; corrected actual training fixture.",
+      "source": "# Поділ даних на навчальний та тестовий набори\ntrain_data, test_data = train_test_split(data, test_size=0.2, random_state=42)\n# Навчання моделі\nhistory = model.fit([train_data['user_id'], train_data['item_id']], train_data['rating'],\n                     epochs=10, batch_size=64, validation_data=([test_data['user_id'], test_data['item_id']], test_data['rating'])))\n# Оцінка моделі\npredictions = model.predict([test_data['user_id'], test_data['item_id']])\nmse = mean_squared_error(test_data['rating'], predictions)\nprint(f'Mean Squared Error: {mse}')"
+    },
+    {
+      "number": 16,
+      "title": "Hyperparameter search",
+      "paragraphs": [
+        205,
+        213
+      ],
+      "language": "python",
+      "syntaxValid": true,
+      "syntaxError": null,
+      "literalExecuted": false,
+      "coverageKey": "tuning",
+      "finding": "NearestNeighbors has no default supervised score. Use explicit validation ranking scorer, not an unscored GridSearchCV.",
+      "source": "from sklearn.model_selection import GridSearchCV\n# Визначення сітки параметрів для вибору\nparam_grid = {'n_neighbors': [3, 5, 7], 'metric': ['cosine', 'euclidean']}\n# Створення моделі k-Nearest Neighbors та запуск GridSearchCV\nknn = NearestNeighbors()\ngrid_search = GridSearchCV(knn, param_grid, cv=5)\ngrid_search.fit(X_train, y_train)\n# Виведення найкращих параметрів\nprint(f'Best Parameters: {grid_search.best_params_}')"
+    },
+    {
+      "number": 17,
+      "title": "Flask endpoint",
+      "paragraphs": [
+        218,
+        228
+      ],
+      "language": "python",
+      "syntaxValid": true,
+      "syntaxError": null,
+      "literalExecuted": false,
+      "coverageKey": "http",
+      "finding": "External model module omitted; actual ASP.NET Core POST→model→JSON exercised.",
+      "source": "from flask import Flask, request, jsonify\nimport model # Ваш модуль з моделлю\napp = Flask(__name__)\n@app.route('/recommend', methods=['POST'])\ndef recommend():\n     user_id = request.json['user_id']\n     # Отримайте рекомендації від вашої моделі\n     recommendations = model.get_recommendations(user_id)\n     return jsonify(recommendations)\nif __name__ == '__main__':\n     app.run()"
+    },
+    {
+      "number": 18,
+      "title": "Django endpoint",
+      "paragraphs": [
+        232,
+        241
+      ],
+      "language": "python",
+      "syntaxValid": false,
+      "syntaxError": {
+        "line": 3,
+        "message": "invalid syntax"
+      },
+      "literalExecuted": false,
+      "coverageKey": "http",
+      "finding": "Translated from keyword and missing model; same functional ASP.NET Core endpoint.",
+      "source": "from django.http import JsonResponse\nfrom django.views.decorators.csrf import csrf_exempt\nвід . import model # модуль з моделлю\n@csrf_exempt\ndef recommend(request):\n     if request.method == 'POST':\n         user_id = request.POST.get('user_id')\n         # Отримайте рекомендації від моделі\n         recommendations = model.get_recommendations(user_id)\n         return JsonResponse({'recommendations': recommendations})"
+    },
+    {
+      "number": 19,
+      "title": "HTTP recommendation request",
+      "paragraphs": [
+        246,
+        254
+      ],
+      "language": "python",
+      "syntaxValid": true,
+      "syntaxError": null,
+      "literalExecuted": false,
+      "coverageKey": "http",
+      "finding": "Needs a running service; real localhost POST fixture exercised.",
+      "source": "import requests\nuser_id = 123 # Приклад ID користувача\ndata = {'user_id': user_id}\nresponse = requests.post('http://localhost:5000/recommend', json=data)\nif response.status_code == 200:\n     recommendations = response.json()\n     print(f'Recommendations for user {user_id}: {recommendations}')\nelse:\n     print('Error in making recommendations')"
+    },
+    {
+      "number": 20,
+      "title": "AJAX page",
+      "paragraphs": [
+        258,
+        284
+      ],
+      "language": "javascript",
+      "syntaxValid": false,
+      "syntaxError": {
+        "message": "JavaScript SyntaxError in the literal source snippet."
+      },
+      "literalExecuted": false,
+      "coverageKey": "dom",
+      "finding": "Translated JavaScript new keyword; actual browser fetch and DOM rendering verified separately.",
+      "source": "<!DOCTYPE html>\n<html>\n<head>\n     <title>Recommendations</title>\n</head>\n<body>\n     <button onclick=\"getRecommendations()\">Get Recommendations</button>\n     <div id=\"recommendations\"></div>\n     <script>\n         function getRecommendations() {\n             var user_id = 123; // Приклад ID користувача\n             var xhr = новий XMLHttpRequest();\n             xhr.open('POST', '/recommend', true);\n             xhr.setRequestHeader('Content-Type', 'application/json');\n             xhr.onreadystatechange = function() {\n                 if (xhr.readyState === 4 && xhr.status === 200) {\n                     var response = JSON.parse(xhr.responseText);\n                     var recommendations = response.recommendations;\n                     document.getElementById('recommendations').innerHTML = 'Recommendations: ' + recommendations.join(', ');\n                 }\n             };\n             var data = JSON.stringify({user_id: user_id});\n             xhr.send(data);\n         }\n     </script>\n</body>\n</html>"
+    },
+    {
+      "number": 21,
+      "title": "Jinja rendering",
+      "paragraphs": [
+        289,
+        297
+      ],
+      "language": "python",
+      "syntaxValid": true,
+      "syntaxError": null,
+      "literalExecuted": false,
+      "coverageKey": "dom",
+      "finding": "Requires missing model/template; actual web recommendations render the server JSON.",
+      "source": "from flask import Flask, render_template\nimport model # Ваш модуль з моделлю\n\napp = Flask(__name__)\n\n@app.route('/recommendations/<user_id>')\ndef show_recommendations(user_id):\n     recommendations = model.get_recommendations(user_id)\n     return render_template('recommendations.html', recommendations=recommendations)"
+    },
+    {
+      "number": 22,
+      "title": "DOM rendering",
+      "paragraphs": [
+        301,
+        316
+      ],
+      "language": "javascript",
+      "syntaxValid": true,
+      "syntaxError": null,
+      "literalExecuted": false,
+      "coverageKey": "dom",
+      "finding": "Literal three-item fixture; browser dynamic real response verified.",
+      "source": "<!DOCTYPE html>\n<html>\n<head>\n     <title>Recommendations</title>\n</head>\n<body>\n     <div id=\"recommendations\"></div>\n\n     <script>\n         // Отримайте рекомендації (наприклад, за допомогою AJAX) та відобразіть їх на сторінці\n         var recommendations = [\"Item 1\", \"Item 2\", \"Item 3\"]; // Приклад рекомендацій\n         var recommendationsDiv = document.getElementById('recommendations');\n         recommendationsDiv.innerHTML = 'Recommendations: ' + recommendations.join(', ');\n     </script>\n</body>\n</html>"
+    },
+    {
+      "number": 23,
+      "title": "MSE",
+      "paragraphs": [
+        323,
+        330
+      ],
+      "language": "python",
+      "syntaxValid": true,
+      "syntaxError": null,
+      "literalExecuted": false,
+      "coverageKey": "metrics",
+      "finding": "Reproduced five supplied actual/predicted values, MSE0.124.",
+      "source": "from sklearn.metrics import mean_squared_error\n# Припустимо, у нас є фактичні рейтинги (actual) та передбачені рейтинги (predicted)\nactual = [4, 5, 3, 2, 4]\npredicted = [3.5, 4.8, 2.5, 1.8, 4.2]\n\n# Обчислюємо MSE\nmse = mean_squared_error(actual, predicted)\nprint(f'Mean Squared Error: {mse}')"
+    },
+    {
+      "number": 24,
+      "title": "MAE",
+      "paragraphs": [
+        335,
+        341
+      ],
+      "language": "python",
+      "syntaxValid": true,
+      "syntaxError": null,
+      "literalExecuted": false,
+      "coverageKey": "metrics",
+      "finding": "Reproduced the same five supplied pairs, MAE0.32.",
+      "source": "from sklearn.metrics import mean_absolute_error\n# Припустимо, у нас є фактичні рейтинги (actual) та передбачені рейтинги (predicted)\nactual = [4, 5, 3, 2, 4]\npredicted = [3.5, 4.8, 2.5, 1.8, 4.2]\n# Обчислюємо MAE\nmae = mean_absolute_error(actual, predicted)\nprint(f'Mean Absolute Error: {mae}')"
+    },
+    {
+      "number": 25,
+      "title": "Five-fold evaluation",
+      "paragraphs": [
+        347,
+        354
+      ],
+      "language": "python",
+      "syntaxValid": true,
+      "syntaxError": null,
+      "literalExecuted": false,
+      "coverageKey": "crossValidation",
+      "finding": "Undefined X/y; explicit linear fixture with five held-out folds. Retailrocket uses chronological holdout instead.",
+      "source": "from sklearn.model_selection import cross_val_score\nfrom sklearn.linear_model import LinearRegression\n# Припустимо, у нас є модель рекомендаційної системи\nmodel = LinearRegression()\n# Обчислюємо середній MSE з використанням крос-валідації\nmse_scores = cross_val_score(model, X, y, cv=5, scoring='neg_mean_squared_error')\nmse_mean = -mse_scores.mean()\nprint(f'Average MSE: {mse_mean}')"
+    },
+    {
+      "number": 26,
+      "title": "Model comparison",
+      "paragraphs": [
+        358,
+        364
+      ],
+      "language": "python",
+      "syntaxValid": true,
+      "syntaxError": null,
+      "literalExecuted": false,
+      "coverageKey": "comparison",
+      "finding": "Undefined model predictions; explicit fixed alternatives demonstrated and actual three-method holdout comparison provided.",
+      "source": "# Припустимо, у нас є дві моделі: model1 та model2\nmse1 = mean_squared_error(actual, model1_predicted)\nmse2 = mean_squared_error(actual, model2_predicted)\nif mse1 < mse2:\n     print('Model 1 performs better.')\nelse:\n     print('Model 2 performs better.')"
+    },
+    {
+      "number": 27,
+      "title": "Model improvement",
+      "paragraphs": [
+        368,
+        375
+      ],
+      "language": "python",
+      "syntaxValid": true,
+      "syntaxError": null,
+      "literalExecuted": false,
+      "coverageKey": "comparison",
+      "finding": "ImprovedRecommender undefined; explicit fixture plus real validation parameter selection, without promising improved test quality.",
+      "source": "# Припустимо, ви покращили модель з новими параметрами чи методами\nimproved_model = ImprovedRecommender()\n# Оцініть продуктивність покращеної моделі\nmse_improved = mean_squared_error(actual, improved_model.predicted_ratings)\nif mse_improved < mse:\n     print('Improved model performs better.')\nelse:\n     print('Original model is still better.')"
+    },
+    {
+      "number": 28,
+      "title": "Retail CSV input",
+      "paragraphs": [
+        380,
+        385
+      ],
+      "language": "python",
+      "syntaxValid": true,
+      "syntaxError": null,
+      "literalExecuted": false,
+      "coverageKey": "joins",
+      "finding": "products/actions files absent; real Kaggle event CSV plus ID-only product catalogue.",
+      "source": "# Завантаження даних\nimport pandas as pd\n# Завантаження даних про товари\nproducts_df = pd.read_csv('products.csv')\n# Завантаження даних про дії користувачів\nuser_actions_df = pd.read_csv('user_actions.csv')"
+    },
+    {
+      "number": 29,
+      "title": "Retail preprocessing",
+      "paragraphs": [
+        389,
+        394
+      ],
+      "language": "python",
+      "syntaxValid": false,
+      "syntaxError": {
+        "line": 4,
+        "message": "invalid syntax"
+      },
+      "literalExecuted": false,
+      "coverageKey": "encoding",
+      "finding": "Translated import keyword; indiscriminate fillna(0) would mix missing categories with numbers. Explicit category fixture.",
+      "source": "# Обробка пропущених значень\nproducts_df.fillna(0, inplace=True)\n# Перетворення категоріальних даних (наприклад, категорій товарів) у числовий формат\nз sklearn.preprocessing import LabelEncoder\nlabel_encoder = LabelEncoder()\nproducts_df['category_encoded'] = label_encoder.fit_transform(products_df['category'])"
+    },
+    {
+      "number": 30,
+      "title": "Retail pivot",
+      "paragraphs": [
+        398,
+        401
+      ],
+      "language": "python",
+      "syntaxValid": true,
+      "syntaxError": null,
+      "literalExecuted": false,
+      "coverageKey": "matrix",
+      "finding": "External event table required; aggregate repeated real events by visitor/item with explicit weights.",
+      "source": "# Створення матриці взаємодій\ninteraction_matrix = user_actions_df.pivot_table(index='user_id', columns='product_id', values='interaction', fill_value=0)\n# Перетворення матриці в NumPy масив\ninteraction_matrix = interaction_matrix.values"
+    },
+    {
+      "number": 31,
+      "title": "User cosine recommendations",
+      "paragraphs": [
+        405,
+        424
+      ],
+      "language": "python",
+      "syntaxValid": true,
+      "syntaxError": null,
+      "literalExecuted": false,
+      "coverageKey": "cosine",
+      "finding": "Positional-ID assumptions, self exclusion by ordering, unordered set and early break. Explicit ID maps, exclude self by ID, rank before topK.",
+      "source": "from sklearn.metrics.pairwise import cosine_similarity\n# Обчислення подібності користувачів\nuser_similarity = cosine_similarity(interaction_matrix)\n# Створення функції для отримання рекомендацій для конкретного користувача\ndef get_recommendations(user_id, num_recommendations=5):\n     # Знаходимо найбільш схожих користувачів\n     similar_users = user_similarity[user_id]\n     similar_users_idx = similar_users.argsort()[::-1][1:] # Виключаємо самого користувача\n     # Отримуємо товари, з якими взаємодіяли схожі користувачі\n     recommendations = set()\n     for similar_user_idx in similar_users_idx:\n         similar_user_actions = interaction_matrix[similar_user_idx]\n         new_recommendations = set(products_df.loc[similar_user_actions > 0, 'product_id'])\n         recommendations.update(new_recommendations)\n         if len(recommendations) >= num_recommendations:\n             break\n     # Виключаємо товари, з якими користувач вже взаємодіяв\n     user_actions = interaction_matrix[user_id]\n     recommendations.difference_update(set(products_df.loc[user_actions > 0, 'product_id']))\n     return list(recommendations)[:num_recommendations]"
+    },
+    {
+      "number": 32,
+      "title": "Retail evaluation",
+      "paragraphs": [
+        428,
+        438
+      ],
+      "language": "python",
+      "syntaxValid": true,
+      "syntaxError": null,
+      "literalExecuted": false,
+      "coverageKey": "legacyEvaluation",
+      "finding": "Training interactions are not held-out targets; literal reconstruction error shown as a diagnostic only, chronological evaluation used for quality.",
+      "source": "# Вибір випадкового користувача для тестування\nimport random\ntest_user_id = random.randint(0, interaction_matrix.shape[0] - 1)\n# Отримання рекомендацій для тестового користувача\nrecommendations = get_recommendations(test_user_id)\nprint(f'Recommendations for user {test_user_id}: {recommendations}')\n# Оцінка продуктивності моделі (наприклад, MSE)\nactual_actions = interaction_matrix[test_user_id]\npredicted_actions = [1 if product_id in recommendations else 0 for product_id in products_df['product_id']]\nmse = mean_squared_error(actual_actions, predicted_actions)\nprint(f'Mean Squared Error: {mse}')"
+    }
+  ]
+}

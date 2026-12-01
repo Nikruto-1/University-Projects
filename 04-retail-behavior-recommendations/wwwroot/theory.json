@@ -1,0 +1,57 @@
+[
+  {
+    "number": 1,
+    "uk": {
+      "question": "Поясніть, які є складності  в аналізі поведінки користувачів веб-сайтів при створенні рекомендаційних систем?",
+      "answer": "Перегляд є непрямим сигналом, а відсутність покупки не означає неприязні. Є боти, дублікати, пропуски, різні сесії та зміна інтересів. Потрібно узгодити ID, час і ціль; контролювати витік майбутніх подій та холодний старт. Популярні товари й активні відвідувачі створюють упередженість вибірки. Тут зріз обрано за train-періодом, точні дублікати вилучено, повторні перегляди з різним часом збережено. Результати стосуються 25 придатних тестових користувачів, а не всього магазину."
+    },
+    "en": {
+      "question": "What makes website behaviour analysis difficult when building recommenders?",
+      "answer": "Views are implicit and noisy; no recorded purchase is not a dislike. Bots, duplicates, missing values, session boundaries, drifting interests and ID alignment complicate analysis. Catalogue/cohort selection can bias evaluation. Future-event leakage and cold starts require explicit treatment. This train-selected active-user slice removes exact duplicates while keeping time-distinct repeated views; its holdout covers25 eligible users."
+    }
+  },
+  {
+    "number": 2,
+    "uk": {
+      "question": "Опишіть етапи розробки рекомендаційної системи.",
+      "answer": "Визначають ціль і джерело, перевіряють схему, очищають дані та будують ID-мапи й матрицю. Відокремлюють train, validation і test, створюють базову популярність, навчають кандидатів та добирають параметри на validation. Після повторного навчання на train+validation оцінюють заморожений test. API повертає ранжовані товари й обробляє холодний старт. Після впровадження контролюють збої, дрейф і покриття; за наявності справжнього трафіку проводять A/B-тест. Офлайн-метрики цієї роботи не доводять приросту продажів."
+    },
+    "en": {
+      "question": "Describe the stages of recommender-system development.",
+      "answer": "Define the goal and event unit, validate the schema, clean records, build ID maps and the matrix. Separate train/validation/test, establish popularity, train candidates and tune on validation only. Refit on train plus validation, then evaluate the frozen test. Serve ranked results with cold-start handling and monitor errors, drift and coverage. Offline quality is not evidence of increased sales or an A/B-test result."
+    }
+  },
+  {
+    "number": 3,
+    "uk": {
+      "question": "Назвіть та охарактеризуйте технічні засоби реалізації веб-застосувань для рекомендаційних систем.",
+      "answer": "Для сервера придатні Flask/Django або функціональний аналог ASP.NET Core. HTTP-клієнт отримує дані; парсер, масиви й словники виконують підготовку; ML-бібліотеки або перевірений числовий код навчають модель. HTML, CSS, JavaScript і SVG формують інтерфейс. Тут C#/.NET 10 реалізує фактичні ALS-оновлення з Cholesky та API. Функції Requests, pandas, NumPy, scikit-learn і TensorFlow з прикладів відтворено .NET-аналогами; самі Python-пакети не заявляються використаними. Окремий малий embedding/MLP приклад має справжнє навчання."
+    },
+    "en": {
+      "question": "Which technical tools support recommender web applications?",
+      "answer": "Flask/Django or ASP.NET Core can implement the web server; HTTP clients collect data, parsers/numerical arrays prepare it, and ML code trains models. HTML/CSS/JavaScript/SVG present results. Here C#/.NET10 implements actual ALS normal-equation solves and the webAPI. Python library examples have documented functional .NET counterparts; those Python packages are not runtime dependencies. The small embedding/MLP demonstration genuinely trains."
+    }
+  },
+  {
+    "number": 4,
+    "uk": {
+      "question": "Опишіть найбільш вживані сучасні моделі машинного навчання, що можуть бути ефективно застосовані для побудови рекомендаційних систем.",
+      "answer": "Використовують user/item-nearest-neighbour CF, факторизацію матриць для явних або неявних відгуків, контентні моделі, факторизаційні машини, нейронні двовежеві моделі, автоенкодери та послідовні моделі уваги. Вибір залежить від сигналу, обсягу даних і бюджету. Рейтингова регресія потребує рейтингів; журнали поведінки дають неявні переваги. Тут ALS навчає фактори, cosine використовує схожі профілі, популярність є базою. Більш складна модель не обов’язково виграє: у зафіксованому тесті cosine має вищий NDCG, ніж ALS."
+    },
+    "en": {
+      "question": "Which modern machine-learning models can be useful for recommendations?",
+      "answer": "Neighbour methods, explicit or implicit factorisation, content models, factorisation machines, neural two-tower models, autoencoders and attention-based sequential models suit different signals and budgets. Rating regression requires ratings; behaviour logs support implicit ranking. This app compares trained ALS, user cosine and popularity. More complexity does not guarantee better performance; cosine beats ALS on this small fixed holdout."
+    }
+  },
+  {
+    "number": 5,
+    "uk": {
+      "question": "Поясніть, як саме здійнюється процесс використання API сторонніх сервісів для збору даних для побудови рекомендаційних систем.",
+      "answer": "Вивчають схему, умови доступу й ліцензію API; потрібні ключі зберігають на сервері. Контролюють HTTP-коди, пагінацію, тайм-аути, повтори з обмеженням частоти та перевірку JSON. Після нормалізації часу й ID зберігають походження та контрольну суму. Публічний KaggleAPI використано для метаданих і events.csv версії 2, без секретів у коді. Шаблонні URL example.com не є джерелом подій: успішний GET/JSON, 404 і POST відтворено фактичним локальним HTTP-сервісом."
+    },
+    "en": {
+      "question": "How are third-party APIs used to collect recommender data?",
+      "answer": "Inspect the API schema, access terms and data licence. Keep required keys server-side; handle HTTP errors, pagination, timeouts, rate limits and JSON validation. Normalise time/IDs and preserve provenance/checksums. Public KaggleAPI supplied version2 metadata and events.csv. Placeholder example.com URLs are not a real source; actual GET/JSON,404 and POST equivalents were tested with a local HTTP service."
+    }
+  }
+]

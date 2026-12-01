@@ -1,0 +1,340 @@
+{
+  "passed": true,
+  "coverageKeys": [
+    "http",
+    "logs",
+    "aggregation",
+    "statistics",
+    "visits",
+    "deduplication",
+    "imputation",
+    "encoding",
+    "matrix",
+    "logistic",
+    "runtime",
+    "joins",
+    "network",
+    "tuning",
+    "dom",
+    "metrics",
+    "crossValidation",
+    "comparison",
+    "cosine",
+    "legacyEvaluation"
+  ],
+  "http": {
+    "getStatus": 200,
+    "events": 2,
+    "missingStatus": 404,
+    "postStatus": 200,
+    "user": 10,
+    "recommendations": 2
+  },
+  "logs": [
+    {
+      "user": 10,
+      "action": "view"
+    },
+    {
+      "user": 40,
+      "action": "transaction"
+    }
+  ],
+  "aggregation": {
+    "user1": [
+      "click",
+      "purchase"
+    ],
+    "user2": [
+      "like"
+    ]
+  },
+  "statistics": {
+    "purchases": [
+      10.5,
+      20,
+      15.75,
+      30
+    ],
+    "mean": 19.0625,
+    "populationStd": 7.155362936287719
+  },
+  "visits": {
+    "days": [
+      "\u041F\u043D",
+      "\u0412\u0442",
+      "\u0421\u0440",
+      "\u0427\u0442",
+      "\u041F\u0442"
+    ],
+    "values": [
+      1200,
+      1400,
+      1100,
+      1500,
+      1300
+    ]
+  },
+  "deduplication": {
+    "before": 5,
+    "after": 4
+  },
+  "imputation": {
+    "mean": 30,
+    "values": [
+      25,
+      30,
+      30,
+      35
+    ]
+  },
+  "encoding": {
+    "genders": [
+      "male",
+      "female",
+      "male",
+      "female"
+    ],
+    "male": [
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  "matrix": {
+    "ratings": [
+      [
+        5,
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        4,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        5
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        4
+      ]
+    ],
+    "binary": [
+      [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "nonzero": 8
+  },
+  "joins": [
+    {
+      "user": 40,
+      "item": 100,
+      "userIndex": 1,
+      "itemIndex": 1
+    },
+    {
+      "user": 10,
+      "item": 200,
+      "userIndex": 0,
+      "itemIndex": 0
+    },
+    {
+      "user": 10,
+      "item": 100,
+      "userIndex": 0,
+      "itemIndex": 1
+    }
+  ],
+  "logistic": {
+    "b0": -4.625929269271515E-18,
+    "b1": 3.052532820286996,
+    "heldOut": [
+      {
+        "x": -1.5,
+        "probability": 0.010162873032334712,
+        "label": 0
+      },
+      {
+        "x": 1.5,
+        "probability": 0.9898371269676652,
+        "label": 1
+      }
+    ]
+  },
+  "network": {
+    "initialMse": 15.944921704300782,
+    "finalMse": 7.697340512454743E-13,
+    "losses": [
+      15.944921704300782,
+      0.5602387026482679,
+      0.11201462960959159,
+      0.01655783145072627,
+      0.0009634410913347078,
+      3.334604137057559E-05,
+      1.0139136158873846E-06,
+      2.998782998231239E-08,
+      8.849652328212182E-10,
+      2.611043325815663E-11,
+      7.697340512454743E-13
+    ],
+    "examples": [
+      {
+        "user": 0,
+        "item": 0,
+        "actual": 5,
+        "prediction": 4.9999995896834335
+      },
+      {
+        "user": 0,
+        "item": 1,
+        "actual": 4,
+        "prediction": 4.0000001080106955
+      },
+      {
+        "user": 1,
+        "item": 2,
+        "actual": 3,
+        "prediction": 2.9999991971149176
+      },
+      {
+        "user": 1,
+        "item": 3,
+        "actual": 4,
+        "prediction": 4.000001180483341
+      },
+      {
+        "user": 2,
+        "item": 0,
+        "actual": 2,
+        "prediction": 2.000000817839071
+      },
+      {
+        "user": 2,
+        "item": 4,
+        "actual": 5,
+        "prediction": 4.9999991778971475
+      },
+      {
+        "user": 3,
+        "item": 3,
+        "actual": 4,
+        "prediction": 3.9999986349304986
+      },
+      {
+        "user": 3,
+        "item": 4,
+        "actual": 4,
+        "prediction": 4.000000855308395
+      }
+    ],
+    "note": "Concrete8-rating functionality demo, no generalisation claim; corrected two-input embedding/MLP, SGD instead of TensorFlow Adam."
+  },
+  "metrics": {
+    "actual": [
+      4,
+      5,
+      3,
+      2,
+      4
+    ],
+    "predicted": [
+      3.5,
+      4.8,
+      2.5,
+      1.8,
+      4.2
+    ],
+    "mse": 0.12400000000000003,
+    "mae": 0.32000000000000006
+  },
+  "crossValidation": {
+    "folds": 5,
+    "mse": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "meanMse": 0,
+    "scope": "Concrete linear fixture, not a random split of the retail events."
+  },
+  "comparison": {
+    "originalMse": 0.12400000000000003,
+    "alternativeMse": 1,
+    "illustrativeImprovedMse": 0.009999999999999964
+  },
+  "cosine": {
+    "users": [
+      10,
+      40,
+      70,
+      100
+    ],
+    "items": [
+      200,
+      100,
+      900,
+      400,
+      700
+    ],
+    "neighbors": [
+      {
+        "userId": 70,
+        "similarity": 0.5000000000000001
+      }
+    ],
+    "recommendations": [
+      700,
+      400,
+      900
+    ]
+  },
+  "legacyEvaluation": {
+    "mse": 1,
+    "note": "Literal reconstruction of already-seen binary history while excluding seen items; this is not held-out recommendation quality."
+  },
+  "runtime": ".NET 10.0.12",
+  "tuning": "Actual validation trials and scores are returned by /api/train.",
+  "dom": "Actual browser fetch/DOM flow is verified by browser-verification.json."
+}

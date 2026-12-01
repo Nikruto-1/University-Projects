@@ -1,0 +1,200 @@
+{
+  "passed": true,
+  "checks": 44,
+  "items": [
+    {
+      "name": "Packaged real Kaggle slice SHA256",
+      "passed": true
+    },
+    {
+      "name": "All packaged source rows processed",
+      "passed": true
+    },
+    {
+      "name": "Training-only user and product maps",
+      "passed": true
+    },
+    {
+      "name": "Chronological event order",
+      "passed": true
+    },
+    {
+      "name": "Three disjoint temporal periods",
+      "passed": true
+    },
+    {
+      "name": "Remove exact duplicate only",
+      "passed": true
+    },
+    {
+      "name": "Repeated views at distinct timestamps preserved",
+      "passed": true
+    },
+    {
+      "name": "Unknown event rejected",
+      "passed": true
+    },
+    {
+      "name": "Purchase transaction ID required",
+      "passed": true
+    },
+    {
+      "name": "Invalid header rejected",
+      "passed": true
+    },
+    {
+      "name": "Negative user ID rejected",
+      "passed": true
+    },
+    {
+      "name": "Invalid hyperparameters rejected",
+      "passed": true
+    },
+    {
+      "name": "Nonfinite alpha rejected",
+      "passed": true
+    },
+    {
+      "name": "Independent2x2 Cholesky golden",
+      "passed": true
+    },
+    {
+      "name": "Explicit implicit event weights",
+      "passed": true
+    },
+    {
+      "name": "Popularity counts distinct visitors",
+      "passed": true
+    },
+    {
+      "name": "ID maps do not assume sorted product rows",
+      "passed": true
+    },
+    {
+      "name": "Actual ALS objective finite",
+      "passed": true
+    },
+    {
+      "name": "Exact ALS alternating solves decrease objective",
+      "passed": true
+    },
+    {
+      "name": "Fixed-seed factors reproducible",
+      "passed": true
+    },
+    {
+      "name": "Self explicitly excluded",
+      "passed": true
+    },
+    {
+      "name": "Cosine weights finite in unit interval",
+      "passed": true
+    },
+    {
+      "name": "Already-seen products excluded",
+      "passed": true
+    },
+    {
+      "name": "Rank tie resolved by real product ID",
+      "passed": true
+    },
+    {
+      "name": "Session profile does not mutate training data",
+      "passed": true
+    },
+    {
+      "name": "Unknown session product rejected",
+      "passed": true
+    },
+    {
+      "name": "Cold profile has no invented interactions",
+      "passed": true
+    },
+    {
+      "name": "Empty-profile ALS fold is zero",
+      "passed": true
+    },
+    {
+      "name": "Test targets cannot change selected lambda",
+      "passed": true
+    },
+    {
+      "name": "Test targets cannot change neighbor tuning",
+      "passed": true
+    },
+    {
+      "name": "Test targets cannot change learned factors",
+      "passed": true
+    },
+    {
+      "name": "Validation events included only in final refit",
+      "passed": true
+    },
+    {
+      "name": "Held-out novel targets evaluated",
+      "passed": true
+    },
+    {
+      "name": "Ranking metrics bounded",
+      "passed": true
+    },
+    {
+      "name": "Real cold-start popularity fallback",
+      "passed": true
+    },
+    {
+      "name": "Unknown recommendation method rejected",
+      "passed": true
+    },
+    {
+      "name": "Source MSE example0.124",
+      "passed": true
+    },
+    {
+      "name": "Source MAE example0.32",
+      "passed": true
+    },
+    {
+      "name": "Source binary matrix8 positives",
+      "passed": true
+    },
+    {
+      "name": "Actual HTTP GET/POST and404 fixture",
+      "passed": true
+    },
+    {
+      "name": "Corrected neural example genuinely learns",
+      "passed": true
+    },
+    {
+      "name": "Five actual regression folds",
+      "passed": true
+    },
+    {
+      "name": "All32 source examples syntax-audited",
+      "passed": true
+    },
+    {
+      "name": "Every source snippet maps to a corrected functional category",
+      "passed": true
+    }
+  ],
+  "data": {
+    "sourceRows": 14699,
+    "cleanRows": 14694,
+    "duplicates": 5,
+    "trainEvents": 13960,
+    "validationEvents": 410,
+    "testEvents": 324,
+    "users": 600,
+    "items": 268,
+    "sha256": "6ae4cccb6c783a671f12ab673c3e2894ddf96a14ccc5a2ad5150722d1c87dd75",
+    "trainEnd": 1438387200000,
+    "validationEnd": 1439596800000,
+    "testEnd": 1441065600000
+  },
+  "exampleNetworkInitial": 15.944921704300782,
+  "exampleNetworkFinal": 7.697340512454743E-13,
+  "sourceSnippets": 32,
+  "syntaxErrors": 7
+}

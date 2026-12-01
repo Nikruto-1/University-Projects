@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+ <PropertyGroup><TargetFramework>net10.0</TargetFramework><Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings></PropertyGroup>
+ <ItemGroup><Content Include="data/**/*.gz" CopyToOutputDirectory="PreserveNewest" /><Content Update="data/**/*.json;evidence/**;wwwroot/**" CopyToOutputDirectory="PreserveNewest" /></ItemGroup>
+ <PropertyGroup Condition="'$(BehaviorEmbedded)'=='true'"><StaticWebAssetsEnabled>false</StaticWebAssetsEnabled></PropertyGroup>
+ <ItemGroup Condition="'$(BehaviorEmbedded)'=='true'"><Content Remove="wwwroot/**;data/**;evidence/**" /></ItemGroup>
+</Project>
