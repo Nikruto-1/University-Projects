@@ -9,7 +9,7 @@
 | Предмет | Гілка | Додано |
 | --- | --- | --- |
 | Обчислювальні технології | [computational-technologies](https://github.com/Nikruto-1/University-Projects/tree/computational-technologies) | Роботи 01–06 та модулі 01–02 |
-| Алгоритми та технології побудови рекомендаційних систем | [recommendation-systems](https://github.com/Nikruto-1/University-Projects/tree/recommendation-systems) | Роботи 01–05 та модуль 01 |
+| Алгоритми та технології побудови рекомендаційних систем | [recommendation-systems](https://github.com/Nikruto-1/University-Projects/tree/recommendation-systems) | Роботи 01–05 та модулі 01–02 |
 | Методи та інформаційні технології обробки великих даних | [big-data-processing](https://github.com/Nikruto-1/University-Projects/tree/big-data-processing) | Роботи 01–06 та модулі 01–02 |
 
 ## Виконані роботи
@@ -42,6 +42,7 @@
 | 04 | [Рекомендації за поведінкою покупців](https://github.com/Nikruto-1/University-Projects/tree/recommendation-systems/04-retail-behavior-recommendations) | C#, .NET 10, implicit ALS, cosine, Retailrocket | [Відкрити](https://masters-hub-nikruto.vercel.app/#/apps/04-retail-behavior-recommendations) |
 | 05 | [Навчання та інтеграція маршрутів C#](https://github.com/Nikruto-1/University-Projects/tree/recommendation-systems/05-learning-path-integration) | C#, .NET 10, ridge, Jupyter Notebook, Docker | [Відкрити](https://masters-hub-nikruto.vercel.app/#/apps/05-learning-path-integration) |
 | M01 | [Рекомендації електронних книг](https://github.com/Nikruto-1/University-Projects/tree/recommendation-systems/module-01-ebook-recommendations) | Python, Flask, user-based CF, KMeans | [Відкрити](https://masters-hub-nikruto.vercel.app/#/apps/module-01-ebook-recommendations) |
+| M02 | [Ранжування описів відео](https://github.com/Nikruto-1/University-Projects/tree/recommendation-systems/module02-video-content-ranking) | C#, .NET 10, BM25, FastText, ColBERT | [Відкрити](https://masters-hub-nikruto.vercel.app/#/apps/module02-video-content-ranking) |
 
 ### Обробка великих даних
 
@@ -60,7 +61,7 @@
 
 ## Платформа
 
-[Master’s Hub](https://masters-hub-nikruto.vercel.app/) об’єднує умови завдань, сторінки дисциплін і 22 працюючі навчальні застосунки на одному домені. Повний код порталу та конфігурація публікації розміщені в [academic-portal](https://github.com/Nikruto-1/University-Projects/tree/academic-portal). Предметні гілки містять самостійні реалізації відповідних робіт.
+[Master’s Hub](https://masters-hub-nikruto.vercel.app/) об’єднує умови завдань, сторінки дисциплін і 23 працюючі навчальні застосунки на одному домені. Повний код порталу та конфігурація публікації розміщені в [academic-portal](https://github.com/Nikruto-1/University-Projects/tree/academic-portal). Предметні гілки містять самостійні реалізації відповідних робіт.
 
 ## Основні технології
 
