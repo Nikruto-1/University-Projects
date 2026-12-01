@@ -1,0 +1,88 @@
+{
+  "variant": 9,
+  "documents": [
+    {
+      "id": "V1",
+      "text": "Огляд історії машинного навчання."
+    },
+    {
+      "id": "V2",
+      "text": "Просте пояснення того, як працюють нейронні мережі."
+    },
+    {
+      "id": "V3",
+      "text": "Поглиблений курс з оптимізації градієнтних методів."
+    },
+    {
+      "id": "V4",
+      "text": "Як машинне навчання використовується в робототехніці."
+    },
+    {
+      "id": "V5",
+      "text": "Базові алгоритми штучного інтелекту для початківців."
+    }
+  ],
+  "queries": [
+    {
+      "id": "Q1",
+      "text": "пояснення основ роботи нейронних мереж простими словами",
+      "grades": [
+        1,
+        3,
+        0,
+        0,
+        1
+      ],
+      "origin": "assignment"
+    },
+    {
+      "id": "Q2",
+      "text": "історія розвитку машинного навчання",
+      "grades": [
+        3,
+        1,
+        0,
+        1,
+        1
+      ],
+      "origin": "author-created supplemental query"
+    },
+    {
+      "id": "Q3",
+      "text": "поглиблені методи оптимізації та градієнтний спуск",
+      "grades": [
+        0,
+        1,
+        3,
+        0,
+        0
+      ],
+      "origin": "author-created supplemental query"
+    },
+    {
+      "id": "Q4",
+      "text": "машинне навчання в робототехніці",
+      "grades": [
+        1,
+        1,
+        0,
+        3,
+        0
+      ],
+      "origin": "author-created supplemental query"
+    },
+    {
+      "id": "Q5",
+      "text": "базові алгоритми штучного інтелекту для початківців",
+      "grades": [
+        1,
+        2,
+        0,
+        0,
+        3
+      ],
+      "origin": "author-created supplemental query"
+    }
+  ],
+  "judgmentProtocol": "Author-declared judgments, not supplied by the handout:3 direct match,2 useful match,1 tangential,0 irrelevant; binary relevance>=2. Frozen before embedding generation and not used for model training. Original required evaluation is Q1 on5 source documents; Q2–Q5 are supplemental interactive probes, not new assignments or a representative benchmark."
+}

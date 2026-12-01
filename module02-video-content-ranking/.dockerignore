@@ -1,0 +1,6 @@
+**/bin
+**/obj
+models
+results
+.venv
+tools

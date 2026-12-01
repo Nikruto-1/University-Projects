@@ -1,0 +1,79 @@
+{
+  "assignment": {
+    "title": "Модульна работа №2 (10 вар по 4 питання + 1 задача)",
+    "variant": 9,
+    "questionNumbers": [
+      9,
+      19,
+      29,
+      39
+    ],
+    "theory": [
+      {
+        "number": 9,
+        "question": "У чому полягає відмінність між явним і неявним зворотним зв’язком у користувацькій поведінці?"
+      },
+      {
+        "number": 19,
+        "question": "Які ризики пов’язані з надмірною персоналізацією рекомендаційних систем?"
+      },
+      {
+        "number": 29,
+        "question": "Яким чином гетерогенність графів у сучасних рекомендаційних системах ускладнює задачі агрегації та семантичної інтерпретації латентних представлень?"
+      },
+      {
+        "number": 39,
+        "question": "Як моделі зі змішаною щільністю, такі як Gaussian Mixture Models, можуть застосовуватися для моделювання складних розподілів смаків користувача?"
+      }
+    ],
+    "theoryAllocation": "Same previously approved10-step distribution used in module01; the source itself does not explicitly map question numbers to variants.",
+    "task": "Створити консольний застосунок для ранжування коротких описів відео за текстовим запитом користувача. Необхідно реалізувати та порівняти BM25, FastText similarity (через усереднення векторів слів) та нейронний метод ColBERT (спрощене використання локальних ембеддингів). Оцінка проводиться за MAP@10, nDCG@10 і швидкістю обчислення на один запит.",
+    "sourceSha256": "3650c6449d46c660db4def047014d7c4e89e8c0c72099109ba353b2aaf00a9d1"
+  },
+  "dataFiles": {
+    "colbert.json": {
+      "bytes": 173494,
+      "sha256": "db1f549be9f28f5185f031c74522f385fab7f64ef1d7db164b1f47489b8399f3"
+    },
+    "corpus.json": {
+      "bytes": 2439,
+      "sha256": "b950f4f933d97ecd9a73963d6d1245fa7c5bbf518cc6f1f896bd46cd2cd3dd7a"
+    },
+    "fasttext.json": {
+      "bytes": 89970,
+      "sha256": "153ce5b08a5c8bd646532dd972da87b97d433d9530364865c68b0548b2449239"
+    }
+  },
+  "models": {
+    "colbert": {
+      "model": "jinaai/jina-colbert-v2",
+      "revision": "a9dc5cd7293d4c71dbbba04829923ba4d0e4f6ea",
+      "sourceUrl": "https://huggingface.co/jinaai/jina-colbert-v2/tree/a9dc5cd7293d4c71dbbba04829923ba4d0e4f6ea",
+      "license": "CC BY-NC 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "dimensions": 128,
+      "onnxRuntime": "Microsoft.ML.OnnxRuntime 1.32.0",
+      "modelSha256": "03216ed7aff7612b820f2efca4572882b35271da5b59c6f0ab68970add3f5d45",
+      "modelDataSha256": "5aa00885d07692eeaab3866ef28e3358cd47cd8f72590aef4966c66f18bf272a",
+      "tokenizerSha256": "60aeacc24f3d75c34628dfee5b7fed4bcce9a55def52b49f62a0b09d65a44b0b",
+      "tokenizerVersion": "0.22.2",
+      "loadSeconds": 2.4219054,
+      "totalPreparationSeconds": 10.4505447,
+      "scope": "Actual contextual token embeddings from pretrained ColBERT projection. Query/document markers are encoded. Special and punctuation-only tokens are excluded from MaxSim; no query-mask expansion, no model fine-tuning. L2-normalised token vectors and simplified local MaxSim. Only listed queries are cached; arbitrary new queries require preparation with this tool. Offline model encoding is excluded from online scoring latency."
+    },
+    "fastText": {
+      "sourceUrl": "https://dl.fbaipublicfiles.com/fasttext/vectors-crawl/cc.uk.300.vec.gz",
+      "sourceHeader": "2000000 300",
+      "linesScanned": 443132,
+      "dimensions": 300,
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceDocumentation": "https://fasttext.cc/docs/en/crawl-vectors.html",
+      "preparationSeconds": 163.305,
+      "missingWords": [],
+      "scope": "A frequency-ordered streamed slice of genuine pretrained Ukrainian text vectors. Text vectors cannot synthesise out-of-vocabulary words; missing words are omitted and coverage is reported. No relevance labels are used."
+    }
+  },
+  "author": "Микола Космачевський",
+  "uploadedFilePolicy": "Query-only vectors must match the pinned encoder revision/tokenizer; document vectors remain the five originals. Validate128-dimensional L2-normalised neural vectors,300-dimensional words, query text and all new-word coverage. User uploads are not cryptographically attested pretrained outputs. Data exist only in the request, never written to server disk."
+}

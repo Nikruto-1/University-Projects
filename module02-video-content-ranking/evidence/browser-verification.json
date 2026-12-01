@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "base": "http://127.0.0.1:5098/apps/video-content-ranking/",
+  "backendChecks": 47,
+  "independentScores": 90,
+  "maxAbsoluteScoreError": 0,
+  "originalQuery": "Q1",
+  "sourceDocuments": 5,
+  "methods": 3,
+  "uploadedNewQuery": true,
+  "uploadBytes": 21597,
+  "invalidRequests": 8,
+  "exportJson": true,
+  "downloadQueryFile": true,
+  "manualJudgments": true,
+  "frozenMacroUnaffected": true,
+  "requestDataIsolation": true,
+  "mobileTabs": 5,
+  "languages": [
+    "en",
+    "uk"
+  ],
+  "errors": []
+}

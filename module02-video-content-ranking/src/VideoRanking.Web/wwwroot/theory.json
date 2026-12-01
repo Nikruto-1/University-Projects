@@ -1,0 +1,78 @@
+[
+  {
+    "number": 9,
+    "question": {
+      "uk": "У чому полягає відмінність між явним і неявним зворотним зв’язком у користувацькій поведінці?",
+      "en": "How do explicit and implicit feedback differ in user behaviour?"
+    },
+    "answer": {
+      "en": [
+        "Explicit feedback is a deliberately expressed preference, such as a 1–5 rating, like or stated interest. It is easier to interpret, but usually sparse and affected by selection and individual rating scales. A missing rating means unknown preference, not dislike.",
+        "Implicit feedback consists of observed actions: impressions, clicks, purchases, viewing duration, skips and repeat visits. An action can suggest interest, but may also reflect position, exposure, accidental clicks or a task performed for someone else. The absence of an action is ambiguous when the item was never shown.",
+        "For modelling, distinguish preference from confidence. Weight repeated or stronger events, account for exposure and time, and avoid treating every unseen item as a negative. Evaluate with a temporal split and ranking metrics, and combine explicit and implicit signals when available. This assignment uses text and declared relevance labels; it does not collect behavioural feedback."
+      ],
+      "uk": [
+        "Явний зворотний зв’язок — свідомо висловлена перевага: рейтинг 1–5, вподобання чи зазначений інтерес. Його простіше інтерпретувати, проте такі дані зазвичай розріджені, залежать від самообрання користувачів та їхніх особистих шкал оцінювання. Відсутня оцінка означає невідому перевагу, а не негативну.",
+        "Неявний зв’язок утворюється з дій: показів, кліків, покупок, тривалості перегляду, пропусків і повторних відвідувань. Дія може вказувати на інтерес, але також залежати від позиції, доступності контенту, випадкового кліку чи дії для іншої людини. Відсутність дії неоднозначна, якщо об’єкт узагалі не показували.",
+        "У моделі варто розділяти перевагу та впевненість у ній, зважувати повторні й сильні події, враховувати експозицію та час. Не слід вважати кожен непереглянутий об’єкт негативним. Доцільні часовий поділ і метрики ранжування та поєднання явних і неявних сигналів. Практична задача використовує тексти й оголошені мітки релевантності та не збирає поведінку користувачів."
+      ]
+    }
+  },
+  {
+    "number": 19,
+    "question": {
+      "uk": "Які ризики пов’язані з надмірною персоналізацією рекомендаційних систем?",
+      "en": "What risks arise from excessive personalisation?"
+    },
+    "answer": {
+      "en": [
+        "Excessive personalisation can narrow exposure to familiar topics and amplify already popular items. A feedback loop may reinforce previous clicks, hide minority interests and reduce discovery. A filter bubble is a possible effect, not an inevitable outcome of every recommender.",
+        "Other risks include inference of sensitive attributes, loss of privacy, manipulation of attention and unfair treatment of new users or niche creators. Optimising only clicks may reward sensational or repetitive content while ignoring longer-term utility. Old behaviour may also misrepresent a user whose interests have changed.",
+        "Mitigations include user controls and explanations, time-aware profiles, exposure and privacy safeguards, exploration and reranking for diversity or coverage. Evaluate relevance together with novelty, diversity, coverage and longer-term outcomes. The trade-off should be measured rather than assuming that more personalisation always helps."
+      ],
+      "uk": [
+        "Надмірна персоналізація може звузити доступ до знайомих тем і підсилити вже популярні об’єкти. Цикл зворотного зв’язку здатен закріплювати попередні кліки, приховувати менш помітні інтереси та зменшувати відкриття нового. Інформаційна бульбашка є можливим ефектом, а не неминучим наслідком кожної рекомендаційної системи.",
+        "Інші ризики — виведення чутливих ознак, порушення приватності, маніпулювання увагою та нерівні умови для нових користувачів чи нішевих авторів. Оптимізація лише кліків може заохочувати сенсаційний або повторюваний контент і не враховувати довготривалу користь. Стара поведінка також неточно відображає змінені інтереси.",
+        "Зменшенню ризиків сприяють контроль користувача й пояснення, урахування часу, захист даних, дослідження нових об’єктів та повторне ранжування за різноманітністю чи покриттям. Релевантність слід оцінювати разом із новизною, різноманітністю, покриттям та довгостроковими результатами. Компроміс перевіряють експериментально, а не припускають безумовну користь сильнішої персоналізації."
+      ]
+    }
+  },
+  {
+    "number": 29,
+    "question": {
+      "uk": "Яким чином гетерогенність графів у сучасних рекомендаційних системах ускладнює задачі агрегації та семантичної інтерпретації латентних представлень?",
+      "en": "How does graph heterogeneity complicate aggregation and semantic interpretation of latent representations?"
+    },
+    "answer": {
+      "en": [
+        "A heterogeneous recommendation graph contains different node types, such as users, items and categories, and relation types, such as viewed, bought and belongs-to. Their feature spaces, degrees, frequencies and meanings differ. A single untyped neighbour average loses the distinction between interest, purchase and category membership.",
+        "Aggregation therefore needs compatible type-specific projections and relation-aware normalisation or attention. Meta-paths encode semantic routes; for example, user–item–user expresses shared interaction, whereas user–item–category describes topical interest. Their weights must depend on context and cannot be interpreted as interchangeable evidence.",
+        "Practical difficulties include sparse relations, popularity bias, sampling imbalance, oversmoothing with depth and temporal leakage. Relation-level and semantic attention can help but attention weights alone are not causal explanations. Inspect paths and relation contributions, compare ablations, and validate by time and entity type. The video-ranking implementation does not claim to train a graph network."
+      ],
+      "uk": [
+        "Гетерогенний рекомендаційний граф містить різні типи вершин — користувачів, об’єкти, категорії — та зв’язків: переглянув, придбав, належить до. Їхні простори ознак, степені, частоти й значення різні. Одне усереднення нетипізованих сусідів втрачає відмінність між інтересом, покупкою та належністю до категорії.",
+        "Агрегація потребує сумісних проєкцій для типів вершин і нормалізації або уваги з урахуванням типу відношення. Меташляхи задають семантичні маршрути: користувач–об’єкт–користувач описує спільну взаємодію, а користувач–об’єкт–категорія — тематичний інтерес. Їхні ваги залежать від контексту; ці сигнали не є взаємозамінними.",
+        "Ускладненнями є розріджені відношення, популярнісне зміщення, дисбаланс вибірки, надмірне згладжування зі зростанням глибини та часовий витік. Увага на рівні зв’язків і семантики може допомогти, проте її ваги самі по собі не є причинним поясненням. Потрібні перевірка шляхів і внесків, абляційні порівняння та валідація за часом і типами сутностей. Практична реалізація пошуку відео не подається як навчання графової мережі."
+      ]
+    }
+  },
+  {
+    "number": 39,
+    "question": {
+      "uk": "Як моделі зі змішаною щільністю, такі як Gaussian Mixture Models, можуть застосовуватися для моделювання складних розподілів смаків користувача?",
+      "en": "How can Gaussian mixture models represent complex user-taste distributions?"
+    },
+    "answer": {
+      "en": [
+        "A Gaussian mixture represents a taste vector distribution as p(x|u)=sum_k pi_uk N(x;mu_uk,Sigma_uk), where nonnegative mixture weights sum to 1. Separate components can represent distinct interests, for example development tutorials and music, without collapsing them into one average interest. A user can have soft membership in several components.",
+        "EM alternates posterior responsibilities in the E-step and updates of weights, means and covariances in the M-step. A shared population mixture with user-specific weights can reduce the amount of data required per user. Recommendations can combine component preference scores; density alone is not automatically a utility or relevance probability.",
+        "Choose the component count with held-out likelihood or an information criterion, regularise covariances and avoid singular components. Sparse users need priors or shared parameters, and changing tastes need time-aware updates. GMM assumes an appropriate continuous feature representation and does not directly solve cold start or discrete implicit-feedback modelling. This is the theoretical answer, not an additional algorithm claimed in the practical task."
+      ],
+      "uk": [
+        "Суміш Гаусса описує розподіл вектора смаків як p(x|u)=sum_k pi_uk N(x;mu_uk,Sigma_uk), де невід’ємні ваги компонентів у сумі дорівнюють 1. Окремі компоненти можуть представляти різні інтереси, наприклад навчання програмуванню та музику, не зливаючи їх в один середній інтерес. Користувач може мати м’яку належність до кількох компонентів.",
+        "EM чергує обчислення апостеріорних відповідальностей на E-кроці та оновлення ваг, середніх і коваріацій на M-кроці. Спільна популяційна суміш із персональними вагами зменшує потребу в даних окремого користувача. Рекомендації можуть поєднувати оцінки компонентів; сама щільність не є автоматично корисністю чи ймовірністю релевантності.",
+        "Кількість компонентів добирають за відкладеною правдоподібністю або інформаційним критерієм, регуляризують коваріації та запобігають виродженим компонентам. Для розріджених профілів потрібні апріорні розподіли чи спільні параметри, для змінних смаків — урахування часу. GMM потребує відповідного неперервного простору ознак і сама не усуває холодний старт чи проблему дискретного неявного зв’язку. Це теоретична відповідь, а не додатковий алгоритм практичної задачі."
+      ]
+    }
+  }
+]
