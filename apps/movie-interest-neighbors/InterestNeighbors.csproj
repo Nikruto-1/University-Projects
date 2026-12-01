@@ -27,4 +27,6 @@
   <ItemGroup Condition="Exists('../logistics-routing/LogisticsRouting.csproj')"><ProjectReference Include="../logistics-routing/LogisticsRouting.csproj" /></ItemGroup>
   <PropertyGroup Condition="Exists('../retail-behavior/RetailBehavior.csproj')"><DefineConstants>$(DefineConstants);BEHAVIOR_HOST</DefineConstants></PropertyGroup>
   <ItemGroup Condition="Exists('../retail-behavior/RetailBehavior.csproj')"><ProjectReference Include="../retail-behavior/RetailBehavior.csproj" /></ItemGroup>
+  <PropertyGroup Condition="Exists('../learning-paths/src/Pathway.Web/Pathway.Web.csproj')"><DefineConstants>$(DefineConstants);PATHWAY_HOST</DefineConstants></PropertyGroup>
+  <ItemGroup Condition="Exists('../learning-paths/src/Pathway.Web/Pathway.Web.csproj')"><ProjectReference Include="../learning-paths/src/Pathway.Web/Pathway.Web.csproj" /></ItemGroup>
 </Project>

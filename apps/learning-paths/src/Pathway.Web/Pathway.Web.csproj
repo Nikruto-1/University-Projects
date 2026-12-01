@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+ <PropertyGroup><TargetFramework>net10.0</TargetFramework><Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings><TreatWarningsAsErrors>true</TreatWarningsAsErrors></PropertyGroup>
+ <ItemGroup><ProjectReference Include="../Pathway.Core/Pathway.Core.csproj" /><Content Include="../../data/**" Link="data/%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" /><Content Include="../../evidence/**" Link="evidence/%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" /><Content Include="../../notebooks/*.ipynb" Link="notebooks/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" /><Content Update="wwwroot/**" CopyToOutputDirectory="PreserveNewest" /></ItemGroup>
+ <PropertyGroup Condition="'$(PathwayEmbedded)'=='true'"><StaticWebAssetsEnabled>false</StaticWebAssetsEnabled></PropertyGroup>
+ <ItemGroup Condition="'$(PathwayEmbedded)'=='true'"><Content Remove="wwwroot/**;../../data/**;../../evidence/**;../../notebooks/*.ipynb" /></ItemGroup>
+</Project>

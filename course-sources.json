@@ -42,7 +42,7 @@
     },
     {
       "branch": "recommendation-systems",
-      "commit": "d0534ea084d186787710a44815195256382501ac",
+      "commit": "3f2636a73bba4a1a07efbc371a1a8196b2901bb3",
       "applications": [
         {
           "source": "01-programming-recommendations/src/TechDiscovery",
@@ -63,6 +63,10 @@
         {
           "source": "04-retail-behavior-recommendations",
           "destination": "apps/retail-behavior"
+        },
+        {
+          "source": "05-learning-path-integration",
+          "destination": "apps/learning-paths"
         }
       ]
     },
@@ -107,12 +111,12 @@
   ],
   "hostingOverrides": {
     "apps/movie-interest-neighbors/InterestNeighbors.csproj": {
-      "sha256": "217c53679105977d48e99c0d6b2ae9a7431c03da973ffbda1dba5679a16d6a0d",
-      "reason": "Спільний .NET-контейнер дванадцяти застосунків; додано Signal Shelf. Попередні алгоритми, ранній ZooKeeper-worker і ліміт16 МБ збережено."
+      "sha256": "ef78312201176f05a74c629cb54d294f78293bf823c69e14d27692b6c6358f45",
+      "reason": "Спільний .NET-контейнер тринадцяти застосунків; додано Pathway Studio. Попередні алгоритми, ранній ZooKeeper-worker і ліміт16 МБ збережено."
     },
     "apps/movie-interest-neighbors/Program.cs": {
-      "sha256": "876e012a823f8a3592c2fff6fdfaf91cc060a86767535b171dd24505f0f767c5",
-      "reason": "Спільний .NET-контейнер дванадцяти застосунків; додано Signal Shelf. Попередні алгоритми, ранній ZooKeeper-worker і ліміт16 МБ збережено."
+      "sha256": "eb13660e4e551e5623d5da39ddffec50940baca2a8c86127c09260904eb1ee98",
+      "reason": "Спільний .NET-контейнер тринадцяти застосунків; додано Pathway Studio. Попередні алгоритми, ранній ZooKeeper-worker і ліміт16 МБ збережено."
     }
   },
   "hostingComponents": [

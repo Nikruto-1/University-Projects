@@ -70,6 +70,89 @@ window.PORTAL_DATA = {
   ],
   "projects": [
     {
+      "id": "05-learning-path-integration",
+      "number": "05",
+      "courseId": "recommendation-systems",
+      "applicationName": "Pathway Studio",
+      "title": {
+        "en": "Learning Path Model Integration",
+        "uk": "Навчання та інтеграція навчальних маршрутів"
+      },
+      "description": {
+        "en": "Continue work01 with a trained C# learning-path recommender, an executed Jupyter Notebook and honest accuracy charts.",
+        "uk": "Продовження роботи01: навчена рекомендаційна модель маршрутів C#, виконаний Jupyter Notebook і графіки фактичної точності."
+      },
+      "assignment": {
+        "topic": {
+          "en": "Implement and deploy the original project recommender",
+          "uk": "Реалізація та розгортання рекомендаційної системи за початковими проєктними даними"
+        },
+        "goal": {
+          "en": "Train an ML recommender from work01 data in Jupyter Notebook, integrate its graphical web app, investigate accuracy and deploy remotely.",
+          "uk": "Навчити ML-рекомендаційну систему за даними роботи01 у Jupyter Notebook, інтегрувати графічний вебзастосунок, дослідити точність і виконати віддалене розгортання."
+        },
+        "statement": {
+          "en": "Read the materials, implement the work01 concept with ML in Notebook, provide data processing and graphical results, deploy the app and submit a report with all five answers. No individual variant.",
+          "uk": "Ознайомитися з матеріалами, програмно реалізувати концепцію роботи01 з ML у Notebook, забезпечити обробку даних і графічні результати, розгорнути застосунок та оформити звіт із п’ятьма відповідями. Індивідуальних варіантів немає."
+        },
+        "inputs": {
+          "en": "Original synthetic33 ratings,7 profiles,6 C# tracks and13 blocks. C# .NET Interactive Jupyter; ASP.NET Core replaces the Python web framework. Separate19/7/7 train/validation/test, final refit26, no invented real learners.",
+          "uk": "Початкові33 модельні оцінки,7 профілів,6 напрямів C# і13 блоків. C# .NET Interactive Jupyter; ASP.NET Core замінює Python-вебфреймворк. Поділ19/7/7 train/validation/test, фінальний refit26, без вигаданих реальних студентів."
+        }
+      },
+      "technologies": [
+        "C#",
+        ".NET 10",
+        "ASP.NET Core",
+        "Ridge regression",
+        "Jupyter Notebook",
+        "Docker"
+      ],
+      "algorithms": [
+        "Content-based ridge regression",
+        "Cholesky normal equations",
+        "Validation-selected blend"
+      ],
+      "features": {
+        "en": [
+          "Executed C# .ipynb:9 cells, actual SVG, exact CLI parity.",
+          "37 checks and independent reconstruction of28 held-out predictions.",
+          "CSV processing, data matrices, exact additive explanations and original roadmaps.",
+          "EN/UK, JSON model export and real deployment in the existing shared container."
+        ],
+        "uk": [
+          "Виконаний C# .ipynb:9 комірок, справжній SVG і точний збіг із CLI.",
+          "37 перевірок та незалежний перерахунок28 відкладених прогнозів.",
+          "Обробка CSV, матриці, точні пояснення й початкові маршрути.",
+          "EN/UK, експорт JSON-моделі та розгортання у наявному контейнері."
+        ]
+      },
+      "status": "completed",
+      "appPath": "/apps/learning-paths/",
+      "sourceUrl": "https://github.com/Nikruto-1/University-Projects/tree/recommendation-systems/05-learning-path-integration",
+      "readmeUrl": "https://github.com/Nikruto-1/University-Projects/blob/recommendation-systems/05-learning-path-integration/IMPLEMENTATION.md",
+      "reportUrl": "https://github.com/Nikruto-1/University-Projects/raw/refs/heads/recommendation-systems/reports/05-learning-path-integration/Recommendation_05_Kosmachevskyi.docx",
+      "runCommand": "dotnet run --project 05-learning-path-integration/src/Pathway.Web -c Release -- serve",
+      "launchNote": {
+        "en": "Requires .NET SDK10. Local http://127.0.0.1:5099/apps/learning-paths/. The original compact project data are included.",
+        "uk": "Потрібен .NET SDK10. Локально http://127.0.0.1:5099/apps/learning-paths/. Компактні початкові дані включені."
+      },
+      "visualKind": "pathway",
+      "modelTitle": {
+        "en": "From the first concept to a trained model",
+        "uk": "Від початкової концепції до навченої моделі"
+      },
+      "modelCaption": {
+        "en": "One C# core connects Notebook, accuracy evaluation and the working web interface.",
+        "uk": "Спільне C#-ядро поєднує Notebook, перевірку точності та робочий вебінтерфейс."
+      },
+      "stats": {
+        "dataRows": 33,
+        "verificationChecks": 37
+      },
+      "createdAt": "2026-12-01"
+    },
+    {
       "id": "04-retail-behavior-recommendations",
       "number": "04",
       "courseId": "recommendation-systems",

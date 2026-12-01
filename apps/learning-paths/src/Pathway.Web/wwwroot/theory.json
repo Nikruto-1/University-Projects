@@ -1,0 +1,57 @@
+[
+  {
+    "number": 1,
+    "uk": {
+      "question": "Опишіть процеси проектування рекомендаційних систем",
+      "answer": "Спочатку визначають предметну область, користувачів, рекомендовані об’єкти та ціль. Проєктують дані, матрицю взаємодій, інтерфейси й потік запиту; задають базовий метод і протокол незалежного оцінювання. Ця робота продовжує концепцію навчальних маршрутів C# з першої роботи:7 профілів,6 напрямів і13 блоків. Відомі33 модельні оцінки поділено на train/validation/test без перетину пар. Прототип і UML першої роботи стають основою структури даних, а ridge regression додає навчувані коефіцієнти. Малий синтетичний набір не доводить корисності для справжніх студентів."
+    },
+    "en": {
+      "question": "Describe the recommender design process.",
+      "answer": "Define the domain, users, items and goal, then design the data, interactions, interfaces and request flow. Establish a baseline and independent evaluation. This work reuses the C# learning-path concept from work01:7 profiles,6 categories,13 blocks and33 synthetic ratings. Ridge adds trainable coefficients to that model. A small teaching dataset is not evidence about real learners."
+    }
+  },
+  {
+    "number": 2,
+    "uk": {
+      "question": "Поясність особливості виконання етапу програмування функціоналу рекомендаційних систем",
+      "answer": "Код поділяють на підготовку й перевірку даних, навчання, вибір параметрів, оцінювання, прогноз і API. Важливі відтворюваність, стабільні ID, незмінність тестових даних, обробка помилок і перевірені метрики. Тут Pathway.Core використовується і C#-ноутбуком, і ASP.NET Core; λ та вага змішування обираються на validation, після чого виконується refit на train+validation. JSON-коефіцієнти відновлюють ті самі прогнози. Невідомі рейтинги не заповнюються нулем, а вхідні CSV перевіряються до навчання."
+    },
+    "en": {
+      "question": "Explain the implementation stage of recommender functionality.",
+      "answer": "Separate validation, feature preparation, fitting, parameter selection, evaluation, prediction and the API. Preserve stable IDs and a frozen test. The C# notebook and ASP.NET Core use the same Pathway.Core. Validation selects regularization and blend weight; final fitting uses train plus validation. A saved JSON model reproduces predictions. Unknown ratings stay unknown and CSV errors are rejected before fitting."
+    }
+  },
+  {
+    "number": 3,
+    "uk": {
+      "question": "Назвіть ключові аспекти інтеграції функціоналу рекомендаційних систем засобами Django та Flask.",
+      "answer": "Django надає маршрути, ORM, шаблони, middleware, автентифікацію та адміністративний інтерфейс; Flask має компактне ядро маршрутизації й розширюється потрібними компонентами. FastAPI використовує типізовані запити, валідацію та схему API. У кожному випадку прогнозування краще винести в окремий сервісний модуль, а API має перевірити дані, викликати модель і повернути результат для графічного інтерфейсу. На погодженому C#-стеку цей контракт реалізує ASP.NET Core Minimal API, а саме машинне навчання — спільна бібліотека Pathway.Core. Кеш моделі прив’язано до даних і seed кожного запиту."
+    },
+    "en": {
+      "question": "What are the key integration aspects in Django and Flask?",
+      "answer": "Django supplies routing, ORM, templates, middleware and authentication; Flask has a compact routing core and extensions; FastAPI uses typed validation and API schemas. In each, a service module should own prediction while the API validates inputs and returns results. Here ASP.NET Core implements that functional contract and Pathway.Core provides ML. A data/seed key prevents one request configuration from substituting another model."
+    }
+  },
+  {
+    "number": 4,
+    "uk": {
+      "question": "Опишіть складності розгортання розроблених веб-застосувань мовою Python на видалених ресурсах (хостинг, хмара).",
+      "answer": "Потрібно узгодити версію Python і бібліотек, нативні залежності, WSGI/ASGI-сервер, порт, змінні середовища та маршрути reverse proxy. Важкі моделі збільшують розмір образу, RAM і час холодного старту; файловий стан може бути тимчасовим. Потрібні перевірки готовності, журнали, секрети поза Git і відтворювана збірка. Django runserver не є production-сервером. У виконаній .NET-реалізації залежності збирає SDK-stage, runtime-stage запускає Kestrel; маршрутизацію й TLS забезпечує платформа. Звіти та локальне Jupyter-оточення не входять до образу."
+    },
+    "en": {
+      "question": "What makes remote deployment of Python web apps difficult?",
+      "answer": "Align Python/library versions, native dependencies, WSGI/ASGI serving, ports, environment settings and reverse proxies. Models affect image size, RAM and cold starts; disk state may be ephemeral. Use health checks, logs, reproducible builds and secrets outside Git. Django runserver is not a production server. The .NET equivalent uses a build stage and a Kestrel runtime stage, with routing/TLS supplied by the platform; reports and Jupyter tooling are outside the image."
+    }
+  },
+  {
+    "number": 5,
+    "uk": {
+      "question": "Наведіть опис сучасних та актуальних сервісів для видаленого розміщення веб-застосувань, зокрема, з функціоналом рекомендаційних систем.",
+      "answer": "Azure App Service має керований Linux-хостинг для Django, Flask і FastAPI; Render розгортає Flask як Web Service із production-сервером та Git-деплоєм. Vercel пропонує функціональні runtime та конфігурацію сервісів; ця платформа вже використовує .NET-контейнери й спільний домен. Вибір залежить від CPU/RAM, тривалості запитів, розміру образу, стану даних, нативних бібліотек, журналів і бюджету. Безкоштовний тариф має обмеження, тому його не трактують як необмежений. У цій роботі використано наявний Vercel-проєкт, новий окремий сервіс не створюється."
+    },
+    "en": {
+      "question": "Describe current services for remotely hosting recommender web apps.",
+      "answer": "Azure App Service provides managed Linux hosting for Django, Flask and FastAPI; Render supports Flask Web Services with production serving and Git deploys. Vercel offers function runtimes and service configuration; this existing platform already runs .NET containers under one domain. Compare CPU/RAM, request lifetime, image size, state, native dependencies, logs and budget. Free plans have limits. This work reuses the existing Vercel project instead of adding a service."
+    }
+  }
+]

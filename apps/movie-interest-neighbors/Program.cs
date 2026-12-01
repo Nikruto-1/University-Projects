@@ -81,6 +81,9 @@ public static class Program
 #if BEHAVIOR_HOST
             RetailBehavior.Program.MapEndpoints(app,"/apps/retail-behavior",Path.Combine(AppContext.BaseDirectory,"behavior-wwwroot"),Path.Combine(AppContext.BaseDirectory,"behavior-data"),Path.Combine(AppContext.BaseDirectory,"behavior-evidence"));
 #endif
+#if PATHWAY_HOST
+            Pathway.Web.Program.MapEndpoints(app,"/apps/learning-paths",Path.Combine(AppContext.BaseDirectory,"pathway-wwwroot"),Path.Combine(AppContext.BaseDirectory,"pathway-data"),Path.Combine(AppContext.BaseDirectory,"pathway-evidence"),Path.Combine(AppContext.BaseDirectory,"pathway-notebooks"));
+#endif
             var gate = new SemaphoreSlim(1, 1);
             async Task<T> Exclusive<T>(Func<T> operation, CancellationToken token)
             {

@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "kernel": ".NET Interactive C#",
+  "kernelVersion": "1.0.707101",
+  "codeCells": 9,
+  "executedCells": 9,
+  "errors": [],
+  "svgOutputs": 1,
+  "backendChecks": 37,
+  "matchesCliExactly": true,
+  "notebookSha256": "b9daf7fe7dd36fe3cfb68ee94323df430fa0dcb7070ce1c6212634f8b3fcfa5c",
+  "seconds": 6.671,
+  "canonicalLineEndings": "LF, preserved code and actual execution outputs"
+}

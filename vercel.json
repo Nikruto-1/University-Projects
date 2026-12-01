@@ -58,6 +58,11 @@
   },
   "redirects": [
     {
+      "source": "/apps/learning-paths",
+      "destination": "/apps/learning-paths/",
+      "permanent": true
+    },
+    {
       "source": "/apps/retail-behavior",
       "destination": "/apps/retail-behavior/",
       "permanent": true
@@ -164,6 +169,12 @@
     }
   ],
   "rewrites": [
+    {
+      "source": "/apps/learning-paths/(.*)",
+      "destination": {
+        "service": "interests"
+      }
+    },
     {
       "source": "/apps/retail-behavior/(.*)",
       "destination": {
