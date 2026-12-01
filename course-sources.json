@@ -42,7 +42,7 @@
     },
     {
       "branch": "recommendation-systems",
-      "commit": "84f8b317c7cfb43438e887b8c1109180955d4228",
+      "commit": "d0534ea084d186787710a44815195256382501ac",
       "applications": [
         {
           "source": "01-programming-recommendations/src/TechDiscovery",
