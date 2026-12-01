@@ -1,0 +1,39 @@
+{
+  "project": "06-hybrid-market-forecasting",
+  "variant": 9,
+  "status": "completed-verified",
+  "author": "Микола Космачевський",
+  "report": "Report_06_Variant_09_Kosmachevskyi.docx",
+  "reportSha256": "8c0e033f42b1d80ffbfb319f1e034119b26f797c3b0bb9ce83e07e37cfd81648",
+  "pages": 15,
+  "figures": 5,
+  "controlQuestions": 10,
+  "backendChecks": 43,
+  "sourceCommit": "296759ff056a2ebe340578c75e7f6db317b29f43",
+  "portalCommit": "6ce11bd3b26925f2b7fa3c14885b9bcc4dfa2862",
+  "applicationUrl": "https://masters-hub-nikruto.vercel.app/#/apps/06-hybrid-market-forecasting",
+  "trainedMethods": [
+    "Polynomial ridge",
+    "Neural MLP",
+    "GA + polynomial + neural"
+  ],
+  "reference": "Persistence",
+  "syntheticRows": 10000,
+  "fullRecordLimitVerified": 50000,
+  "csvSha256": "da85aeba5680c6bfcbc800e9a2adabbf94e2fd4116c41581d26609f59b67dec7",
+  "chronologicalSplit": [
+    5987,
+    1995,
+    1997
+  ],
+  "compressedCsvBytes": 3835289,
+  "rawCsvBytes": 8253812,
+  "thresholdScope": "Exact optimum restricted to fixed validation forecasts and threshold0..0.02; no test selection or future-profit guarantee.",
+  "exampleProtocols": [
+    "chronological train-only scaling",
+    "literal random split/full scaler"
+  ],
+  "sourceCorrection": "The learned polynomial retains fitted coefficients; literal random predict output is reported separately.",
+  "reportAccess": "Private GitHub permissions apply; all report files excluded from Vercel.",
+  "verifiedAt": "2026-12-01T00:08:06.180528+00:00"
+}

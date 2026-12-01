@@ -1,0 +1,183 @@
+{
+  "passed": 43,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "immutable example and independent reference digests",
+      "passed": true
+    },
+    {
+      "name": "10000 genuine generated records",
+      "passed": true
+    },
+    {
+      "name": "strictly chronological business dates",
+      "passed": true
+    },
+    {
+      "name": "complete nine-column CSV roundtrip",
+      "passed": true
+    },
+    {
+      "name": "gzip upload preserves every CSV byte",
+      "passed": true
+    },
+    {
+      "name": "decompressed size is bounded",
+      "passed": true
+    },
+    {
+      "name": "malformed compressed upload is rejected",
+      "passed": true
+    },
+    {
+      "name": "deterministic generated CSV",
+      "passed": true
+    },
+    {
+      "name": "seed changes observations",
+      "passed": true
+    },
+    {
+      "name": "invalid record limits rejected",
+      "passed": true
+    },
+    {
+      "name": "inconsistent indicators rejected",
+      "passed": true
+    },
+    {
+      "name": "9979 causal supervised pairs",
+      "passed": true
+    },
+    {
+      "name": "target and actual next close agree",
+      "passed": true
+    },
+    {
+      "name": "features ignore future bars",
+      "passed": true
+    },
+    {
+      "name": "population scaler and constant feature guard",
+      "passed": true
+    },
+    {
+      "name": "ridge independently matches NumPy solve",
+      "passed": true
+    },
+    {
+      "name": "polynomial includes bias and no unwanted interactions",
+      "passed": true
+    },
+    {
+      "name": "known perfect forecast metrics",
+      "passed": true
+    },
+    {
+      "name": "negative R2 retained",
+      "passed": true
+    },
+    {
+      "name": "MLP analytic gradient independently finite-differenced",
+      "passed": true
+    },
+    {
+      "name": "Adam actually learns a known function",
+      "passed": true
+    },
+    {
+      "name": "GA bounded best-so-far history",
+      "passed": true
+    },
+    {
+      "name": "GA improves a known optimum",
+      "passed": true
+    },
+    {
+      "name": "exact strategy optimum independently brute-forced",
+      "passed": true
+    },
+    {
+      "name": "next-open intraday fees charged twice per trade",
+      "passed": true
+    },
+    {
+      "name": "cash stays flat",
+      "passed": true
+    },
+    {
+      "name": "drawdown includes initial capital",
+      "passed": true
+    },
+    {
+      "name": "invalid model options rejected",
+      "passed": true
+    },
+    {
+      "name": "complete three-method experiment and split",
+      "passed": true
+    },
+    {
+      "name": "test predictions cover every test row",
+      "passed": true
+    },
+    {
+      "name": "all three hybrid components contribute",
+      "passed": true
+    },
+    {
+      "name": "persistence predictions are last known prices",
+      "passed": true
+    },
+    {
+      "name": "threshold fixed before holdout",
+      "passed": true
+    },
+    {
+      "name": "fixed seed repeats predictions exactly",
+      "passed": true
+    },
+    {
+      "name": "poisoning holdout cannot alter scaler or trained weights",
+      "passed": true
+    },
+    {
+      "name": "poisoning holdout cannot change model or strategy selection",
+      "passed": true
+    },
+    {
+      "name": "full 50000 records are processed and forecast",
+      "passed": true
+    },
+    {
+      "name": "last date forecasts next business session",
+      "passed": true
+    },
+    {
+      "name": "known Gaussian singleton fuzzy prediction",
+      "passed": true
+    },
+    {
+      "name": "known 10x10 PSO network layout",
+      "passed": true
+    },
+    {
+      "name": "all three energy hybrids really execute",
+      "passed": true
+    },
+    {
+      "name": "energy corrected chronology and finite negative-capable metrics",
+      "passed": true
+    },
+    {
+      "name": "literal random-coefficient defect separated from learned EA",
+      "passed": true
+    }
+  ],
+  "limits": {
+    "minimum": 10000,
+    "maximum": 50000
+  },
+  "protocol": "Independent NumPy ridge, finite-difference gradient, known metric/cash/cost/optimum references, held-out poisoning, actual full 50000-row training and all three energy hybrids."
+}

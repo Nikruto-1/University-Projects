@@ -1,0 +1,210 @@
+{
+  "application": {
+    "passed": true,
+    "origin": "https://masters-hub-nikruto.vercel.app",
+    "backendChecks": 43,
+    "records": 10000,
+    "maximumRecordsBackendVerified": 50000,
+    "train": 5987,
+    "validation": 1995,
+    "test": 1997,
+    "trainedMethods": 3,
+    "reference": "persistence",
+    "independentlyReconstructedAllModelPredictions": true,
+    "independentlyVerifiedMetrics": true,
+    "independentlyVerifiedFeesAndAllEquityPoints": true,
+    "gaAbsoluteImprovementShown": true,
+    "validationThresholdBruteForce": true,
+    "exampleProtocols": 2,
+    "exampleHybrids": 3,
+    "independentlyReconstructedEnergyPredictions": true,
+    "csvUploadRoundTrip": true,
+    "invalidCsvHandled": true,
+    "downloads": [
+      "input CSV",
+      "test predictions CSV",
+      "JSON"
+    ],
+    "theoryQuestions": 10,
+    "mobileWidth": 390,
+    "mobileOverflow": false,
+    "errors": []
+  },
+  "portal": {
+    "passed": true,
+    "origin": "https://masters-hub-nikruto.vercel.app",
+    "activeProjects": 19,
+    "computationalProjects": 7,
+    "reportLink": "https://github.com/Nikruto-1/University-Projects/raw/refs/heads/computational-technologies/reports/06-hybrid-market-forecasting/Report_06_Variant_09_Kosmachevskyi.docx",
+    "marketEmbedded": true,
+    "priorClusterCompleted": 10,
+    "priorClusterActive": 4,
+    "errors": []
+  },
+  "shared": {
+    "passed": true,
+    "origin": "https://masters-hub-nikruto.vercel.app",
+    "activePages": 19,
+    "pages": [
+      {
+        "id": "06-hybrid-market-forecasting",
+        "status": 200
+      },
+      {
+        "id": "05-immune-dimensionality",
+        "status": 200
+      },
+      {
+        "id": "04-robot-path-annealing",
+        "status": 200
+      },
+      {
+        "id": "module-02-store-rating-analytics",
+        "status": 200
+      },
+      {
+        "id": "06-trade-visual-analytics",
+        "status": 200
+      },
+      {
+        "id": "05-cluster-coordination",
+        "status": 200
+      },
+      {
+        "id": "04-retail-category-analytics",
+        "status": 200
+      },
+      {
+        "id": "module-01-iot-sensor-analytics",
+        "status": 200
+      },
+      {
+        "id": "03-loan-portfolio-etl",
+        "status": 200
+      },
+      {
+        "id": "02-movie-interest-neighbors",
+        "status": 200
+      },
+      {
+        "id": "01-hdfs-batch-processing",
+        "status": 200
+      },
+      {
+        "id": "module-01-ebook-recommendations",
+        "status": 200
+      },
+      {
+        "id": "03-svd-book-recommendations",
+        "status": 200
+      },
+      {
+        "id": "02-book-collaborative-filtering",
+        "status": 200
+      },
+      {
+        "id": "01-programming-recommendations",
+        "status": 200
+      },
+      {
+        "id": "module-01-bee-production",
+        "status": 200
+      },
+      {
+        "id": "03-ant-colony-pavilion",
+        "status": 200
+      },
+      {
+        "id": "02-genetic-game-strategies",
+        "status": 200
+      },
+      {
+        "id": "01-swarm-intelligence",
+        "status": 200
+      }
+    ],
+    "checks": [
+      {
+        "app": "movie-interest-neighbors",
+        "equal": true,
+        "digest": "b08f9f580572e5147141b9f271e7492f28621e08eb7fed6cf8fd2a654f090957"
+      },
+      {
+        "app": "loan-portfolio-etl",
+        "completed": true,
+        "zip": true
+      },
+      {
+        "app": "iot-sensor-analytics",
+        "completed": true,
+        "zip": true
+      },
+      {
+        "app": "retail-category-analytics",
+        "completed": true,
+        "zip": true
+      },
+      {
+        "app": "cluster-coordination",
+        "health": true
+      },
+      {
+        "app": "trade-visual-analytics",
+        "checks": 25
+      },
+      {
+        "app": "store-rating-analytics",
+        "records": 20000,
+        "sqlChecks": 4,
+        "backendChecks": 31,
+        "zip": true
+      },
+      {
+        "app": "robot-path-annealing",
+        "checks": 41,
+        "safeRoutes": 2,
+        "evaluations": 500
+      },
+      {
+        "app": "immune-dimensionality",
+        "checks": 36,
+        "records": 178,
+        "inputDimensions": 13,
+        "outputDimensions": 2
+      },
+      {
+        "app": "hybrid-market-forecasting",
+        "checks": 43,
+        "records": 10000,
+        "forecastMethods": 3,
+        "holdoutRows": 1997
+      }
+    ]
+  },
+  "largeUpload": {
+    "passed": true,
+    "origin": "https://masters-hub-nikruto.vercel.app",
+    "csvRows": 50000,
+    "csvBytes": 8253812,
+    "requestBytes": 3835289,
+    "gzipLossless": true,
+    "serverRequestLimit": 16000000,
+    "supervisedPairs": 49979,
+    "testRows": 9997,
+    "forecastMethods": 3,
+    "allRowsProcessed": true
+  },
+  "largeBrowserUpload": {
+    "passed": true,
+    "origin": "https://masters-hub-nikruto.vercel.app",
+    "records": 50000,
+    "csvBytes": 8253812,
+    "wireBytes": 3835289,
+    "browserCompressionStream": true,
+    "api": "run-csv",
+    "allRowsProcessed": true,
+    "supervisedPairs": 49979,
+    "testRows": 9997,
+    "qualityTableRows": 4
+  }
+}
