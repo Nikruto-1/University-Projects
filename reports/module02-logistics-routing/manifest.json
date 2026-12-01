@@ -1,0 +1,25 @@
+{
+  "project": "module02-logistics-routing",
+  "variant": 9,
+  "status": "completed-verified",
+  "author": "Микола Космачевський",
+  "report": "Computational_Module_02_Variant_09_Kosmachevskyi.docx",
+  "reportSha256": "c3b070a20ed536c2ff7178531923a81ca5bcc7bb192158c7894112d0af6d8f8e",
+  "pages": 11,
+  "figures": 4,
+  "theoryQuestions": [
+    9,
+    24,
+    39,
+    54
+  ],
+  "backendChecks": 43,
+  "sourceCommit": "46c54c06faf2f6eb8b25fd1afb33ba7f03532a79",
+  "portalCommit": "ebc0cbfe7bbbbfeb1dca3d949e5759e5b4c9aa5e",
+  "applicationUrl": "https://masters-hub-nikruto.vercel.app/#/apps/module02-logistics-routing",
+  "exactCost": 324.85143647737624,
+  "independentFullPermutations": 362880,
+  "database": "DuckDB, two warehouses, nine synthetic deliveries, complete distance matrix",
+  "reportAccess": "Private GitHub permissions apply; all report files excluded from Vercel.",
+  "verifiedAt": "2026-12-01T00:47:37.108848+00:00"
+}
