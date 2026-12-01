@@ -58,6 +58,11 @@
   },
   "redirects": [
     {
+      "source": "/apps/video-content-ranking",
+      "destination": "/apps/video-content-ranking/",
+      "permanent": true
+    },
+    {
       "source": "/apps/learning-paths",
       "destination": "/apps/learning-paths/",
       "permanent": true
@@ -169,6 +174,12 @@
     }
   ],
   "rewrites": [
+    {
+      "source": "/apps/video-content-ranking/(.*)",
+      "destination": {
+        "service": "interests"
+      }
+    },
     {
       "source": "/apps/learning-paths/(.*)",
       "destination": {

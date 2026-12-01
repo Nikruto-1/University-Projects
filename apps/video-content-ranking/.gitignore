@@ -1,0 +1,9 @@
+**/bin/
+**/obj/
+results/
+models/
+.venv/
+__pycache__/
+*.onnx
+*.onnx_data
+.env*

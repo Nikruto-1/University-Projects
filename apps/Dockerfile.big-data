@@ -22,6 +22,8 @@ COPY logistics-routing/LogisticsRouting.csproj logistics-routing/
 COPY retail-behavior/RetailBehavior.csproj retail-behavior/
 COPY learning-paths/src/Pathway.Core/Pathway.Core.csproj learning-paths/src/Pathway.Core/
 COPY learning-paths/src/Pathway.Web/Pathway.Web.csproj learning-paths/src/Pathway.Web/
+COPY video-content-ranking/src/VideoRanking.Core/VideoRanking.Core.csproj video-content-ranking/src/VideoRanking.Core/
+COPY video-content-ranking/src/VideoRanking.Web/VideoRanking.Web.csproj video-content-ranking/src/VideoRanking.Web/
 RUN dotnet restore movie-interest-neighbors/InterestNeighbors.csproj
 COPY movie-interest-neighbors/*.cs movie-interest-neighbors/
 COPY movie-interest-neighbors/wwwroot movie-interest-neighbors/wwwroot
@@ -40,6 +42,8 @@ COPY hybrid-market-forecasting/ hybrid-market-forecasting/
 RUN dotnet run --project hybrid-market-forecasting -c Release -- verify --output /market-evidence/verification.json
 COPY logistics-routing/ logistics-routing/
 RUN dotnet run --project logistics-routing -c Release -- verify --output /logistics-evidence/verification.json
+COPY video-content-ranking/ video-content-ranking/
+RUN dotnet run --project video-content-ranking/src/VideoRanking.Web -c Release -- verify --output /video-evidence/verification.json
 COPY learning-paths/ learning-paths/
 RUN dotnet run --project learning-paths/src/Pathway.Web -c Release -- verify --output /pathway-evidence/verification.json
 RUN cp learning-paths/evidence/notebook-verification.json /pathway-evidence/notebook-verification.json
@@ -55,7 +59,7 @@ RUN dotnet run --project cluster-coordination -c Release -- verify-recovery --ou
 RUN dotnet run --project retail-category-analytics -c Release -- verify --output /retail-evidence/verification.json
 RUN dotnet run --project iot-sensor-analytics -c Release -- verify --output /sensor-evidence/verification.json
 RUN dotnet run --project loan-portfolio-etl -c Release -- verify --output /portfolio-evidence/verification.json
-RUN dotnet publish movie-interest-neighbors/InterestNeighbors.csproj -c Release -r linux-x64 --self-contained false -p:PortfolioEmbedded=true -p:HubEmbedded=true -p:RetailEmbedded=true -p:CoordinationEmbedded=true -p:TradeEmbedded=true -p:RatingsEmbedded=true -p:RobotEmbedded=true -p:ImmuneEmbedded=true -p:MarketEmbedded=true -p:LogisticsEmbedded=true -p:BehaviorEmbedded=true -p:PathwayEmbedded=true -o /publish
+RUN dotnet publish movie-interest-neighbors/InterestNeighbors.csproj -c Release -r linux-x64 --self-contained false -p:PortfolioEmbedded=true -p:HubEmbedded=true -p:RetailEmbedded=true -p:CoordinationEmbedded=true -p:TradeEmbedded=true -p:RatingsEmbedded=true -p:RobotEmbedded=true -p:ImmuneEmbedded=true -p:MarketEmbedded=true -p:LogisticsEmbedded=true -p:BehaviorEmbedded=true -p:PathwayEmbedded=true -p:VideoRankingEmbedded=true -o /publish
 # The published-host HTTP verification starts every endpoint module, so its
 # startup data must already be present before the final runtime stage.
 RUN cp -R trade-visual-analytics/data /publish/trade-data && cp -R trade-visual-analytics/wwwroot /publish/trade-wwwroot
@@ -99,6 +103,9 @@ COPY --from=build /pathway-evidence ./pathway-evidence
 COPY --from=build /src/learning-paths/src/Pathway.Web/wwwroot ./pathway-wwwroot
 COPY --from=build /src/learning-paths/data ./pathway-data
 COPY --from=build /src/learning-paths/notebooks ./pathway-notebooks
+COPY --from=build /video-evidence ./video-evidence
+COPY --from=build /src/video-content-ranking/src/VideoRanking.Web/wwwroot ./video-wwwroot
+COPY --from=build /src/video-content-ranking/data ./video-data
 ENV ASPNETCORE_URLS=http://0.0.0.0:80
 ENV INTEREST_DATA_DIR=/app/data
 ENV INTEREST_PATH_BASE=/apps/movie-interest-neighbors

@@ -70,6 +70,89 @@ window.PORTAL_DATA = {
   ],
   "projects": [
     {
+      "id": "module02-video-content-ranking",
+      "number": "M02",
+      "courseId": "recommendation-systems",
+      "applicationName": "Frame Finder",
+      "title": {
+        "en": "Video Content Ranking",
+        "uk": "Ранжування описів відео"
+      },
+      "description": {
+        "en": "Variant9: genuine BM25, mean Ukrainian FastText and local multilingual ColBERT with query-file uploads.",
+        "uk": "Варіант 9: BM25, справжні середні українські FastText та локальний багатомовний ColBERT із завантаженням файлів запиту."
+      },
+      "assignment": {
+        "topic": {
+          "en": "Rank video descriptions for a text query",
+          "uk": "Ранжування описів відеороликів за текстовим запитом"
+        },
+        "goal": {
+          "en": "Build a C# console application comparing BM25, FastText similarity and simplified local ColBERT; evaluate MAP@10, nDCG@10 and computation time per query.",
+          "uk": "Створити консольний застосунок C# для порівняння BM25, FastText similarity та спрощеного локального ColBERT; оцінити MAP@10, nDCG@10 і час на запит."
+        },
+        "statement": {
+          "en": "Preserve the five source descriptions and the original query about explaining neural networks simply. Theory9,19,29,39 under the same ten-step allocation as module01; the handout does not explicitly map theory to variants.",
+          "uk": "Зберегти п’ять початкових описів та запит про пояснення основ нейронних мереж простими словами. Теорія 9,19,29,39 за тим самим кроком 10, що й у модулі 01; документ не задає розподіл теорії за варіантами."
+        },
+        "inputs": {
+          "en": "Five unchanged Ukrainian descriptions. Ready genuine FastText300D and ColBERT128D token vectors. Labels are author-declared, Q2–Q5 supplementary. A new query can load a locally prepared compact embedding file.",
+          "uk": "П’ять незмінених українських описів. Готові справжні FastText300D та ColBERT128D токенні вектори. Мітки авторські, Q2–Q5 додаткові. Для нового запиту можна завантажити компактний файл справжніх локально підготовлених ембеддингів."
+        }
+      },
+      "technologies": [
+        "C#",
+        ".NET 10",
+        "ASP.NET Core",
+        "FastText",
+        "ColBERT",
+        "ONNX Runtime"
+      ],
+      "algorithms": [
+        "BM25",
+        "Mean FastText cosine",
+        "ColBERT token MaxSim"
+      ],
+      "features": {
+        "en": [
+          "Real300D word vectors and128D pretrained contextual token embeddings.",
+          "Console and web share one C# core; new query embedding-file upload.",
+          "AP/MAP@10, nDCG@10, measured warm-scoring latency and exact term/token explanations.",
+          "Four theory answers, EN/UK and47 numerical checks; no full model weights on Vercel."
+        ],
+        "uk": [
+          "Справжні 300D вектори слів та 128D готові контекстні ембеддинги токенів.",
+          "Спільне C#-ядро консолі й сайту; завантаження файла ембеддингів нового запиту.",
+          "AP/MAP@10, nDCG@10, виміряний час готового оцінювання та точні внески термів/токенів.",
+          "Чотири теоретичні відповіді, EN/UK і 47 чисельних перевірок; без повних ваг моделей на Vercel."
+        ]
+      },
+      "status": "completed",
+      "appPath": "/apps/video-content-ranking/",
+      "sourceUrl": "https://github.com/Nikruto-1/University-Projects/tree/recommendation-systems/module02-video-content-ranking",
+      "readmeUrl": "https://github.com/Nikruto-1/University-Projects/blob/recommendation-systems/module02-video-content-ranking/IMPLEMENTATION.md",
+      "reportUrl": "https://github.com/Nikruto-1/University-Projects/raw/refs/heads/recommendation-systems/reports/module02-video-content-ranking/Recommendation_Module02_Kosmachevskyi.docx",
+      "runCommand": "dotnet run --project module02-video-content-ranking/src/VideoRanking.Console -c Release -- compare",
+      "launchNote": {
+        "en": "Requires .NET SDK10. Console compare/verify or web at http://127.0.0.1:5100/apps/video-content-ranking/. Original data and compact real vectors are included.",
+        "uk": "Потрібний .NET SDK10. Консоль compare/verify або веб http://127.0.0.1:5100/apps/video-content-ranking/. Початкові дані та компактні справжні вектори включені."
+      },
+      "visualKind": "video",
+      "modelTitle": {
+        "en": "Five descriptions. Three retrieval methods.",
+        "uk": "П’ять описів. Три методи пошуку."
+      },
+      "modelCaption": {
+        "en": "Actual lexical, word-vector and neural token scores with transparent relevance judgments.",
+        "uk": "Фактичні лексичні, словникові й нейронні токенні оцінки з відкритими мітками релевантності."
+      },
+      "stats": {
+        "dataRows": 5,
+        "verificationChecks": 47
+      },
+      "createdAt": "2026-12-01"
+    },
+    {
       "id": "05-learning-path-integration",
       "number": "05",
       "courseId": "recommendation-systems",

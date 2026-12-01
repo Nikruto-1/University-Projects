@@ -29,4 +29,6 @@
   <ItemGroup Condition="Exists('../retail-behavior/RetailBehavior.csproj')"><ProjectReference Include="../retail-behavior/RetailBehavior.csproj" /></ItemGroup>
   <PropertyGroup Condition="Exists('../learning-paths/src/Pathway.Web/Pathway.Web.csproj')"><DefineConstants>$(DefineConstants);PATHWAY_HOST</DefineConstants></PropertyGroup>
   <ItemGroup Condition="Exists('../learning-paths/src/Pathway.Web/Pathway.Web.csproj')"><ProjectReference Include="../learning-paths/src/Pathway.Web/Pathway.Web.csproj" /></ItemGroup>
+  <PropertyGroup Condition="Exists('../video-content-ranking/src/VideoRanking.Web/VideoRanking.Web.csproj')"><DefineConstants>$(DefineConstants);VIDEO_RANKING_HOST</DefineConstants></PropertyGroup>
+  <ItemGroup Condition="Exists('../video-content-ranking/src/VideoRanking.Web/VideoRanking.Web.csproj')"><ProjectReference Include="../video-content-ranking/src/VideoRanking.Web/VideoRanking.Web.csproj" /></ItemGroup>
 </Project>
