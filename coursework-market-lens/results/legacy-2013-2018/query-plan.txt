@@ -1,0 +1,9 @@
+╭─ Read Parquet ────────────╮
+│ Function: READ_PARQUET    │
+│ Projections: symbol,      │
+│              date, close  │
+│ Filters: symbol = 'AAPL'  │
+│ File Filters: year = 2017 │
+│ Scanning Files: 1/6       │
+│ ~21,687 rows              │
+╰───────────────────────────╯

@@ -1,0 +1,14 @@
+{
+  "provider": "Finnhub",
+  "configured": true,
+  "quote_http_status": 200,
+  "symbols_verified": [
+    "AAPL",
+    "MSFT",
+    "NVDA"
+  ],
+  "websocket": "connected; awaiting trades",
+  "actual_trade_observed": false,
+  "browser_errors": [],
+  "note": "Snapshots show provider event time; no new trade was claimed during the check."
+}

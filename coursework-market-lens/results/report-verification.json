@@ -1,0 +1,52 @@
+{
+  "passed": 27,
+  "checks": [
+    "unique body start ВСТУП",
+    "unique body start 1. ТЕОРЕТИЧНІ ЗАСАДИ АНАЛІЗУ ФОНДОВОГО РИНКУ ТА ОБРОБКИ ВЕЛИКИХ ДАНИХ",
+    "unique body start 2. ПРОЄКТУВАННЯ СИСТЕМИ ТА МЕТОДИКИ ЕКСПЕРИМЕНТУ",
+    "unique body start 3. ПРОГРАМНА РЕАЛІЗАЦІЯ ТА ЕКСПЕРИМЕНТАЛЬНЕ ДОСЛІДЖЕННЯ",
+    "unique body start ЗАГАЛЬНІ ВИСНОВКИ",
+    "unique body start СПИСОК ВИКОРИСТАНИХ ДЖЕРЕЛ",
+    "unique body start ДОДАТОК А. ФРАГМЕНТИ ПРОГРАМНОЇ РЕАЛІЗАЦІЇ",
+    "main part 50–60 pages",
+    "each chapter at least 15 pages",
+    "introduction 2–3 pages",
+    "conclusions 2–3 pages",
+    "appendices no more than quarter main",
+    "20–40 used sources",
+    "citations in first-appearance order",
+    "no unresolved tokens or source keys",
+    "A4",
+    "margins 25/10/20/20 mm",
+    "TNR14 and 1.5 lines",
+    "no added body paragraph spacing",
+    "native populated Word TOC",
+    "23 bibliography entries",
+    "table numbering starts chapter.0 for 1",
+    "table numbering starts chapter.0 for 2",
+    "table numbering starts chapter.0 for 3",
+    "figure numbering starts chapter.0 for 2",
+    "figure numbering starts chapter.0 for 3",
+    "RTF signature"
+  ],
+  "pages": 64,
+  "main_pages": 52,
+  "chapter_pages": [
+    16,
+    17,
+    19
+  ],
+  "intro_pages": 2,
+  "conclusion_pages": 3,
+  "sources": 23,
+  "body_starts": {
+    "ВСТУП": 4,
+    "1. ТЕОРЕТИЧНІ ЗАСАДИ АНАЛІЗУ ФОНДОВОГО РИНКУ ТА ОБРОБКИ ВЕЛИКИХ ДАНИХ": 6,
+    "2. ПРОЄКТУВАННЯ СИСТЕМИ ТА МЕТОДИКИ ЕКСПЕРИМЕНТУ": 22,
+    "3. ПРОГРАМНА РЕАЛІЗАЦІЯ ТА ЕКСПЕРИМЕНТАЛЬНЕ ДОСЛІДЖЕННЯ": 39,
+    "ЗАГАЛЬНІ ВИСНОВКИ": 58,
+    "СПИСОК ВИКОРИСТАНИХ ДЖЕРЕЛ": 61,
+    "ДОДАТОК А. ФРАГМЕНТИ ПРОГРАМНОЇ РЕАЛІЗАЦІЇ": 64
+  },
+  "visual_review": "Reviewed all 64 final Poppler-rendered pages, including native TOC, captions, complete tables, figures, references and appendix."
+}

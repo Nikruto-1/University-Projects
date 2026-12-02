@@ -1,0 +1,328 @@
+{
+  "source": "https://www.kaggle.com/api/v1/datasets/download/darkmatternet/s-and-p-500-stocks-25-years-of-data-updated-daily?datasetVersionNumber=246",
+  "source_sha256": "6a843878cce448377b8145c3b93fdfb8cacd704c5b1e667375bfb35df0915f74",
+  "archive_period": [
+    "2000-01-03",
+    "2026-11-30"
+  ],
+  "raw_rows": 2966775,
+  "clean_rows": 2966774,
+  "symbols": 503,
+  "missing": {
+    "date": 0,
+    "open": 0,
+    "high": 0,
+    "low": 0,
+    "close": 0,
+    "volume": 0,
+    "symbol": 0
+  },
+  "duplicate_keys": 0,
+  "invalid_ohlcv_rows": 1,
+  "removed_rows": 1,
+  "rounding_only_preserved": 3968,
+  "ohlc_relative_tolerance": 1e-08,
+  "feature_rows": 2956097,
+  "features": [
+    "return_1",
+    "return_5",
+    "return_10",
+    "return_20",
+    "volatility_5",
+    "volatility_20",
+    "ma_gap_5",
+    "ma_gap_20",
+    "intraday_return",
+    "daily_range",
+    "volume_ratio_20"
+  ],
+  "etl_seconds": 11.543590900000709,
+  "csv_bytes": 293370852,
+  "parquet_bytes": 108145253,
+  "query_timings": {
+    "csv": {
+      "median_ms": 542.8461000010429,
+      "p95_ms": 573.2265599992388,
+      "runs": [
+        526.4072999998461,
+        529.4613000005484,
+        541.8442000009236,
+        542.8461000010429,
+        560.0379999996221,
+        578.8787999990745,
+        544.6707000010065
+      ]
+    },
+    "parquet": {
+      "median_ms": 9.899399999994785,
+      "p95_ms": 10.10842999930901,
+      "runs": [
+        9.626899998693261,
+        9.934199999406701,
+        9.777400002349168,
+        9.899399999994785,
+        10.183099999267142,
+        9.901999997964595,
+        9.897600000840612
+      ]
+    }
+  },
+  "folds": [
+    {
+      "year": 2020,
+      "role": "development",
+      "train_rows": 590945,
+      "test_rows": 122118,
+      "train_start": "2015-01-02",
+      "train_last_feature_date": "2019-12-30",
+      "train_last_target_date": "2019-12-31",
+      "test_start": "2020-01-02",
+      "test_end": "2020-12-30",
+      "models": {
+        "baseline": {
+          "accuracy": 0.5211516729720435,
+          "balanced_accuracy": 0.5,
+          "roc_auc": 0.5,
+          "brier": 0.24958428466037272,
+          "log_loss": 0.6923156408259963,
+          "confusion": [
+            [
+              0,
+              58476
+            ],
+            [
+              0,
+              63642
+            ]
+          ],
+          "rows": 122118,
+          "up_rate": 0.5211516729720435,
+          "fit_predict_seconds": 5.2600000344682485e-05
+        },
+        "logistic": {
+          "accuracy": 0.5269820992810232,
+          "balanced_accuracy": 0.5086629653756627,
+          "roc_auc": 0.5212771738185872,
+          "brier": 0.2493098771126665,
+          "log_loss": 0.6917768192861006,
+          "confusion": [
+            [
+              4422,
+              54054
+            ],
+            [
+              3710,
+              59932
+            ]
+          ],
+          "rows": 122118,
+          "up_rate": 0.5211516729720435,
+          "fit_predict_seconds": 0.5722185999984504
+        },
+        "forest": {
+          "accuracy": 0.5215119802158568,
+          "balanced_accuracy": 0.5031046097348888,
+          "roc_auc": 0.5093999888043884,
+          "brier": 0.24966175222051398,
+          "log_loss": 0.692476558982218,
+          "confusion": [
+            [
+              3975,
+              54501
+            ],
+            [
+              3931,
+              59711
+            ]
+          ],
+          "rows": 122118,
+          "up_rate": 0.5211516729720435,
+          "fit_predict_seconds": 54.41770130000077
+        }
+      }
+    },
+    {
+      "year": 2022,
+      "role": "development",
+      "train_rows": 604235,
+      "test_rows": 123219,
+      "train_start": "2017-01-03",
+      "train_last_feature_date": "2021-12-30",
+      "train_last_target_date": "2021-12-31",
+      "test_start": "2022-01-03",
+      "test_end": "2022-12-29",
+      "models": {
+        "baseline": {
+          "accuracy": 0.4916287260893206,
+          "balanced_accuracy": 0.5,
+          "roc_auc": 0.5,
+          "brier": 0.25145370512831466,
+          "log_loss": 0.6960594266577027,
+          "confusion": [
+            [
+              0,
+              62641
+            ],
+            [
+              0,
+              60578
+            ]
+          ],
+          "rows": 123219,
+          "up_rate": 0.4916287260893206,
+          "fit_predict_seconds": 0.0003934999986086041
+        },
+        "logistic": {
+          "accuracy": 0.4923672485574465,
+          "balanced_accuracy": 0.4997309239163604,
+          "roc_auc": 0.48708670418709343,
+          "brier": 0.2524997264312174,
+          "log_loss": 0.6981807853418258,
+          "confusion": [
+            [
+              3753,
+              58888
+            ],
+            [
+              3662,
+              56916
+            ]
+          ],
+          "rows": 123219,
+          "up_rate": 0.4916287260893206,
+          "fit_predict_seconds": 0.7705741999998281
+        },
+        "forest": {
+          "accuracy": 0.4939741435979841,
+          "balanced_accuracy": 0.5010626350173659,
+          "roc_auc": 0.4943930421787491,
+          "brier": 0.2519811107249836,
+          "log_loss": 0.6971268359666613,
+          "confusion": [
+            [
+              4866,
+              57775
+            ],
+            [
+              4577,
+              56001
+            ]
+          ],
+          "rows": 123219,
+          "up_rate": 0.4916287260893206,
+          "fit_predict_seconds": 58.50676519999979
+        }
+      }
+    },
+    {
+      "year": 2025,
+      "role": "test",
+      "train_rows": 618200,
+      "test_rows": 124228,
+      "train_start": "2020-01-02",
+      "train_last_feature_date": "2024-12-30",
+      "train_last_target_date": "2024-12-31",
+      "test_start": "2025-01-02",
+      "test_end": "2025-12-30",
+      "models": {
+        "baseline": {
+          "accuracy": 0.521685932317996,
+          "balanced_accuracy": 0.5,
+          "roc_auc": 0.5,
+          "brier": 0.249544694852727,
+          "log_loss": 0.6922363190547571,
+          "confusion": [
+            [
+              0,
+              59420
+            ],
+            [
+              0,
+              64808
+            ]
+          ],
+          "rows": 124228,
+          "up_rate": 0.521685932317996,
+          "fit_predict_seconds": 0.0003719000014825724
+        },
+        "logistic": {
+          "accuracy": 0.5239076536690601,
+          "balanced_accuracy": 0.505184425145663,
+          "roc_auc": 0.5144540408431568,
+          "brier": 0.2493687411372047,
+          "log_loss": 0.6918898616930212,
+          "confusion": [
+            [
+              4367,
+              55053
+            ],
+            [
+              4091,
+              60717
+            ]
+          ],
+          "rows": 124228,
+          "up_rate": 0.521685932317996,
+          "fit_predict_seconds": 0.8128461000014795
+        },
+        "forest": {
+          "accuracy": 0.5228692404288888,
+          "balanced_accuracy": 0.5046103237770905,
+          "roc_auc": 0.510842758493192,
+          "brier": 0.249291846478049,
+          "log_loss": 0.6917276380965895,
+          "confusion": [
+            [
+              4969,
+              54451
+            ],
+            [
+              4822,
+              59986
+            ]
+          ],
+          "rows": 124228,
+          "up_rate": 0.521685932317996,
+          "fit_predict_seconds": 61.12257590000081
+        }
+      }
+    }
+  ],
+  "bootstrap": {
+    "logistic": {
+      "daily_macro_accuracy_delta": 0.0022234388294015165,
+      "ci95": [
+        -0.0035987199185067123,
+        0.009000170247431844
+      ],
+      "block_sessions": 5,
+      "repetitions": 1000
+    },
+    "forest": {
+      "daily_macro_accuracy_delta": 0.0011843979244112659,
+      "ci95": [
+        -0.005599334193620701,
+        0.007599783333056976
+      ],
+      "block_sessions": 5,
+      "repetitions": 1000
+    }
+  },
+  "test_year": 2025,
+  "dataset_version": 246,
+  "training_window_years": 5,
+  "environment": {
+    "python": "3.12.16",
+    "cpu": "Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",
+    "logical_cpus": 8,
+    "duckdb": "2.0.1"
+  },
+  "limitations": [
+    "Pinned Kaggle snapshot v246, not live quotes",
+    "Current membership introduces survivorship bias",
+    "Corporate-action adjustment not independently verified; not point-in-time prices",
+    "Single-node parallel processing, not a distributed cluster",
+    "No investment recommendations or profit claims",
+    "No hyperparameter selection on the 2025 test set"
+  ]
+}

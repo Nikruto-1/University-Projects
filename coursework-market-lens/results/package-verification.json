@@ -1,0 +1,16 @@
+{
+  "prepared_archive": {
+    "file": "Market_Lens_Prepared.zip",
+    "files": 91,
+    "bytes": 482072315,
+    "sha256": "9ceb8d9af90c61e58551a646305901a6d71ca945a1aa2f7a12e358b376607f26"
+  },
+  "crc_check": "all entries valid",
+  "personal_env_included": false,
+  "extracted_copy_port": 5093,
+  "extracted_copy_historical_checks": 71,
+  "without_finnhub_key": true,
+  "historical_mode": "passed",
+  "live_mode": "shows optional setup when no key",
+  "runtime": "project Python 3.12 environment; fresh package installation on another machine not exercised"
+}

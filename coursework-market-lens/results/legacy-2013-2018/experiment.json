@@ -1,0 +1,321 @@
+{
+  "source": "https://raw.githubusercontent.com/plotly/datasets/master/all_stocks_5yr.csv",
+  "source_sha256": "6aea253cd19de60b568143991aaf1fa482456565c389205658d236e595e716cf",
+  "archive_period": [
+    "2013-02-08",
+    "2018-02-07"
+  ],
+  "raw_rows": 619040,
+  "clean_rows": 619017,
+  "symbols": 505,
+  "missing": {
+    "date": 0,
+    "open": 11,
+    "high": 8,
+    "low": 8,
+    "close": 0,
+    "volume": 0,
+    "symbol": 0
+  },
+  "duplicate_keys": 0,
+  "invalid_ohlcv_rows": 12,
+  "removed_rows": 23,
+  "feature_rows": 608917,
+  "features": [
+    "return_1",
+    "return_5",
+    "return_10",
+    "return_20",
+    "volatility_5",
+    "volatility_20",
+    "ma_gap_5",
+    "ma_gap_20",
+    "intraday_return",
+    "daily_range",
+    "volume_ratio_20"
+  ],
+  "etl_seconds": 6.55405410000094,
+  "csv_bytes": 30198658,
+  "parquet_bytes": 11607712,
+  "query_timings": {
+    "csv": {
+      "median_ms": 220.3181000004406,
+      "p95_ms": 241.06813999933365,
+      "runs": [
+        233.19229999833624,
+        229.5376000001852,
+        220.3181000004406,
+        212.3552999983076,
+        244.44349999976112,
+        194.9416999996174,
+        196.3869999999588
+      ]
+    },
+    "parquet": {
+      "median_ms": 7.1339999994961545,
+      "p95_ms": 7.950260000870912,
+      "runs": [
+        7.1339999994961545,
+        7.561200000054669,
+        7.1050999977160245,
+        7.136500000342494,
+        8.117000001220731,
+        6.974699997954303,
+        7.0613999996567145
+      ]
+    }
+  },
+  "folds": [
+    {
+      "year": 2015,
+      "role": "development",
+      "train_rows": 220579,
+      "test_rows": 123078,
+      "train_last_feature_date": "2014-12-30",
+      "train_last_target_date": "2014-12-31",
+      "test_start": "2015-01-02",
+      "test_end": "2015-12-30",
+      "models": {
+        "baseline": {
+          "accuracy": 0.5016412356391882,
+          "balanced_accuracy": 0.5,
+          "roc_auc": 0.5,
+          "brier": 0.2505389268080258,
+          "log_loss": 0.6942264422718184,
+          "confusion": [
+            [
+              0,
+              61337
+            ],
+            [
+              0,
+              61741
+            ]
+          ],
+          "rows": 123078,
+          "up_rate": 0.5016412356391882,
+          "fit_predict_seconds": 4.999999873689376e-05
+        },
+        "logistic": {
+          "accuracy": 0.5086124246412844,
+          "balanced_accuracy": 0.5072139623263409,
+          "roc_auc": 0.5027747977520163,
+          "brier": 0.2514126879362563,
+          "log_loss": 0.6960405490712323,
+          "confusion": [
+            [
+              4979,
+              56358
+            ],
+            [
+              4121,
+              57620
+            ]
+          ],
+          "rows": 123078,
+          "up_rate": 0.5016412356391882,
+          "fit_predict_seconds": 0.34906430000046385
+        },
+        "forest": {
+          "accuracy": 0.5079055558263865,
+          "balanced_accuracy": 0.506663879607827,
+          "roc_auc": 0.5137924444319267,
+          "brier": 0.2510007158488972,
+          "log_loss": 0.6951729591686446,
+          "confusion": [
+            [
+              7875,
+              53462
+            ],
+            [
+              7104,
+              54637
+            ]
+          ],
+          "rows": 123078,
+          "up_rate": 0.5016412356391882,
+          "fit_predict_seconds": 17.584823299999698
+        }
+      }
+    },
+    {
+      "year": 2016,
+      "role": "development",
+      "train_rows": 344145,
+      "test_rows": 124738,
+      "train_last_feature_date": "2015-12-30",
+      "train_last_target_date": "2015-12-31",
+      "test_start": "2016-01-04",
+      "test_end": "2016-12-29",
+      "models": {
+        "baseline": {
+          "accuracy": 0.5246757203097693,
+          "balanced_accuracy": 0.5,
+          "roc_auc": 0.5,
+          "brier": 0.24945813630295685,
+          "log_loss": 0.6920631586972963,
+          "confusion": [
+            [
+              0,
+              59291
+            ],
+            [
+              0,
+              65447
+            ]
+          ],
+          "rows": 124738,
+          "up_rate": 0.5246757203097693,
+          "fit_predict_seconds": 0.002816999996866798
+        },
+        "logistic": {
+          "accuracy": 0.5228238387660537,
+          "balanced_accuracy": 0.5070692319630692,
+          "roc_auc": 0.515433098782567,
+          "brier": 0.24946095647957778,
+          "log_loss": 0.6920778430934534,
+          "confusion": [
+            [
+              11137,
+              48154
+            ],
+            [
+              11368,
+              54079
+            ]
+          ],
+          "rows": 124738,
+          "up_rate": 0.5246757203097693,
+          "fit_predict_seconds": 0.38531289999809815
+        },
+        "forest": {
+          "accuracy": 0.5284997354454938,
+          "balanced_accuracy": 0.5172858558456819,
+          "roc_auc": 0.5295056618199545,
+          "brier": 0.2490123911588737,
+          "log_loss": 0.6911806180359903,
+          "confusion": [
+            [
+              17198,
+              42093
+            ],
+            [
+              16721,
+              48726
+            ]
+          ],
+          "rows": 124738,
+          "up_rate": 0.5246757203097693,
+          "fit_predict_seconds": 28.74318990000029
+        }
+      }
+    },
+    {
+      "year": 2017,
+      "role": "test",
+      "train_rows": 469378,
+      "test_rows": 125409,
+      "train_last_feature_date": "2016-12-29",
+      "train_last_target_date": "2016-12-30",
+      "test_start": "2017-01-03",
+      "test_end": "2017-12-28",
+      "models": {
+        "baseline": {
+          "accuracy": 0.5274980264574313,
+          "balanced_accuracy": 0.5,
+          "roc_auc": 0.5,
+          "brier": 0.2493288003053531,
+          "log_loss": 0.6918043315796409,
+          "confusion": [
+            [
+              0,
+              59256
+            ],
+            [
+              0,
+              66153
+            ]
+          ],
+          "rows": 125409,
+          "up_rate": 0.5274980264574313,
+          "fit_predict_seconds": 0.0016609999984211754
+        },
+        "logistic": {
+          "accuracy": 0.5243961757130668,
+          "balanced_accuracy": 0.5016537850933668,
+          "roc_auc": 0.5056084020859866,
+          "brier": 0.2494969269100865,
+          "log_loss": 0.6921441231690544,
+          "confusion": [
+            [
+              5222,
+              54034
+            ],
+            [
+              5611,
+              60542
+            ]
+          ],
+          "rows": 125409,
+          "up_rate": 0.5274980264574313,
+          "fit_predict_seconds": 0.6324259000029997
+        },
+        "forest": {
+          "accuracy": 0.520688307856693,
+          "balanced_accuracy": 0.5091472401934671,
+          "roc_auc": 0.5143147162128429,
+          "brier": 0.249451770906975,
+          "log_loss": 0.6920520775718702,
+          "confusion": [
+            [
+              17735,
+              41521
+            ],
+            [
+              18589,
+              47564
+            ]
+          ],
+          "rows": 125409,
+          "up_rate": 0.5274980264574313,
+          "fit_predict_seconds": 42.48304800000187
+        }
+      }
+    }
+  ],
+  "bootstrap": {
+    "logistic": {
+      "daily_macro_accuracy_delta": -0.0030840046781398832,
+      "ci95": [
+        -0.008019218758695353,
+        0.001344782892031525
+      ],
+      "block_sessions": 5,
+      "repetitions": 1000
+    },
+    "forest": {
+      "daily_macro_accuracy_delta": -0.0067786308117280545,
+      "ci95": [
+        -0.021100856762056894,
+        0.006455014254577485
+      ],
+      "block_sessions": 5,
+      "repetitions": 1000
+    }
+  },
+  "test_year": 2017,
+  "environment": {
+    "python": "3.12.16",
+    "cpu": "Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",
+    "logical_cpus": 8,
+    "duckdb": "2.0.1"
+  },
+  "limitations": [
+    "Historical archive, not current quotes",
+    "Snapshot membership introduces survivorship bias",
+    "Corporate-action adjustment not independently verified",
+    "Single-node parallel processing, not a distributed cluster",
+    "No investment recommendations or profit claims",
+    "No hyperparameter selection on the 2017 test set"
+  ]
+}

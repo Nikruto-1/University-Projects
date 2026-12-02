@@ -1,0 +1,30 @@
+{
+  "passed": 23,
+  "checks": [
+    "symbols normalized and deduplicated",
+    "bad symbol rejected",
+    "bad symbol rejected",
+    "bad symbol rejected",
+    "provider event mapping",
+    "invalid event rejected",
+    "invalid event rejected",
+    "invalid event rejected",
+    "invalid event rejected",
+    "invalid event rejected",
+    "missing event rejected",
+    "single shared upstream",
+    "subscriptions multiplexed",
+    "client A receives only AAPL",
+    "client B receives only MSFT",
+    "disconnect releases clients",
+    "missing-key status",
+    "missing key rejected",
+    "server auth header",
+    "key absent from REST URL",
+    "REST snapshot normalized",
+    "key never serialized",
+    "snapshot cache"
+  ],
+  "provider_live_test": false,
+  "note": "Synthetic contract fixtures; actual Finnhub authentication and live trades require the user key."
+}
