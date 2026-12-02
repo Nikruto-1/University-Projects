@@ -5,7 +5,7 @@ from pypdf import PdfReader
 from docx import Document
 from PIL import Image,ImageDraw
 
-ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'deliverables';RESULTS=ROOT/'results';stem='Kursova_Market_Lens_Kosmachevskyi_Formatted'
+ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'deliverables';RESULTS=ROOT/'results';stem='Kursova_Market_Lens_Kosmachevskyi_Formatted_Corrected'
 r=PdfReader(OUT/(stem+'.pdf'));doc=Document(OUT/(stem+'.docx'));build=json.loads((OUT/'report-build.json').read_text('utf-8'))
 norm=lambda s:re.sub(r'\s+',' ',s).strip()
 texts=[norm(p.extract_text()) for p in r.pages];checks=[]
@@ -57,13 +57,12 @@ check('listing syntax highlighting',len({str(run.font.color.rgb) for run in code
 check('listing quarter-point rules',xml.count('w:sz="2"')>=4)
 report={'passed':len(checks),'checks':checks,'pages':len(r.pages),'main_pages':sum(lengths),'chapter_pages':lengths,'intro_pages':starts[chapters[0]]-starts['ВСТУП'],'conclusion_pages':starts[refs]-starts[conclusion],'sources':len(build['sources']),'body_starts':starts,'visual_review':'Final PDF pages rendered with Poppler; reviewed separately.'}
 (RESULTS/'report-verification.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),'utf-8')
-pages=sorted((RESULTS/'rendered').glob('revised-*.png'))
+pages=sorted((RESULTS/'rendered').glob('corrected-*.png'))
 check('all final pages rendered',len(pages)==len(r.pages))
 for start in range(0,len(pages),4):
  ims=[Image.open(p).convert('RGB') for p in pages[start:start+4]];w,h=ims[0].size
  sheet=Image.new('RGB',(w*2,(h+24)*2),'#ddd');draw=ImageDraw.Draw(sheet)
  for j,im in enumerate(ims):
   x=(j%2)*w;y=(j//2)*(h+24);sheet.paste(im,(x,y+24));draw.text((x+8,y+5),str(start+j+1),fill='black')
- sheet.save(RESULTS/'rendered'/f'revised-review-{start//4+1:02}.jpg',quality=90)
+ sheet.save(RESULTS/'rendered'/f'corrected-review-{start//4+1:02}.jpg',quality=90)
 print(json.dumps({k:v for k,v in report.items() if k in ['passed','pages','main_pages','chapter_pages','intro_pages','conclusion_pages','sources']},ensure_ascii=False))
-

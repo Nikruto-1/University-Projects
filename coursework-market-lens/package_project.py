@@ -2,7 +2,7 @@
 from pathlib import Path
 from zipfile import ZipFile,ZIP_DEFLATED
 import json,hashlib,sys
-ROOT=Path(__file__).resolve().parent;OUT=ROOT/'deliverables';stem='Kursova_Market_Lens_Kosmachevskyi_Formatted'
+ROOT=Path(__file__).resolve().parent;OUT=ROOT/'deliverables';stem='Kursova_Market_Lens_Kosmachevskyi_Formatted_Corrected'
 documents=[OUT/(stem+ext) for ext in ['.docx','.pdf','.rtf']]
 code=[p for p in ROOT.iterdir() if p.is_file() and (p.suffix in ['.py','.md','.cmd'] or p.name in ['requirements.txt','.gitignore','.env.example'])]
 code += [p for d in ['web','report'] for p in (ROOT/d).rglob('*') if p.is_file() and '__pycache__' not in p.parts]

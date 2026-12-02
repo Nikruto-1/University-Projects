@@ -85,5 +85,4 @@ python -m venv .venv
 
 Локальний `Market_Lens_Prepared.zip` містить підготовлені Parquet та моделі для перенесення без повторного навчання; через розмір він не входить до GitHub. На іншому Windows-комп’ютері потрібен Python 3.12: `SETUP_MARKET_LENS.cmd` встановить залежності й використає готові дані.
 
-Актуальна виправлена версія: [Word](deliverables/Kursova_Market_Lens_Kosmachevskyi_Formatted.docx), [PDF](deliverables/Kursova_Market_Lens_Kosmachevskyi_Formatted.pdf). Лістинги А.1 та А.2 оформлені Courier New 10, з одинарним інтервалом, підсвічуванням і лініями 0,25 пт.
-
+Актуальна виправлена версія: [Word](deliverables/Kursova_Market_Lens_Kosmachevskyi_Formatted_Corrected.docx), [PDF](deliverables/Kursova_Market_Lens_Kosmachevskyi_Formatted_Corrected.pdf). Лістинги А.1 та А.2 оформлені Courier New 10, з одинарним інтервалом, підсвічуванням і лініями 0,25 пт.

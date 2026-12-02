@@ -184,6 +184,6 @@ for filename,name,num,title in [('pipeline.py','build_features','А.1','Форм
    run=p.add_run(line[pos:end]);run.font.name='Courier New';run.font.size=Pt(10);run.font.color.rgb=RGBColor.from_string(color);pos=end
  rule(p,'bottom');p.paragraph_format.space_after=Pt(21)
 para('Для історичної перевірки запускається verify.py; контракт живого адаптера перевіряє verify_live.py. Підсумки збережено у results/verification.json і results/live-verification.json. Окремий файл live-provider-verification.json відрізняє реальне зовнішнє підключення від ізольованих контрактних тестів.')
-doc.save(OUT/'Kursova_Market_Lens_Kosmachevskyi_Formatted.docx')
+doc.save(OUT/'Kursova_Market_Lens_Kosmachevskyi_Formatted_Corrected.docx')
 (OUT/'report-build.json').write_text(json.dumps({'sources':used,'exhibits':exhibits,'tokens':tokens},ensure_ascii=False,indent=2),'utf-8')
 print('Saved DOCX; sources:',len(used),'exhibits:',len(exhibits))
