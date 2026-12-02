@@ -14,7 +14,6 @@
 | 06 | Візуальний аналіз міжнародної торгівлі — варіант 9 | C#, .NET 10, ASP.NET Core, D3.js, World Bank WDI/WITS | [06-trade-visual-analytics](06-trade-visual-analytics/) |
 | М01 | Аналіз вимірювань IoT-сенсорів | C#, .NET 10, ASP.NET Core, DuckDB SQL, Parquet/ZSTD, Parallel.For, HTML, CSS, JavaScript, SVG | [module-01-iot-sensor-analytics](module-01-iot-sensor-analytics/) |
 | М02 | MapReduce та OLAP рейтингів магазинів — варіант 9 | C#, .NET 10, ASP.NET Core, DuckDB SQL, Parallel.For | [module-02-store-rating-analytics](module-02-store-rating-analytics/) |
-
 | КР | Аналіз і прогнозування динаміки фондового ринку — Market Lens | Python, FastAPI, DuckDB, Parquet/ZSTD, scikit-learn, Finnhub REST/WebSocket | [coursework-market-lens](coursework-market-lens/) |
 
 [Предмет на платформі](https://masters-hub-nikruto.vercel.app/#/courses/big-data-processing) · [University Projects](https://github.com/Nikruto-1/University-Projects/tree/main)
