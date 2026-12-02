@@ -1,13 +1,13 @@
 {
-  "passed": 27,
+  "passed": 37,
   "checks": [
     "unique body start ВСТУП",
-    "unique body start 1. ТЕОРЕТИЧНІ ЗАСАДИ АНАЛІЗУ ФОНДОВОГО РИНКУ ТА ОБРОБКИ ВЕЛИКИХ ДАНИХ",
-    "unique body start 2. ПРОЄКТУВАННЯ СИСТЕМИ ТА МЕТОДИКИ ЕКСПЕРИМЕНТУ",
-    "unique body start 3. ПРОГРАМНА РЕАЛІЗАЦІЯ ТА ЕКСПЕРИМЕНТАЛЬНЕ ДОСЛІДЖЕННЯ",
+    "unique body start 1 ТЕОРЕТИЧНІ ЗАСАДИ АНАЛІЗУ ФОНДОВОГО РИНКУ ТА ОБРОБКИ ВЕЛИКИХ ДАНИХ",
+    "unique body start 2 ПРОЄКТУВАННЯ СИСТЕМИ ТА МЕТОДИКИ ЕКСПЕРИМЕНТУ",
+    "unique body start 3 ПРОГРАМНА РЕАЛІЗАЦІЯ ТА ЕКСПЕРИМЕНТАЛЬНЕ ДОСЛІДЖЕННЯ",
     "unique body start ЗАГАЛЬНІ ВИСНОВКИ",
     "unique body start СПИСОК ВИКОРИСТАНИХ ДЖЕРЕЛ",
-    "unique body start ДОДАТОК А. ФРАГМЕНТИ ПРОГРАМНОЇ РЕАЛІЗАЦІЇ",
+    "unique body start ДОДАТОК А\nФрагменти програмної реалізації",
     "main part 50–60 pages",
     "each chapter at least 15 pages",
     "introduction 2–3 pages",
@@ -27,12 +27,22 @@
     "table numbering starts chapter.0 for 3",
     "figure numbering starts chapter.0 for 2",
     "figure numbering starts chapter.0 for 3",
-    "RTF signature"
+    "RTF signature",
+    "full institute name",
+    "correct supervisor",
+    "no grade field",
+    "listing caption А.1",
+    "listing body reference А.1",
+    "listing caption А.2",
+    "listing body reference А.2",
+    "listings Courier New 10",
+    "listing syntax highlighting",
+    "listing quarter-point rules"
   ],
-  "pages": 64,
-  "main_pages": 52,
+  "pages": 66,
+  "main_pages": 53,
   "chapter_pages": [
-    16,
+    17,
     17,
     19
   ],
@@ -41,12 +51,12 @@
   "sources": 23,
   "body_starts": {
     "ВСТУП": 4,
-    "1. ТЕОРЕТИЧНІ ЗАСАДИ АНАЛІЗУ ФОНДОВОГО РИНКУ ТА ОБРОБКИ ВЕЛИКИХ ДАНИХ": 6,
-    "2. ПРОЄКТУВАННЯ СИСТЕМИ ТА МЕТОДИКИ ЕКСПЕРИМЕНТУ": 22,
-    "3. ПРОГРАМНА РЕАЛІЗАЦІЯ ТА ЕКСПЕРИМЕНТАЛЬНЕ ДОСЛІДЖЕННЯ": 39,
-    "ЗАГАЛЬНІ ВИСНОВКИ": 58,
-    "СПИСОК ВИКОРИСТАНИХ ДЖЕРЕЛ": 61,
-    "ДОДАТОК А. ФРАГМЕНТИ ПРОГРАМНОЇ РЕАЛІЗАЦІЇ": 64
+    "1 ТЕОРЕТИЧНІ ЗАСАДИ АНАЛІЗУ ФОНДОВОГО РИНКУ ТА ОБРОБКИ ВЕЛИКИХ ДАНИХ": 6,
+    "2 ПРОЄКТУВАННЯ СИСТЕМИ ТА МЕТОДИКИ ЕКСПЕРИМЕНТУ": 23,
+    "3 ПРОГРАМНА РЕАЛІЗАЦІЯ ТА ЕКСПЕРИМЕНТАЛЬНЕ ДОСЛІДЖЕННЯ": 40,
+    "ЗАГАЛЬНІ ВИСНОВКИ": 59,
+    "СПИСОК ВИКОРИСТАНИХ ДЖЕРЕЛ": 62,
+    "ДОДАТОК А\nФрагменти програмної реалізації": 65
   },
-  "visual_review": "Reviewed all 64 final Poppler-rendered pages, including native TOC, captions, complete tables, figures, references and appendix."
+  "visual_review": "Final PDF pages rendered with Poppler; reviewed separately."
 }

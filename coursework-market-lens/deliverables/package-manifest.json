@@ -2,19 +2,19 @@
   {
     "file": "Market_Lens_Documents.zip",
     "files": 5,
-    "bytes": 6032307,
-    "sha256": "f08ec4c501ac5dfba52a08240f2a0ffcb4f3326a7bddf88cf129cce8ef112a9e"
+    "bytes": 6066958,
+    "sha256": "184b80646dcfd0c35bbf4761fdf8e610fcbd6f4e0c0c6f17a49dfb55b09806df"
   },
   {
     "file": "Market_Lens_Source.zip",
-    "files": 57,
-    "bytes": 6589088,
-    "sha256": "608bf94e34527be9070c20e4d3593d1f5a14aa1e3380e3634e964604ae9e5a66"
+    "files": 60,
+    "bytes": 6624783,
+    "sha256": "2322d86bc4368758f99183627cbf970cc38975a0c61714a18d8e4a93e40dae8e"
   },
   {
     "file": "Market_Lens_Prepared.zip",
-    "files": 91,
-    "bytes": 482072315,
-    "sha256": "9ceb8d9af90c61e58551a646305901a6d71ca945a1aa2f7a12e358b376607f26"
+    "files": 94,
+    "bytes": 482110512,
+    "sha256": "22958c7344a5bf2dd29e5663e866fb48c1e8857c03f8a7f84811ddbfa7b12f68"
   }
 ]
