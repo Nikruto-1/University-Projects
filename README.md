@@ -15,9 +15,13 @@
 | М01 | Аналіз вимірювань IoT-сенсорів | C#, .NET 10, ASP.NET Core, DuckDB SQL, Parquet/ZSTD, Parallel.For, HTML, CSS, JavaScript, SVG | [module-01-iot-sensor-analytics](module-01-iot-sensor-analytics/) |
 | М02 | MapReduce та OLAP рейтингів магазинів — варіант 9 | C#, .NET 10, ASP.NET Core, DuckDB SQL, Parallel.For | [module-02-store-rating-analytics](module-02-store-rating-analytics/) |
 
+| КР | Аналіз і прогнозування динаміки фондового ринку — Market Lens | Python, FastAPI, DuckDB, Parquet/ZSTD, scikit-learn, Finnhub REST/WebSocket | [coursework-market-lens](coursework-market-lens/) |
+
 [Предмет на платформі](https://masters-hub-nikruto.vercel.app/#/courses/big-data-processing) · [University Projects](https://github.com/Nikruto-1/University-Projects/tree/main)
 
 Виконав **Микола Космачевський**.
 
 
 Роботи 01–06 і модулі 01–02 мають активні вебреалізації на платформі. Повний код і [готові звіти](reports/) зберігаються в цій гілці.
+
+Курсова Market Lens: [Word](coursework-market-lens/deliverables/Kursova_Market_Lens_Kosmachevskyi.docx), [PDF](coursework-market-lens/deliverables/Kursova_Market_Lens_Kosmachevskyi.pdf), [документи з RTF](coursework-market-lens/deliverables/Market_Lens_Documents.zip), [інструкція для захисту](coursework-market-lens/DEFENSE.md). Застосунок запускається локально; командами відновлюється зафіксований набір Kaggle v246. Ключ Finnhub зберігається окремо й у Git не входить.
