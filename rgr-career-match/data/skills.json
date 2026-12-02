@@ -1,0 +1,249 @@
+[
+  {
+    "id": "csharp",
+    "label": "C#",
+    "aliases": [
+      "c#",
+      "csharp",
+      "сі шарп"
+    ],
+    "url": "https://learn.microsoft.com/en-us/dotnet/csharp/",
+    "exercise": "Реалізувати консольний аналізатор вакансій з колекціями та LINQ."
+  },
+  {
+    "id": "dotnet",
+    "label": ".NET",
+    "aliases": [
+      ".net",
+      "dotnet"
+    ],
+    "url": "https://learn.microsoft.com/en-us/dotnet/",
+    "exercise": "Створити й запустити .NET-проєкт, налаштувати конфігурацію."
+  },
+  {
+    "id": "aspnet",
+    "label": "ASP.NET Core",
+    "aliases": [
+      "asp.net core",
+      "asp.net",
+      "aspnet",
+      "asp net core",
+      "aspnet core"
+    ],
+    "url": "https://learn.microsoft.com/en-us/aspnet/core/",
+    "exercise": "Побудувати HTTP API з валідацією та обробкою помилок."
+  },
+  {
+    "id": "sql",
+    "label": "SQL",
+    "aliases": [
+      "sql",
+      "postgresql",
+      "mssql"
+    ],
+    "url": "https://learn.microsoft.com/en-us/training/paths/get-started-querying-with-transact-sql/",
+    "exercise": "Написати JOIN, GROUP BY та перевірити план запиту."
+  },
+  {
+    "id": "efcore",
+    "label": "EF Core",
+    "aliases": [
+      "ef core",
+      "entity framework",
+      "efcore",
+      "entity framework core",
+      "entityframework core",
+      "entityframework",
+      "ef-core"
+    ],
+    "url": "https://learn.microsoft.com/en-us/ef/core/",
+    "exercise": "Створити модель, міграцію та запит із проєкцією."
+  },
+  {
+    "id": "git",
+    "label": "Git",
+    "aliases": [
+      "git"
+    ],
+    "url": "https://git-scm.com/book/en/v2",
+    "exercise": "Виконати гілку, коміт, злиття та розв’язати навчальний конфлікт."
+  },
+  {
+    "id": "docker",
+    "label": "Docker",
+    "aliases": [
+      "docker"
+    ],
+    "url": "https://docs.docker.com/get-started/",
+    "exercise": "Контейнеризувати API та перевірити запуск із налаштуваннями."
+  },
+  {
+    "id": "testing",
+    "label": "Тестування",
+    "aliases": [
+      "testing",
+      "тести",
+      "тестування",
+      "тестів",
+      "xunit",
+      "nunit",
+      "unit tests",
+      "unit testing",
+      "integration tests",
+      "integration testing",
+      "automated tests",
+      "automated testing",
+      "tests",
+      "модульні тести",
+      "інтеграційні тести"
+    ],
+    "url": "https://learn.microsoft.com/en-us/dotnet/core/testing/",
+    "exercise": "Покрити бізнес-правила й помилкові запити автоматичними тестами."
+  },
+  {
+    "id": "react",
+    "label": "React",
+    "aliases": [
+      "react"
+    ],
+    "url": "https://react.dev/learn",
+    "exercise": "Створити список вакансій із фільтрами та станом."
+  },
+  {
+    "id": "angular",
+    "label": "Angular",
+    "aliases": [
+      "angular"
+    ],
+    "url": "https://angular.dev/tutorials",
+    "exercise": "Створити компоненти та форму пошуку вакансій."
+  },
+  {
+    "id": "typescript",
+    "label": "TypeScript",
+    "aliases": [
+      "typescript",
+      "type script"
+    ],
+    "url": "https://www.typescriptlang.org/docs/",
+    "exercise": "Описати типи запитів та відповідей API без any."
+  },
+  {
+    "id": "blazor",
+    "label": "Blazor",
+    "aliases": [
+      "blazor"
+    ],
+    "url": "https://learn.microsoft.com/en-us/aspnet/core/blazor/",
+    "exercise": "Побудувати компонент форми з валідацією введення."
+  },
+  {
+    "id": "wpf",
+    "label": "WPF",
+    "aliases": [
+      "wpf",
+      "mvvm"
+    ],
+    "url": "https://learn.microsoft.com/en-us/dotnet/desktop/wpf/",
+    "exercise": "Створити MVVM-вікно зі зв’язуванням колекції."
+  },
+  {
+    "id": "unity",
+    "label": "Unity",
+    "aliases": [
+      "unity"
+    ],
+    "url": "https://learn.unity.com/",
+    "exercise": "Реалізувати невеликий ігровий сценарій на C#."
+  },
+  {
+    "id": "selenium",
+    "label": "Selenium",
+    "aliases": [
+      "selenium"
+    ],
+    "url": "https://www.selenium.dev/documentation/",
+    "exercise": "Автоматизувати сценарій пошуку й перевірити очікуваний результат."
+  },
+  {
+    "id": "azure",
+    "label": "Azure",
+    "aliases": [
+      "azure"
+    ],
+    "url": "https://learn.microsoft.com/en-us/training/azure/",
+    "exercise": "Розібрати навчальне розгортання API та конфігурацію сервісів."
+  },
+  {
+    "id": "cicd",
+    "label": "CI/CD",
+    "aliases": [
+      "ci/cd",
+      "cicd",
+      "github actions",
+      "ci / cd",
+      "ci-cd",
+      "ci cd",
+      "continuous integration",
+      "continuous delivery",
+      "continuous deployment"
+    ],
+    "url": "https://docs.github.com/en/actions",
+    "exercise": "Налаштувати workflow збирання та тестування."
+  },
+  {
+    "id": "kubernetes",
+    "label": "Kubernetes",
+    "aliases": [
+      "kubernetes",
+      "k8s"
+    ],
+    "url": "https://kubernetes.io/docs/tutorials/",
+    "exercise": "Описати deployment і service для навчального контейнера."
+  },
+  {
+    "id": "rabbitmq",
+    "label": "RabbitMQ",
+    "aliases": [
+      "rabbitmq"
+    ],
+    "url": "https://www.rabbitmq.com/tutorials",
+    "exercise": "Написати producer/consumer та перевірити підтвердження повідомлень."
+  },
+  {
+    "id": "redis",
+    "label": "Redis",
+    "aliases": [
+      "redis"
+    ],
+    "url": "https://redis.io/docs/latest/develop/",
+    "exercise": "Реалізувати кеш із TTL та перевірити інвалідацію."
+  },
+  {
+    "id": "etl",
+    "label": "ETL",
+    "aliases": [
+      "etl"
+    ],
+    "url": "https://learn.microsoft.com/en-us/azure/architecture/data-guide/relational-data/etl",
+    "exercise": "Побудувати конвеєр очищення CSV з контрольними агрегаціями."
+  },
+  {
+    "id": "python",
+    "label": "Python",
+    "aliases": [
+      "python"
+    ],
+    "url": "https://docs.python.org/3/tutorial/",
+    "exercise": "Реалізувати обробку таблиці з перевіркою типів."
+  },
+  {
+    "id": "java",
+    "label": "Java",
+    "aliases": [
+      "java"
+    ],
+    "url": "https://dev.java/learn/",
+    "exercise": "Створити типовий сервіс із перевіркою вхідних даних."
+  }
+]

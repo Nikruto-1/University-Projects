@@ -1,0 +1,603 @@
+[
+  {
+    "id": "J01",
+    "title": "Junior .NET Backend",
+    "company": "Навчальна компанія 01",
+    "track": "backend",
+    "minYears": 0,
+    "remote": true,
+    "required": [
+      "csharp",
+      "dotnet",
+      "sql",
+      "git"
+    ],
+    "preferred": [
+      "aspnet",
+      "testing"
+    ],
+    "description": "Створення HTTP API для каталогу товарів. Робота з базою даних і виправлення помилок під наглядом наставника."
+  },
+  {
+    "id": "J02",
+    "title": "ASP.NET API Developer",
+    "company": "Навчальна компанія 02",
+    "track": "backend",
+    "minYears": 2,
+    "remote": true,
+    "required": [
+      "csharp",
+      "aspnet",
+      "sql",
+      "efcore",
+      "git"
+    ],
+    "preferred": [
+      "docker",
+      "testing"
+    ],
+    "description": "Розробка REST API для вебсервісів, валідація запитів та збереження даних через ORM."
+  },
+  {
+    "id": "J03",
+    "title": "Senior Backend Engineer",
+    "company": "Навчальна компанія 03",
+    "track": "backend",
+    "minYears": 5,
+    "remote": false,
+    "required": [
+      "csharp",
+      "aspnet",
+      "sql",
+      "docker",
+      "testing"
+    ],
+    "preferred": [
+      "redis",
+      "kubernetes"
+    ],
+    "description": "Проєктування серверної архітектури, аналіз продуктивності та наставництво інженерів."
+  },
+  {
+    "id": "J04",
+    "title": "Microservices Developer",
+    "company": "Навчальна компанія 04",
+    "track": "microservices",
+    "minYears": 3,
+    "remote": true,
+    "required": [
+      "csharp",
+      "aspnet",
+      "docker",
+      "rabbitmq",
+      "testing"
+    ],
+    "preferred": [
+      "redis",
+      "kubernetes"
+    ],
+    "description": "Розподілені сервіси, асинхронний обмін повідомленнями, повторна обробка подій та стійкість до збоїв."
+  },
+  {
+    "id": "J05",
+    "title": "Cloud .NET Engineer",
+    "company": "Навчальна компанія 05",
+    "track": "cloud",
+    "minYears": 3,
+    "remote": true,
+    "required": [
+      "csharp",
+      "dotnet",
+      "azure",
+      "docker",
+      "cicd"
+    ],
+    "preferred": [
+      "kubernetes",
+      "sql"
+    ],
+    "description": "Розгортання хмарних застосунків, автоматизація доставки та спостережуваність у Microsoft Azure."
+  },
+  {
+    "id": "J06",
+    "title": "React .NET Full Stack",
+    "company": "Навчальна компанія 06",
+    "track": "fullstack",
+    "minYears": 2,
+    "remote": false,
+    "required": [
+      "csharp",
+      "aspnet",
+      "react",
+      "typescript",
+      "sql"
+    ],
+    "preferred": [
+      "docker",
+      "testing"
+    ],
+    "description": "Інтерфейси вебзастосунків та серверна логіка. Компоненти React, керування станом і REST API."
+  },
+  {
+    "id": "J07",
+    "title": "Angular .NET Full Stack",
+    "company": "Навчальна компанія 07",
+    "track": "fullstack",
+    "minYears": 3,
+    "remote": true,
+    "required": [
+      "csharp",
+      "aspnet",
+      "angular",
+      "typescript",
+      "sql"
+    ],
+    "preferred": [
+      "testing",
+      "cicd"
+    ],
+    "description": "Корпоративний вебкабінет з Angular та інтеграцією серверних кінцевих точок."
+  },
+  {
+    "id": "J08",
+    "title": "Blazor Application Developer",
+    "company": "Навчальна компанія 08",
+    "track": "blazor",
+    "minYears": 1,
+    "remote": true,
+    "required": [
+      "csharp",
+      "blazor",
+      "aspnet",
+      "sql"
+    ],
+    "preferred": [
+      "efcore",
+      "testing"
+    ],
+    "description": "Інтерактивні вебформи, компоненти Blazor, серверна валідація та доступ до даних."
+  },
+  {
+    "id": "J09",
+    "title": "WPF Desktop Developer",
+    "company": "Навчальна компанія 09",
+    "track": "desktop",
+    "minYears": 2,
+    "remote": false,
+    "required": [
+      "csharp",
+      "wpf",
+      "dotnet",
+      "sql"
+    ],
+    "preferred": [
+      "testing",
+      "git"
+    ],
+    "description": "Настільна програма для Windows, прив’язування даних, MVVM та офлайн-режим."
+  },
+  {
+    "id": "J10",
+    "title": "Unity C# Developer",
+    "company": "Навчальна компанія 10",
+    "track": "gamedev",
+    "minYears": 1,
+    "remote": true,
+    "required": [
+      "csharp",
+      "unity",
+      "git"
+    ],
+    "preferred": [
+      "testing"
+    ],
+    "description": "Ігрова логіка, фізика, анімації та профілювання мобільної гри в Unity."
+  },
+  {
+    "id": "J11",
+    "title": "QA Automation .NET",
+    "company": "Навчальна компанія 11",
+    "track": "qa",
+    "minYears": 2,
+    "remote": true,
+    "required": [
+      "csharp",
+      "testing",
+      "selenium",
+      "git"
+    ],
+    "preferred": [
+      "sql",
+      "cicd"
+    ],
+    "description": "Автоматизація перевірок вебінтерфейсу, регресійні сценарії та звіти про дефекти."
+  },
+  {
+    "id": "J12",
+    "title": "SDET API Testing",
+    "company": "Навчальна компанія 12",
+    "track": "qa",
+    "minYears": 3,
+    "remote": false,
+    "required": [
+      "csharp",
+      "testing",
+      "aspnet",
+      "cicd"
+    ],
+    "preferred": [
+      "docker",
+      "sql"
+    ],
+    "description": "Інтеграційні тести HTTP API, тестові контейнери та підтримка конвеєра якості."
+  },
+  {
+    "id": "J13",
+    "title": "Data Engineer .NET",
+    "company": "Навчальна компанія 13",
+    "track": "data",
+    "minYears": 3,
+    "remote": true,
+    "required": [
+      "csharp",
+      "sql",
+      "etl",
+      "python"
+    ],
+    "preferred": [
+      "azure",
+      "docker"
+    ],
+    "description": "Пакетні ETL-процеси, контроль якості даних, завантаження таблиць і розклад обробки."
+  },
+  {
+    "id": "J14",
+    "title": "SQL Reporting Developer",
+    "company": "Навчальна компанія 14",
+    "track": "data",
+    "minYears": 1,
+    "remote": true,
+    "required": [
+      "sql",
+      "etl",
+      "git"
+    ],
+    "preferred": [
+      "csharp",
+      "python"
+    ],
+    "description": "Аналітичні SQL-запити, звітні таблиці, перевірка агрегацій і підготовка даних."
+  },
+  {
+    "id": "J15",
+    "title": "DevOps Azure Engineer",
+    "company": "Навчальна компанія 15",
+    "track": "devops",
+    "minYears": 3,
+    "remote": false,
+    "required": [
+      "azure",
+      "docker",
+      "kubernetes",
+      "cicd"
+    ],
+    "preferred": [
+      "csharp",
+      "git"
+    ],
+    "description": "Інфраструктура контейнерів, автоматизація випусків, моніторинг і відновлення сервісів."
+  },
+  {
+    "id": "J16",
+    "title": "Junior React Developer",
+    "company": "Навчальна компанія 16",
+    "track": "frontend",
+    "minYears": 0,
+    "remote": true,
+    "required": [
+      "react",
+      "typescript",
+      "git"
+    ],
+    "preferred": [
+      "testing"
+    ],
+    "description": "Клієнтський інтерфейс, адаптивна верстка та компоненти. Серверна розробка не є основним обов’язком."
+  },
+  {
+    "id": "J17",
+    "title": "Python Backend Developer",
+    "company": "Навчальна компанія 17",
+    "track": "python",
+    "minYears": 2,
+    "remote": true,
+    "required": [
+      "python",
+      "sql",
+      "docker",
+      "git"
+    ],
+    "preferred": [
+      "testing"
+    ],
+    "description": "Серверні застосунки на Python, HTTP API і фонова обробка даних."
+  },
+  {
+    "id": "J18",
+    "title": "Java Backend Developer",
+    "company": "Навчальна компанія 18",
+    "track": "java",
+    "minYears": 2,
+    "remote": false,
+    "required": [
+      "java",
+      "sql",
+      "docker",
+      "git"
+    ],
+    "preferred": [
+      "testing"
+    ],
+    "description": "Серверні застосунки на Java, транзакції та інтеграція сервісів."
+  },
+  {
+    "id": "J19",
+    "title": "Trainee C# Developer",
+    "company": "Навчальна компанія 19",
+    "track": "backend",
+    "minYears": 0,
+    "remote": true,
+    "required": [
+      "csharp",
+      "git"
+    ],
+    "preferred": [
+      "sql",
+      "dotnet"
+    ],
+    "description": "Стажування з основ C#, колекцій, LINQ та простих консольних застосунків."
+  },
+  {
+    "id": "J20",
+    "title": "EF Core Data Access Engineer",
+    "company": "Навчальна компанія 20",
+    "track": "backend",
+    "minYears": 2,
+    "remote": true,
+    "required": [
+      "csharp",
+      "efcore",
+      "sql",
+      "aspnet"
+    ],
+    "preferred": [
+      "testing",
+      "redis"
+    ],
+    "description": "Оптимізація ORM, міграції схеми, транзакції та дослідження повільних запитів."
+  },
+  {
+    "id": "J21",
+    "title": "Redis Performance Engineer",
+    "company": "Навчальна компанія 21",
+    "track": "microservices",
+    "minYears": 4,
+    "remote": false,
+    "required": [
+      "csharp",
+      "aspnet",
+      "redis",
+      "sql",
+      "testing"
+    ],
+    "preferred": [
+      "docker",
+      "rabbitmq"
+    ],
+    "description": "Прискорення сервісів за допомогою кешування, інвалідація кешу та вимірювання затримок."
+  },
+  {
+    "id": "J22",
+    "title": "Junior Blazor Developer",
+    "company": "Навчальна компанія 22",
+    "track": "blazor",
+    "minYears": 0,
+    "remote": true,
+    "required": [
+      "csharp",
+      "blazor",
+      "git"
+    ],
+    "preferred": [
+      "sql",
+      "aspnet"
+    ],
+    "description": "Розробка компонентів інтерфейсу засобами C#, робота з формами та демонстраційними API."
+  },
+  {
+    "id": "J23",
+    "title": "Windows Business Applications",
+    "company": "Навчальна компанія 23",
+    "track": "desktop",
+    "minYears": 1,
+    "remote": true,
+    "required": [
+      "csharp",
+      "wpf",
+      "git"
+    ],
+    "preferred": [
+      "sql",
+      "testing"
+    ],
+    "description": "Підтримка локального Windows-клієнта, обробка документів і настільні бізнес-форми."
+  },
+  {
+    "id": "J24",
+    "title": "Game Tools Programmer",
+    "company": "Навчальна компанія 24",
+    "track": "gamedev",
+    "minYears": 3,
+    "remote": false,
+    "required": [
+      "csharp",
+      "unity",
+      "dotnet",
+      "testing"
+    ],
+    "preferred": [
+      "git"
+    ],
+    "description": "Інструменти редактора Unity, серіалізація ресурсів та автоматизація збірки ігор."
+  },
+  {
+    "id": "J25",
+    "title": "Junior Test Automation",
+    "company": "Навчальна компанія 25",
+    "track": "qa",
+    "minYears": 0,
+    "remote": true,
+    "required": [
+      "csharp",
+      "testing",
+      "git"
+    ],
+    "preferred": [
+      "selenium",
+      "sql"
+    ],
+    "description": "Початкова автоматизація перевірок, модульні тести й аналіз результатів тестових запусків."
+  },
+  {
+    "id": "J26",
+    "title": "Azure Functions Developer",
+    "company": "Навчальна компанія 26",
+    "track": "cloud",
+    "minYears": 2,
+    "remote": true,
+    "required": [
+      "csharp",
+      "azure",
+      "dotnet",
+      "sql"
+    ],
+    "preferred": [
+      "cicd",
+      "testing"
+    ],
+    "description": "Безсерверна обробка подій, тригери Azure Functions та інтеграція сховищ."
+  },
+  {
+    "id": "J27",
+    "title": "Junior Data Pipeline Developer",
+    "company": "Навчальна компанія 27",
+    "track": "data",
+    "minYears": 0,
+    "remote": false,
+    "required": [
+      "sql",
+      "python",
+      "git"
+    ],
+    "preferred": [
+      "etl",
+      "csharp"
+    ],
+    "description": "Підготовка CSV, очищення даних і прості конвеєри завантаження з контрольними сумами."
+  },
+  {
+    "id": "J28",
+    "title": "Platform Delivery Engineer",
+    "company": "Навчальна компанія 28",
+    "track": "devops",
+    "minYears": 2,
+    "remote": true,
+    "required": [
+      "docker",
+      "cicd",
+      "git",
+      "azure"
+    ],
+    "preferred": [
+      "kubernetes",
+      "testing"
+    ],
+    "description": "Автоматизація збирання та доставки контейнерних сервісів; підтримка середовищ розробки."
+  },
+  {
+    "id": "J29",
+    "title": "Payments .NET Engineer",
+    "company": "Навчальна компанія 29",
+    "track": "backend",
+    "minYears": 4,
+    "remote": true,
+    "required": [
+      "csharp",
+      "aspnet",
+      "sql",
+      "testing",
+      "rabbitmq"
+    ],
+    "preferred": [
+      "docker",
+      "redis"
+    ],
+    "description": "Платіжні операції, ідемпотентність, облік транзакцій і контроль повторної доставки повідомлень."
+  },
+  {
+    "id": "J30",
+    "title": "Junior Web API Engineer",
+    "company": "Навчальна компанія 30",
+    "track": "backend",
+    "minYears": 1,
+    "remote": false,
+    "required": [
+      "csharp",
+      "aspnet",
+      "git",
+      "sql"
+    ],
+    "preferred": [
+      "efcore",
+      "testing"
+    ],
+    "description": "Підтримка кінцевих точок HTTP, документація контрактів і реалізація CRUD."
+  },
+  {
+    "id": "J31",
+    "title": "Senior Full Stack React",
+    "company": "Навчальна компанія 31",
+    "track": "fullstack",
+    "minYears": 5,
+    "remote": true,
+    "required": [
+      "csharp",
+      "react",
+      "typescript",
+      "aspnet",
+      "testing"
+    ],
+    "preferred": [
+      "azure",
+      "docker"
+    ],
+    "description": "Архітектура вебпродукту, компоненти клієнта, серверні сервіси й технічні рішення команди."
+  },
+  {
+    "id": "J32",
+    "title": "Frontend Angular Engineer",
+    "company": "Навчальна компанія 32",
+    "track": "frontend",
+    "minYears": 2,
+    "remote": true,
+    "required": [
+      "angular",
+      "typescript",
+      "git"
+    ],
+    "preferred": [
+      "testing"
+    ],
+    "description": "Розробка клієнтських компонентів Angular і доступних форм без обов’язкового C# backend."
+  }
+]

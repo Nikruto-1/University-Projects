@@ -1,0 +1,15 @@
+bin/
+obj/
+deliverables/
+tests/fixtures/
+*.user
+
+# Local pagination previews; report and compact QA evidence are delivered separately.
+results/page-*.png
+results/finalpage-*.png
+results/checkedpage-*.png
+results/approvedpage-*.png
+results/contact-*.jpg
+results/checked-contact-*.jpg
+results/approved-contact-*.jpg
+**/__pycache__/

@@ -1,0 +1,13 @@
+{
+  "origin": "Author-created synthetic educational scenarios. No actual employers or applicants.",
+  "annotation": "Complete author-defined scenario judgments 0–3. Unlisted pairs assigned 0 by author; no independent expert annotation. Not generated from ranker scores.",
+  "splits": {
+    "development": "R01–R06",
+    "validation": "R07–R12",
+    "test": "R13–R18"
+  },
+  "judgments": 576,
+  "relevanceThreshold": 2,
+  "weights": "Fixed a priori; no fit or optimization using test labels.",
+  "limitations": "Small synthetic corpus, mostly .NET roles, only 6 test profiles. Not evidence of real-world hiring effectiveness."
+}

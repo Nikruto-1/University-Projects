@@ -1,0 +1,13 @@
+{
+  "desktopViewport": "1440x1000",
+  "mobileViewport": "390x844",
+  "mobileDocumentWidth": 375,
+  "verified": [
+    "initial R13 ranking",
+    "R03 BM25 remote-only yields 22 eligible jobs",
+    "explanation for J02: missing ASP.NET Core and EF Core",
+    "test metrics visible",
+    "JSON download completed"
+  ],
+  "consoleErrors": []
+}

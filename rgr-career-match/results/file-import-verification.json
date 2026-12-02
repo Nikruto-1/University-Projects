@@ -1,0 +1,31 @@
+{
+  "passed": 16,
+  "checks": [
+    "resume-uk.pdf HTTP 200",
+    "Unicode text preserved uk pdf",
+    "resume-uk.docx HTTP 200",
+    "Unicode text preserved uk docx",
+    "resume-en.pdf HTTP 200",
+    "Unicode text preserved en pdf",
+    "resume-en.docx HTTP 200",
+    "Unicode text preserved en docx",
+    "image-only.pdf HTTP 400",
+    "encrypted.pdf HTTP 400",
+    "fake.pdf HTTP 400",
+    "legacy.doc HTTP 400",
+    "large.txt HTTP 400",
+    "long.txt HTTP 400",
+    "uk.txt HTTP 200",
+    "missing.docx HTTP 400"
+  ],
+  "formats": [
+    "PDF text layer",
+    "DOCX including tables",
+    "UTF-8 TXT"
+  ],
+  "languages": [
+    "Ukrainian",
+    "English"
+  ],
+  "limits": "5 MiB; 16000 characters; 15 PDF pages. Image-only/encrypted/corrupt files rejected."
+}

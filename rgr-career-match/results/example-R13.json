@@ -1,0 +1,2412 @@
+{
+  "method": "hybrid",
+  "elapsedMs": 1.5712,
+  "detectedSkills": [
+    "csharp",
+    "dotnet",
+    "git",
+    "sql"
+  ],
+  "usedSkills": [
+    "csharp",
+    "dotnet",
+    "git",
+    "sql"
+  ],
+  "matches": [
+    {
+      "job": {
+        "id": "J01",
+        "title": "Junior .NET Backend",
+        "company": "Навчальна компанія 01",
+        "track": "backend",
+        "minYears": 0,
+        "remote": true,
+        "required": [
+          "csharp",
+          "dotnet",
+          "sql",
+          "git"
+        ],
+        "preferred": [
+          "aspnet",
+          "testing"
+        ],
+        "description": "Створення HTTP API для каталогу товарів. Робота з базою даних і виправлення помилок під наглядом наставника."
+      },
+      "score": 0.8811707204953699,
+      "components": {
+        "tfidf": 0.23442815597717026,
+        "bm25": 0.7870212339627909,
+        "lsa": 0.8318111345512678,
+        "skillCoverage": 1,
+        "experience": 1,
+        "weighted": [
+          0.31480849358511637,
+          0.16636222691025357,
+          0.3,
+          0.1
+        ]
+      },
+      "matched": [
+        "csharp",
+        "dotnet",
+        "sql",
+        "git"
+      ],
+      "missing": [],
+      "learning": [],
+      "sharedTerms": [
+        "api",
+        "dotnet",
+        "git",
+        "sql",
+        "csharp"
+      ]
+    },
+    {
+      "job": {
+        "id": "J19",
+        "title": "Trainee C# Developer",
+        "company": "Навчальна компанія 19",
+        "track": "backend",
+        "minYears": 0,
+        "remote": true,
+        "required": [
+          "csharp",
+          "git"
+        ],
+        "preferred": [
+          "sql",
+          "dotnet"
+        ],
+        "description": "Стажування з основ C#, колекцій, LINQ та простих консольних застосунків."
+      },
+      "score": 0.7140980599643237,
+      "components": {
+        "tfidf": 0.17137418118242226,
+        "bm25": 0.49189988139215035,
+        "lsa": 0.5866905370373183,
+        "skillCoverage": 1,
+        "experience": 1,
+        "weighted": [
+          0.19675995255686016,
+          0.11733810740746367,
+          0.3,
+          0.1
+        ]
+      },
+      "matched": [
+        "csharp",
+        "git"
+      ],
+      "missing": [],
+      "learning": [],
+      "sharedTerms": [
+        "dotnet",
+        "git",
+        "sql",
+        "csharp"
+      ]
+    },
+    {
+      "job": {
+        "id": "J07",
+        "title": "Angular .NET Full Stack",
+        "company": "Навчальна компанія 07",
+        "track": "fullstack",
+        "minYears": 3,
+        "remote": true,
+        "required": [
+          "csharp",
+          "aspnet",
+          "angular",
+          "typescript",
+          "sql"
+        ],
+        "preferred": [
+          "testing",
+          "cicd"
+        ],
+        "description": "Корпоративний вебкабінет з Angular та інтеграцією серверних кінцевих точок."
+      },
+      "score": 0.6331744610171268,
+      "components": {
+        "tfidf": 0.2971987828173418,
+        "bm25": 1,
+        "lsa": 0.5658723050856341,
+        "skillCoverage": 0.4,
+        "experience": 0,
+        "weighted": [
+          0.4,
+          0.11317446101712683,
+          0.12,
+          0
+        ]
+      },
+      "matched": [
+        "csharp",
+        "sql"
+      ],
+      "missing": [
+        "aspnet",
+        "angular",
+        "typescript"
+      ],
+      "learning": [
+        {
+          "id": "aspnet",
+          "label": "ASP.NET Core",
+          "aliases": [
+            "asp.net core",
+            "asp.net",
+            "aspnet",
+            "asp net core",
+            "aspnet core"
+          ],
+          "url": "https://learn.microsoft.com/en-us/aspnet/core/",
+          "exercise": "Побудувати HTTP API з валідацією та обробкою помилок."
+        },
+        {
+          "id": "angular",
+          "label": "Angular",
+          "aliases": [
+            "angular"
+          ],
+          "url": "https://angular.dev/tutorials",
+          "exercise": "Створити компоненти та форму пошуку вакансій."
+        },
+        {
+          "id": "typescript",
+          "label": "TypeScript",
+          "aliases": [
+            "typescript",
+            "type script"
+          ],
+          "url": "https://www.typescriptlang.org/docs/",
+          "exercise": "Описати типи запитів та відповідей API без any."
+        }
+      ],
+      "sharedTerms": [
+        "серверних",
+        "dotnet",
+        "sql",
+        "csharp"
+      ]
+    },
+    {
+      "job": {
+        "id": "J22",
+        "title": "Junior Blazor Developer",
+        "company": "Навчальна компанія 22",
+        "track": "blazor",
+        "minYears": 0,
+        "remote": true,
+        "required": [
+          "csharp",
+          "blazor",
+          "git"
+        ],
+        "preferred": [
+          "sql",
+          "aspnet"
+        ],
+        "description": "Розробка компонентів інтерфейсу засобами C#, робота з формами та демонстраційними API."
+      },
+      "score": 0.6221592641323428,
+      "components": {
+        "tfidf": 0.17928050634590226,
+        "bm25": 0.5589380076421766,
+        "lsa": 0.49292030537736076,
+        "skillCoverage": 0.6666666666666666,
+        "experience": 1,
+        "weighted": [
+          0.22357520305687065,
+          0.09858406107547216,
+          0.19999999999999998,
+          0.1
+        ]
+      },
+      "matched": [
+        "csharp",
+        "git"
+      ],
+      "missing": [
+        "blazor"
+      ],
+      "learning": [
+        {
+          "id": "blazor",
+          "label": "Blazor",
+          "aliases": [
+            "blazor"
+          ],
+          "url": "https://learn.microsoft.com/en-us/aspnet/core/blazor/",
+          "exercise": "Побудувати компонент форми з валідацією введення."
+        }
+      ],
+      "sharedTerms": [
+        "api",
+        "git",
+        "sql",
+        "csharp"
+      ]
+    },
+    {
+      "job": {
+        "id": "J30",
+        "title": "Junior Web API Engineer",
+        "company": "Навчальна компанія 30",
+        "track": "backend",
+        "minYears": 1,
+        "remote": false,
+        "required": [
+          "csharp",
+          "aspnet",
+          "git",
+          "sql"
+        ],
+        "preferred": [
+          "efcore",
+          "testing"
+        ],
+        "description": "Підтримка кінцевих точок HTTP, документація контрактів і реалізація CRUD."
+      },
+      "score": 0.5817398772449085,
+      "components": {
+        "tfidf": 0.16699245661324782,
+        "bm25": 0.5342761252259536,
+        "lsa": 0.7151471357726357,
+        "skillCoverage": 0.75,
+        "experience": 0,
+        "weighted": [
+          0.21371045009038145,
+          0.14302942715452713,
+          0.22499999999999998,
+          0
+        ]
+      },
+      "matched": [
+        "csharp",
+        "git",
+        "sql"
+      ],
+      "missing": [
+        "aspnet"
+      ],
+      "learning": [
+        {
+          "id": "aspnet",
+          "label": "ASP.NET Core",
+          "aliases": [
+            "asp.net core",
+            "asp.net",
+            "aspnet",
+            "asp net core",
+            "aspnet core"
+          ],
+          "url": "https://learn.microsoft.com/en-us/aspnet/core/",
+          "exercise": "Побудувати HTTP API з валідацією та обробкою помилок."
+        }
+      ],
+      "sharedTerms": [
+        "api",
+        "git",
+        "sql",
+        "csharp"
+      ]
+    },
+    {
+      "job": {
+        "id": "J02",
+        "title": "ASP.NET API Developer",
+        "company": "Навчальна компанія 02",
+        "track": "backend",
+        "minYears": 2,
+        "remote": true,
+        "required": [
+          "csharp",
+          "aspnet",
+          "sql",
+          "efcore",
+          "git"
+        ],
+        "preferred": [
+          "docker",
+          "testing"
+        ],
+        "description": "Розробка REST API для вебсервісів, валідація запитів та збереження даних через ORM."
+      },
+      "score": 0.53418620654111,
+      "components": {
+        "tfidf": 0.22561606163821707,
+        "bm25": 0.6336151065412919,
+        "lsa": 0.5037008196229662,
+        "skillCoverage": 0.6,
+        "experience": 0,
+        "weighted": [
+          0.25344604261651676,
+          0.10074016392459324,
+          0.18,
+          0
+        ]
+      },
+      "matched": [
+        "csharp",
+        "sql",
+        "git"
+      ],
+      "missing": [
+        "aspnet",
+        "efcore"
+      ],
+      "learning": [
+        {
+          "id": "aspnet",
+          "label": "ASP.NET Core",
+          "aliases": [
+            "asp.net core",
+            "asp.net",
+            "aspnet",
+            "asp net core",
+            "aspnet core"
+          ],
+          "url": "https://learn.microsoft.com/en-us/aspnet/core/",
+          "exercise": "Побудувати HTTP API з валідацією та обробкою помилок."
+        },
+        {
+          "id": "efcore",
+          "label": "EF Core",
+          "aliases": [
+            "ef core",
+            "entity framework",
+            "efcore",
+            "entity framework core",
+            "entityframework core",
+            "entityframework",
+            "ef-core"
+          ],
+          "url": "https://learn.microsoft.com/en-us/ef/core/",
+          "exercise": "Створити модель, міграцію та запит із проєкцією."
+        }
+      ],
+      "sharedTerms": [
+        "api",
+        "git",
+        "sql",
+        "csharp"
+      ]
+    },
+    {
+      "job": {
+        "id": "J09",
+        "title": "WPF Desktop Developer",
+        "company": "Навчальна компанія 09",
+        "track": "desktop",
+        "minYears": 2,
+        "remote": false,
+        "required": [
+          "csharp",
+          "wpf",
+          "dotnet",
+          "sql"
+        ],
+        "preferred": [
+          "testing",
+          "git"
+        ],
+        "description": "Настільна програма для Windows, прив’язування даних, MVVM та офлайн-режим."
+      },
+      "score": 0.4675266102355428,
+      "components": {
+        "tfidf": 0.12522506749678683,
+        "bm25": 0.4411437812436872,
+        "lsa": 0.3303454886903398,
+        "skillCoverage": 0.75,
+        "experience": 0,
+        "weighted": [
+          0.17645751249747488,
+          0.06606909773806796,
+          0.22499999999999998,
+          0
+        ]
+      },
+      "matched": [
+        "csharp",
+        "dotnet",
+        "sql"
+      ],
+      "missing": [
+        "wpf"
+      ],
+      "learning": [
+        {
+          "id": "wpf",
+          "label": "WPF",
+          "aliases": [
+            "wpf",
+            "mvvm"
+          ],
+          "url": "https://learn.microsoft.com/en-us/dotnet/desktop/wpf/",
+          "exercise": "Створити MVVM-вікно зі зв’язуванням колекції."
+        }
+      ],
+      "sharedTerms": [
+        "dotnet",
+        "git",
+        "sql",
+        "csharp"
+      ]
+    },
+    {
+      "job": {
+        "id": "J17",
+        "title": "Python Backend Developer",
+        "company": "Навчальна компанія 17",
+        "track": "python",
+        "minYears": 2,
+        "remote": true,
+        "required": [
+          "python",
+          "sql",
+          "docker",
+          "git"
+        ],
+        "preferred": [
+          "testing"
+        ],
+        "description": "Серверні застосунки на Python, HTTP API і фонова обробка даних."
+      },
+      "score": 0.44906869376281655,
+      "components": {
+        "tfidf": 0.16373310154563156,
+        "bm25": 0.5265934765664387,
+        "lsa": 0.4421565156812052,
+        "skillCoverage": 0.5,
+        "experience": 0,
+        "weighted": [
+          0.2106373906265755,
+          0.08843130313624104,
+          0.15,
+          0
+        ]
+      },
+      "matched": [
+        "sql",
+        "git"
+      ],
+      "missing": [
+        "python",
+        "docker"
+      ],
+      "learning": [
+        {
+          "id": "python",
+          "label": "Python",
+          "aliases": [
+            "python"
+          ],
+          "url": "https://docs.python.org/3/tutorial/",
+          "exercise": "Реалізувати обробку таблиці з перевіркою типів."
+        },
+        {
+          "id": "docker",
+          "label": "Docker",
+          "aliases": [
+            "docker"
+          ],
+          "url": "https://docs.docker.com/get-started/",
+          "exercise": "Контейнеризувати API та перевірити запуск із налаштуваннями."
+        }
+      ],
+      "sharedTerms": [
+        "api",
+        "git",
+        "sql"
+      ]
+    },
+    {
+      "job": {
+        "id": "J25",
+        "title": "Junior Test Automation",
+        "company": "Навчальна компанія 25",
+        "track": "qa",
+        "minYears": 0,
+        "remote": true,
+        "required": [
+          "csharp",
+          "testing",
+          "git"
+        ],
+        "preferred": [
+          "selenium",
+          "sql"
+        ],
+        "description": "Початкова автоматизація перевірок, модульні тести й аналіз результатів тестових запусків."
+      },
+      "score": 0.43787724499391467,
+      "components": {
+        "tfidf": 0.0799627184881073,
+        "bm25": 0.2216734718420524,
+        "lsa": 0.24603928128546884,
+        "skillCoverage": 0.6666666666666666,
+        "experience": 1,
+        "weighted": [
+          0.08866938873682097,
+          0.04920785625709377,
+          0.19999999999999998,
+          0.1
+        ]
+      },
+      "matched": [
+        "csharp",
+        "git"
+      ],
+      "missing": [
+        "testing"
+      ],
+      "learning": [
+        {
+          "id": "testing",
+          "label": "Тестування",
+          "aliases": [
+            "testing",
+            "тести",
+            "тестування",
+            "тестів",
+            "xunit",
+            "nunit",
+            "unit tests",
+            "unit testing",
+            "integration tests",
+            "integration testing",
+            "automated tests",
+            "automated testing",
+            "tests",
+            "модульні тести",
+            "інтеграційні тести"
+          ],
+          "url": "https://learn.microsoft.com/en-us/dotnet/core/testing/",
+          "exercise": "Покрити бізнес-правила й помилкові запити автоматичними тестами."
+        }
+      ],
+      "sharedTerms": [
+        "git",
+        "sql",
+        "csharp"
+      ]
+    },
+    {
+      "job": {
+        "id": "J27",
+        "title": "Junior Data Pipeline Developer",
+        "company": "Навчальна компанія 27",
+        "track": "data",
+        "minYears": 0,
+        "remote": false,
+        "required": [
+          "sql",
+          "python",
+          "git"
+        ],
+        "preferred": [
+          "etl",
+          "csharp"
+        ],
+        "description": "Підготовка CSV, очищення даних і прості конвеєри завантаження з контрольними сумами."
+      },
+      "score": 0.43734537675322893,
+      "components": {
+        "tfidf": 0.07232780009763516,
+        "bm25": 0.2114612092026041,
+        "lsa": 0.26380446536093666,
+        "skillCoverage": 0.6666666666666666,
+        "experience": 1,
+        "weighted": [
+          0.08458448368104166,
+          0.052760893072187336,
+          0.19999999999999998,
+          0.1
+        ]
+      },
+      "matched": [
+        "sql",
+        "git"
+      ],
+      "missing": [
+        "python"
+      ],
+      "learning": [
+        {
+          "id": "python",
+          "label": "Python",
+          "aliases": [
+            "python"
+          ],
+          "url": "https://docs.python.org/3/tutorial/",
+          "exercise": "Реалізувати обробку таблиці з перевіркою типів."
+        }
+      ],
+      "sharedTerms": [
+        "git",
+        "sql",
+        "csharp"
+      ]
+    },
+    {
+      "job": {
+        "id": "J06",
+        "title": "React .NET Full Stack",
+        "company": "Навчальна компанія 06",
+        "track": "fullstack",
+        "minYears": 2,
+        "remote": false,
+        "required": [
+          "csharp",
+          "aspnet",
+          "react",
+          "typescript",
+          "sql"
+        ],
+        "preferred": [
+          "docker",
+          "testing"
+        ],
+        "description": "Інтерфейси вебзастосунків та серверна логіка. Компоненти React, керування станом і REST API."
+      },
+      "score": 0.43614993327547247,
+      "components": {
+        "tfidf": 0.17135123802638938,
+        "bm25": 0.6073617275468562,
+        "lsa": 0.36602621128364987,
+        "skillCoverage": 0.4,
+        "experience": 0,
+        "weighted": [
+          0.2429446910187425,
+          0.07320524225672997,
+          0.12,
+          0
+        ]
+      },
+      "matched": [
+        "csharp",
+        "sql"
+      ],
+      "missing": [
+        "aspnet",
+        "react",
+        "typescript"
+      ],
+      "learning": [
+        {
+          "id": "aspnet",
+          "label": "ASP.NET Core",
+          "aliases": [
+            "asp.net core",
+            "asp.net",
+            "aspnet",
+            "asp net core",
+            "aspnet core"
+          ],
+          "url": "https://learn.microsoft.com/en-us/aspnet/core/",
+          "exercise": "Побудувати HTTP API з валідацією та обробкою помилок."
+        },
+        {
+          "id": "react",
+          "label": "React",
+          "aliases": [
+            "react"
+          ],
+          "url": "https://react.dev/learn",
+          "exercise": "Створити список вакансій із фільтрами та станом."
+        },
+        {
+          "id": "typescript",
+          "label": "TypeScript",
+          "aliases": [
+            "typescript",
+            "type script"
+          ],
+          "url": "https://www.typescriptlang.org/docs/",
+          "exercise": "Описати типи запитів та відповідей API без any."
+        }
+      ],
+      "sharedTerms": [
+        "api",
+        "dotnet",
+        "sql",
+        "csharp"
+      ]
+    },
+    {
+      "job": {
+        "id": "J12",
+        "title": "SDET API Testing",
+        "company": "Навчальна компанія 12",
+        "track": "qa",
+        "minYears": 3,
+        "remote": false,
+        "required": [
+          "csharp",
+          "testing",
+          "aspnet",
+          "cicd"
+        ],
+        "preferred": [
+          "docker",
+          "sql"
+        ],
+        "description": "Інтеграційні тести HTTP API, тестові контейнери та підтримка конвеєра якості."
+      },
+      "score": 0.4347757124162735,
+      "components": {
+        "tfidf": 0.21095314943099702,
+        "bm25": 0.5514750941433992,
+        "lsa": 0.695928373794569,
+        "skillCoverage": 0.25,
+        "experience": 0,
+        "weighted": [
+          0.2205900376573597,
+          0.1391856747589138,
+          0.075,
+          0
+        ]
+      },
+      "matched": [
+        "csharp"
+      ],
+      "missing": [
+        "testing",
+        "aspnet",
+        "cicd"
+      ],
+      "learning": [
+        {
+          "id": "testing",
+          "label": "Тестування",
+          "aliases": [
+            "testing",
+            "тести",
+            "тестування",
+            "тестів",
+            "xunit",
+            "nunit",
+            "unit tests",
+            "unit testing",
+            "integration tests",
+            "integration testing",
+            "automated tests",
+            "automated testing",
+            "tests",
+            "модульні тести",
+            "інтеграційні тести"
+          ],
+          "url": "https://learn.microsoft.com/en-us/dotnet/core/testing/",
+          "exercise": "Покрити бізнес-правила й помилкові запити автоматичними тестами."
+        },
+        {
+          "id": "aspnet",
+          "label": "ASP.NET Core",
+          "aliases": [
+            "asp.net core",
+            "asp.net",
+            "aspnet",
+            "asp net core",
+            "aspnet core"
+          ],
+          "url": "https://learn.microsoft.com/en-us/aspnet/core/",
+          "exercise": "Побудувати HTTP API з валідацією та обробкою помилок."
+        },
+        {
+          "id": "cicd",
+          "label": "CI/CD",
+          "aliases": [
+            "ci/cd",
+            "cicd",
+            "github actions",
+            "ci / cd",
+            "ci-cd",
+            "ci cd",
+            "continuous integration",
+            "continuous delivery",
+            "continuous deployment"
+          ],
+          "url": "https://docs.github.com/en/actions",
+          "exercise": "Налаштувати workflow збирання та тестування."
+        }
+      ],
+      "sharedTerms": [
+        "api",
+        "sql",
+        "csharp"
+      ]
+    },
+    {
+      "job": {
+        "id": "J26",
+        "title": "Azure Functions Developer",
+        "company": "Навчальна компанія 26",
+        "track": "cloud",
+        "minYears": 2,
+        "remote": true,
+        "required": [
+          "csharp",
+          "azure",
+          "dotnet",
+          "sql"
+        ],
+        "preferred": [
+          "cicd",
+          "testing"
+        ],
+        "description": "Безсерверна обробка подій, тригери Azure Functions та інтеграція сховищ."
+      },
+      "score": 0.43030219086220683,
+      "components": {
+        "tfidf": 0.10034470327207622,
+        "bm25": 0.3342160718034293,
+        "lsa": 0.3580788107041756,
+        "skillCoverage": 0.75,
+        "experience": 0,
+        "weighted": [
+          0.13368642872137174,
+          0.07161576214083512,
+          0.22499999999999998,
+          0
+        ]
+      },
+      "matched": [
+        "csharp",
+        "dotnet",
+        "sql"
+      ],
+      "missing": [
+        "azure"
+      ],
+      "learning": [
+        {
+          "id": "azure",
+          "label": "Azure",
+          "aliases": [
+            "azure"
+          ],
+          "url": "https://learn.microsoft.com/en-us/training/azure/",
+          "exercise": "Розібрати навчальне розгортання API та конфігурацію сервісів."
+        }
+      ],
+      "sharedTerms": [
+        "dotnet",
+        "sql",
+        "csharp"
+      ]
+    },
+    {
+      "job": {
+        "id": "J11",
+        "title": "QA Automation .NET",
+        "company": "Навчальна компанія 11",
+        "track": "qa",
+        "minYears": 2,
+        "remote": true,
+        "required": [
+          "csharp",
+          "testing",
+          "selenium",
+          "git"
+        ],
+        "preferred": [
+          "sql",
+          "cicd"
+        ],
+        "description": "Автоматизація перевірок вебінтерфейсу, регресійні сценарії та звіти про дефекти."
+      },
+      "score": 0.39771953221701395,
+      "components": {
+        "tfidf": 0.13439882065205636,
+        "bm25": 0.451544878992208,
+        "lsa": 0.3355079031006538,
+        "skillCoverage": 0.5,
+        "experience": 0,
+        "weighted": [
+          0.1806179515968832,
+          0.06710158062013076,
+          0.15,
+          0
+        ]
+      },
+      "matched": [
+        "csharp",
+        "git"
+      ],
+      "missing": [
+        "testing",
+        "selenium"
+      ],
+      "learning": [
+        {
+          "id": "testing",
+          "label": "Тестування",
+          "aliases": [
+            "testing",
+            "тести",
+            "тестування",
+            "тестів",
+            "xunit",
+            "nunit",
+            "unit tests",
+            "unit testing",
+            "integration tests",
+            "integration testing",
+            "automated tests",
+            "automated testing",
+            "tests",
+            "модульні тести",
+            "інтеграційні тести"
+          ],
+          "url": "https://learn.microsoft.com/en-us/dotnet/core/testing/",
+          "exercise": "Покрити бізнес-правила й помилкові запити автоматичними тестами."
+        },
+        {
+          "id": "selenium",
+          "label": "Selenium",
+          "aliases": [
+            "selenium"
+          ],
+          "url": "https://www.selenium.dev/documentation/",
+          "exercise": "Автоматизувати сценарій пошуку й перевірити очікуваний результат."
+        }
+      ],
+      "sharedTerms": [
+        "dotnet",
+        "git",
+        "sql",
+        "csharp"
+      ]
+    },
+    {
+      "job": {
+        "id": "J24",
+        "title": "Game Tools Programmer",
+        "company": "Навчальна компанія 24",
+        "track": "gamedev",
+        "minYears": 3,
+        "remote": false,
+        "required": [
+          "csharp",
+          "unity",
+          "dotnet",
+          "testing"
+        ],
+        "preferred": [
+          "git"
+        ],
+        "description": "Інструменти редактора Unity, серіалізація ресурсів та автоматизація збірки ігор."
+      },
+      "score": 0.36613452509456035,
+      "components": {
+        "tfidf": 0.10423232957571688,
+        "bm25": 0.3944216128727069,
+        "lsa": 0.29182939972738814,
+        "skillCoverage": 0.5,
+        "experience": 0,
+        "weighted": [
+          0.15776864514908276,
+          0.05836587994547763,
+          0.15,
+          0
+        ]
+      },
+      "matched": [
+        "csharp",
+        "dotnet"
+      ],
+      "missing": [
+        "unity",
+        "testing"
+      ],
+      "learning": [
+        {
+          "id": "unity",
+          "label": "Unity",
+          "aliases": [
+            "unity"
+          ],
+          "url": "https://learn.unity.com/",
+          "exercise": "Реалізувати невеликий ігровий сценарій на C#."
+        },
+        {
+          "id": "testing",
+          "label": "Тестування",
+          "aliases": [
+            "testing",
+            "тести",
+            "тестування",
+            "тестів",
+            "xunit",
+            "nunit",
+            "unit tests",
+            "unit testing",
+            "integration tests",
+            "integration testing",
+            "automated tests",
+            "automated testing",
+            "tests",
+            "модульні тести",
+            "інтеграційні тести"
+          ],
+          "url": "https://learn.microsoft.com/en-us/dotnet/core/testing/",
+          "exercise": "Покрити бізнес-правила й помилкові запити автоматичними тестами."
+        }
+      ],
+      "sharedTerms": [
+        "dotnet",
+        "git",
+        "csharp"
+      ]
+    },
+    {
+      "job": {
+        "id": "J05",
+        "title": "Cloud .NET Engineer",
+        "company": "Навчальна компанія 05",
+        "track": "cloud",
+        "minYears": 3,
+        "remote": true,
+        "required": [
+          "csharp",
+          "dotnet",
+          "azure",
+          "docker",
+          "cicd"
+        ],
+        "preferred": [
+          "kubernetes",
+          "sql"
+        ],
+        "description": "Розгортання хмарних застосунків, автоматизація доставки та спостережуваність у Microsoft Azure."
+      },
+      "score": 0.36437443366815175,
+      "components": {
+        "tfidf": 0.14476542321336863,
+        "bm25": 0.4135747872152395,
+        "lsa": 0.3947225939102797,
+        "skillCoverage": 0.4,
+        "experience": 0,
+        "weighted": [
+          0.16542991488609582,
+          0.07894451878205594,
+          0.12,
+          0
+        ]
+      },
+      "matched": [
+        "csharp",
+        "dotnet"
+      ],
+      "missing": [
+        "azure",
+        "docker",
+        "cicd"
+      ],
+      "learning": [
+        {
+          "id": "azure",
+          "label": "Azure",
+          "aliases": [
+            "azure"
+          ],
+          "url": "https://learn.microsoft.com/en-us/training/azure/",
+          "exercise": "Розібрати навчальне розгортання API та конфігурацію сервісів."
+        },
+        {
+          "id": "docker",
+          "label": "Docker",
+          "aliases": [
+            "docker"
+          ],
+          "url": "https://docs.docker.com/get-started/",
+          "exercise": "Контейнеризувати API та перевірити запуск із налаштуваннями."
+        },
+        {
+          "id": "cicd",
+          "label": "CI/CD",
+          "aliases": [
+            "ci/cd",
+            "cicd",
+            "github actions",
+            "ci / cd",
+            "ci-cd",
+            "ci cd",
+            "continuous integration",
+            "continuous delivery",
+            "continuous deployment"
+          ],
+          "url": "https://docs.github.com/en/actions",
+          "exercise": "Налаштувати workflow збирання та тестування."
+        }
+      ],
+      "sharedTerms": [
+        "dotnet",
+        "sql",
+        "csharp"
+      ]
+    },
+    {
+      "job": {
+        "id": "J14",
+        "title": "SQL Reporting Developer",
+        "company": "Навчальна компанія 14",
+        "track": "data",
+        "minYears": 1,
+        "remote": true,
+        "required": [
+          "sql",
+          "etl",
+          "git"
+        ],
+        "preferred": [
+          "csharp",
+          "python"
+        ],
+        "description": "Аналітичні SQL-запити, звітні таблиці, перевірка агрегацій і підготовка даних."
+      },
+      "score": 0.36279839744976294,
+      "components": {
+        "tfidf": 0.10440774262752671,
+        "bm25": 0.25371160911732077,
+        "lsa": 0.30656876901417307,
+        "skillCoverage": 0.6666666666666666,
+        "experience": 0,
+        "weighted": [
+          0.10148464364692832,
+          0.06131375380283462,
+          0.19999999999999998,
+          0
+        ]
+      },
+      "matched": [
+        "sql",
+        "git"
+      ],
+      "missing": [
+        "etl"
+      ],
+      "learning": [
+        {
+          "id": "etl",
+          "label": "ETL",
+          "aliases": [
+            "etl"
+          ],
+          "url": "https://learn.microsoft.com/en-us/azure/architecture/data-guide/relational-data/etl",
+          "exercise": "Побудувати конвеєр очищення CSV з контрольними агрегаціями."
+        }
+      ],
+      "sharedTerms": [
+        "git",
+        "sql",
+        "csharp"
+      ]
+    },
+    {
+      "job": {
+        "id": "J13",
+        "title": "Data Engineer .NET",
+        "company": "Навчальна компанія 13",
+        "track": "data",
+        "minYears": 3,
+        "remote": true,
+        "required": [
+          "csharp",
+          "sql",
+          "etl",
+          "python"
+        ],
+        "preferred": [
+          "azure",
+          "docker"
+        ],
+        "description": "Пакетні ETL-процеси, контроль якості даних, завантаження таблиць і розклад обробки."
+      },
+      "score": 0.34628543007784773,
+      "components": {
+        "tfidf": 0.09565956280331836,
+        "bm25": 0.3191657663262363,
+        "lsa": 0.3430956177367659,
+        "skillCoverage": 0.5,
+        "experience": 0,
+        "weighted": [
+          0.12766630653049452,
+          0.06861912354735318,
+          0.15,
+          0
+        ]
+      },
+      "matched": [
+        "csharp",
+        "sql"
+      ],
+      "missing": [
+        "etl",
+        "python"
+      ],
+      "learning": [
+        {
+          "id": "etl",
+          "label": "ETL",
+          "aliases": [
+            "etl"
+          ],
+          "url": "https://learn.microsoft.com/en-us/azure/architecture/data-guide/relational-data/etl",
+          "exercise": "Побудувати конвеєр очищення CSV з контрольними агрегаціями."
+        },
+        {
+          "id": "python",
+          "label": "Python",
+          "aliases": [
+            "python"
+          ],
+          "url": "https://docs.python.org/3/tutorial/",
+          "exercise": "Реалізувати обробку таблиці з перевіркою типів."
+        }
+      ],
+      "sharedTerms": [
+        "dotnet",
+        "sql",
+        "csharp"
+      ]
+    },
+    {
+      "job": {
+        "id": "J23",
+        "title": "Windows Business Applications",
+        "company": "Навчальна компанія 23",
+        "track": "desktop",
+        "minYears": 1,
+        "remote": true,
+        "required": [
+          "csharp",
+          "wpf",
+          "git"
+        ],
+        "preferred": [
+          "sql",
+          "testing"
+        ],
+        "description": "Підтримка локального Windows-клієнта, обробка документів і настільні бізнес-форми."
+      },
+      "score": 0.3330081745130864,
+      "components": {
+        "tfidf": 0.07063222299175978,
+        "bm25": 0.21644695036104455,
+        "lsa": 0.23214697184334288,
+        "skillCoverage": 0.6666666666666666,
+        "experience": 0,
+        "weighted": [
+          0.08657878014441783,
+          0.04642939436866858,
+          0.19999999999999998,
+          0
+        ]
+      },
+      "matched": [
+        "csharp",
+        "git"
+      ],
+      "missing": [
+        "wpf"
+      ],
+      "learning": [
+        {
+          "id": "wpf",
+          "label": "WPF",
+          "aliases": [
+            "wpf",
+            "mvvm"
+          ],
+          "url": "https://learn.microsoft.com/en-us/dotnet/desktop/wpf/",
+          "exercise": "Створити MVVM-вікно зі зв’язуванням колекції."
+        }
+      ],
+      "sharedTerms": [
+        "git",
+        "sql",
+        "csharp"
+      ]
+    },
+    {
+      "job": {
+        "id": "J29",
+        "title": "Payments .NET Engineer",
+        "company": "Навчальна компанія 29",
+        "track": "backend",
+        "minYears": 4,
+        "remote": true,
+        "required": [
+          "csharp",
+          "aspnet",
+          "sql",
+          "testing",
+          "rabbitmq"
+        ],
+        "preferred": [
+          "docker",
+          "redis"
+        ],
+        "description": "Платіжні операції, ідемпотентність, облік транзакцій і контроль повторної доставки повідомлень."
+      },
+      "score": 0.31849857019952915,
+      "components": {
+        "tfidf": 0.09725658383864286,
+        "bm25": 0.3191657663262363,
+        "lsa": 0.3541613183451731,
+        "skillCoverage": 0.4,
+        "experience": 0,
+        "weighted": [
+          0.12766630653049452,
+          0.07083226366903463,
+          0.12,
+          0
+        ]
+      },
+      "matched": [
+        "csharp",
+        "sql"
+      ],
+      "missing": [
+        "aspnet",
+        "testing",
+        "rabbitmq"
+      ],
+      "learning": [
+        {
+          "id": "aspnet",
+          "label": "ASP.NET Core",
+          "aliases": [
+            "asp.net core",
+            "asp.net",
+            "aspnet",
+            "asp net core",
+            "aspnet core"
+          ],
+          "url": "https://learn.microsoft.com/en-us/aspnet/core/",
+          "exercise": "Побудувати HTTP API з валідацією та обробкою помилок."
+        },
+        {
+          "id": "testing",
+          "label": "Тестування",
+          "aliases": [
+            "testing",
+            "тести",
+            "тестування",
+            "тестів",
+            "xunit",
+            "nunit",
+            "unit tests",
+            "unit testing",
+            "integration tests",
+            "integration testing",
+            "automated tests",
+            "automated testing",
+            "tests",
+            "модульні тести",
+            "інтеграційні тести"
+          ],
+          "url": "https://learn.microsoft.com/en-us/dotnet/core/testing/",
+          "exercise": "Покрити бізнес-правила й помилкові запити автоматичними тестами."
+        },
+        {
+          "id": "rabbitmq",
+          "label": "RabbitMQ",
+          "aliases": [
+            "rabbitmq"
+          ],
+          "url": "https://www.rabbitmq.com/tutorials",
+          "exercise": "Написати producer/consumer та перевірити підтвердження повідомлень."
+        }
+      ],
+      "sharedTerms": [
+        "dotnet",
+        "sql",
+        "csharp"
+      ]
+    },
+    {
+      "job": {
+        "id": "J10",
+        "title": "Unity C# Developer",
+        "company": "Навчальна компанія 10",
+        "track": "gamedev",
+        "minYears": 1,
+        "remote": true,
+        "required": [
+          "csharp",
+          "unity",
+          "git"
+        ],
+        "preferred": [
+          "testing"
+        ],
+        "description": "Ігрова логіка, фізика, анімації та профілювання мобільної гри в Unity."
+      },
+      "score": 0.3163521093794007,
+      "components": {
+        "tfidf": 0.06417749921373336,
+        "bm25": 0.16938855370241873,
+        "lsa": 0.24298343949216605,
+        "skillCoverage": 0.6666666666666666,
+        "experience": 0,
+        "weighted": [
+          0.0677554214809675,
+          0.048596687898433216,
+          0.19999999999999998,
+          0
+        ]
+      },
+      "matched": [
+        "csharp",
+        "git"
+      ],
+      "missing": [
+        "unity"
+      ],
+      "learning": [
+        {
+          "id": "unity",
+          "label": "Unity",
+          "aliases": [
+            "unity"
+          ],
+          "url": "https://learn.unity.com/",
+          "exercise": "Реалізувати невеликий ігровий сценарій на C#."
+        }
+      ],
+      "sharedTerms": [
+        "git",
+        "csharp"
+      ]
+    },
+    {
+      "job": {
+        "id": "J16",
+        "title": "Junior React Developer",
+        "company": "Навчальна компанія 16",
+        "track": "frontend",
+        "minYears": 0,
+        "remote": true,
+        "required": [
+          "react",
+          "typescript",
+          "git"
+        ],
+        "preferred": [
+          "testing"
+        ],
+        "description": "Клієнтський інтерфейс, адаптивна верстка та компоненти. Серверна розробка не є основним обов’язком."
+      },
+      "score": 0.28040222760602396,
+      "components": {
+        "tfidf": 0.03024200968831383,
+        "bm25": 0.1146262000968513,
+        "lsa": 0.17275873783641738,
+        "skillCoverage": 0.3333333333333333,
+        "experience": 1,
+        "weighted": [
+          0.045850480038740524,
+          0.03455174756728348,
+          0.09999999999999999,
+          0.1
+        ]
+      },
+      "matched": [
+        "git"
+      ],
+      "missing": [
+        "react",
+        "typescript"
+      ],
+      "learning": [
+        {
+          "id": "react",
+          "label": "React",
+          "aliases": [
+            "react"
+          ],
+          "url": "https://react.dev/learn",
+          "exercise": "Створити список вакансій із фільтрами та станом."
+        },
+        {
+          "id": "typescript",
+          "label": "TypeScript",
+          "aliases": [
+            "typescript",
+            "type script"
+          ],
+          "url": "https://www.typescriptlang.org/docs/",
+          "exercise": "Описати типи запитів та відповідей API без any."
+        }
+      ],
+      "sharedTerms": [
+        "git"
+      ]
+    },
+    {
+      "job": {
+        "id": "J18",
+        "title": "Java Backend Developer",
+        "company": "Навчальна компанія 18",
+        "track": "java",
+        "minYears": 2,
+        "remote": false,
+        "required": [
+          "java",
+          "sql",
+          "docker",
+          "git"
+        ],
+        "preferred": [
+          "testing"
+        ],
+        "description": "Серверні застосунки на Java, транзакції та інтеграція сервісів."
+      },
+      "score": 0.2407149548024345,
+      "components": {
+        "tfidf": 0.061374788880888737,
+        "bm25": 0.19773812879640354,
+        "lsa": 0.0580985164193653,
+        "skillCoverage": 0.5,
+        "experience": 0,
+        "weighted": [
+          0.07909525151856142,
+          0.01161970328387306,
+          0.15,
+          0
+        ]
+      },
+      "matched": [
+        "sql",
+        "git"
+      ],
+      "missing": [
+        "java",
+        "docker"
+      ],
+      "learning": [
+        {
+          "id": "java",
+          "label": "Java",
+          "aliases": [
+            "java"
+          ],
+          "url": "https://dev.java/learn/",
+          "exercise": "Створити типовий сервіс із перевіркою вхідних даних."
+        },
+        {
+          "id": "docker",
+          "label": "Docker",
+          "aliases": [
+            "docker"
+          ],
+          "url": "https://docs.docker.com/get-started/",
+          "exercise": "Контейнеризувати API та перевірити запуск із налаштуваннями."
+        }
+      ],
+      "sharedTerms": [
+        "git",
+        "sql"
+      ]
+    },
+    {
+      "job": {
+        "id": "J08",
+        "title": "Blazor Application Developer",
+        "company": "Навчальна компанія 08",
+        "track": "blazor",
+        "minYears": 1,
+        "remote": true,
+        "required": [
+          "csharp",
+          "blazor",
+          "aspnet",
+          "sql"
+        ],
+        "preferred": [
+          "efcore",
+          "testing"
+        ],
+        "description": "Інтерактивні вебформи, компоненти Blazor, серверна валідація та доступ до даних."
+      },
+      "score": 0.24067181315237707,
+      "components": {
+        "tfidf": 0.04192138890928722,
+        "bm25": 0.09911814317226586,
+        "lsa": 0.25512277941735356,
+        "skillCoverage": 0.5,
+        "experience": 0,
+        "weighted": [
+          0.03964725726890635,
+          0.05102455588347071,
+          0.15,
+          0
+        ]
+      },
+      "matched": [
+        "csharp",
+        "sql"
+      ],
+      "missing": [
+        "blazor",
+        "aspnet"
+      ],
+      "learning": [
+        {
+          "id": "blazor",
+          "label": "Blazor",
+          "aliases": [
+            "blazor"
+          ],
+          "url": "https://learn.microsoft.com/en-us/aspnet/core/blazor/",
+          "exercise": "Побудувати компонент форми з валідацією введення."
+        },
+        {
+          "id": "aspnet",
+          "label": "ASP.NET Core",
+          "aliases": [
+            "asp.net core",
+            "asp.net",
+            "aspnet",
+            "asp net core",
+            "aspnet core"
+          ],
+          "url": "https://learn.microsoft.com/en-us/aspnet/core/",
+          "exercise": "Побудувати HTTP API з валідацією та обробкою помилок."
+        }
+      ],
+      "sharedTerms": [
+        "sql",
+        "csharp"
+      ]
+    },
+    {
+      "job": {
+        "id": "J32",
+        "title": "Frontend Angular Engineer",
+        "company": "Навчальна компанія 32",
+        "track": "frontend",
+        "minYears": 2,
+        "remote": true,
+        "required": [
+          "angular",
+          "typescript",
+          "git"
+        ],
+        "preferred": [
+          "testing"
+        ],
+        "description": "Розробка клієнтських компонентів Angular і доступних форм без обов’язкового C# backend."
+      },
+      "score": 0.22635254032704621,
+      "components": {
+        "tfidf": 0.046717614916577825,
+        "bm25": 0.14656845385132483,
+        "lsa": 0.33862579393258146,
+        "skillCoverage": 0.3333333333333333,
+        "experience": 0,
+        "weighted": [
+          0.05862738154052993,
+          0.06772515878651629,
+          0.09999999999999999,
+          0
+        ]
+      },
+      "matched": [
+        "git"
+      ],
+      "missing": [
+        "angular",
+        "typescript"
+      ],
+      "learning": [
+        {
+          "id": "angular",
+          "label": "Angular",
+          "aliases": [
+            "angular"
+          ],
+          "url": "https://angular.dev/tutorials",
+          "exercise": "Створити компоненти та форму пошуку вакансій."
+        },
+        {
+          "id": "typescript",
+          "label": "TypeScript",
+          "aliases": [
+            "typescript",
+            "type script"
+          ],
+          "url": "https://www.typescriptlang.org/docs/",
+          "exercise": "Описати типи запитів та відповідей API без any."
+        }
+      ],
+      "sharedTerms": [
+        "git",
+        "csharp"
+      ]
+    },
+    {
+      "job": {
+        "id": "J20",
+        "title": "EF Core Data Access Engineer",
+        "company": "Навчальна компанія 20",
+        "track": "backend",
+        "minYears": 2,
+        "remote": true,
+        "required": [
+          "csharp",
+          "efcore",
+          "sql",
+          "aspnet"
+        ],
+        "preferred": [
+          "testing",
+          "redis"
+        ],
+        "description": "Оптимізація ORM, міграції схеми, транзакції та дослідження повільних запитів."
+      },
+      "score": 0.20273079094914426,
+      "components": {
+        "tfidf": 0.04053015160074272,
+        "bm25": 0.09683500910575282,
+        "lsa": 0.06998393653421559,
+        "skillCoverage": 0.5,
+        "experience": 0,
+        "weighted": [
+          0.03873400364230113,
+          0.013996787306843117,
+          0.15,
+          0
+        ]
+      },
+      "matched": [
+        "csharp",
+        "sql"
+      ],
+      "missing": [
+        "efcore",
+        "aspnet"
+      ],
+      "learning": [
+        {
+          "id": "efcore",
+          "label": "EF Core",
+          "aliases": [
+            "ef core",
+            "entity framework",
+            "efcore",
+            "entity framework core",
+            "entityframework core",
+            "entityframework",
+            "ef-core"
+          ],
+          "url": "https://learn.microsoft.com/en-us/ef/core/",
+          "exercise": "Створити модель, міграцію та запит із проєкцією."
+        },
+        {
+          "id": "aspnet",
+          "label": "ASP.NET Core",
+          "aliases": [
+            "asp.net core",
+            "asp.net",
+            "aspnet",
+            "asp net core",
+            "aspnet core"
+          ],
+          "url": "https://learn.microsoft.com/en-us/aspnet/core/",
+          "exercise": "Побудувати HTTP API з валідацією та обробкою помилок."
+        }
+      ],
+      "sharedTerms": [
+        "sql",
+        "csharp"
+      ]
+    },
+    {
+      "job": {
+        "id": "J03",
+        "title": "Senior Backend Engineer",
+        "company": "Навчальна компанія 03",
+        "track": "backend",
+        "minYears": 5,
+        "remote": false,
+        "required": [
+          "csharp",
+          "aspnet",
+          "sql",
+          "docker",
+          "testing"
+        ],
+        "preferred": [
+          "redis",
+          "kubernetes"
+        ],
+        "description": "Проєктування серверної архітектури, аналіз продуктивності та наставництво інженерів."
+      },
+      "score": 0.19861689814807623,
+      "components": {
+        "tfidf": 0.04412972699581051,
+        "bm25": 0.09911814317226586,
+        "lsa": 0.19484820439584943,
+        "skillCoverage": 0.4,
+        "experience": 0,
+        "weighted": [
+          0.03964725726890635,
+          0.03896964087916989,
+          0.12,
+          0
+        ]
+      },
+      "matched": [
+        "csharp",
+        "sql"
+      ],
+      "missing": [
+        "aspnet",
+        "docker",
+        "testing"
+      ],
+      "learning": [
+        {
+          "id": "aspnet",
+          "label": "ASP.NET Core",
+          "aliases": [
+            "asp.net core",
+            "asp.net",
+            "aspnet",
+            "asp net core",
+            "aspnet core"
+          ],
+          "url": "https://learn.microsoft.com/en-us/aspnet/core/",
+          "exercise": "Побудувати HTTP API з валідацією та обробкою помилок."
+        },
+        {
+          "id": "docker",
+          "label": "Docker",
+          "aliases": [
+            "docker"
+          ],
+          "url": "https://docs.docker.com/get-started/",
+          "exercise": "Контейнеризувати API та перевірити запуск із налаштуваннями."
+        },
+        {
+          "id": "testing",
+          "label": "Тестування",
+          "aliases": [
+            "testing",
+            "тести",
+            "тестування",
+            "тестів",
+            "xunit",
+            "nunit",
+            "unit tests",
+            "unit testing",
+            "integration tests",
+            "integration testing",
+            "automated tests",
+            "automated testing",
+            "tests",
+            "модульні тести",
+            "інтеграційні тести"
+          ],
+          "url": "https://learn.microsoft.com/en-us/dotnet/core/testing/",
+          "exercise": "Покрити бізнес-правила й помилкові запити автоматичними тестами."
+        }
+      ],
+      "sharedTerms": [
+        "sql",
+        "csharp"
+      ]
+    },
+    {
+      "job": {
+        "id": "J21",
+        "title": "Redis Performance Engineer",
+        "company": "Навчальна компанія 21",
+        "track": "microservices",
+        "minYears": 4,
+        "remote": false,
+        "required": [
+          "csharp",
+          "aspnet",
+          "redis",
+          "sql",
+          "testing"
+        ],
+        "preferred": [
+          "docker",
+          "rabbitmq"
+        ],
+        "description": "Прискорення сервісів за допомогою кешування, інвалідація кешу та вимірювання затримок."
+      },
+      "score": 0.17810149284755145,
+      "components": {
+        "tfidf": 0.04105271190086916,
+        "bm25": 0.09683500910575282,
+        "lsa": 0.09683744602625155,
+        "skillCoverage": 0.4,
+        "experience": 0,
+        "weighted": [
+          0.03873400364230113,
+          0.01936748920525031,
+          0.12,
+          0
+        ]
+      },
+      "matched": [
+        "csharp",
+        "sql"
+      ],
+      "missing": [
+        "aspnet",
+        "redis",
+        "testing"
+      ],
+      "learning": [
+        {
+          "id": "aspnet",
+          "label": "ASP.NET Core",
+          "aliases": [
+            "asp.net core",
+            "asp.net",
+            "aspnet",
+            "asp net core",
+            "aspnet core"
+          ],
+          "url": "https://learn.microsoft.com/en-us/aspnet/core/",
+          "exercise": "Побудувати HTTP API з валідацією та обробкою помилок."
+        },
+        {
+          "id": "redis",
+          "label": "Redis",
+          "aliases": [
+            "redis"
+          ],
+          "url": "https://redis.io/docs/latest/develop/",
+          "exercise": "Реалізувати кеш із TTL та перевірити інвалідацію."
+        },
+        {
+          "id": "testing",
+          "label": "Тестування",
+          "aliases": [
+            "testing",
+            "тести",
+            "тестування",
+            "тестів",
+            "xunit",
+            "nunit",
+            "unit tests",
+            "unit testing",
+            "integration tests",
+            "integration testing",
+            "automated tests",
+            "automated testing",
+            "tests",
+            "модульні тести",
+            "інтеграційні тести"
+          ],
+          "url": "https://learn.microsoft.com/en-us/dotnet/core/testing/",
+          "exercise": "Покрити бізнес-правила й помилкові запити автоматичними тестами."
+        }
+      ],
+      "sharedTerms": [
+        "sql",
+        "csharp"
+      ]
+    },
+    {
+      "job": {
+        "id": "J28",
+        "title": "Platform Delivery Engineer",
+        "company": "Навчальна компанія 28",
+        "track": "devops",
+        "minYears": 2,
+        "remote": true,
+        "required": [
+          "docker",
+          "cicd",
+          "git",
+          "azure"
+        ],
+        "preferred": [
+          "kubernetes",
+          "testing"
+        ],
+        "description": "Автоматизація збирання та доставки контейнерних сервісів; підтримка середовищ розробки."
+      },
+      "score": 0.1633018736894885,
+      "components": {
+        "tfidf": 0.03377283975517723,
+        "bm25": 0.1173288071887787,
+        "lsa": 0.20685175406988518,
+        "skillCoverage": 0.25,
+        "experience": 0,
+        "weighted": [
+          0.04693152287551148,
+          0.04137035081397704,
+          0.075,
+          0
+        ]
+      },
+      "matched": [
+        "git"
+      ],
+      "missing": [
+        "docker",
+        "cicd",
+        "azure"
+      ],
+      "learning": [
+        {
+          "id": "docker",
+          "label": "Docker",
+          "aliases": [
+            "docker"
+          ],
+          "url": "https://docs.docker.com/get-started/",
+          "exercise": "Контейнеризувати API та перевірити запуск із налаштуваннями."
+        },
+        {
+          "id": "cicd",
+          "label": "CI/CD",
+          "aliases": [
+            "ci/cd",
+            "cicd",
+            "github actions",
+            "ci / cd",
+            "ci-cd",
+            "ci cd",
+            "continuous integration",
+            "continuous delivery",
+            "continuous deployment"
+          ],
+          "url": "https://docs.github.com/en/actions",
+          "exercise": "Налаштувати workflow збирання та тестування."
+        },
+        {
+          "id": "azure",
+          "label": "Azure",
+          "aliases": [
+            "azure"
+          ],
+          "url": "https://learn.microsoft.com/en-us/training/azure/",
+          "exercise": "Розібрати навчальне розгортання API та конфігурацію сервісів."
+        }
+      ],
+      "sharedTerms": [
+        "git"
+      ]
+    },
+    {
+      "job": {
+        "id": "J31",
+        "title": "Senior Full Stack React",
+        "company": "Навчальна компанія 31",
+        "track": "fullstack",
+        "minYears": 5,
+        "remote": true,
+        "required": [
+          "csharp",
+          "react",
+          "typescript",
+          "aspnet",
+          "testing"
+        ],
+        "preferred": [
+          "azure",
+          "docker"
+        ],
+        "description": "Архітектура вебпродукту, компоненти клієнта, серверні сервіси й технічні рішення команди."
+      },
+      "score": 0.10611091118955276,
+      "components": {
+        "tfidf": 0.016804716052014335,
+        "bm25": 0.030535514847632273,
+        "lsa": 0.16948352625249927,
+        "skillCoverage": 0.2,
+        "experience": 0,
+        "weighted": [
+          0.01221420593905291,
+          0.033896705250499856,
+          0.06,
+          0
+        ]
+      },
+      "matched": [
+        "csharp"
+      ],
+      "missing": [
+        "react",
+        "typescript",
+        "aspnet",
+        "testing"
+      ],
+      "learning": [
+        {
+          "id": "react",
+          "label": "React",
+          "aliases": [
+            "react"
+          ],
+          "url": "https://react.dev/learn",
+          "exercise": "Створити список вакансій із фільтрами та станом."
+        },
+        {
+          "id": "typescript",
+          "label": "TypeScript",
+          "aliases": [
+            "typescript",
+            "type script"
+          ],
+          "url": "https://www.typescriptlang.org/docs/",
+          "exercise": "Описати типи запитів та відповідей API без any."
+        },
+        {
+          "id": "aspnet",
+          "label": "ASP.NET Core",
+          "aliases": [
+            "asp.net core",
+            "asp.net",
+            "aspnet",
+            "asp net core",
+            "aspnet core"
+          ],
+          "url": "https://learn.microsoft.com/en-us/aspnet/core/",
+          "exercise": "Побудувати HTTP API з валідацією та обробкою помилок."
+        },
+        {
+          "id": "testing",
+          "label": "Тестування",
+          "aliases": [
+            "testing",
+            "тести",
+            "тестування",
+            "тестів",
+            "xunit",
+            "nunit",
+            "unit tests",
+            "unit testing",
+            "integration tests",
+            "integration testing",
+            "automated tests",
+            "automated testing",
+            "tests",
+            "модульні тести",
+            "інтеграційні тести"
+          ],
+          "url": "https://learn.microsoft.com/en-us/dotnet/core/testing/",
+          "exercise": "Покрити бізнес-правила й помилкові запити автоматичними тестами."
+        }
+      ],
+      "sharedTerms": [
+        "csharp"
+      ]
+    },
+    {
+      "job": {
+        "id": "J04",
+        "title": "Microservices Developer",
+        "company": "Навчальна компанія 04",
+        "track": "microservices",
+        "minYears": 3,
+        "remote": true,
+        "required": [
+          "csharp",
+          "aspnet",
+          "docker",
+          "rabbitmq",
+          "testing"
+        ],
+        "preferred": [
+          "redis",
+          "kubernetes"
+        ],
+        "description": "Розподілені сервіси, асинхронний обмін повідомленнями, повторна обробка подій та стійкість до збоїв."
+      },
+      "score": 0.10214101354160617,
+      "components": {
+        "tfidf": 0.017297977372368253,
+        "bm25": 0.031223047352996823,
+        "lsa": 0.14825897300203716,
+        "skillCoverage": 0.2,
+        "experience": 0,
+        "weighted": [
+          0.01248921894119873,
+          0.029651794600407434,
+          0.06,
+          0
+        ]
+      },
+      "matched": [
+        "csharp"
+      ],
+      "missing": [
+        "aspnet",
+        "docker",
+        "rabbitmq",
+        "testing"
+      ],
+      "learning": [
+        {
+          "id": "aspnet",
+          "label": "ASP.NET Core",
+          "aliases": [
+            "asp.net core",
+            "asp.net",
+            "aspnet",
+            "asp net core",
+            "aspnet core"
+          ],
+          "url": "https://learn.microsoft.com/en-us/aspnet/core/",
+          "exercise": "Побудувати HTTP API з валідацією та обробкою помилок."
+        },
+        {
+          "id": "docker",
+          "label": "Docker",
+          "aliases": [
+            "docker"
+          ],
+          "url": "https://docs.docker.com/get-started/",
+          "exercise": "Контейнеризувати API та перевірити запуск із налаштуваннями."
+        },
+        {
+          "id": "rabbitmq",
+          "label": "RabbitMQ",
+          "aliases": [
+            "rabbitmq"
+          ],
+          "url": "https://www.rabbitmq.com/tutorials",
+          "exercise": "Написати producer/consumer та перевірити підтвердження повідомлень."
+        },
+        {
+          "id": "testing",
+          "label": "Тестування",
+          "aliases": [
+            "testing",
+            "тести",
+            "тестування",
+            "тестів",
+            "xunit",
+            "nunit",
+            "unit tests",
+            "unit testing",
+            "integration tests",
+            "integration testing",
+            "automated tests",
+            "automated testing",
+            "tests",
+            "модульні тести",
+            "інтеграційні тести"
+          ],
+          "url": "https://learn.microsoft.com/en-us/dotnet/core/testing/",
+          "exercise": "Покрити бізнес-правила й помилкові запити автоматичними тестами."
+        }
+      ],
+      "sharedTerms": [
+        "csharp"
+      ]
+    },
+    {
+      "job": {
+        "id": "J15",
+        "title": "DevOps Azure Engineer",
+        "company": "Навчальна компанія 15",
+        "track": "devops",
+        "minYears": 3,
+        "remote": false,
+        "required": [
+          "azure",
+          "docker",
+          "kubernetes",
+          "cicd"
+        ],
+        "preferred": [
+          "csharp",
+          "git"
+        ],
+        "description": "Інфраструктура контейнерів, автоматизація випусків, моніторинг і відновлення сервісів."
+      },
+      "score": 0.0868155177111977,
+      "components": {
+        "tfidf": 0.05400124780334159,
+        "bm25": 0.15364679957265986,
+        "lsa": 0.12678398941066876,
+        "skillCoverage": 0,
+        "experience": 0,
+        "weighted": [
+          0.06145871982906395,
+          0.025356797882133755,
+          0,
+          0
+        ]
+      },
+      "matched": [],
+      "missing": [
+        "azure",
+        "docker",
+        "kubernetes",
+        "cicd"
+      ],
+      "learning": [
+        {
+          "id": "azure",
+          "label": "Azure",
+          "aliases": [
+            "azure"
+          ],
+          "url": "https://learn.microsoft.com/en-us/training/azure/",
+          "exercise": "Розібрати навчальне розгортання API та конфігурацію сервісів."
+        },
+        {
+          "id": "docker",
+          "label": "Docker",
+          "aliases": [
+            "docker"
+          ],
+          "url": "https://docs.docker.com/get-started/",
+          "exercise": "Контейнеризувати API та перевірити запуск із налаштуваннями."
+        },
+        {
+          "id": "kubernetes",
+          "label": "Kubernetes",
+          "aliases": [
+            "kubernetes",
+            "k8s"
+          ],
+          "url": "https://kubernetes.io/docs/tutorials/",
+          "exercise": "Описати deployment і service для навчального контейнера."
+        },
+        {
+          "id": "cicd",
+          "label": "CI/CD",
+          "aliases": [
+            "ci/cd",
+            "cicd",
+            "github actions",
+            "ci / cd",
+            "ci-cd",
+            "ci cd",
+            "continuous integration",
+            "continuous delivery",
+            "continuous deployment"
+          ],
+          "url": "https://docs.github.com/en/actions",
+          "exercise": "Налаштувати workflow збирання та тестування."
+        }
+      ],
+      "sharedTerms": [
+        "git",
+        "csharp"
+      ]
+    }
+  ],
+  "eligibleJobs": 32,
+  "notice": "Навчальні синтетичні вакансії та сценарії. Оцінка моделі не є ймовірністю працевлаштування. LSA навчається тільки на текстах вакансій; зовнішня мовна модель не використовується."
+}

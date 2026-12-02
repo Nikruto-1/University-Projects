@@ -1,0 +1,143 @@
+{
+  "definition": "Fixed component-removal diagnostic on the same six test scenarios; not a tuning procedure. No parameter selected from these results.",
+  "summary": [
+    {
+      "variant": "BM25 + LSA",
+      "ndcg10": 0.8938841750272241
+    },
+    {
+      "variant": "Без досвіду",
+      "ndcg10": 0.9525815268707124
+    },
+    {
+      "variant": "Лише навички",
+      "ndcg10": 0.871325622332176
+    },
+    {
+      "variant": "Повний метод",
+      "ndcg10": 0.9676278071092107
+    }
+  ],
+  "detail": [
+    {
+      "resumeId": "R13",
+      "variant": "BM25 + LSA",
+      "ndcg10": 0.6145991206776691
+    },
+    {
+      "resumeId": "R13",
+      "variant": "Без досвіду",
+      "ndcg10": 0.8896289469841244
+    },
+    {
+      "resumeId": "R13",
+      "variant": "Лише навички",
+      "ndcg10": 0.9355122328434842
+    },
+    {
+      "resumeId": "R13",
+      "variant": "Повний метод",
+      "ndcg10": 0.9698185237321444
+    },
+    {
+      "resumeId": "R14",
+      "variant": "BM25 + LSA",
+      "ndcg10": 0.9848401410150786
+    },
+    {
+      "resumeId": "R14",
+      "variant": "Без досвіду",
+      "ndcg10": 0.9848401410150786
+    },
+    {
+      "resumeId": "R14",
+      "variant": "Лише навички",
+      "ndcg10": 0.9615383520293626
+    },
+    {
+      "resumeId": "R14",
+      "variant": "Повний метод",
+      "ndcg10": 0.9848401410150786
+    },
+    {
+      "resumeId": "R15",
+      "variant": "BM25 + LSA",
+      "ndcg10": 0.9150389848300493
+    },
+    {
+      "resumeId": "R15",
+      "variant": "Без досвіду",
+      "ndcg10": 0.9308233067444001
+    },
+    {
+      "resumeId": "R15",
+      "variant": "Лише навички",
+      "ndcg10": 0.9176702513993344
+    },
+    {
+      "resumeId": "R15",
+      "variant": "Повний метод",
+      "ndcg10": 0.9356262391768161
+    },
+    {
+      "resumeId": "R16",
+      "variant": "BM25 + LSA",
+      "ndcg10": 0.9201746218790542
+    },
+    {
+      "resumeId": "R16",
+      "variant": "Без досвіду",
+      "ndcg10": 0.9303557259460808
+    },
+    {
+      "resumeId": "R16",
+      "variant": "Лише навички",
+      "ndcg10": 0.6621029731234511
+    },
+    {
+      "resumeId": "R16",
+      "variant": "Повний метод",
+      "ndcg10": 0.9303557259460808
+    },
+    {
+      "resumeId": "R17",
+      "variant": "BM25 + LSA",
+      "ndcg10": 0.9648796683789077
+    },
+    {
+      "resumeId": "R17",
+      "variant": "Без досвіду",
+      "ndcg10": 0.9930914454693751
+    },
+    {
+      "resumeId": "R17",
+      "variant": "Лише навички",
+      "ndcg10": 0.8286083365634725
+    },
+    {
+      "resumeId": "R17",
+      "variant": "Повний метод",
+      "ndcg10": 0.998376617719929
+    },
+    {
+      "resumeId": "R18",
+      "variant": "BM25 + LSA",
+      "ndcg10": 0.9637725133825857
+    },
+    {
+      "resumeId": "R18",
+      "variant": "Без досвіду",
+      "ndcg10": 0.9867495950652153
+    },
+    {
+      "resumeId": "R18",
+      "variant": "Лише навички",
+      "ndcg10": 0.9225215880339509
+    },
+    {
+      "resumeId": "R18",
+      "variant": "Повний метод",
+      "ndcg10": 0.9867495950652153
+    }
+  ]
+}

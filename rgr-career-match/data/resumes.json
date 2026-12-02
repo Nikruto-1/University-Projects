@@ -1,0 +1,128 @@
+[
+  {
+    "id": "R01",
+    "label": "Початківець backend",
+    "years": 0,
+    "text": "Створюю консольні програми C#, вивчаю .NET. Використовую Git та SQL. Шукаю стажування з серверної розробки.",
+    "split": "development"
+  },
+  {
+    "id": "R02",
+    "label": "Web API розробник",
+    "years": 2,
+    "text": "Два роки розробляю C# ASP.NET Core REST API. SQL, EF Core, Git, модульні тести. Прагну розвивати серверні сервіси.",
+    "split": "development"
+  },
+  {
+    "id": "R03",
+    "label": "React full stack",
+    "years": 3,
+    "text": "C#, ASP.NET Core, React, TypeScript, SQL, Docker. Створюю вебінтерфейси та серверну логіку, інтегрую API.",
+    "split": "development"
+  },
+  {
+    "id": "R04",
+    "label": "Windows інженер",
+    "years": 2,
+    "text": "Розробляю настільні програми Windows на C# та WPF. .NET, SQL, Git, MVVM, прив’язування даних.",
+    "split": "development"
+  },
+  {
+    "id": "R05",
+    "label": "Автоматизатор тестів",
+    "years": 2,
+    "text": "C#, Selenium, модульні та інтеграційні тести. Git, SQL, CI/CD. Автоматизація тестування вебсервісів.",
+    "split": "development"
+  },
+  {
+    "id": "R06",
+    "label": "Хмарні сервіси",
+    "years": 3,
+    "text": "C#, .NET, Azure, Docker, CI/CD, SQL. Обробка подій, Azure Functions, розгортання сервісів у хмарі.",
+    "split": "development"
+  },
+  {
+    "id": "R07",
+    "label": "Junior Blazor",
+    "years": 1,
+    "text": "C#, Blazor, Git, SQL. Розробляю компоненти форм для вебкабінету. Потрібна початкова позиція з Blazor.",
+    "split": "validation"
+  },
+  {
+    "id": "R08",
+    "label": "Інженер повідомлень",
+    "years": 4,
+    "text": "C#, ASP.NET Core, Docker, RabbitMQ, Redis, SQL, тести. Розподілені системи та обробка повідомлень.",
+    "split": "validation"
+  },
+  {
+    "id": "R09",
+    "label": "ETL аналітик",
+    "years": 2,
+    "text": "SQL, Python, ETL, Git. Очищаю CSV, будую пакетні конвеєри та аналітичні звіти. Знаю основи C#.",
+    "split": "validation"
+  },
+  {
+    "id": "R10",
+    "label": "Unity початківець",
+    "years": 1,
+    "text": "C#, Unity, Git. Пишу ігрову логіку, налаштовую анімації й фізику. Шукаю роботу над грою.",
+    "split": "validation"
+  },
+  {
+    "id": "R11",
+    "label": "Інфраструктура Azure",
+    "years": 3,
+    "text": "Azure, Docker, Kubernetes, CI/CD, Git. Автоматизую інфраструктуру та доставку контейнерів. Основи C#.",
+    "split": "validation"
+  },
+  {
+    "id": "R12",
+    "label": "Angular full stack",
+    "years": 3,
+    "text": "C#, ASP.NET Core, Angular, TypeScript, SQL, тести. Розробляю корпоративні вебкабінети.",
+    "split": "validation"
+  },
+  {
+    "id": "R13",
+    "label": "Випускник .NET",
+    "years": 0,
+    "text": "Маю навчальні проєкти C#, .NET, SQL і Git. Хочу почати кар’єру розробника серверних API.",
+    "split": "test"
+  },
+  {
+    "id": "R14",
+    "label": "Досвідчений серверний інженер",
+    "years": 5,
+    "text": "П’ять років C#, ASP.NET Core, SQL, EF Core, Docker, RabbitMQ, Redis, testing. Проєктую backend і наставляю команду.",
+    "split": "test"
+  },
+  {
+    "id": "R15",
+    "label": "Розробник React та API",
+    "years": 2,
+    "text": "Створюю React TypeScript інтерфейси і REST сервіси на C# ASP.NET Core. SQL, Git, тести.",
+    "split": "test"
+  },
+  {
+    "id": "R16",
+    "label": "Настільні бізнес-системи",
+    "years": 3,
+    "text": "C#, WPF, MVVM, SQL, .NET, Git, тести. Досвід підтримки Windows-клієнта та локальних бізнес-форм.",
+    "split": "test"
+  },
+  {
+    "id": "R17",
+    "label": "Якість HTTP сервісів",
+    "years": 3,
+    "text": "C#, testing, Selenium, ASP.NET Core, CI/CD, Docker. Інтеграційне тестування API та регресія вебінтерфейсу.",
+    "split": "test"
+  },
+  {
+    "id": "R18",
+    "label": "Ігрові інструменти",
+    "years": 4,
+    "text": "C#, Unity, .NET, Git, тести. Пишу інструменти редактора, працюю із серіалізацією та профілюванням гри.",
+    "split": "test"
+  }
+]
