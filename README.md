@@ -23,4 +23,4 @@
 
 Роботи 01–06 і модулі 01–02 мають активні вебреалізації на платформі. Повний код і [готові звіти](reports/) зберігаються в цій гілці.
 
-Курсова Market Lens: [Word](coursework-market-lens/deliverables/Kursova_Market_Lens_Kosmachevskyi.docx), [PDF](coursework-market-lens/deliverables/Kursova_Market_Lens_Kosmachevskyi.pdf), [документи з RTF](coursework-market-lens/deliverables/Market_Lens_Documents.zip), [інструкція для захисту](coursework-market-lens/DEFENSE.md). Застосунок запускається локально; командами відновлюється зафіксований набір Kaggle v246. Ключ Finnhub зберігається окремо й у Git не входить.
+Курсова Market Lens: [Word](coursework-market-lens/deliverables/Kursova_Market_Lens_Kosmachevskyi_Formatted.docx), [PDF](coursework-market-lens/deliverables/Kursova_Market_Lens_Kosmachevskyi_Formatted.pdf), [документи з RTF](coursework-market-lens/deliverables/Market_Lens_Documents.zip), [інструкція для захисту](coursework-market-lens/DEFENSE.md). Застосунок запускається локально; командами відновлюється зафіксований набір Kaggle v246. Ключ Finnhub зберігається окремо й у Git не входить.
