@@ -18,5 +18,6 @@
   "personalResumeIncluded": false,
   "contents": "Native Word TOC, levels 1-2, dotted leaders, right-aligned page numbers; inserted with References > Custom Table of Contents and updated in Word",
   "bodyTextUnchanged": true,
-  "tocPage": 2
+  "tocPage": 2,
+  "captionNumbering": "Tables and figures numbered independently from chapter.0; text references updated."
 }
