@@ -15,5 +15,8 @@
   ],
   "renderedEveryPage": true,
   "visualReview": "25 pages inspected; figures, tables, contents and page numbers checked",
-  "personalResumeIncluded": false
+  "personalResumeIncluded": false,
+  "contents": "Native Word TOC, levels 1-2, dotted leaders, right-aligned page numbers; inserted with References > Custom Table of Contents and updated in Word",
+  "bodyTextUnchanged": true,
+  "tocPage": 2
 }

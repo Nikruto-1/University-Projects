@@ -12,4 +12,6 @@ results/approvedpage-*.png
 results/contact-*.jpg
 results/checked-contact-*.jpg
 results/approved-contact-*.jpg
+results/toc-*.png
+results/toc-*.jpg
 **/__pycache__/

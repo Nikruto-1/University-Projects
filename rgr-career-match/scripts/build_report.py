@@ -272,15 +272,26 @@ p('Порядок демонстрації: запустити сервер, в�
 p('Для незалежної перевірки потрібні Python, NumPy, python-docx, reportlab та pypdf. У tests/integration.py використано NumPy для відновлення LSA, а не чисельний код C#. Тести імпорту самі створюють навчальні файли двома мовами. Після змін алгоритму або словника необхідно повторно сформувати benchmark і виконати перевірки; старі числові результати не слід залишати у звіті.')
 p('Локальний запуск і контейнерна конфігурація надані окремо від твердження про публікацію. Якщо використовується self-contained Windows-пакет, запуск виконується через START_CAREER_MATCH.cmd. Якщо застосунок зібрано з вихідного коду, потрібний .NET SDK 10 та відновлення пакета PdfPig 0.1.16.')
 
-# Compact TOC with real Word page references. Include chapter headings and selected subheadings.
-cursor=toc_anchor
-for text,bookmark,level in toc_entries:
- if text=='ВСТУП' or level==1 or text.startswith(('1.','2.','3.','4.')):
-  el=OxmlElement('w:p');cursor._p.addnext(el)
-  from docx.text.paragraph import Paragraph
-  x=Paragraph(el,cursor._parent);x.paragraph_format.first_line_indent=Cm(0);x.paragraph_format.line_spacing=1;x.paragraph_format.space_after=Pt(3);x.paragraph_format.left_indent=Cm(.5 if level==2 else 0);x.paragraph_format.tab_stops.add_tab_stop(Cm(17),WD_TAB_ALIGNMENT.RIGHT)
-  rr=x.add_run(text+'\t');rr.font.size=Pt(12)
-  f=OxmlElement('w:fldSimple');f.set(qn('w:instr'),f'PAGEREF {bookmark} \\h');r=OxmlElement('w:r');tt=OxmlElement('w:t');tt.text='';r.append(tt);f.append(r);x._p.append(f);cursor=x
+# Native automatic Word TOC. Open in Word, update the entire table (F9), then export PDF.
+# Dotted leaders are tab-stop formatting, not literal typed dots.
+from docx.enum.text import WD_TAB_LEADER
+for name,indent in [('toc 1',0),('toc 2',.5)]:
+ if name not in doc.styles:doc.styles.add_style(name,1)
+ st=doc.styles[name];st.font.name='Times New Roman';st.font.size=Pt(14);st.font.bold=False
+ pf=st.paragraph_format;pf.left_indent=Cm(indent);pf.first_line_indent=Cm(0);pf.line_spacing=1;pf.space_after=Pt(3);pf.space_before=Pt(0);pf.keep_with_next=False
+ pf.tab_stops.clear_all();pf.tab_stops.add_tab_stop(Cm(17.5),WD_TAB_ALIGNMENT.RIGHT,WD_TAB_LEADER.DOTS)
+toc_anchor.style=doc.styles['Normal'];toc_anchor.alignment=WD_ALIGN_PARAGRAPH.CENTER;toc_anchor.runs[0].bold=True
+el=OxmlElement('w:p');toc_anchor._p.addnext(el)
+from docx.text.paragraph import Paragraph
+x=Paragraph(el,toc_anchor._parent)
+for typ in ['begin','instruction','separate','end']:
+ rr=OxmlElement('w:r')
+ if typ=='instruction':
+  it=OxmlElement('w:instrText');it.set(qn('xml:space'),'preserve');it.text=' TOC '+chr(92)+'o "1-2" '+chr(92)+'h '+chr(92)+'z '+chr(92)+'u ';rr.append(it)
+ else:
+  f=OxmlElement('w:fldChar');f.set(qn('w:fldCharType'),typ);rr.append(f)
+ el.append(rr)
+
 doc.core_properties.title='Рекомендаційна система підбору вакансій за резюме та розвитку навичок';doc.core_properties.author='Микола Космачевський';doc.core_properties.subject='РГР. Алгоритми та технології побудови рекомендаційних систем';doc.core_properties.keywords='Career Match, BM25, LSA, рекомендаційні системи, РГР'
 path=OUT/'RGR_Career_Match_Kosmachevskyi.docx';doc.save(path)
 (ROOT/'results/report-structure.json').write_text(json.dumps({'figures':figures,'tables':tables,'sourceCount':len(refs),'headings':[x[0] for x in toc_entries]},ensure_ascii=False,indent=2),'utf-8')
