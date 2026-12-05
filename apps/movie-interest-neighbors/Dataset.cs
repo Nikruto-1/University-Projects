@@ -1,5 +1,7 @@
 using System.Globalization;
 using System.IO.Compression;
+using System.Net.Security;
+using System.Security.Cryptography.X509Certificates;
 using System.Security.Cryptography;
 using System.Text;
 
@@ -24,7 +26,24 @@ public sealed class MovieDataset(Rating[] ratings, int[] users, Dictionary<int, 
         if (archive is not null) bytes = await File.ReadAllBytesAsync(archive);
         else
         {
-            using var http = new HttpClient { Timeout = TimeSpan.FromMinutes(2) };
+            // GroupLens is transitioning away from the distrusted emSign root.
+            // Accept the exact legacy leaf only for this checksum-pinned public archive.
+            const string legacyLeaf = "405F9555496E4EDB08C9C44556BAE57B51739A113E9C29CEAC86713F08511ECB";
+            using var handler = new HttpClientHandler
+            {
+                AllowAutoRedirect = false,
+                ServerCertificateCustomValidationCallback = (request, certificate, chain, errors) =>
+                    errors == SslPolicyErrors.None ||
+                    (request.RequestUri == new Uri(DownloadUrl) &&
+                     errors == SslPolicyErrors.RemoteCertificateChainErrors &&
+                     chain?.ChainStatus is [{ Status: X509ChainStatusFlags.UntrustedRoot }] &&
+                     certificate?.GetCertHashString(HashAlgorithmName.SHA256) == legacyLeaf)
+            };
+            using var http = new HttpClient(handler)
+            {
+                Timeout = TimeSpan.FromSeconds(30),
+                MaxResponseContentBufferSize = 5_000_000
+            };
             bytes = await http.GetByteArrayAsync(DownloadUrl);
         }
         if (Convert.ToHexStringLower(SHA256.HashData(bytes)) != ArchiveHash)
