@@ -2,6 +2,10 @@
 // This assistant recognizes explicit catalogue filters and uses the existing ranking.
 (() => {
     const form = document.querySelector('#chatForm');
+    const panel = document.querySelector('#carChat');
+    const opener = document.querySelector('#chatOpen');
+    opener.addEventListener('click', () => panel.showModal());
+    document.querySelector('#chatClose').addEventListener('click', () => panel.close());
     const input = document.querySelector('#chatInput');
     const messages = document.querySelector('#chatMessages');
     const localized = (uk, en) => document.documentElement.lang === 'en' ? en : uk;
@@ -12,9 +16,12 @@
         const row = document.createElement('p');
         row.textContent = author + ': ' + text;
         messages.append(row);
+        messages.scrollTop = messages.scrollHeight;
     };
     add('Car Compass', prompt());
     document.querySelector('#language').addEventListener('click', () => {
+        opener.textContent = localized('💬 Чат', '💬 Chat');
+        document.querySelector('#chatTitle').textContent = localized('Підбір авто в чаті', 'Find a car in chat');
         document.querySelector('#chatLabel').textContent = localized('Опишіть, яке авто шукаєте', 'Describe the car you want');
         document.querySelector('#chatSend').textContent = localized('Надіслати', 'Send');
     });

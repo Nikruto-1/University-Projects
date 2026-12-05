@@ -5,11 +5,13 @@
 <main>
 <section class="hero"><div><div class="eyebrow" data-i="eyebrow">ВАШІ ПОТРЕБИ. ЗРОЗУМІЛИЙ ВИБІР.</div><h1 data-i="title">Менше пошуку.<br><em>Більше відповідності.</em></h1><p data-i="subtitle">Задайте пріоритети. Порівняйте автомобілі. Подивіться, чому саме ці варіанти потрапили до списку.</p></div><div class="hero-note"><span class="pulse"></span><span data-i="historic">Реальні історичні оголошення · Велика Британія, 2020</span><strong id="carCount">…</strong><small data-i="carsInCatalog">автомобілів у каталозі</small></div></section>
 <section id="exploreView" class="view">
-<details class="panel" id="carChat"><summary>Чат підбору авто / Car finder chat</summary>
+<button class="chat-launch" id="chatOpen" type="button" aria-controls="carChat">💬 Чат</button>
+<dialog id="carChat" aria-labelledby="chatTitle">
+<div class="dialog-head"><h2 id="chatTitle">Підбір авто в чаті</h2><button id="chatClose" type="button" aria-label="Закрити">✕</button></div>
 <div id="chatMessages" role="log" aria-live="polite"></div>
 <form id="chatForm"><label for="chatInput" id="chatLabel">Опишіть, яке авто шукаєте</label>
 <input id="chatInput" maxlength="300" required autocomplete="off">
-<button class="secondary" id="chatSend">Надіслати</button></form></details>
+<button class="secondary" id="chatSend">Надіслати</button></form></dialog>
 <div class="workspace"><aside><form id="preferences">
 <div class="form-title"><span class="eyebrow">01 / <span data-i="yourProfile">ВАШ ПРОФІЛЬ</span></span><button type="button" class="text-button" id="reset" data-i="reset">Скинути</button></div><h2 data-i="start">Що для вас важливо?</h2>
 <div class="presets"><button type="button" data-preset="city" data-i="city">Для міста</button><button type="button" data-preset="distance" data-i="distance">Далекі поїздки</button><button type="button" data-preset="budget" data-i="budgetPreset">Заощадити</button></div>
