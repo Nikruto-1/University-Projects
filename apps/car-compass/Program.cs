@@ -19,7 +19,7 @@ app.Use(async (context, next) => {
 app.UseStaticFiles(new StaticFileOptions { FileProvider = new Microsoft.Extensions.FileProviders.PhysicalFileProvider(Path.Combine(app.Environment.ContentRootPath,"web")) });
 app.MapGet("/", () => Results.File(Path.Combine(app.Environment.ContentRootPath,"web/index.html"),"text/html; charset=utf-8"));
 app.MapGet("/api/health", () => new { status="ok",app="car-compass",cars=catalog.Cars.Length,model=catalog.Model.Name });
-app.MapGet("/api/meta", () => new { count=catalog.Cars.Length,brands=catalog.Cars.Select(c=>c.Brand).Distinct().Order(),fuels=catalog.Cars.Select(c=>c.Fuel).Distinct().Order(),transmissions=catalog.Cars.Select(c=>c.Transmission).Distinct().Order(),currency="GBP",minYear=catalog.Cars.Min(c=>c.Year),maxYear=catalog.Cars.Max(c=>c.Year),provenance=catalog.Provenance });
+app.MapGet("/api/meta", () => new { count=catalog.Cars.Length,modelsByBrand=catalog.ModelsByBrand,brands=catalog.Cars.Select(c=>c.Brand).Distinct().Order(),fuels=catalog.Cars.Select(c=>c.Fuel).Distinct().Order(),transmissions=catalog.Cars.Select(c=>c.Transmission).Distinct().Order(),currency="GBP",minYear=catalog.Cars.Min(c=>c.Year),maxYear=catalog.Cars.Max(c=>c.Year),provenance=catalog.Provenance });
 app.MapGet("/api/experiment", () => Results.File(Path.Combine(app.Environment.ContentRootPath,"results/experiment.json"),"application/json"));
 app.MapPost("/api/recommend", (Preferences p) => {
     var error=catalog.Validate(p);

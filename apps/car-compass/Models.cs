@@ -35,6 +35,7 @@ public sealed record Preferences {
     public string Transmission {get;init;}="";
     public string Brand {get;init;}="";
     public string PreferredBrand {get;init;}="";
+    public string RequiredModel {get;init;}="";
     public string Method {get;init;}="hybrid";
     public int Limit {get;init;}=10;
     public Weights? Weights {get;init;}=new();
@@ -92,16 +93,18 @@ public sealed class Catalog {
     public static readonly JsonSerializerOptions Json=new(JsonSerializerDefaults.Web);
     public Car[] Cars {get;}
     public Dictionary<string,Car> ById {get;}
+    public Dictionary<string,string[]> ModelsByBrand {get;}
     public PriceModel Model {get;}
     public JsonElement Provenance {get;}
     readonly HashSet<string> brands,fuels,transmissions;
     public Catalog(IWebHostEnvironment env) : this(env.ContentRootPath) {}
     public Catalog(string root) {
-
         Cars=JsonSerializer.Deserialize<Car[]>(File.ReadAllText(Path.Combine(root,"data/catalog.json")),Json)!;
         Model=JsonSerializer.Deserialize<PriceModel>(File.ReadAllText(Path.Combine(root,"data/model.json")),Json)!;
         Provenance=JsonSerializer.Deserialize<JsonElement>(File.ReadAllText(Path.Combine(root,"data/provenance.json")));
         ById=Cars.ToDictionary(c=>c.Id);brands=Cars.Select(c=>c.Brand).ToHashSet();fuels=Cars.Select(c=>c.Fuel).ToHashSet();transmissions=Cars.Select(c=>c.Transmission).ToHashSet();
+        ModelsByBrand = Cars.GroupBy(c => c.Brand).ToDictionary(group => group.Key,
+            group => group.Select(c => c.Model).Distinct().Order(StringComparer.OrdinalIgnoreCase).ToArray());
     }
     public static bool ValidFeatures(Car c)=>c.Year is >=1980 and <=2020 && c.Brand is {Length:>0 and <=40} && c.Model is {Length:>0 and <=80} && c.Transmission is "Manual" or "Automatic" or "Semi-Auto" && c.Fuel is "Petrol" or "Diesel" or "Hybrid" or "Electric" or "Other" && double.IsFinite(c.MileageMiles) && c.MileageMiles is >=0 and <=1000000 && double.IsFinite(c.EngineSize) && c.EngineSize is >=.1 and <=8 && double.IsFinite(c.Mpg) && c.Mpg is >=1 and <=500 && double.IsFinite(c.Tax) && c.Tax is >=0 and <=3000;
     public string? Validate(Preferences p) {
@@ -111,11 +114,14 @@ public sealed class Catalog {
         if(!double.IsFinite(p.TargetEngine)||p.TargetEngine<.1||p.TargetEngine>8)return "Invalid engine size";
         if(p.Method is not ("baseline" or "hybrid" or "diverse")||p.Limit is <1 or >30)return "Invalid method or result limit";
         if(p.Weights is null||p.Weights.Values().Any(v=>!double.IsFinite(v)||v<0||v>10)||p.Weights.Values().Sum()<=0)return "At least one weight must be positive (0–10)";
-        if(p.Brand is null||p.PreferredBrand is null||p.Fuel is null||p.Transmission is null)return "Categories cannot be null";
+        if(p.Brand is null||p.RequiredModel is null||p.PreferredBrand is null||p.Fuel is null||p.Transmission is null)return "Categories cannot be null";
         if((p.Brand!=""&&!brands.Contains(p.Brand))||(p.PreferredBrand!=""&&!brands.Contains(p.PreferredBrand))||(p.Fuel!=""&&!fuels.Contains(p.Fuel))||(p.Transmission!=""&&!transmissions.Contains(p.Transmission)))return "Unknown category";
+        if (p.RequiredModel != "" && !(p.Brand == ""
+            ? ModelsByBrand.Values.Any(models => models.Contains(p.RequiredModel))
+            : ModelsByBrand[p.Brand].Contains(p.RequiredModel))) return "Unknown model for the selected make";
         return null;
     }
-    public bool Eligible(Car c,Preferences p)=>c.Price>=p.MinPrice&&c.Price<=p.MaxPrice&&c.Year>=p.MinYear&&c.Year<=p.MaxYear&&c.MileageKm<=p.MaxMileageKm&&(p.Brand==""||c.Brand==p.Brand)&&(p.Fuel==""||c.Fuel==p.Fuel)&&(p.Transmission==""||c.Transmission==p.Transmission);
+    public bool Eligible(Car c,Preferences p)=>c.Price>=p.MinPrice&&c.Price<=p.MaxPrice&&c.Year>=p.MinYear&&c.Year<=p.MaxYear&&c.MileageKm<=p.MaxMileageKm&&(p.Brand==""||c.Brand==p.Brand)&&(p.RequiredModel==""||c.Model==p.RequiredModel)&&(p.Fuel==""||c.Fuel==p.Fuel)&&(p.Transmission==""||c.Transmission==p.Transmission);
     public Recommendation Score(Car c,Preferences p) {
         double Clip(double v)=>Math.Clamp(v,0,1);
         double[] values=[Clip(1-(c.Price-p.MinPrice)/(p.MaxPrice-p.MinPrice)),Clip(1-Math.Abs(c.Year-p.TargetYear)/20d),Clip(1-c.MileageKm/p.MaxMileageKm),Clip(1-c.LitresPer100Km/20d),Clip(1-Math.Abs(c.EngineSize-p.TargetEngine)/4d),p.PreferredBrand==""?.5:c.Brand==p.PreferredBrand?1:0];

@@ -84,6 +84,15 @@ public static class Verifier {
         Check("Every shown Vauxhall meets the upper year filter", historicalResult.Items.Length > 0 &&
             historicalResult.Items.All(i => i.Car.Year <= 2010 && catalog.Eligible(i.Car, historical)));
         Check("Reversed year range rejected", catalog.Validate(historical with { MinYear = 2011 }) is not null);
+        var audiA4 = new Preferences { MinPrice = 0, MaxPrice = 5000, MinYear = 1980,
+            MaxMileageKm = 1609344, Brand = "Audi", RequiredModel = "A4", Fuel = "Petrol", Transmission = "Automatic" };
+        var audiResult = catalog.Recommend(audiA4);
+        var expectedA4 = cars.Count(c => c.Brand == "Audi" && c.Model == "A4" &&
+            c.Fuel == "Petrol" && c.Transmission == "Automatic" && c.Price <= 5000);
+        Check("Model and other filters combine", expectedA4 > 0 && audiResult.Eligible == expectedA4 &&
+            audiResult.Items.All(i => i.Car.Model == "A4" && catalog.Eligible(i.Car, audiA4)));
+        Check("Incompatible make and model rejected", catalog.Validate(audiA4 with { Brand = "Toyota" }) is not null);
+        Check("Model may be selected without a make", catalog.Validate(audiA4 with { Brand = "" }) is null);
         Check("Similarity boundary identical cars",Math.Abs(Catalog.Similarity(cars[0],cars[0])-1)<1e-8);
         File.WriteAllText(Path.Combine(root,"results/verification.json"),JsonSerializer.Serialize(new{passed=checks.Count,checks},new JsonSerializerOptions(Catalog.Json){WriteIndented=true}));
         Console.WriteLine($"PASS: {checks.Count} catalogue, numerical, model-portability and recommendation checks");

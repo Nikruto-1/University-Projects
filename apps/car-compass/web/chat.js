@@ -28,6 +28,36 @@
         return new RegExp('(?:^|[^\\p{L}\\p{N}])' + escaped + '(?=$|[^\\p{L}\\p{N}])', 'u').test(query);
     };
     const opelAliases = ['opel', 'опель', 'опеля'];
+    const modelAliases = {
+        Astra: ['астра', 'астру'], Corsa: ['корса', 'корсу'], Insignia: ['інсігнія', 'інсигнія'],
+        Golf: ['гольф'], Passat: ['пассат', 'пасат'], Octavia: ['октавія', 'октавію'],
+        Focus: ['фокус'], Corolla: ['королла', 'корола'], Camry: ['камрі', 'кемрі']
+    };
+    const codeLetters = {а: 'a', в: 'b', с: 'c', е: 'e', і: 'i', м: 'm', о: 'o', р: 'p', х: 'x', у: 'y', т: 't', к: 'k', q: 'q'};
+    const modelText = text => text.replace(/[\p{Pd}]/gu, ' ').replace(
+        /(?<![\p{L}\d])([a-zа-яі]{1,2})\s*(\d{1,3})(?![\p{L}\d])/gu,
+        (_, letters, digits) => [...letters].map(letter => codeLetters[letter] ?? letter).join('') + digits);
+    function findModels(query) {
+        const text = modelText(query);
+        const matches = [];
+        for (const [brand, models] of Object.entries(meta?.modelsByBrand ?? {})) {
+            for (const model of models) {
+                for (const alias of [model.toLowerCase(), ...(modelAliases[model] ?? [])]) {
+                    const normalized = modelText(alias);
+                    if ((normalized === 'up' || /^\d+$/u.test(normalized)) &&
+                        ![...(makeAliases[brand] ?? []), 'модель', 'model'].some(prefix => hasAlias(text, prefix + ' ' + normalized))) continue;
+                    const escaped = normalized.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+                    const suffix = normalized === 'up' ? '(?!\\s+to\\b)' : '';
+                    const pattern = new RegExp('(?<![\\p{L}\\p{N}+])' + escaped + '(?![\\p{L}\\p{N}+])' + suffix, 'gu');
+                    for (const match of text.matchAll(pattern)) {
+                        matches.push({ brand, model, start: match.index, end: match.index + match[0].length });
+                    }
+                }
+            }
+        }
+        return matches.filter(match => !matches.some(other => other.start <= match.start && other.end >= match.end &&
+            (other.start < match.start || other.end > match.end)));
+    }
     const quantity = '(\\d{1,3}(?:[ ,.]\\d{3})+|\\d+(?:[.,]\\d+)?)';
     const thousands = '(тисяч(?:і|а)?|тис\\.?|т\\.|[kк]|thousand)';
     const amount = (digits, scale) => {
@@ -99,8 +129,8 @@
         return true;
     }
     const prompt = () => localized(
-        'Опишіть авто своїми словами українською або англійською. Наприклад: «Хочу Опель до 2010 року, автомат, дизель, бюджет 25 тисяч». Далі можна уточнити «пробіг до 150 тис. км».',
-        'Describe the car in English or Ukrainian. For example, “I’d like an Opel up to 2010 model year, automatic diesel, £25,000 budget.” Then you can add “up to 150k km.”');
+        'Опишіть авто українською або англійською. Наприклад: «Хочу Audi A4, автомат, дизель, бюджет до £8 000». Далі можна уточнити «пробіг до 150 тис. км».',
+        'Describe the car in English or Ukrainian. For example, “I want an Audi A4, automatic diesel, up to £8,000.” Then you can add “up to 150k km.”');
     const add = (author, text) => {
         const row = document.createElement('p');
         row.textContent = author + ': ' + text;
@@ -171,6 +201,27 @@
         if (transmissionOptions.length === 1) changes.transmission = transmissionOptions[0][0];
         if (fuelOptions.length === 1) changes.fuel = fuelOptions[0][0];
         if (/будь-яка марка|any (?:make|brand)/u.test(query)) changes.brand = '';
+        const modelCandidates = findModels(query);
+        const requestedBrand = changes.brand;
+        const matchingModels = modelCandidates.filter(match => !requestedBrand || match.brand === requestedBrand);
+        const modelNames = [...new Set(matchingModels.map(match => match.model))];
+        if (modelNames.length > 1 || (modelCandidates.length && !matchingModels.length)) {
+            add('Car Compass', localized('Уточніть одну марку та модель, наприклад «Audi A4».', 'Specify a single make and model, for example “Audi A4”.'));
+            return;
+        }
+        if (modelNames.length === 1) {
+            changes.requiredModel = modelNames[0];
+            const matchingBrands = [...new Set(matchingModels.map(match => match.brand))];
+            const currentBrand = hasChatProfile ? fields.namedItem('brand').value : '';
+            if (requestedBrand === undefined && !matchingBrands.includes(currentBrand)) {
+                changes.brand = matchingBrands.length === 1 ? matchingBrands[0] : '';
+            }
+        } else if (/будь-яка модель|any model/u.test(query)) {
+            changes.requiredModel = '';
+        } else if (/(?:^|[^\p{L}])(?:модель|model)\s+(?!рок[уі]|year)/u.test(query)) {
+            add('Car Compass', localized('Не вдалося знайти цю модель. Перевірте назву у списку «Модель».', 'I could not find this model. Check the name in the Model list.'));
+            return;
+        }
         if (!Object.keys(changes).length) {
             add('Car Compass', prompt());
             return;
@@ -188,11 +239,14 @@
         if (!hasChatProfile) {
             const initial = {
                 minPrice: 0, maxPrice: 300000, minYear: 1980, maxYear: 2020,
-                maxMileageKm: 1609344, brand: '', fuel: '', transmission: ''
+                maxMileageKm: 1609344, brand: '', requiredModel: '', fuel: '', transmission: ''
             };
             for (const [key, value] of Object.entries(initial)) fields.namedItem(key).value = value;
         }
-        for (const [key, value] of Object.entries(changes)) fields.namedItem(key).value = value;
+        for (const [key, value] of Object.entries(changes)) {
+            if (key !== 'requiredModel') fields.namedItem(key).value = value;
+        }
+        modelOptions(changes.requiredModel);
         send.disabled = true;
         reset.disabled = true;
         dirty();
@@ -212,13 +266,14 @@
         const usedOpelAlias = applied.brand === 'Vauxhall' && opelAliases.some(alias => hasAlias(query, alias));
         const summary = [
             usedOpelAlias ? localized('Vauxhall (британський відповідник Opel)', 'Vauxhall (UK counterpart to Opel)') : applied.brand || localized('будь-яка марка', 'any make'),
+            applied.requiredModel,
             applied.transmission ? t(applied.transmission) : localized('будь-яка коробка', 'any transmission'),
             applied.fuel ? t(applied.fuel) : localized('будь-яке пальне', 'any fuel'),
             money(applied.minPrice) + '–' + money(applied.maxPrice),
             localized('рік ', 'model year ') + (applied.minYear === applied.maxYear ? applied.minYear : applied.minYear + '–' + applied.maxYear),
             localized('пробіг до ', 'mileage up to ') + number(applied.maxMileageKm) + ' ' + t('km')
         ];
-        add('Car Compass', localized('Застосовано: ', 'Applied: ') + summary.join(' · '));
+        add('Car Compass', localized('Застосовано: ', 'Applied: ') + summary.filter(Boolean).join(' · '));
         const answer = first
             ? localized(
                 'Знайдено ' + lastResult.eligible + '. Перший варіант: ' + first.brand + ' ' + first.model + ', ' + first.year + ', ' + money(first.price) + '. Пояснення бала є у картці.',

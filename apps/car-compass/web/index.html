@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Car Compass — підбір автомобілів</title><link rel="stylesheet" href="style.css"><script src="app.js?v=year-range-ready" defer></script><script src="chat.js?v=year-range-ready" defer></script></head>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Car Compass — підбір автомобілів</title><link rel="stylesheet" href="style.css"><script src="app.js?v=model-filter" defer></script><script src="chat.js?v=model-filter" defer></script></head>
 <body>
 <header class="top"><a class="logo" href="./" aria-label="Car Compass"><span class="mark">↗</span>Car Compass<span class="edition">LAB / 2026</span></a><nav aria-label="Navigation"><button class="nav active" data-view="explore" data-i="explore">Підбір авто</button><button class="nav" data-view="research" data-i="research">Експерименти</button><button class="nav" data-view="about" data-i="about">Як це працює</button></nav><button id="language" class="language" aria-label="Switch language">EN ↗</button></header>
 <main>
@@ -19,7 +19,7 @@
 <div class="pair"><label><span data-i="minYear">Рік не раніше</span><input name="minYear" type="number" min="1980" max="2020" value="2012" required></label><label><span data-i="maxYear">Рік не пізніше</span><input name="maxYear" type="number" min="1980" max="2020" value="2020" required></label></div>
 <div class="pair"><label><span data-i="maxMileage">Пробіг до, км</span><input name="maxMileageKm" type="number" min="1" max="1609344" value="160000" required></label></div>
 <div class="pair"><label><span data-i="fuel">Пальне</span><select name="fuel" id="fuel"></select></label><label><span data-i="transmission">Коробка передач</span><select name="transmission" id="transmission"></select></label></div>
-<label><span data-i="brandFilter">Обов’язкова марка</span><select name="brand" id="brand"></select></label>
+<div class="pair"><label><span data-i="brandFilter">Обов’язкова марка</span><select name="brand" id="brand"></select></label><label><span data-i="model">Модель</span><select name="requiredModel" id="requiredModel"><option value="">Без обмежень</option></select></label></div>
 <details class="advanced"><summary data-i="preferences">Бажані характеристики та пріоритети</summary>
 <div class="pair"><label><span data-i="targetYear">Бажаний рік</span><input name="targetYear" type="number" min="1980" max="2020" value="2018" required></label><label><span data-i="targetEngine">Бажаний двигун, л</span><input name="targetEngine" type="number" min="0.1" max="8" step="0.1" value="1.6" required></label></div>
 <label><span data-i="preferredBrand">Бажана марка (м’який пріоритет)</span><select name="preferredBrand" id="preferredBrand"></select></label><p class="hint" data-i="weightsHint">Вага 0 вимикає критерій. Щонайменше одна вага має бути більшою за нуль.</p><div id="weights"></div>
