@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Car Compass — підбір автомобілів</title><link rel="stylesheet" href="style.css"><script src="app.js" defer></script><script src="chat.js" defer></script></head>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Car Compass — підбір автомобілів</title><link rel="stylesheet" href="style.css"><script src="app.js?v=year-range" defer></script><script src="chat.js?v=year-range" defer></script></head>
 <body>
 <header class="top"><a class="logo" href="./" aria-label="Car Compass"><span class="mark">↗</span>Car Compass<span class="edition">LAB / 2026</span></a><nav aria-label="Navigation"><button class="nav active" data-view="explore" data-i="explore">Підбір авто</button><button class="nav" data-view="research" data-i="research">Експерименти</button><button class="nav" data-view="about" data-i="about">Як це працює</button></nav><button id="language" class="language" aria-label="Switch language">EN ↗</button></header>
 <main>
@@ -16,7 +16,8 @@
 <div class="form-title"><span class="eyebrow">01 / <span data-i="yourProfile">ВАШ ПРОФІЛЬ</span></span><button type="button" class="text-button" id="reset" data-i="reset">Скинути</button></div><h2 data-i="start">Що для вас важливо?</h2>
 <div class="presets"><button type="button" data-preset="city" data-i="city">Для міста</button><button type="button" data-preset="distance" data-i="distance">Далекі поїздки</button><button type="button" data-preset="budget" data-i="budgetPreset">Заощадити</button></div>
 <div class="pair"><label><span data-i="minBudget">Бюджет від, £</span><input name="minPrice" type="number" min="0" max="299999" value="3000" required></label><label><span data-i="maxBudget">Бюджет до, £</span><input name="maxPrice" type="number" min="1" max="300000" value="20000" required></label></div>
-<div class="pair"><label><span data-i="minYear">Рік не раніше</span><input name="minYear" type="number" min="1980" max="2020" value="2012" required></label><label><span data-i="maxMileage">Пробіг до, км</span><input name="maxMileageKm" type="number" min="1" max="1609344" value="160000" required></label></div>
+<div class="pair"><label><span data-i="minYear">Рік не раніше</span><input name="minYear" type="number" min="1980" max="2020" value="2012" required></label><label><span data-i="maxYear">Рік не пізніше</span><input name="maxYear" type="number" min="1980" max="2020" value="2020" required></label></div>
+<div class="pair"><label><span data-i="maxMileage">Пробіг до, км</span><input name="maxMileageKm" type="number" min="1" max="1609344" value="160000" required></label></div>
 <div class="pair"><label><span data-i="fuel">Пальне</span><select name="fuel" id="fuel"></select></label><label><span data-i="transmission">Коробка передач</span><select name="transmission" id="transmission"></select></label></div>
 <label><span data-i="brandFilter">Обов’язкова марка</span><select name="brand" id="brand"></select></label>
 <details class="advanced"><summary data-i="preferences">Бажані характеристики та пріоритети</summary>

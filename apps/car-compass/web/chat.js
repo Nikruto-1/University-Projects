@@ -20,16 +20,73 @@
         'Mercedes-Benz': ['mercedes-benz', 'mercedes', 'мерседес', 'мерс'],
         Skoda: ['skoda', 'škoda', 'шкода', 'шкоду'],
         Toyota: ['toyota', 'тойота', 'тойоту', 'тойоти'],
-        Vauxhall: ['vauxhall', 'воксхолл', 'воксголл'],
+        Vauxhall: ['vauxhall', 'воксхолл', 'воксголл', 'opel', 'опель', 'опеля'],
         Volkswagen: ['volkswagen', 'vw', 'фольксваген', 'фолькс']
     };
     const hasAlias = (query, alias) => {
         const escaped = alias.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
         return new RegExp('(?:^|[^\\p{L}\\p{N}])' + escaped + '(?=$|[^\\p{L}\\p{N}])', 'u').test(query);
     };
+    const opelAliases = ['opel', 'опель', 'опеля'];
+    const quantity = '(\\d{1,3}(?:[ ,.]\\d{3})+|\\d+(?:[.,]\\d+)?)';
+    const thousands = '(тисяч(?:і|а)?|тис\\.?|т\\.|[kк]|thousand)';
+    const amount = (digits, scale) => {
+        const grouped = /^\d{1,3}(?:[ ,.]\d{3})+$/u.test(digits);
+        const value = Number(grouped ? digits.replace(/[ ,.]/g, '') : digits.replace(',', '.'));
+        return value * (scale ? 1000 : 1);
+    };
+    function parseNumbers(query, changes) {
+        const mileagePattern = new RegExp(
+            '(?:\\bup to\\s+|до\\s+)?' + quantity + '\\s*' + thousands + '?\\s*(?:км|km)(?![\\p{L}])', 'gu');
+        let remaining = query.replace(mileagePattern, (_, digits, scale) => {
+            changes.maxMileageKm = Math.round(amount(digits, scale));
+            return ' ';
+        });
+
+        remaining = remaining.replace(
+            /(?<![\p{L}\d])(?:(?:від|з|from)\s+)?((?:19|20)\d{2})\s*(?:[-–—]|до|to)\s*((?:19|20)\d{2})(?!\d)(?:\s*(?:рік|року|років|years?)(?![\p{L}]))?/gu,
+            (_, min, max) => { changes.minYear = Number(min); changes.maxYear = Number(max); return ' '; });
+        remaining = remaining.replace(
+            /(?<![\p{L}\d])(?:(від|з|не раніше|from|since|after|до|не пізніше|up to|before|through|until|не старше|не новіше)\s+)?((?:19|20)\d{2})\s*(?:рік|року|році|роком|років|р\.?|model year|year)(?![\p{L}])/gu,
+            (_, direction, digits) => {
+                if (/^(до|не пізніше|up to|before|through|until|не новіше)$/u.test(direction ?? '')) changes.maxYear = Number(digits);
+                else if (direction) changes.minYear = Number(digits);
+                else changes.minYear = changes.maxYear = Number(digits);
+                return ' ';
+            });
+        remaining = remaining.replace(
+            /(?<![\p{L}\d])(?:\b(?:year|model year|pre[- ]?|before|since|after|from)\s*|(?:рік|від|з|не раніше)\s+)((?:19|20)\d{2})(?!\d|[,.]\d|\s*(?:тисяч|тис\b|k\b|thousand))/gu,
+            (phrase, digits) => {
+                if (/^(?:before|pre)/u.test(phrase)) changes.maxYear = Number(digits);
+                else if (/^(?:year|model year|рік)/u.test(phrase)) changes.minYear = changes.maxYear = Number(digits);
+                else changes.minYear = Number(digits);
+                return ' ';
+            });
+
+        const moneyPattern = new RegExp(
+            '(?<![\\p{L}\\d])(?:(до|up to|under|at most|no more than|бюджет(?:ом)?|budget|максимум|max|не більше|вкластися в|розраховую на)\\s*[:=]?\\s*)?' +
+            '(£\\s*)?' + quantity + '\\s*' + thousands + '?(?:\\s*(gbp|фунт(?:ів|и)?|pounds?))?(?![\\p{L}\\d])', 'gu');
+        const budgets = new Set();
+        let ambiguousYear = false;
+        for (const [phrase, limit, symbol, digits, scale, currency] of remaining.matchAll(moneyPattern)) {
+            if (!limit && !symbol && !scale && !currency && phrase.trim() !== remaining.trim() && !/^\d{1,3}(?:[ ,.]\d{3})+$/u.test(digits)) continue;
+            if (!symbol && !currency && !scale && /^(?:19|20)\d{2}$/u.test(digits) &&
+                (!limit || /^(до|up to|under|at most|no more than|не більше)$/u.test(limit))) {
+                ambiguousYear = true;
+                continue;
+            }
+            budgets.add(amount(digits, scale));
+        }
+        if (ambiguousYear || budgets.size > 1) return false;
+        if (budgets.size === 1) {
+            changes.maxPrice = [...budgets][0];
+            changes.minPrice = 0;
+        }
+        return true;
+    }
     const prompt = () => localized(
-        'Наприклад: Toyota, автомат, бензин, до £12 000. Можна уточнювати параметри наступними повідомленнями.',
-        'For example: Toyota, automatic, petrol, up to £12,000. You can refine your filters in the next message.');
+        'Опишіть авто своїми словами українською або англійською. Наприклад: «Хочу Опель до 2010 року, автомат, дизель, бюджет 25 тисяч». Далі можна уточнити «пробіг до 150 тис. км».',
+        'Describe the car in English or Ukrainian. For example, “I’d like an Opel up to 2010 model year, automatic diesel, £25,000 budget.” Then you can add “up to 150k km.”');
     const add = (author, text) => {
         const row = document.createElement('p');
         row.textContent = author + ': ' + text;
@@ -63,41 +120,42 @@
         if (!message || send.disabled) return;
         input.value = '';
         add(localized('Ви', 'You'), message);
-        const query = message.toLowerCase();
+        const query = message.toLowerCase().normalize('NFKC').replace(/\s+/gu, ' ');
         const fields = preferences.elements;
         const changes = {};
         if (/(?:₴|€|\$|\b(?:uah|eur|usd)\b|грн|євро|долар)/iu.test(query)) {
             add('Car Compass', localized('Ціни в каталозі у фунтах. Напишіть бюджет у GBP, наприклад «до £5 000».', 'Catalogue prices are in pounds. Enter a GBP budget, for example “up to £5,000”.'));
             return;
         }
-        const quantity = '(\\d{1,3}(?:[ ,.]\\d{3})+|\\d+(?:[.,]\\d+)?)(?:\\s*(тисяч|тис\\.?|k))?';
-        const toNumber = match => match[2]
-            ? Number(match[1].replace(/,/g, '.').replace(/ /g, '')) * 1000
-            : Number(match[1].replace(/[ ,.]/g, ''));
-        const mileagePattern = new RegExp('(?:до\\s+|up to\\s+)?' + quantity + '\\s*(?:км|km)(?![\\p{L}])', 'u');
-        const mileage = query.match(mileagePattern);
-        if (mileage) changes.maxMileageKm = toNumber(mileage);
-        const year = query.match(/(?:від|from|не раніше|year)\s+(19\d{2}|20\d{2})(?!\d)/u);
-        if (year) changes.minYear = Number(year[1]);
-        const budgetQuery = query.replace(mileagePattern, '').replace(year?.[0] ?? '', '');
-        const budget = budgetQuery.match(new RegExp('(?:до|up to|бюджет|budget|£)\\s*[:=]?\\s*(?:£\\s*)?' + quantity, 'u'));
-        if (budget) {
-            changes.maxPrice = toNumber(budget);
-            changes.minPrice = 0;
+        if (!parseNumbers(query, changes)) {
+            add('Car Compass', localized('Уточніть рік і бюджет, наприклад «до 2010 року, до £25 000».', 'Clarify the year and budget, for example “up to 2010 model year, up to £25,000”.'));
+            return;
         }
         const makes = Object.entries(makeAliases).filter(([, aliases]) => aliases.some(alias => hasAlias(query, alias)));
-        if (makes.length > 1 || /(?:^|\s)(?:не|not|без)\s+(?:ауді|audi|тойот|toyota|автомат|automatic|бензин|petrol)/u.test(query)) {
-            add('Car Compass', localized('Уточніть одну марку й потрібні характеристики, наприклад «Audi, автомат, бензин».', 'Specify one make and the required features, for example “Audi, automatic, petrol”.'));
+        const fuelOptions = [
+            ['Petrol', /бензин|\b(?:petrol|gasoline)\b/u], ['Diesel', /дизел|\bdiesel\b/u],
+            ['Hybrid', /гібрид|\bhybrid\b/u], ['Electric', /електро|\belectric\b/u]
+        ].filter(([, pattern]) => pattern.test(query));
+        const semiAuto = /напівавтомат|semi[- ]auto(?:matic)?/u;
+        const transmissionOptions = [
+            ['Semi-Auto', semiAuto.test(query)],
+            ['Automatic', /автомат|акпп|\b(?:automatic|auto)\b/u.test(query.replace(semiAuto, ' '))],
+            ['Manual', /механік|механіч|мкпп|\bmanual\b/u.test(query)]
+        ].filter(([, matched]) => matched);
+        const exclusions = [...Object.values(makeAliases).flat(), 'автомат', 'автомата', 'automatic', 'бензин', 'бензину', 'petrol', 'дизель', 'дизеля', 'diesel', 'manual'];
+        const hasExclusion = exclusions.some(alias => ['не', 'без', 'крім', 'not', 'no', 'except'].some(word => hasAlias(query, word + ' ' + alias)));
+        if (makes.length > 1 || fuelOptions.length > 1 || transmissionOptions.length > 1 || hasExclusion) {
+            add('Car Compass', localized('Уточніть одну марку, один тип пального та одну коробку, які потрібно шукати. Наприклад «Audi, автомат, бензин».', 'Specify one make, one fuel type and one transmission to search for. For example, “Audi, automatic, petrol”.'));
+            return;
+        }
+        const otherMake = ['honda', 'хонда', 'nissan', 'ніссан', 'ниссан', 'renault', 'рено', 'kia', 'кіа', 'peugeot', 'пежо', 'tesla', 'тесла', 'mazda', 'мазда', 'volvo', 'вольво'].find(alias => hasAlias(query, alias));
+        if (otherMake) {
+            add('Car Compass', localized('Цієї марки немає в каталозі. Назвіть іншу марку або напишіть «будь-яка марка».', 'That make is not in this catalogue. Name another make or say “any make”.'));
             return;
         }
         if (makes.length === 1) changes.brand = makes[0][0];
-        if (/напівавтомат|semi[- ]auto/.test(query)) changes.transmission = 'Semi-Auto';
-        else if (/автомат|\bautomatic\b/.test(query)) changes.transmission = 'Automatic';
-        else if (/механік|механіч|\bmanual\b/.test(query)) changes.transmission = 'Manual';
-        if (/бензин|\bpetrol\b/.test(query)) changes.fuel = 'Petrol';
-        if (/дизел|\bdiesel\b/.test(query)) changes.fuel = 'Diesel';
-        if (/гібрид|\bhybrid\b/.test(query)) changes.fuel = 'Hybrid';
-        if (/електро|\belectric\b/.test(query)) changes.fuel = 'Electric';
+        if (transmissionOptions.length === 1) changes.transmission = transmissionOptions[0][0];
+        if (fuelOptions.length === 1) changes.fuel = fuelOptions[0][0];
         if (/будь-яка марка|any (?:make|brand)/u.test(query)) changes.brand = '';
         if (!Object.keys(changes).length) {
             add('Car Compass', prompt());
@@ -107,9 +165,15 @@
             add('Car Compass', localized('Вкажіть бюджет від £1 до £300 000.', 'Enter a budget from £1 to £300,000.'));
             return;
         }
+        const minYear = changes.minYear ?? (hasChatProfile ? Number(fields.namedItem('minYear').value) : 1980);
+        const maxYear = changes.maxYear ?? (hasChatProfile ? Number(fields.namedItem('maxYear').value) : 2020);
+        if (minYear < 1980 || maxYear > 2020 || minYear > maxYear) {
+            add('Car Compass', localized('У каталозі є авто 1980–2020 років. Уточніть межі року випуску.', 'The catalogue covers 1980–2020. Check the requested model year range.'));
+            return;
+        }
         if (!hasChatProfile) {
             const initial = {
-                minPrice: 0, maxPrice: 300000, minYear: 1980,
+                minPrice: 0, maxPrice: 300000, minYear: 1980, maxYear: 2020,
                 maxMileageKm: 1609344, brand: '', fuel: '', transmission: ''
             };
             for (const [key, value] of Object.entries(initial)) fields.namedItem(key).value = value;
@@ -131,12 +195,13 @@
         const first = lastResult.items[0]?.car;
         hasChatProfile = true;
         const applied = lastResult.preferences;
+        const usedOpelAlias = applied.brand === 'Vauxhall' && opelAliases.some(alias => hasAlias(query, alias));
         const summary = [
-            applied.brand || localized('будь-яка марка', 'any make'),
+            usedOpelAlias ? localized('Vauxhall (британський відповідник Opel)', 'Vauxhall (UK counterpart to Opel)') : applied.brand || localized('будь-яка марка', 'any make'),
             applied.transmission ? t(applied.transmission) : localized('будь-яка коробка', 'any transmission'),
             applied.fuel ? t(applied.fuel) : localized('будь-яке пальне', 'any fuel'),
             money(applied.minPrice) + '–' + money(applied.maxPrice),
-            localized('рік від ', 'year from ') + applied.minYear,
+            localized('рік ', 'model year ') + (applied.minYear === applied.maxYear ? applied.minYear : applied.minYear + '–' + applied.maxYear),
             localized('пробіг до ', 'mileage up to ') + number(applied.maxMileageKm) + ' ' + t('km')
         ];
         add('Car Compass', localized('Застосовано: ', 'Applied: ') + summary.join(' · '));

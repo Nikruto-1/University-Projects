@@ -27,6 +27,7 @@ public sealed record Preferences {
     public double MinPrice {get;init;}=3000;
     public double MaxPrice {get;init;}=20000;
     public int MinYear {get;init;}=2012;
+    public int MaxYear {get;init;}=2020;
     public int TargetYear {get;init;}=2018;
     public double MaxMileageKm {get;init;}=160000;
     public double TargetEngine {get;init;}=1.6;
@@ -105,7 +106,7 @@ public sealed class Catalog {
     public static bool ValidFeatures(Car c)=>c.Year is >=1980 and <=2020 && c.Brand is {Length:>0 and <=40} && c.Model is {Length:>0 and <=80} && c.Transmission is "Manual" or "Automatic" or "Semi-Auto" && c.Fuel is "Petrol" or "Diesel" or "Hybrid" or "Electric" or "Other" && double.IsFinite(c.MileageMiles) && c.MileageMiles is >=0 and <=1000000 && double.IsFinite(c.EngineSize) && c.EngineSize is >=.1 and <=8 && double.IsFinite(c.Mpg) && c.Mpg is >=1 and <=500 && double.IsFinite(c.Tax) && c.Tax is >=0 and <=3000;
     public string? Validate(Preferences p) {
         if(!double.IsFinite(p.MinPrice)||!double.IsFinite(p.MaxPrice)||p.MinPrice<0||p.MaxPrice>300000||p.MinPrice>=p.MaxPrice)return "Invalid budget: 0 ≤ minimum < maximum ≤ 300000 GBP";
-        if(p.MinYear is <1980 or >2020||p.TargetYear is <1980 or >2020)return "Years must be between 1980 and 2020";
+        if(p.MinYear is <1980 or >2020||p.MaxYear < p.MinYear||p.MaxYear > 2020||p.TargetYear is <1980 or >2020)return "Years must be between 1980 and 2020 and the minimum must not exceed the maximum";
         if(!double.IsFinite(p.MaxMileageKm)||p.MaxMileageKm<=0||p.MaxMileageKm>1609344)return "Invalid mileage limit";
         if(!double.IsFinite(p.TargetEngine)||p.TargetEngine<.1||p.TargetEngine>8)return "Invalid engine size";
         if(p.Method is not ("baseline" or "hybrid" or "diverse")||p.Limit is <1 or >30)return "Invalid method or result limit";
@@ -114,7 +115,7 @@ public sealed class Catalog {
         if((p.Brand!=""&&!brands.Contains(p.Brand))||(p.PreferredBrand!=""&&!brands.Contains(p.PreferredBrand))||(p.Fuel!=""&&!fuels.Contains(p.Fuel))||(p.Transmission!=""&&!transmissions.Contains(p.Transmission)))return "Unknown category";
         return null;
     }
-    public bool Eligible(Car c,Preferences p)=>c.Price>=p.MinPrice&&c.Price<=p.MaxPrice&&c.Year>=p.MinYear&&c.MileageKm<=p.MaxMileageKm&&(p.Brand==""||c.Brand==p.Brand)&&(p.Fuel==""||c.Fuel==p.Fuel)&&(p.Transmission==""||c.Transmission==p.Transmission);
+    public bool Eligible(Car c,Preferences p)=>c.Price>=p.MinPrice&&c.Price<=p.MaxPrice&&c.Year>=p.MinYear&&c.Year<=p.MaxYear&&c.MileageKm<=p.MaxMileageKm&&(p.Brand==""||c.Brand==p.Brand)&&(p.Fuel==""||c.Fuel==p.Fuel)&&(p.Transmission==""||c.Transmission==p.Transmission);
     public Recommendation Score(Car c,Preferences p) {
         double Clip(double v)=>Math.Clamp(v,0,1);
         double[] values=[Clip(1-(c.Price-p.MinPrice)/(p.MaxPrice-p.MinPrice)),Clip(1-Math.Abs(c.Year-p.TargetYear)/20d),Clip(1-c.MileageKm/p.MaxMileageKm),Clip(1-c.LitresPer100Km/20d),Clip(1-Math.Abs(c.EngineSize-p.TargetEngine)/4d),p.PreferredBrand==""?.5:c.Brand==p.PreferredBrand?1:0];

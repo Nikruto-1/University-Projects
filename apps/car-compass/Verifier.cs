@@ -75,6 +75,15 @@ public static class Verifier {
         Check("Empty results remain empty",impossible.Eligible==0&&impossible.Items.Length==0);
         var constrained=new Preferences {Fuel="Petrol",Transmission="Automatic",Brand="Toyota",MaxPrice=50000,MaxMileageKm=1000000,MinYear=2000};
         Check("Combined fuel/transmission/make filters",catalog.Recommend(constrained).Items.All(i=>i.Car.Fuel=="Petrol"&&i.Car.Transmission=="Automatic"&&i.Car.Brand=="Toyota"));
+        var historical = new Preferences { MinPrice = 0, MaxPrice = 25000, MinYear = 1980, MaxYear = 2010,
+            MaxMileageKm = 1609344, Brand = "Vauxhall", Fuel = "Diesel", Transmission = "Automatic" };
+        var historicalResult = catalog.Recommend(historical);
+        var expectedHistorical = cars.Count(c => c.Brand == "Vauxhall" && c.Fuel == "Diesel" &&
+            c.Transmission == "Automatic" && c.Year <= 2010 && c.Price <= 25000);
+        Check("Upper year and catalogue filters have the exact eligible count", expectedHistorical > 0 && historicalResult.Eligible == expectedHistorical);
+        Check("Every shown Vauxhall meets the upper year filter", historicalResult.Items.Length > 0 &&
+            historicalResult.Items.All(i => i.Car.Year <= 2010 && catalog.Eligible(i.Car, historical)));
+        Check("Reversed year range rejected", catalog.Validate(historical with { MinYear = 2011 }) is not null);
         Check("Similarity boundary identical cars",Math.Abs(Catalog.Similarity(cars[0],cars[0])-1)<1e-8);
         File.WriteAllText(Path.Combine(root,"results/verification.json"),JsonSerializer.Serialize(new{passed=checks.Count,checks},new JsonSerializerOptions(Catalog.Json){WriteIndented=true}));
         Console.WriteLine($"PASS: {checks.Count} catalogue, numerical, model-portability and recommendation checks");
