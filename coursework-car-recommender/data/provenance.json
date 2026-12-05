@@ -1,0 +1,54 @@
+{
+  "source": "https://www.kaggle.com/datasets/adityadesai13/used-car-dataset-ford-and-mercedes",
+  "author": "Aditya",
+  "version": 3,
+  "license": "CC0: Public Domain",
+  "last_updated": "2020-07-04T11:30:07.99Z",
+  "retrieved": "2026-12-05",
+  "archive_sha256": "1f1b849d2bf44d084cbc1306477cfec878d7b713dc38db93dcffbea86f9371f5",
+  "currency": "GBP",
+  "mileage_unit": "miles",
+  "mpg_unit": "UK imperial mpg",
+  "files_used": {
+    "audi.csv": "Audi",
+    "bmw.csv": "BMW",
+    "ford.csv": "Ford",
+    "hyundi.csv": "Hyundai",
+    "merc.csv": "Mercedes-Benz",
+    "skoda.csv": "Skoda",
+    "toyota.csv": "Toyota",
+    "vauxhall.csv": "Vauxhall",
+    "vw.csv": "Volkswagen"
+  },
+  "excluded_files": [
+    "cclass.csv",
+    "focus.csv",
+    "unclean cclass.csv",
+    "unclean focus.csv"
+  ],
+  "exclusion_reason": "Overlapping model-specific/unclean files are not mixed with manufacturer tables.",
+  "rows_by_brand": {
+    "Audi": 10668,
+    "BMW": 10781,
+    "Ford": 17965,
+    "Hyundai": 4860,
+    "Mercedes-Benz": 13119,
+    "Skoda": 6267,
+    "Toyota": 6738,
+    "Vauxhall": 13632,
+    "Volkswagen": 15157
+  },
+  "source_rows": 99187,
+  "exact_duplicates": 1475,
+  "unique_rows_before_validation": 97712,
+  "year_range": [
+    1970,
+    2060
+  ],
+  "limitations": [
+    "Historical UK listings published in 2020, not current available inventory.",
+    "No user histories, transactions, inspection reports or preference labels.",
+    "Listing prices are not verified transaction prices.",
+    "Zero engine sizes or extreme years require explicit quality rules."
+  ]
+}

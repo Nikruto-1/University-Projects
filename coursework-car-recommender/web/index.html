@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Car Compass — підбір автомобілів</title><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body>
+<header class="top"><a class="logo" href="/" aria-label="Car Compass"><span class="mark">↗</span>Car Compass<span class="edition">LAB / 2026</span></a><nav aria-label="Navigation"><button class="nav active" data-view="explore" data-i="explore">Підбір авто</button><button class="nav" data-view="research" data-i="research">Експерименти</button><button class="nav" data-view="about" data-i="about">Як це працює</button></nav><button id="language" class="language" aria-label="Switch language">EN ↗</button></header>
+<main>
+<section class="hero"><div><div class="eyebrow" data-i="eyebrow">ВАШІ ПОТРЕБИ. ЗРОЗУМІЛИЙ ВИБІР.</div><h1 data-i="title">Менше пошуку.<br><em>Більше відповідності.</em></h1><p data-i="subtitle">Задайте пріоритети. Порівняйте автомобілі. Подивіться, чому саме ці варіанти потрапили до списку.</p></div><div class="hero-note"><span class="pulse"></span><span data-i="historic">Реальні історичні оголошення · Велика Британія, 2020</span><strong id="carCount">…</strong><small data-i="carsInCatalog">автомобілів у каталозі</small></div></section>
+<section id="exploreView" class="view">
+<div class="workspace"><aside><form id="preferences">
+<div class="form-title"><span class="eyebrow">01 / <span data-i="yourProfile">ВАШ ПРОФІЛЬ</span></span><button type="button" class="text-button" id="reset" data-i="reset">Скинути</button></div><h2 data-i="start">Що для вас важливо?</h2>
+<div class="presets"><button type="button" data-preset="city" data-i="city">Для міста</button><button type="button" data-preset="distance" data-i="distance">Далекі поїздки</button><button type="button" data-preset="budget" data-i="budgetPreset">Заощадити</button></div>
+<div class="pair"><label><span data-i="minBudget">Бюджет від, £</span><input name="minPrice" type="number" min="0" max="299999" value="3000" required></label><label><span data-i="maxBudget">Бюджет до, £</span><input name="maxPrice" type="number" min="1" max="300000" value="20000" required></label></div>
+<div class="pair"><label><span data-i="minYear">Рік не раніше</span><input name="minYear" type="number" min="1980" max="2020" value="2012" required></label><label><span data-i="maxMileage">Пробіг до, км</span><input name="maxMileageKm" type="number" min="1" max="1609344" value="160000" required></label></div>
+<div class="pair"><label><span data-i="fuel">Пальне</span><select name="fuel" id="fuel"></select></label><label><span data-i="transmission">Коробка передач</span><select name="transmission" id="transmission"></select></label></div>
+<label><span data-i="brandFilter">Обов’язкова марка</span><select name="brand" id="brand"></select></label>
+<details class="advanced"><summary data-i="preferences">Бажані характеристики та пріоритети</summary>
+<div class="pair"><label><span data-i="targetYear">Бажаний рік</span><input name="targetYear" type="number" min="1980" max="2020" value="2018" required></label><label><span data-i="targetEngine">Бажаний двигун, л</span><input name="targetEngine" type="number" min="0.1" max="8" step="0.1" value="1.6" required></label></div>
+<label><span data-i="preferredBrand">Бажана марка (м’який пріоритет)</span><select name="preferredBrand" id="preferredBrand"></select></label><p class="hint" data-i="weightsHint">Вага 0 вимикає критерій. Щонайменше одна вага має бути більшою за нуль.</p><div id="weights"></div>
+</details>
+<label><span data-i="method">Метод підбору</span><select name="method"><option value="baseline" data-i="baseline">За пріоритетами</option><option value="hybrid" selected data-i="hybrid">Пріоритети + ML-оцінка ціни</option><option value="diverse" data-i="diverse">Гібридний + різноманітність</option></select></label>
+<label><span data-i="limit">Показати варіантів</span><select name="limit"><option>5</option><option selected>10</option><option>20</option><option>30</option></select></label>
+<button class="primary" id="search" type="submit"><span data-i="search">Підібрати автомобілі</span><span>↗</span></button><p class="hint" data-i="privacy">Профіль обробляється локальним сервером. Дані покупця не зберігаються.</p>
+</form></aside>
+<section class="results" aria-labelledby="resultTitle"><div class="results-heading"><div><span class="eyebrow">02 / <span data-i="shortlist">ВАШ СПИСОК</span></span><h2 id="resultTitle" data-i="resultsTitle">Автомобілі для ваших потреб</h2><p id="resultMeta" class="muted" aria-live="polite"></p></div><button id="export" class="secondary" disabled data-i="export">Експорт JSON ↓</button></div>
+<div class="notice" data-i="notice">Це навчальний каталог 2020 року. Ціни у GBP; оголошення не підтверджують поточну наявність. Бал моделі — не ймовірність покупки.</div><p id="status" role="status" aria-live="polite"></p><div id="cards" class="cards"></div></section></div>
+</section>
+<section id="researchView" class="view hidden"><div class="section-heading"><span class="eyebrow" data-i="evidence">ЕКСПЕРИМЕНТИ / ВІДТВОРЮВАНІ РЕЗУЛЬТАТИ</span><h2 data-i="researchTitle">Спочатку перевірка. Потім рекомендація.</h2><p data-i="researchIntro">Моделі ціни порівнюються на однакових відкладених оголошеннях. Кращу конфігурацію обрано за validation MAE, до перегляду тестових результатів.</p></div><div id="experiment"></div></section>
+<section id="aboutView" class="view hidden"><div class="section-heading"><span class="eyebrow" data-i="methodEyebrow">МЕТОДИКА / ВІД ДАНИХ ДО ВИБОРУ</span><h2 data-i="aboutTitle">Кожен бал можна пояснити.</h2></div><div id="methodology"></div></section>
+</main>
+<div id="compareBar" class="compare-bar hidden"><span id="compareCount"></span><button id="compareOpen" data-i="compare">Порівняти</button><button id="compareClear" data-i="clear">Очистити</button></div>
+<dialog id="comparison"><div class="dialog-head"><h2 data-i="comparison">Порівняння автомобілів</h2><button id="closeComparison" aria-label="Close">✕</button></div><div id="comparisonContent"></div></dialog>
+<footer><span>Car Compass · <span data-i="course">Курсовий проєкт · Микола Космачевський, АД-221</span></span><a href="https://www.kaggle.com/datasets/adityadesai13/used-car-dataset-ford-and-mercedes" target="_blank" rel="noopener" data-i="source">Джерело даних ↗</a></footer>
+</body></html>

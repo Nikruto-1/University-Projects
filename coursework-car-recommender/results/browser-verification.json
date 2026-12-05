@@ -1,0 +1,23 @@
+{
+  "application": "Car Compass",
+  "runtime": "standalone win-x64 package",
+  "url": "http://127.0.0.1:5102/",
+  "checks": [
+    "initial recommendations rendered from real catalogue",
+    "Toyota/Petrol/Automatic filters, 374 eligible",
+    "diversity method displays ten results",
+    "two-vehicle comparison opens and closes",
+    "score explanations and similar catalogue vehicles render",
+    "JSON download verified: ten diverse-method items, 374 eligible",
+    "English interface and research view",
+    "mobile viewport 390x844: client width 375 equals document scroll width 375",
+    "changing parameters clears results and disables previous export",
+    "impossible constraints produce empty results",
+    "reset restores budget 20000, minYear 2012, price weight 2",
+    "budget preset sets budget 9000, minYear 2008, price weight 7",
+    "comparison uses actual feature labels"
+  ],
+  "issue_fixed": "reset button ID shadowed HTMLFormElement.reset; now calls prototype reset explicitly for reset and presets",
+  "console": "one pre-fix reset error observed; no additional errors after correction and repeated reset/preset scenario",
+  "screenshots": "desktop, comparison, English experiment view and mobile layout visually inspected"
+}

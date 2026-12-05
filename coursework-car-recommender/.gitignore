@@ -1,0 +1,9 @@
+bin/
+obj/
+.venv/
+__pycache__/
+data/raw/
+deliverables/
+results/rendered/
+.env
+*.log
