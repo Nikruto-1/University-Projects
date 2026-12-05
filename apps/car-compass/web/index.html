@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Car Compass — підбір автомобілів</title><link rel="stylesheet" href="style.css"><script src="app.js?v=year-range" defer></script><script src="chat.js?v=year-range" defer></script></head>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Car Compass — підбір автомобілів</title><link rel="stylesheet" href="style.css"><script src="app.js?v=year-range-ready" defer></script><script src="chat.js?v=year-range-ready" defer></script></head>
 <body>
 <header class="top"><a class="logo" href="./" aria-label="Car Compass"><span class="mark">↗</span>Car Compass<span class="edition">LAB / 2026</span></a><nav aria-label="Navigation"><button class="nav active" data-view="explore" data-i="explore">Підбір авто</button><button class="nav" data-view="research" data-i="research">Експерименти</button><button class="nav" data-view="about" data-i="about">Як це працює</button></nav><button id="language" class="language" aria-label="Switch language">EN ↗</button></header>
 <main>
 <section class="hero"><div><div class="eyebrow" data-i="eyebrow">ВАШІ ПОТРЕБИ. ЗРОЗУМІЛИЙ ВИБІР.</div><h1 data-i="title">Менше пошуку.<br><em>Більше відповідності.</em></h1><p data-i="subtitle">Задайте пріоритети. Порівняйте автомобілі. Подивіться, чому саме ці варіанти потрапили до списку.</p></div><div class="hero-note"><span class="pulse"></span><span data-i="historic">Реальні історичні оголошення · Велика Британія, 2020</span><strong id="carCount">…</strong><small data-i="carsInCatalog">автомобілів у каталозі</small></div></section>
 <section id="exploreView" class="view">
-<button class="chat-launch" id="chatOpen" type="button" aria-controls="carChat">💬 Чат</button>
+<button class="chat-launch" id="chatOpen" type="button" disabled aria-controls="carChat">💬 Чат</button>
 <dialog id="carChat" aria-labelledby="chatTitle">
 <div class="dialog-head"><h2 id="chatTitle">Підбір авто в чаті</h2><button id="chatClose" type="button" aria-label="Закрити">✕</button></div>
 <div id="chatMessages" role="log" aria-live="polite"></div>
