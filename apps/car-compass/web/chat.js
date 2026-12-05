@@ -47,21 +47,35 @@
             /(?<![\p{L}\d])(?:(?:від|з|from)\s+)?((?:19|20)\d{2})\s*(?:[-–—]|до|to)\s*((?:19|20)\d{2})(?!\d)(?:\s*(?:рік|року|років|years?)(?![\p{L}]))?/gu,
             (_, min, max) => { changes.minYear = Number(min); changes.maxYear = Number(max); return ' '; });
         remaining = remaining.replace(
-            /(?<![\p{L}\d])(?:(від|з|не раніше|from|since|after|до|не пізніше|up to|before|through|until|не старше|не новіше)\s+)?((?:19|20)\d{2})\s*(?:рік|року|році|роком|років|р\.?|model year|year)(?![\p{L}])/gu,
+            /(?<![\p{L}\d])((?:19|20)\d{2})(?:\s+року)?\s+(або старіше|і старіше|or older|or earlier|або новіше|і новіше|or newer|or later)(?![\p{L}])/gu,
+            (_, digits, direction) => {
+                if (/старіше|older|earlier/u.test(direction)) changes.maxYear = Number(digits);
+                else changes.minYear = Number(digits);
+                return ' ';
+            });
+        remaining = remaining.replace(
+            /(?<![\p{L}\d])(?:(від|з|не раніше|from|since|after|після|до|не пізніше|up to|before|through|until|не старше|не новіше)\s+)?((?:19|20)\d{2})\s*(?:рік|року|році|роком|років|р\.?|model year|year)(?![\p{L}])/gu,
             (_, direction, digits) => {
-                if (/^(до|не пізніше|up to|before|through|until|не новіше)$/u.test(direction ?? '')) changes.maxYear = Number(digits);
+                if (direction === 'before') changes.maxYear = Number(digits) - 1;
+                else if (direction === 'after' || direction === 'після') changes.minYear = Number(digits) + 1;
+                else if (/^(до|не пізніше|up to|through|until|не новіше)$/u.test(direction ?? '')) changes.maxYear = Number(digits);
                 else if (direction) changes.minYear = Number(digits);
                 else changes.minYear = changes.maxYear = Number(digits);
                 return ' ';
             });
         remaining = remaining.replace(
-            /(?<![\p{L}\d])(?:\b(?:year|model year|pre[- ]?|before|since|after|from)\s*|(?:рік|від|з|не раніше)\s+)((?:19|20)\d{2})(?!\d|[,.]\d|\s*(?:тисяч|тис\b|k\b|thousand))/gu,
-            (phrase, digits) => {
-                if (/^(?:before|pre)/u.test(phrase)) changes.maxYear = Number(digits);
-                else if (/^(?:year|model year|рік)/u.test(phrase)) changes.minYear = changes.maxYear = Number(digits);
+            /(?<![\p{L}\d])(\b(?:year|model year|pre[- ]?|before|since|after|from)\s*|(?:рік|від|з|не раніше|після)\s+)((?:19|20)\d{2})(?!\d|[,.]\d|\s*(?:тисяч|тис|k\b|thousand))/gu,
+            (_, direction, digits) => {
+                if (/^(?:before|pre)/u.test(direction)) changes.maxYear = Number(digits) - 1;
+                else if (/^(?:after|після)/u.test(direction)) changes.minYear = Number(digits) + 1;
+                else if (/^(?:year|model year|рік)/u.test(direction)) changes.minYear = changes.maxYear = Number(digits);
                 else changes.minYear = Number(digits);
                 return ' ';
             });
+        if (/будь-як(?:ий|ого) рік|без обмежень (?:по|за) року|any (?:model )?year/u.test(query)) {
+            changes.minYear = 1980;
+            changes.maxYear = 2020;
+        }
 
         const moneyPattern = new RegExp(
             '(?<![\\p{L}\\d])(?:(до|up to|under|at most|no more than|бюджет(?:ом)?|budget|максимум|max|не більше|вкластися в|розраховую на)\\s*[:=]?\\s*)?' +
