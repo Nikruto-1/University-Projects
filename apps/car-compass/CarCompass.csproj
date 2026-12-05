@@ -3,6 +3,7 @@
     <TargetFramework>net10.0</TargetFramework>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
+    <EnableDefaultContentItems>false</EnableDefaultContentItems>
     <DefaultItemExcludes>$(DefaultItemExcludes);deliverables/**;.venv/**;data/raw/**</DefaultItemExcludes>
   </PropertyGroup>
   <ItemGroup><Content Include="web/**;data/catalog.json;data/model.json;data/provenance.json;results/experiment.json;results/reference-predictions.json;results/test-predictions.csv" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" /></ItemGroup>
