@@ -146,5 +146,41 @@
                 lastResult.eligible + ' matches. First option: ' + first.brand + ' ' + first.model + ', ' + first.year + ', ' + money(first.price) + '. Open its card for the score explanation.')
             : localized('За цими умовами авто немає. Спробуйте змінити бюджет або фільтри.', 'No cars meet these filters. Try changing the budget or filters.');
         add('Car Compass', answer);
+        const cars = lastResult.items.map(item => item.car);
+        if (cars.length) {
+            const results = document.createElement('details');
+            results.className = 'chat-results';
+            const toggle = document.createElement('summary');
+            toggle.textContent = localized('Показати варіанти (' + cars.length + ')', 'Show cars (' + cars.length + ')');
+            results.append(toggle);
+            for (const car of cars) {
+                const card = document.createElement('article');
+                const name = document.createElement('strong');
+                name.textContent = '🚘 ' + car.brand + ' ' + car.model;
+                const specs = document.createElement('div');
+                specs.textContent = [car.year, money(car.price), number(car.mileageKm) + ' ' + t('km'), t(car.fuel), t(car.transmission)].join(' · ');
+                const open = document.createElement('button');
+                open.type = 'button';
+                open.className = 'secondary';
+                open.textContent = localized('Відкрити картку', 'Open card');
+                open.addEventListener('click', () => {
+                    if (!lastResult?.items.some(item => item.car.id === car.id)) {
+                        add('Car Compass', localized('Цей варіант із попереднього підбору. Відкрийте картку з останнього списку.', 'This car is from an earlier search. Open a card from the latest list.'));
+                        return;
+                    }
+                    panel.close();
+                    const listing = document.querySelector('.car-card[data-id="' + car.id + '"]');
+                    if (listing) {
+                        listing.querySelector('.explanation').open = true;
+                        listing.scrollIntoView({block: 'center'});
+                        listing.querySelector('summary').focus({preventScroll: true});
+                    }
+                });
+                card.append(name, specs, open);
+                results.append(card);
+            }
+            messages.append(results);
+            messages.scrollTop = messages.scrollHeight;
+        }
     });
 })();
