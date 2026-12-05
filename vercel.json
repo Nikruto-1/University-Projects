@@ -54,11 +54,6 @@
       "root": "apps/hdfs-batch-processing",
       "runtime": "container",
       "entrypoint": "Dockerfile"
-    },
-    "car-compass": {
-      "root": "apps/car-compass",
-      "entrypoint": "Dockerfile.vercel",
-      "runtime": "container"
     }
   },
   "redirects": [
@@ -186,7 +181,7 @@
   "rewrites": [
     {
       "destination": {
-        "service": "car-compass"
+        "service": "interests"
       },
       "source": "/apps/car-compass/(.*)"
     },

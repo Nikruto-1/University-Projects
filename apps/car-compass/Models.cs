@@ -94,8 +94,9 @@ public sealed class Catalog {
     public PriceModel Model {get;}
     public JsonElement Provenance {get;}
     readonly HashSet<string> brands,fuels,transmissions;
-    public Catalog(IWebHostEnvironment env) {
-        var root=env.ContentRootPath;
+    public Catalog(IWebHostEnvironment env) : this(env.ContentRootPath) {}
+    public Catalog(string root) {
+
         Cars=JsonSerializer.Deserialize<Car[]>(File.ReadAllText(Path.Combine(root,"data/catalog.json")),Json)!;
         Model=JsonSerializer.Deserialize<PriceModel>(File.ReadAllText(Path.Combine(root,"data/model.json")),Json)!;
         Provenance=JsonSerializer.Deserialize<JsonElement>(File.ReadAllText(Path.Combine(root,"data/provenance.json")));

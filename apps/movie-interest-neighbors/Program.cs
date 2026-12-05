@@ -87,6 +87,7 @@ public static class Program
 #if VIDEO_RANKING_HOST
             VideoRanking.Web.Program.MapEndpoints(app,"/apps/video-content-ranking",Path.Combine(AppContext.BaseDirectory,"video-wwwroot"),Path.Combine(AppContext.BaseDirectory,"video-data"),Path.Combine(AppContext.BaseDirectory,"video-evidence"));
 #endif
+            CarCompass.HostedEndpoints.MapCarCompass(app, "/apps/car-compass", Path.Combine(AppContext.BaseDirectory, "car-compass"));
             var gate = new SemaphoreSlim(1, 1);
             async Task<T> Exclusive<T>(Func<T> operation, CancellationToken token)
             {

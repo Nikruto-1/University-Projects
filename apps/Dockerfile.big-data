@@ -26,6 +26,7 @@ COPY video-content-ranking/src/VideoRanking.Core/VideoRanking.Core.csproj video-
 COPY video-content-ranking/src/VideoRanking.Web/VideoRanking.Web.csproj video-content-ranking/src/VideoRanking.Web/
 RUN dotnet restore movie-interest-neighbors/InterestNeighbors.csproj
 COPY movie-interest-neighbors/*.cs movie-interest-neighbors/
+COPY car-compass/HostedEndpoints.cs car-compass/Models.cs movie-interest-neighbors/
 COPY movie-interest-neighbors/wwwroot movie-interest-neighbors/wwwroot
 COPY loan-portfolio-etl/*.cs loan-portfolio-etl/
 COPY loan-portfolio-etl/wwwroot loan-portfolio-etl/wwwroot
@@ -64,7 +65,7 @@ RUN dotnet publish movie-interest-neighbors/InterestNeighbors.csproj -c Release 
 # startup data must already be present before the final runtime stage.
 RUN cp -R trade-visual-analytics/data /publish/trade-data && cp -R trade-visual-analytics/wwwroot /publish/trade-wwwroot
 WORKDIR /src/movie-interest-neighbors
-RUN dotnet /publish/InterestNeighbors.dll prepare --data /dataset
+RUN for attempt in 1 2 3; do dotnet /publish/InterestNeighbors.dll prepare --data /dataset && exit 0; sleep 3; done; exit 1
 RUN dotnet /publish/InterestNeighbors.dll --verify --data /dataset --output /evidence/verification.json
 FROM mcr.microsoft.com/dotnet/aspnet:10.0
 WORKDIR /app
@@ -73,6 +74,9 @@ COPY --from=coordination-runtime /opt/zookeeper /opt/zookeeper
 ENV JAVA_HOME=/opt/java/openjdk ZOOKEEPER_HOME=/opt/zookeeper
 COPY --from=build /publish ./
 COPY --from=build /dataset ./data
+COPY car-compass/web/ ./car-compass/web/
+COPY car-compass/data/ ./car-compass/data/
+COPY car-compass/results/experiment.json ./car-compass/results/experiment.json
 COPY --from=build /evidence ./evidence
 COPY --from=build /portfolio-evidence ./portfolio-evidence
 COPY --from=build /src/loan-portfolio-etl/wwwroot ./portfolio-wwwroot
