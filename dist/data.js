@@ -69,6 +69,43 @@ window.PORTAL_DATA = {
     }
   ],
   "projects": [
+{
+  "id": "coursework-car-recommender",
+  "features": {
+    "uk": [
+      "Підбір у чаті",
+      "Порівняння авто та експерименти з моделями ціни"
+    ],
+    "en": [
+      "Chat-based catalogue search",
+      "Comparison and price model experiments"
+    ]
+  },
+  "title": {
+    "uk": "Система рекомендації автомобілів",
+    "en": "Car Recommendation System"
+  },
+  "sourceUrl": "https://github.com/Nikruto-1/University-Projects/tree/computational-technologies/coursework-car-recommender",
+  "technologies": [
+    "C#",
+    "ASP.NET Core",
+    "Python"
+  ],
+  "status": "completed",
+  "algorithms": [
+    "Ridge",
+    "Random Forest",
+    "K-means"
+  ],
+  "number": "КР",
+  "description": {
+    "uk": "Підбір авто з чатом і поясненням оцінки ціни.",
+    "en": "Vehicle recommendations with a chat assistant and explainable price estimates."
+  },
+  "applicationName": "Car Compass",
+  "appPath": "/apps/car-compass/",
+  "courseId": "computational-technologies"
+},
     {
       "id": "module02-video-content-ranking",
       "number": "M02",

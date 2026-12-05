@@ -54,9 +54,19 @@
       "root": "apps/hdfs-batch-processing",
       "runtime": "container",
       "entrypoint": "Dockerfile"
+    },
+    "car-compass": {
+      "root": "apps/car-compass",
+      "entrypoint": "Dockerfile.vercel",
+      "runtime": "container"
     }
   },
   "redirects": [
+    {
+      "destination": "/apps/car-compass/",
+      "source": "/apps/car-compass",
+      "permanent": true
+    },
     {
       "source": "/apps/video-content-ranking",
       "destination": "/apps/video-content-ranking/",
@@ -174,6 +184,12 @@
     }
   ],
   "rewrites": [
+    {
+      "destination": {
+        "service": "car-compass"
+      },
+      "source": "/apps/car-compass/(.*)"
+    },
     {
       "source": "/apps/video-content-ranking/(.*)",
       "destination": {
