@@ -15,6 +15,10 @@
 | М01 | Оптимізація прибутку виробництва | C#, .NET 8, ASP.NET Core, Artificial Bee Colony, HTML, CSS, JavaScript, SVG | [module-01-bee-production](module-01-bee-production/) |
 | М02 | Оптимізація логістичних маршрутів — варіант 9 | C#, .NET 10, DuckDB, ACO, DE, Mamdani | [module02-logistics-routing](module02-logistics-routing/) |
 
+| КР | Рекомендація автомобілів — Car Compass | C#, .NET 10, Python, Ridge, Random Forest, K-means | [coursework-car-recommender](coursework-car-recommender/) |
+
 [Предмет на платформі](https://masters-hub-nikruto.vercel.app/#/courses/computational-technologies) · [University Projects](https://github.com/Nikruto-1/University-Projects/tree/main)
 
 Виконав **Микола Космачевський**.
+
+Car Compass: [Windows-програма](coursework-car-recommender/deliverables/Car_Compass_Windows.zip?raw=true) · [вихідний код](coursework-car-recommender/deliverables/Car_Compass_Source.zip?raw=true) · [демонстрація для захисту](coursework-car-recommender/DEFENSE.md). Реальні історичні оголошення, українська/англійська, пояснені рекомендації та відтворювані експерименти. Програма працює локально.
