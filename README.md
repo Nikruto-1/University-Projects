@@ -25,8 +25,8 @@
 | Робота | Зміст | Код і запуск |
 | --- | --- | --- |
 | Курсовий проєкт **Car Compass** | Підбір авто з історичного каталогу за маркою, моделлю, бюджетом та іншими умовами. На порталі доступний чат, який уточнює параметри пошуку. | [Код і Windows-збірка](https://github.com/Nikruto-1/University-Projects/tree/computational-technologies/coursework-car-recommender) · [Відкрити онлайн](https://masters-hub-nikruto.vercel.app/apps/car-compass/) |
-| Курсова робота **Market Lens** | Аналіз історичних біржових даних, порівняння прогнозів, CSV і Parquet. Окремий режим поточних котирувань використовує Finnhub. | [Код, документи й локальний запуск](https://github.com/Nikruto-1/University-Projects/tree/big-data-processing/coursework-market-lens) |
-| РГР **Career Match** | Ранжування вакансій за резюме та підбір навичок для розвитку. Підтримує резюме у форматах TXT, PDF і DOCX. | [Код, звіт і Windows-збірка](https://github.com/Nikruto-1/University-Projects/tree/recommendation-systems/rgr-career-match) |
+| Курсова робота **Market Lens** | Аналіз історичних біржових даних, порівняння прогнозів, CSV і Parquet. Окремий режим поточних котирувань використовує Finnhub. | [Код і локальний запуск](https://github.com/Nikruto-1/University-Projects/tree/big-data-processing/coursework-market-lens) |
+| РГР **Career Match** | Ранжування вакансій за резюме та підбір навичок для розвитку. Підтримує резюме у форматах TXT, PDF і DOCX. | [Код і Windows-збірка](https://github.com/Nikruto-1/University-Projects/tree/recommendation-systems/rgr-career-match) |
 
 ## Лабораторні роботи та модулі
 
