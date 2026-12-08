@@ -1,8 +1,6 @@
 # Звіти з обробки великих даних
 
-Готові звіти Миколи Космачевського з дисципліни «Методи та інформаційні технології обробки великих даних». Файли DOCX містять опис виконання, результати та скріншоти. Доступ визначається дозволами приватного репозиторію University-Projects.
-
-Роботи 01–03 мають збережені результати перевірок початкових реалізацій. Вебреалізації всіх робіт залишаються доступними на платформі.
+Звіти Миколи Космачевського до лабораторних робіт і модульних контрольних. У файлах Word наведено опис виконання, результати та знімки екрана.
 
 | № | Звіт |
 | --- | --- |
@@ -12,4 +10,5 @@
 | 04 | [Агрегація продажів за категоріями](04-retail-category-analytics/Big_Data_04_Kosmachevskyi.docx) |
 | 05 | [Координація кластера через ZooKeeper](05-cluster-coordination/Big_Data_05_Kosmachevskyi.docx) |
 | 06 | [Візуальний аналіз міжнародної торгівлі](06-trade-visual-analytics/Big_Data_06_Kosmachevskyi.docx) |
-| М02 | [MapReduce та OLAP рейтингів магазинів](module-02-store-rating-analytics/Big_Data_Module_02_Kosmachevskyi.docx) |
+| M01 | [Аналіз IoT-сенсорів і MapReduce](module-01-iot-sensor-analytics/Big_Data_Module_01_Kosmachevskyi.docx) |
+| M02 | [MapReduce та OLAP рейтингів магазинів](module-02-store-rating-analytics/Big_Data_Module_02_Kosmachevskyi.docx) |
