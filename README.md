@@ -1,10 +1,10 @@
 # University Projects
 
-Це особиста добірка виконаних навчальних проєктів магістратури з оптимізації, рекомендаційних систем та обробки великих даних. Репозиторій показує практичну реалізацію алгоритмів, роботу застосунків і результати виконання університетських завдань.
+Навчальні проєкти магістратури з обчислювального інтелекту, рекомендаційних систем і обробки великих даних. Тут зібрано вихідний код лабораторних, модулів, курсових робіт і РГР.
 
-Виконав **Микола Космачевський**. Кожна дисципліна має незалежну Git-гілку; кожна робота — власну папку, вихідний код та український README.
+Автор — **Микола Космачевський**. Код і документація кожної роботи лежать в окремій папці відповідної гілки.
 
-[Відкрити Master’s Hub](https://masters-hub-nikruto.vercel.app/) — двомовний портал EN / UK з умовами завдань, навігацією та працюючими застосунками. Англійська є основною мовою першого відкриття.
+[Відкрити Master’s Hub](https://masters-hub-nikruto.vercel.app/) — навчальний портал з описами робіт і вебзастосунками українською та англійською.
 
 ## Для студентів
 
@@ -16,13 +16,21 @@
 
 | Предмет | Гілка | Додано |
 | --- | --- | --- |
-| Обчислювальні технології | [computational-technologies](https://github.com/Nikruto-1/University-Projects/tree/computational-technologies) | Роботи 01–06 та модулі 01–02 |
-| Алгоритми та технології побудови рекомендаційних систем | [recommendation-systems](https://github.com/Nikruto-1/University-Projects/tree/recommendation-systems) | Роботи 01–05 та модулі 01–02 |
-| Методи та інформаційні технології обробки великих даних | [big-data-processing](https://github.com/Nikruto-1/University-Projects/tree/big-data-processing) | Роботи 01–06 та модулі 01–02 |
+| Обчислювальний інтелект | [computational-technologies](https://github.com/Nikruto-1/University-Projects/tree/computational-technologies) | Роботи 01–06, модулі 01–02 і курсовий проєкт |
+| Алгоритми та технології побудови рекомендаційних систем | [recommendation-systems](https://github.com/Nikruto-1/University-Projects/tree/recommendation-systems) | Роботи 01–05, модулі 01–02 і РГР |
+| Методи та інформаційні технології обробки великих даних | [big-data-processing](https://github.com/Nikruto-1/University-Projects/tree/big-data-processing) | Роботи 01–06, модулі 01–02 і курсова робота |
 
-## Виконані роботи
+## Курсові та РГР
 
-### Обчислювальні технології
+| Робота | Зміст | Код і запуск |
+| --- | --- | --- |
+| Курсовий проєкт **Car Compass** | Підбір авто з історичного каталогу за маркою, моделлю, бюджетом та іншими умовами. На порталі доступний чат, який уточнює параметри пошуку. | [Код і Windows-збірка](https://github.com/Nikruto-1/University-Projects/tree/computational-technologies/coursework-car-recommender) · [Відкрити онлайн](https://masters-hub-nikruto.vercel.app/apps/car-compass/) |
+| Курсова робота **Market Lens** | Аналіз історичних біржових даних, порівняння прогнозів, CSV і Parquet. Окремий режим поточних котирувань використовує Finnhub. | [Код, документи й локальний запуск](https://github.com/Nikruto-1/University-Projects/tree/big-data-processing/coursework-market-lens) |
+| РГР **Career Match** | Ранжування вакансій за резюме та підбір навичок для розвитку. Підтримує резюме у форматах TXT, PDF і DOCX. | [Код, звіт і Windows-збірка](https://github.com/Nikruto-1/University-Projects/tree/recommendation-systems/rgr-career-match) |
+
+## Лабораторні роботи та модулі
+
+### Обчислювальний інтелект
 
 | № | Тема та код | Технології | Застосунок |
 | --- | --- | --- | --- |
@@ -35,10 +43,7 @@
 | M01 | [Оптимізація прибутку виробництва](https://github.com/Nikruto-1/University-Projects/tree/computational-technologies/module-01-bee-production) | C#, .NET 8, консоль, ASP.NET Core, ABC | [Відкрити](https://masters-hub-nikruto.vercel.app/#/apps/module-01-bee-production) |
 | M02 | [Оптимізація логістичних маршрутів](https://github.com/Nikruto-1/University-Projects/tree/computational-technologies/module02-logistics-routing) | C#, .NET 10, DuckDB, ACO, DE, Mamdani | [Відкрити](https://masters-hub-nikruto.vercel.app/#/apps/module02-logistics-routing) |
 
-Роботи 01 і 02 також містять відтворення практичних прикладів із методичок: [TSP — ACO / PSO / ABC](https://masters-hub-nikruto.vercel.app/apps/swarm-intelligence/examples.html) та [функція Растрігіна — Generational GA / Memetic GA](https://masters-hub-nikruto.vercel.app/apps/genetic-game-strategies/examples.html). Приклади доступні у вебінтерфейсі та як окремі консольні програми.
-
-
-
+Роботи 01 і 02 також містять відтворення практичних прикладів із методичок, зокрема [TSP — ACO / PSO / ABC](https://masters-hub-nikruto.vercel.app/apps/swarm-intelligence/examples.html) та [функція Растрігіна — Generational GA / Memetic GA](https://masters-hub-nikruto.vercel.app/apps/genetic-game-strategies/examples.html). Приклади доступні у вебінтерфейсі та як окремі консольні програми.
 
 ### Рекомендаційні системи
 
@@ -69,10 +74,13 @@
 
 ## Платформа
 
-[Master’s Hub](https://masters-hub-nikruto.vercel.app/) об’єднує умови завдань, сторінки дисциплін і 23 працюючі навчальні застосунки на одному домені. Повний код порталу та конфігурація публікації розміщені в [academic-portal](https://github.com/Nikruto-1/University-Projects/tree/academic-portal). Предметні гілки містять самостійні реалізації відповідних робіт.
+[Master’s Hub](https://masters-hub-nikruto.vercel.app/) об’єднує описи завдань, сторінки дисциплін і вебзастосунки. Повний код порталу та конфігурація публікації розміщені в [academic-portal](https://github.com/Nikruto-1/University-Projects/tree/academic-portal). Предметні гілки містять самостійні реалізації відповідних робіт.
 
 ## Основні технології
 
 C#, .NET 8 і 10, ASP.NET Core, Python, Flask, NumPy, SciPy, pandas, scikit-learn, HTML, CSS та JavaScript. Для обробки даних використано Apache Hadoop / WebHDFS, PLINQ, DuckDB SQL, Parquet, Apache ZooKeeper та D3.js; сервіси платформи упаковано в Docker-контейнери.
-[Звіти з обробки великих даних](https://github.com/Nikruto-1/University-Projects/tree/big-data-processing/reports) зберігаються разом із предметними матеріалами у публічному GitHub-репозиторії. Матеріали доступні для перегляду та завантаження.
+
+## Звіти
+
+Опубліковані звіти зберігаються у папках відповідних гілок. [Обчислювальний інтелект](https://github.com/Nikruto-1/University-Projects/tree/computational-technologies/reports) · [Рекомендаційні системи](https://github.com/Nikruto-1/University-Projects/tree/recommendation-systems/reports) · [Обробка великих даних](https://github.com/Nikruto-1/University-Projects/tree/big-data-processing/reports).
 
