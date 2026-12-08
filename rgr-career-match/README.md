@@ -5,8 +5,6 @@
 
 ## Готові матеріали
 
-- [РГР Word — 25 сторінок](deliverables/RGR_Career_Match_Kosmachevskyi.docx)
-- [РГР PDF](deliverables/RGR_Career_Match_Kosmachevskyi.pdf)
 - [Автономна програма Windows x64](deliverables/Career_Match_Windows.zip?raw=true): розпакувати повністю й запустити `START_CAREER_MATCH.cmd`.
 - [Архів вихідного коду](deliverables/Career_Match_Source.zip?raw=true)
 - [Покрокова демонстрація та пояснення для захисту](DEFENSE.md)
